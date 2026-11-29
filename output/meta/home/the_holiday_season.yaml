@@ -8,5 +8,5 @@ total_items: 14
 new_items_latest_run: 0
 latest_batch_size: 10
 first_captured: '2026-11-27T12:24:37Z'
-last_captured: '2026-11-29T09:09:21Z'
-run_id: gh-7142
+last_captured: '2026-11-29T09:11:18Z'
+run_id: gh-7143
