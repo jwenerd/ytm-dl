@@ -87,8 +87,8 @@ jobs:
           echo "::endgroup::"
 
           echo "::group::python ytm-dl.py $RUN_OPTION"
-          python ytm-dl.py $RUN_OPTION > $HOME/run_output
-          cat $HOME/run_output
+          set -o pipefail
+          python ytm-dl.py "$RUN_OPTION" | tee "$HOME/run_output"
           echo "::endgroup::"
 
           if [ -f oauth.json ]; then
@@ -150,7 +150,11 @@ jobs:
             else
               git commit --message="$GITHUB_JOB($RUN_OPTION) $GITHUB_EVENT_NAME #$GITHUB_RUN_NUMBER"
             fi
-            git pull --rebase origin main-output || true
+            if ! git pull --rebase origin main-output; then
+              git rebase --abort || true
+              echo "::error::Failed to rebase output commit onto origin/main-output"
+              exit 1
+            fi
             git push origin main-output
 
             OUTPUT_COMMIT=$(git rev-parse HEAD)
@@ -158,13 +162,16 @@ jobs:
               sed "s/__OUTPUTCOMMIT__/$OUTPUT_COMMIT/g" "$GITHUB_WORKSPACE/tmp/commit_link.md" >> $GITHUB_STEP_SUMMARY
               sed "s/__OUTPUTCOMMIT__/$OUTPUT_COMMIT/g" "$GITHUB_WORKSPACE/tmp/commit_link.md"
             fi
-          fi
-          echo "::endgroup::"
+            echo "::endgroup::"
 
-          echo "::group::tag latest-output"
-          git tag --force latest-output
-          git push --force origin latest-output
-          echo "::endgroup::"
+            echo "::group::tag latest-output"
+            git tag --force latest-output
+            git push --force origin latest-output
+            echo "::endgroup::"
+          else
+            echo "No staged output changes after git add; skipping push and tag."
+            echo "::endgroup::"
+          fi
       - name: Update Google Sheets
         id: update-google-sheets
         if: ${{ steps.run.outputs.DOCOMMIT == '1' }}
