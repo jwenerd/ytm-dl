@@ -64,9 +64,11 @@ class TestCoverageFormatter:
         assert "_No coverage data available._" in table
 
     def test_extract_diff_coverage_summary(self, tmp_path: Path) -> None:
-        """Verify extraction of diff-cover percentage."""
-        # Non-existent file
-        assert "100%" in extract_diff_coverage_summary(None)
+        """Verify extraction of diff-cover percentage and step outcome handling."""
+        # Non-existent file defaults to Not Run / Skipped / Passed only on explicit success
+        assert "Not Run" in extract_diff_coverage_summary(None)
+        assert "Skipped" in extract_diff_coverage_summary(None, outcome="skipped")
+        assert "100%" in extract_diff_coverage_summary(None, outcome="success")
 
         # No lines diff
         diff_file = tmp_path / "diff_cov.md"
@@ -77,9 +79,13 @@ class TestCoverageFormatter:
         diff_file.write_text("# Diff Coverage\nTotal: 100.0%", encoding="utf-8")
         assert "100.0% diff coverage" in extract_diff_coverage_summary(diff_file)
 
-        # Partial diff coverage
+        # Partial diff coverage + failure outcome
         diff_file.write_text("| Total | 95.5% |", encoding="utf-8")
         assert "95.5% diff coverage" in extract_diff_coverage_summary(diff_file)
+        assert (
+            extract_diff_coverage_summary(diff_file, outcome="failure")
+            == "❌ Failed (95.5% diff coverage)"
+        )
 
         # Fallback pct match
         diff_file.write_text("Report shows 88% overall", encoding="utf-8")
@@ -151,3 +157,77 @@ class TestCoverageFormatter:
         """Verify get_changed_files returns empty list when all git commands fail."""
         with patch("subprocess.run", side_effect=Exception("total git failure")):
             assert get_changed_files() == []
+
+    def test_filter_coverage_markdown_anchored_paths(self) -> None:
+        """Verify path suffix matching respects directory boundaries."""
+        md = (
+            "| Name | Stmts | Miss | Cover | Missing |\n"
+            "|---|---|---|---|---|\n"
+            "| src/reports/artist_tags.py | 10 | 0 | 100% | |\n"
+        )
+        unmatched, _ = filter_coverage_markdown(md, ["tags.py"])
+        assert "artist_tags.py" not in unmatched
+
+        matched_rel, _ = filter_coverage_markdown(md, ["reports/artist_tags.py"])
+        assert "src/reports/artist_tags.py" in matched_rel
+
+    def test_generate_pr_comment_missing_files_and_outcomes(self, tmp_path: Path) -> None:
+        """Verify missing files never report Passed and real outcomes render accurately."""
+        missing_comment = generate_pr_comment(
+            Path("/nonexistent/cov.md"),
+            Path("/nonexistent/diff.md"),
+        )
+        assert "Passed (100%)" not in missing_comment
+        assert "⚠️ Not Run" in missing_comment
+
+        cov_file = tmp_path / "coverage.md"
+        cov_file.write_text(SAMPLE_COVERAGE_MD, encoding="utf-8")
+        diff_file = tmp_path / "diff.md"
+        diff_file.write_text("Total: 80.0%", encoding="utf-8")
+
+        with patch("scripts.format_pr_coverage.get_changed_files", return_value=[]):
+            comment = generate_pr_comment(
+                coverage_md_path=cov_file,
+                diff_cover_path=diff_file,
+                boundary_outcome="success",
+                lint_outcome="failure",
+                format_outcome="skipped",
+                test_outcome="cancelled",
+                diff_cover_outcome="failure",
+            )
+        assert "✅ Passed (No Data or Secrets on Main)" in comment
+        assert "❌ Failed" in comment
+        assert "⏭️ Skipped" in comment
+        assert "🚫 Cancelled" in comment
+        assert "❌ Failed (80.0% diff coverage)" in comment
+        assert "💡 Agent Remediation Steps" in comment
+
+    def test_cli_main_passes_outcome_flags(self, tmp_path: Path, capsys) -> None:
+        """Verify CLI outcome flags propagate into generated report."""
+        cov_file = tmp_path / "coverage.md"
+        cov_file.write_text(SAMPLE_COVERAGE_MD, encoding="utf-8")
+        diff_file = tmp_path / "diff.md"
+        diff_file.write_text("Total: 90.0%", encoding="utf-8")
+
+        ret = main(
+            [
+                "--coverage-md",
+                str(cov_file),
+                "--diff-cover-md",
+                str(diff_file),
+                "--boundary-outcome",
+                "success",
+                "--lint-outcome",
+                "failure",
+                "--format-outcome",
+                "success",
+                "--test-outcome",
+                "success",
+                "--diff-cover-outcome",
+                "failure",
+            ]
+        )
+        assert ret == 0
+        out = capsys.readouterr().out
+        assert "❌ Failed (90.0% diff coverage)" in out
+        assert "💡 Agent Remediation Steps" in out

@@ -46,18 +46,21 @@ jobs:
         run: echo "$GITHUB_WORKSPACE/.venv/bin" >> $GITHUB_PATH
 
       - name: Verify Branch Boundaries (No Data or Secrets on Main)
+        id: boundary
         run: |
           echo "::group::Branch Boundary Audit"
           python scripts/check_boundaries.py --base-ref "${{ github.base_ref || 'main' }}"
           echo "::endgroup::"
 
       - name: Lint with Ruff
+        id: lint
         run: |
           echo "::group::Ruff Linter Check"
           ruff check .
           echo "::endgroup::"
 
       - name: Check Formatting with Ruff
+        id: format
         run: |
           echo "::group::Ruff Format Check"
           ruff format --check .
@@ -72,6 +75,7 @@ jobs:
           echo "::endgroup::"
 
       - name: Enforce PR Diff Test Coverage (100% on PR Changes)
+        id: diff-cover
         run: |
           echo "::group::Diff Coverage Gate"
           diff-cover tmp/coverage.xml --compare-branch "origin/${{ github.base_ref || 'main' }}" --fail-under 100 --format markdown:tmp/diff_coverage.md
@@ -84,6 +88,11 @@ jobs:
             --coverage-md tmp/coverage.md \
             --diff-cover-md tmp/diff_coverage.md \
             --base-ref "${{ github.base_ref || 'main' }}" \
+            --boundary-outcome "${{ steps.boundary.outcome }}" \
+            --lint-outcome "${{ steps.lint.outcome }}" \
+            --format-outcome "${{ steps.format.outcome }}" \
+            --test-outcome "${{ steps.test.outcome }}" \
+            --diff-cover-outcome "${{ steps.diff-cover.outcome }}" \
             --output tmp/pr_comment.md
 
       - name: Publish Coverage to Step Summary

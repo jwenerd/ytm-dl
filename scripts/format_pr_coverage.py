@@ -17,6 +17,20 @@ REMEDIATION_HINTS = """
 - **Missing Test Coverage:** Run `python scripts/dev.py cov`
 """
 
+_OUTCOME_LABELS = {
+    "failure": "❌ Failed",
+    "cancelled": "🚫 Cancelled",
+    "skipped": "⏭️ Skipped",
+}
+
+
+def _format_outcome(outcome: str | None, pass_label: str = "Passed") -> str:
+    """Format a GitHub Actions step outcome string into a table status badge."""
+    normalized = (outcome or "").strip().lower()
+    if normalized == "success":
+        return f"✅ {pass_label}"
+    return _OUTCOME_LABELS.get(normalized, "⚠️ Not Run")
+
 
 def get_changed_files(base_ref: str = "main", repo_root: Path | None = None) -> list[str]:
     """Retrieve list of modified/added files in the current branch against base branch."""
@@ -66,25 +80,29 @@ def unescape_markdown(text: str) -> str:
     return text.replace(r"\_", "_")
 
 
-def extract_diff_coverage_summary(diff_cover_path: Path | None) -> str:
+def extract_diff_coverage_summary(
+    diff_cover_path: Path | None,
+    outcome: str | None = None,
+) -> str:
     """Extract a concise one-line summary from diff-cover markdown output."""
     if not diff_cover_path or not diff_cover_path.exists():
-        return "100% (No uncovered diff lines)"
+        return _format_outcome(outcome, "100% (No uncovered diff lines)")
 
     content = diff_cover_path.read_text(encoding="utf-8")
     if "No lines with coverage information in this diff" in content:
-        return "100% (No new executable lines)"
+        summary = "100% (No new executable lines)"
+    elif match := re.search(
+        r"(?:Total|Diff Coverage)[:\s]+.*?(\d+(?:\.\d+)?%)", content, re.IGNORECASE
+    ):
+        summary = f"{match.group(1)} diff coverage"
+    elif pct_match := re.search(r"(\d+(?:\.\d+)?%)", content):
+        summary = f"{pct_match.group(1)} diff coverage"
+    else:
+        summary = "100% (Passed)"
 
-    match = re.search(r"(?:Total|Diff Coverage)[:\s]+.*?(\d+(?:\.\d+)?%)", content, re.IGNORECASE)
-    if match:
-        pct = match.group(1)
-        return f"{pct} diff coverage"
-
-    pct_match = re.search(r"(\d+(?:\.\d+)?%)", content)
-    if pct_match:
-        return f"{pct_match.group(1)} diff coverage"
-
-    return "100% (Passed)"
+    if (outcome or "").strip().lower() == "failure":
+        return f"❌ Failed ({summary})"
+    return summary
 
 
 def filter_coverage_markdown(coverage_md: str, changed_files: list[str]) -> tuple[str, int]:
@@ -114,9 +132,9 @@ def filter_coverage_markdown(coverage_md: str, changed_files: list[str]) -> tupl
             file_name = unescape_markdown(raw_name).strip()
             total_files += 1
 
-            # Check if file_name matches any changed file
+            # Check if file_name matches any changed file on path-segment boundaries
             if file_name in norm_changed or any(
-                f.endswith(file_name) or file_name.endswith(f) for f in norm_changed
+                f.endswith(f"/{file_name}") or file_name.endswith(f"/{f}") for f in norm_changed
             ):
                 stmts = parts[2]
                 miss = parts[3]
@@ -141,6 +159,11 @@ def generate_pr_comment(
     base_ref: str = "main",
     include_hints: bool = False,
     repo_root: Path | None = None,
+    boundary_outcome: str | None = None,
+    lint_outcome: str | None = None,
+    format_outcome: str | None = None,
+    test_outcome: str | None = None,
+    diff_cover_outcome: str | None = None,
 ) -> str:
     """Generate the complete scoped PR quality and coverage comment."""
     raw_coverage = ""
@@ -149,7 +172,17 @@ def generate_pr_comment(
 
     changed_files = get_changed_files(base_ref=base_ref, repo_root=repo_root)
     scoped_table, total_files = filter_coverage_markdown(raw_coverage, changed_files)
-    diff_summary = extract_diff_coverage_summary(diff_cover_path)
+    default_outcome = "success" if coverage_md_path.exists() else "missing"
+
+    outcomes = {
+        "boundary": boundary_outcome or default_outcome,
+        "lint": lint_outcome or default_outcome,
+        "format": format_outcome or default_outcome,
+        "test": test_outcome or default_outcome,
+        "diff_cover": diff_cover_outcome
+        or ("success" if diff_cover_path and diff_cover_path.exists() else "missing"),
+    }
+    diff_summary = extract_diff_coverage_summary(diff_cover_path, outcome=outcomes["diff_cover"])
 
     sections = [
         "<!-- pr-coverage-report -->",
@@ -157,10 +190,10 @@ def generate_pr_comment(
         "",
         "| Check | Status |",
         "| :--- | :--- |",
-        "| 🛡️ **Branch Boundary Guard** | Passed (No Data or Secrets on Main) |",
-        "| 🩺 **Linter (Ruff)** | Passed |",
-        "| 🎨 **Formatter (Ruff)** | Passed |",
-        "| 🧪 **Pytest Suite** | Passed (100%) |",
+        f"| 🛡️ **Branch Boundary Guard** | {_format_outcome(outcomes['boundary'], 'Passed (No Data or Secrets on Main)')} |",
+        f"| 🩺 **Linter (Ruff)** | {_format_outcome(outcomes['lint'])} |",
+        f"| 🎨 **Formatter (Ruff)** | {_format_outcome(outcomes['format'])} |",
+        f"| 🧪 **Pytest Suite** | {_format_outcome(outcomes['test'], 'Passed (100%)')} |",
         f"| 🎯 **PR Diff Coverage** | **{diff_summary}** |",
         "",
         "#### 📁 Coverage for Files Changed in this PR",
@@ -173,7 +206,8 @@ def generate_pr_comment(
         "*Generated automatically by CI workflow.*",
     ]
 
-    if include_hints:
+    has_failure = any((v or "").strip().lower() == "failure" for v in outcomes.values())
+    if include_hints or has_failure:
         sections.append(REMEDIATION_HINTS)
 
     return "\n".join(sections)
@@ -193,6 +227,11 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument(
         "--include-hints", action="store_true", help="Include agent remediation hints block"
     )
+    parser.add_argument("--boundary-outcome", default=None, help="Branch boundary step outcome")
+    parser.add_argument("--lint-outcome", default=None, help="Ruff lint step outcome")
+    parser.add_argument("--format-outcome", default=None, help="Ruff format step outcome")
+    parser.add_argument("--test-outcome", default=None, help="Pytest step outcome")
+    parser.add_argument("--diff-cover-outcome", default=None, help="Diff coverage step outcome")
 
     args = parser.parse_args(argv)
 
@@ -204,6 +243,11 @@ def main(argv: list[str] | None = None) -> int:
         diff_cover_path=diff_path,
         base_ref=args.base_ref,
         include_hints=args.include_hints,
+        boundary_outcome=args.boundary_outcome,
+        lint_outcome=args.lint_outcome,
+        format_outcome=args.format_outcome,
+        test_outcome=args.test_outcome,
+        diff_cover_outcome=args.diff_cover_outcome,
     )
 
     if args.output:
