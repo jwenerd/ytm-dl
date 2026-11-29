@@ -9,7 +9,9 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import re
+import shlex
 import subprocess
 import sys
 from pathlib import Path
@@ -68,12 +70,37 @@ def extract_headers_from_fetch(text: str) -> dict[str, str]:
 
 
 def extract_headers_from_curl(text: str) -> dict[str, str]:
-    """Extracts headers from a curl command string."""
+    """Extracts headers from a curl command string, including POSIX-escaped quotes."""
     headers: dict[str, str] = {}
-    pattern = re.compile(r"""(?:-H|--header)\s+['"]([^'"]+)['"]""")
-    for match in pattern.finditer(text):
-        hdr = match.group(1)
-        if ":" in hdr:
+    normalized = re.sub(r"\\\r?\n", " ", text)
+    normalized = re.sub(r"(^|\s)\$'", r"\1'", normalized)
+    try:
+        tokens = shlex.split(normalized, posix=True)
+    except ValueError:
+        pattern = re.compile(r"""(?:-H|--header)\s+['"]([^'"]+)['"]""")
+        for match in pattern.finditer(text):
+            hdr = match.group(1)
+            if ":" in hdr:
+                k, v = hdr.split(":", 1)
+                headers[k.strip().lower()] = v.strip()
+        return headers
+
+    i = 0
+    while i < len(tokens):
+        tok = tokens[i]
+        hdr = None
+        if tok in ("-H", "--header") and i + 1 < len(tokens):
+            hdr = tokens[i + 1]
+            i += 2
+        elif tok.startswith("--header="):
+            hdr = tok[len("--header=") :]
+            i += 1
+        elif tok.startswith("-H") and len(tok) > 2:
+            hdr = tok[2:]
+            i += 1
+        else:
+            i += 1
+        if hdr and ":" in hdr:
             k, v = hdr.split(":", 1)
             headers[k.strip().lower()] = v.strip()
     return headers
@@ -168,15 +195,30 @@ def build_browser_data(
 
 
 def validate_browser_data(browser_data: dict[str, str], repo_root: Path) -> dict[str, Any]:
-    """Validates the authentication in-memory using YTMusic."""
+    """Validates the authentication in-memory using src.api.validate_auth."""
     if str(repo_root) not in sys.path:
         sys.path.insert(0, str(repo_root))
     from ytmusicapi import YTMusic
 
+    from src.api import validate_auth
+
     client = YTMusic(auth=browser_data)
-    res = client.get_liked_songs(limit=1)
-    sample_count = len(res.get("tracks", [])) if isinstance(res, dict) else 0
-    return {"valid": True, "sample_count": sample_count}
+    return validate_auth(client=client)
+
+
+def write_browser_json(browser_json_path: Path, browser_data: dict[str, str]) -> None:
+    """Atomically writes browser.json with owner-only (0600) permissions."""
+    tmp_path = browser_json_path.with_suffix(".json.tmp")
+    fd = os.open(tmp_path, os.O_WRONLY | os.O_CREAT | os.O_TRUNC, 0o600)
+    try:
+        with os.fdopen(fd, "w", encoding="utf-8") as f:
+            json.dump(browser_data, f, indent=4)
+        os.chmod(tmp_path, 0o600)
+    except Exception:
+        if tmp_path.exists():
+            tmp_path.unlink()
+        raise
+    os.replace(tmp_path, browser_json_path)
 
 
 def sync_github_secret(repo_root: Path) -> bool:
@@ -210,13 +252,18 @@ def trigger_workflow_run(repo_root: Path, run_option: str = "all") -> bool:
     return False
 
 
-def main() -> int:
+def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(
         description="Update YouTube Music browser auth from fetch/curl/headers snippet."
     )
     parser.add_argument("snippet", nargs="?", help="Raw snippet string (optional if reading stdin)")
     parser.add_argument("--file", "-f", help="Path to file containing snippet")
     parser.add_argument("--cookie", "-c", help="Explicit cookie string if missing from snippet")
+    parser.add_argument(
+        "--clipboard",
+        action="store_true",
+        help="Read snippet from macOS clipboard (pbpaste) when no file/arg/stdin is provided",
+    )
     parser.add_argument(
         "--sync-github", "-g", action="store_true", help="Sync to GitHub secret YTM_BROWSER_AUTH"
     )
@@ -233,7 +280,7 @@ def main() -> int:
         "--dry-run", action="store_true", help="Test parse and validate without writing files"
     )
 
-    args = parser.parse_args()
+    args = parser.parse_args(argv)
     repo_root = find_repo_root()
 
     text = ""
@@ -243,8 +290,7 @@ def main() -> int:
         text = args.snippet
     elif not sys.stdin.isatty():
         text = sys.stdin.read()
-    else:
-        # Check pbpaste on macOS
+    elif args.clipboard:
         try:
             pb = subprocess.run(["pbpaste"], capture_output=True, text=True)
             if "music.youtube.com" in pb.stdout and (
@@ -261,6 +307,7 @@ def main() -> int:
             "Usage:\n"
             "  python update_auth.py --all < snippet.txt\n"
             "  pbpaste | python update_auth.py --all\n"
+            "  python update_auth.py --clipboard --all\n"
             "  python update_auth.py --file fetch_snippet.js --all",
             file=sys.stderr,
         )
@@ -276,9 +323,8 @@ def main() -> int:
     print("🔎 Probing YouTube Music authentication...")
     try:
         val_res = validate_browser_data(browser_data, repo_root)
-        print(
-            f"✓ Authentication is valid! (Verified {val_res['sample_count']} liked tracks sample)"
-        )
+        sample_count = val_res.get("sample_count", 0)
+        print(f"✓ Authentication is valid! (Verified {sample_count} liked tracks sample)")
     except Exception as e:
         print(f"\n❌ Probe failed: {e}\n", file=sys.stderr)
         return 1
@@ -288,14 +334,19 @@ def main() -> int:
         return 0
 
     browser_json_path = repo_root / "browser.json"
-    with open(browser_json_path, "w", encoding="utf-8") as f:
-        json.dump(browser_data, f, indent=4)
-    print(f"✓ Saved updated credentials to {browser_json_path}")
+    write_browser_json(browser_json_path, browser_data)
+    print(f"✓ Saved updated credentials to {browser_json_path} (mode 0600)")
 
     # Verify using ytm-dl.py auth if available
     auth_script = repo_root / "ytm-dl.py"
     if auth_script.exists():
-        subprocess.run([sys.executable, str(auth_script), "auth"], cwd=repo_root)
+        auth_proc = subprocess.run([sys.executable, str(auth_script), "auth"], cwd=repo_root)
+        if auth_proc.returncode != 0:
+            print(
+                "\n❌ Local verification via ytm-dl.py auth failed; aborting secret sync.",
+                file=sys.stderr,
+            )
+            return 1
 
     should_sync = args.sync_github or args.all
     should_trigger = args.trigger_run or args.all

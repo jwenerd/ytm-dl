@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: read
+  pull-requests: read
 
 jobs:
   audit-direct-push:
@@ -19,6 +20,10 @@ jobs:
           fetch-depth: 2
 
       - name: Inspect Commit Origin
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+          FULL_SHA: ${{ github.sha }}
         run: |
           COMMIT_MSG=$(git log -1 --pretty=%B)
           AUTHOR=$(git log -1 --pretty=%an)
@@ -27,20 +32,22 @@ jobs:
           echo "Inspecting commit: $SHA by $AUTHOR"
           echo "Commit message: $COMMIT_MSG"
 
-          # Check if commit is from a PR merge or squash
-          if echo "$COMMIT_MSG" | grep -qE "(Merge pull request #|Merge branch |\(#[0-9]+\))"; then
-            echo "✅ Verified: Commit arrived via Pull Request."
+          PR_COUNT=$(gh api "repos/${REPO}/commits/${FULL_SHA}/pulls" --jq 'length' 2>/dev/null || echo "0")
+
+          if [ "${PR_COUNT:-0}" -ge 1 ]; then
+            echo "✅ Verified: Commit arrived via Pull Request (${PR_COUNT} associated PR)."
             echo "## 🛡️ Main Branch Audit" >> $GITHUB_STEP_SUMMARY
             echo "✅ Commit \`$SHA\` arrived via GitHub Pull Request." >> $GITHUB_STEP_SUMMARY
           else
-            echo "::warning::Direct commit pushed to main branch without standard PR pattern!"
-            echo "## ⚠️ Main Branch Audit Warning" >> $GITHUB_STEP_SUMMARY
-            echo "⚠️ **Direct commit pushed to main!**" >> $GITHUB_STEP_SUMMARY
+            echo "::error::Direct commit pushed to main without an associated Pull Request!"
+            echo "## 🛑 Main Branch Audit Failed" >> $GITHUB_STEP_SUMMARY
+            echo "🛑 **Direct commit pushed to main without an associated Pull Request!**" >> $GITHUB_STEP_SUMMARY
             echo "- **Commit:** \`$SHA\`" >> $GITHUB_STEP_SUMMARY
             echo "- **Author:** $AUTHOR" >> $GITHUB_STEP_SUMMARY
             echo "- **Message:** $COMMIT_MSG" >> $GITHUB_STEP_SUMMARY
             echo "" >> $GITHUB_STEP_SUMMARY
             echo "> Repository policy requires all changes to arrive through Pull Requests." >> $GITHUB_STEP_SUMMARY
+            exit 1
           fi
 
       - name: Verify Branch Boundaries (No Data or Secrets on Main)

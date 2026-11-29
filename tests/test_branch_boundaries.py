@@ -39,11 +39,19 @@ class TestBranchBoundaries:
         assert is_boundary_violation("oauth.json") is True
         assert is_boundary_violation(".env") is True
         assert is_boundary_violation("config/.env") is True
+        assert is_boundary_violation(".env.local") is True
+        assert is_boundary_violation("config/.env.production") is True
+        assert is_boundary_violation("headers_auth.json") is True
         assert is_boundary_violation(".clasprc.json") is True
         assert is_boundary_violation("appscript/.clasprc.json") is True
 
-        # Forbidden artifacts/
+        # Allowed template env files
+        assert is_boundary_violation(".env.example") is False
+        assert is_boundary_violation(".env.sample") is False
+
+        # Forbidden artifacts/ and tmp/
         assert is_boundary_violation("artifacts/api_results_123.yaml") is True
+        assert is_boundary_violation("tmp/email_preview_daily.html") is True
 
         # Raw CSV data committed outside tests/
         assert is_boundary_violation("history.csv") is True
@@ -174,3 +182,25 @@ class TestBranchBoundaries:
         with patch("subprocess.run", side_effect=Exception("complete git failure")):
             files = get_changed_files_against_base("main")
             assert files == []
+
+    def test_get_changed_files_unions_diff_and_staged_status(self) -> None:
+        """Verify git diff output is unioned with staged/modified and renamed status paths."""
+        with patch("subprocess.run") as mock_run:
+            mock_run.side_effect = [
+                type("Proc", (), {"returncode": 0, "stdout": "src/a.py\nsrc/b.py\n"})(),
+                type(
+                    "Proc",
+                    (),
+                    {
+                        "returncode": 0,
+                        "stdout": (
+                            "M  src/b.py\n"
+                            "A  tmp/email_preview_daily.html\n"
+                            "R  old.py -> new.py\n"
+                            "?? untracked.py\n"
+                        ),
+                    },
+                )(),
+            ]
+            files = get_changed_files_against_base("main")
+            assert files == ["src/a.py", "src/b.py", "tmp/email_preview_daily.html", "new.py"]

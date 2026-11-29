@@ -18,7 +18,8 @@ from pathlib import Path
 ALLOWED_OUTPUT_FILES = {"output/.keep"}
 DATA_EXTENSIONS = (".csv", ".csv.gz")
 ALLOWED_DATA_PREFIXES = ("tests/", "tests\\")
-CREDENTIAL_FILES = {"browser.json", "oauth.json", ".env", ".clasprc.json"}
+CREDENTIAL_FILES = {"browser.json", "oauth.json", ".env", ".clasprc.json", "headers_auth.json"}
+ALLOWED_ENV_FILES = {".env.example", ".env.sample"}
 
 
 def is_boundary_violation(filepath: str) -> bool:
@@ -29,19 +30,19 @@ def is_boundary_violation(filepath: str) -> bool:
 
     basename = norm_path.split("/")[-1]
 
-    # Check 1: Sensitive credential files
+    # Check 1: Sensitive credential files and .env.* variants
     if basename in CREDENTIAL_FILES or norm_path in CREDENTIAL_FILES:
         return True
+    if basename.startswith(".env.") and basename not in ALLOWED_ENV_FILES:
+        return True
 
-    # Check 2: Any file inside output/ except output/.keep
+    # Check 2: Any file inside output/ (except output/.keep), artifacts/, or tmp/
     if norm_path.startswith("output/") and norm_path not in ALLOWED_OUTPUT_FILES:
         return True
-
-    # Check 3: Any file inside artifacts/
-    if norm_path.startswith("artifacts/"):
+    if norm_path.startswith(("artifacts/", "tmp/")):
         return True
 
-    # Check 4: Any CSV data files outside tests/
+    # Check 3: Any CSV data files outside tests/
     return bool(
         any(norm_path.endswith(ext) for ext in DATA_EXTENSIONS)
         and not norm_path.startswith(ALLOWED_DATA_PREFIXES)
@@ -53,12 +54,26 @@ def find_boundary_violations(files: Iterable[str]) -> list[str]:
     return [f for f in files if is_boundary_violation(f)]
 
 
+def _parse_porcelain_paths(stdout: str) -> list[str]:
+    paths: list[str] = []
+    for line in stdout.splitlines():
+        if len(line) <= 3 or line.startswith("??"):
+            continue
+        raw_path = line[3:].strip()
+        if " -> " in raw_path:
+            raw_path = raw_path.split(" -> ", 1)[1].strip()
+        if raw_path:
+            paths.append(raw_path)
+    return paths
+
+
 def get_changed_files_against_base(
     base_ref: str = "main", repo_root: Path | None = None
 ) -> list[str]:
-    """Retrieve list of modified/added files in the current branch against base branch."""
+    """Retrieve modified/added/staged files against base branch plus working-tree status."""
     cwd = repo_root or Path.cwd()
     candidates = [f"origin/{base_ref}...HEAD", f"{base_ref}...HEAD", "HEAD~1...HEAD"]
+    changed: list[str] = []
 
     for ref_spec in candidates:
         try:
@@ -70,11 +85,11 @@ def get_changed_files_against_base(
                 check=False,
             )
             if res.returncode == 0:
-                return [line.strip() for line in res.stdout.splitlines() if line.strip()]
+                changed = [line.strip() for line in res.stdout.splitlines() if line.strip()]
+                break
         except Exception:
             continue
 
-    # Fallback to git status if diffing fails
     try:
         res = subprocess.run(
             ["git", "status", "--porcelain"],
@@ -84,14 +99,13 @@ def get_changed_files_against_base(
             check=False,
         )
         if res.returncode == 0:
-            return [
-                line[3:].strip()
-                for line in res.stdout.splitlines()
-                if len(line) > 3 and not line.startswith("??")
-            ]
+            for path in _parse_porcelain_paths(res.stdout):
+                if path not in changed:
+                    changed.append(path)
     except Exception:
         pass
-    return []
+
+    return changed
 
 
 def get_tracked_files(repo_root: Path | None = None) -> list[str]:

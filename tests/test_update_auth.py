@@ -1,9 +1,12 @@
 import importlib.util
 import json
+import stat
 from pathlib import Path
 from unittest.mock import MagicMock, patch
 
 import pytest
+
+from src.api import AuthenticationExpiredError
 
 script_path = (
     Path(__file__).resolve().parents[1] / ".agents/skills/update-ytm-auth/scripts/update_auth.py"
@@ -139,3 +142,68 @@ def test_trigger_workflow_run(tmp_path):
     with patch("subprocess.run", return_value=mock_proc):
         ok = trigger_workflow_run(tmp_path, run_option="all")
         assert ok is True
+
+
+def test_extract_headers_from_curl_escaped_quotes():
+    curl_cmd = (
+        "curl 'https://music.youtube.com/youtubei/v1/browse' "
+        "-H 'authorization: SAPISIDHASH 111_hash' "
+        r"-H 'cookie: PREF=tz=America.Denver; SID='\''abc'\''; SAPISID=xyz'"
+    )
+    headers = extract_headers_from_curl(curl_cmd)
+    assert headers["authorization"] == "SAPISIDHASH 111_hash"
+    assert headers["cookie"] == "PREF=tz=America.Denver; SID='abc'; SAPISID=xyz"
+
+
+def test_validate_browser_data_expired_raises(tmp_path):
+    browser_data = {
+        "authorization": "SAPISIDHASH 123_hash",
+        "cookie": "SAPISID=test",
+    }
+    mock_client = MagicMock()
+    mock_client.get_liked_songs.side_effect = Exception("Sign in to listen to your liked tracks")
+
+    with (
+        patch("ytmusicapi.YTMusic", return_value=mock_client),
+        pytest.raises(AuthenticationExpiredError),
+    ):
+        validate_browser_data(browser_data, tmp_path)
+
+
+def test_write_browser_json_sets_0600_mode(tmp_path):
+    target = tmp_path / "browser.json"
+    write_browser_json = update_auth.write_browser_json
+    write_browser_json(target, {"cookie": "SID=secret", "authorization": "SAPISIDHASH 1_a"})
+    assert stat.S_IMODE(target.stat().st_mode) == 0o600
+    assert json.loads(target.read_text(encoding="utf-8"))["cookie"] == "SID=secret"
+
+
+def test_main_requires_clipboard_flag_and_aborts_on_auth_check_failure(tmp_path, monkeypatch):
+    monkeypatch.setattr(update_auth.sys.stdin, "isatty", lambda: True)
+    monkeypatch.setattr(update_auth, "find_repo_root", lambda: tmp_path)
+
+    # Without --clipboard, pbpaste must never be invoked
+    with patch.object(update_auth.subprocess, "run") as mock_run:
+        rc = update_auth.main([])
+        assert rc == 1
+        mock_run.assert_not_called()
+
+    # If ytm-dl.py auth exits non-zero, abort before sync_github_secret
+    (tmp_path / "ytm-dl.py").write_text("#!/usr/bin/env python\n", encoding="utf-8")
+    snippet = json.dumps({"authorization": "SAPISIDHASH 123_h", "cookie": "SID=abc"})
+    with (
+        patch.object(
+            update_auth,
+            "validate_browser_data",
+            return_value={"valid": True, "sample_count": 1},
+        ),
+        patch.object(
+            update_auth.subprocess, "run", return_value=MagicMock(returncode=1)
+        ) as mock_run,
+        patch.object(update_auth, "sync_github_secret") as mock_sync,
+    ):
+        rc2 = update_auth.main([snippet, "--sync-github"])
+        assert rc2 == 1
+        mock_run.assert_called_once()
+        mock_sync.assert_not_called()
+        assert stat.S_IMODE((tmp_path / "browser.json").stat().st_mode) == 0o600
