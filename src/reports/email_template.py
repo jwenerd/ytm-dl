@@ -8,6 +8,7 @@ color palettes via `src/reports/palettes.py`.
 import html
 import re
 from typing import Any
+from urllib.parse import urlparse
 
 from src.reports.milestones import _ascii_bar, format_milestone_summary
 from src.reports.palettes import (
@@ -31,43 +32,79 @@ _COMPACT_STATS_RE = re.compile(
     re.IGNORECASE,
 )
 _SPIN_LINE_RE = re.compile(r"^\*\*The Spin:?\*\*:?\s*(.+)$", re.IGNORECASE)
+_ALLOWED_LINK_HOSTS = frozenset(
+    {"music.youtube.com", "www.youtube.com", "youtube.com", "github.com"}
+)
 
 
 def _escape(text: str) -> str:
     return html.escape(text, quote=True)
 
 
-def _format_inline(text: str, theme: EmailTheme | None = None) -> str:
-    """Formats markdown inline styles (bold, italic, code, links) using theme tokens."""
-    t = theme or EMAIL_THEMES[0]
-    out = _escape(text)
+def _sanitize_url(raw_url: str | None) -> str | None:
+    """Validates an HTTPS URL against the allowed host set and strips unsafe characters."""
+    cleaned = (raw_url or "").strip()
+    if not cleaned or any(ord(c) < 32 or ord(c) == 127 or c in " \t\r\n\"'<>" for c in cleaned):
+        return None
+    parsed = urlparse(cleaned)
+    if parsed.scheme != "https" or (parsed.hostname or "").lower() not in _ALLOWED_LINK_HOSTS:
+        return None
+    return cleaned
 
-    out = re.sub(
-        r"`([^`]+)`",
-        (
-            r'<code style="font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; '
-            rf'font-size: 12px; background: {t["code_bg"]}; padding: 2px 6px; border-radius: 4px; color: {t["code_fg"]};">\1</code>'
-        ),
-        out,
-    )
 
-    out = re.sub(
-        r"\[([^\]]+)\]\((https?://[^\)]+)\)",
-        rf'<a href="\2" style="color: {t["link"]}; text-decoration: none; border-bottom: 1px dotted {t["link"]};">\1</a>',
-        out,
-    )
-
+def _format_emphasis(escaped_text: str, theme: EmailTheme) -> str:
+    """Applies bold and italic formatting to already HTML-escaped text."""
     out = re.sub(
         r"\*\*([^*]+)\*\*",
-        rf'<strong style="font-weight: 600; color: {t["text_primary"]};">\1</strong>',
+        rf'<strong style="font-weight: 600; color: {theme["text_primary"]};">\1</strong>',
+        escaped_text,
+    )
+    return re.sub(
+        r"\*([^*]+)\*",
+        rf'<em style="font-style: italic; color: {theme["text_italic"]};">\1</em>',
         out,
     )
 
-    return re.sub(
-        r"\*([^*]+)\*",
-        rf'<em style="font-style: italic; color: {t["text_italic"]};">\1</em>',
-        out,
+
+def _format_inline(text: str, theme: EmailTheme | None = None) -> str:
+    """Formats markdown inline styles (code, allowlisted links, bold, italic) safely."""
+    t = theme or EMAIL_THEMES[0]
+    tokens: list[str] = []
+
+    def _stash(html_fragment: str) -> str:
+        placeholder = f"\x00TOK{len(tokens)}\x00"
+        tokens.append(html_fragment)
+        return placeholder
+
+    def _replace_code(match: re.Match[str]) -> str:
+        code_style = (
+            "font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; "
+            f"font-size: 12px; background: {t['code_bg']}; padding: 2px 6px; "
+            f"border-radius: 4px; color: {t['code_fg']};"
+        )
+        return _stash(f'<code style="{code_style}">{_escape(match.group(1))}</code>')
+
+    def _replace_link(match: re.Match[str]) -> str:
+        label_html = _format_emphasis(_escape(match.group(1)), t)
+        safe_url = _sanitize_url(match.group(2))
+        if not safe_url:
+            return _stash(label_html)
+        return _stash(
+            f'<a href="{_escape(safe_url)}" style="color: {t["link"]}; '
+            f'text-decoration: none; border-bottom: 1px dotted {t["link"]};">{label_html}</a>'
+        )
+
+    tokenized = text.replace("\x00", "")
+    tokenized = re.sub(r"`([^`]+)`", _replace_code, tokenized)
+    tokenized = re.sub(
+        r"\[([^\]]+)\]\((https?://(?:[^()\s]|\([^()\s]*\))+)\)",
+        _replace_link,
+        tokenized,
     )
+    out = _format_emphasis(_escape(tokenized), t)
+    for idx, fragment in enumerate(tokens):
+        out = out.replace(f"\x00TOK{idx}\x00", fragment)
+    return out
 
 
 def _infer_cadence(context: dict[str, Any] | None, doc_title: str) -> str:
@@ -116,8 +153,9 @@ def _render_obi_ledger(
     Renders a single-line Vinyl OBI / Editorial Zine ledger bar bounded by thin hairlines,
     with an inline 'Play Crate' (daily) or 'Full Ledger' (weekly/monthly) pill button.
     """
+    safe_playlist_url = _sanitize_url(playlist_url)
     has_stats = bool(telemetry and telemetry.get("total_tracks") is not None)
-    if not has_stats and not playlist_url:
+    if not has_stats and not safe_playlist_url:
         return ""
 
     ledger_left = ""
@@ -141,8 +179,8 @@ def _render_obi_ledger(
         )
 
     cta_td = ""
-    if playlist_url:
-        safe_url = _escape(playlist_url)
+    if safe_playlist_url:
+        safe_url = _escape(safe_playlist_url)
         cta_td = f"""
         <td align="right" valign="middle" style="padding-left: 12px; white-space: nowrap;">
           <a href="{safe_url}" style="display: inline-block; background: {theme["cta_bg"]}; color: {theme["cta_text"]}; font-size: 11px; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; text-decoration: none; padding: 6px 12px; border-radius: 999px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">
@@ -251,7 +289,7 @@ def _is_telemetry_bullet(item_text: str) -> bool:
 
 def _format_liner_target(item: dict[str, Any], theme: EmailTheme) -> str:
     raw_label = str(item.get("label") or "")
-    url = str(item.get("url") or "").strip()
+    url = _sanitize_url(str(item.get("url") or ""))
     if not url:
         return _format_inline(raw_label, theme)
     safe_url = _escape(url)
@@ -312,7 +350,7 @@ def _render_obsessions_block(
     for rep in repeats:
         title = _escape(str(rep.get("title") or ""))
         artist = _escape(str(rep.get("artist") or ""))
-        url = str(rep.get("url") or "").strip()
+        url = _sanitize_url(str(rep.get("url") or ""))
         plays = int(rep.get("plays_7d") or 0)
         title_html = (
             f'<a href="{_escape(url)}" style="color: {theme["link"]}; text-decoration: none; border-bottom: 1px dotted {theme["link"]}; font-weight: 600;">{title}</a>'
