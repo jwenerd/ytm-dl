@@ -165,9 +165,9 @@ def test_mailer_syncs_milestones_and_adds_subject_tag(tmp_path):
     with patch("src.reports.mailer.write_file") as mock_write_file:
         res = mailer.send(dry_run=True)
 
-    # Milestones must have synced prior to rendering even though milestones.yaml did not exist yet
-    assert (out_dir / "meta" / "milestones.yaml").is_file()
-    assert (out_dir / "MILESTONES.md").is_file()
+    # ReportMailer must be strictly read-only (never writing milestones.yaml or MILESTONES.md)
+    assert not (out_dir / "meta" / "milestones.yaml").exists()
+    assert not (out_dir / "MILESTONES.md").exists()
     assert res["subject"] == "Daily Listening Log: 2026-11-26 [100h]"
     html_out = mock_write_file.call_args[0][1]
     assert "LINER NOTES  //  ON DECK" in html_out
@@ -416,3 +416,43 @@ def test_mailer_send_redacts_request_exception(mock_post, tmp_path):
         mailer.send(webhook_url=webhook_url, max_retries=0)
     assert "SUPER_SECRET_123" not in str(exc_info.value)
     assert "passkey=***" in str(exc_info.value)
+
+
+def test_mailer_single_read_and_shared_history_preloading(tmp_path):
+    out_dir = tmp_path / "out"
+    (out_dir / "reports").mkdir(parents=True)
+    (out_dir / "history.csv").write_text(
+        "title,artists,album,duration_seconds,videoId,played_at\n"
+        "Track A,Artist A,LP,180,AbCdEfGhIjK,2026-11-28T00:00:00Z\n",
+        encoding="utf-8",
+    )
+    (out_dir / "reports" / "daily.md").write_text(
+        "# Daily Listening Log: 2026-11-28\nBody", encoding="utf-8"
+    )
+    (out_dir / "reports" / "weekly.md").write_text(
+        "# Weekly Crate Digest: 2026-W48\nBody", encoding="utf-8"
+    )
+
+    mailer = ReportMailer(cadence="daily", output_dir=str(out_dir))
+    with (
+        patch.object(mailer, "read_markdown", wraps=mailer.read_markdown) as mock_read,
+        patch("src.reports.mailer.write_file"),
+    ):
+        mailer.send(dry_run=True)
+    assert mock_read.call_count == 1
+    assert not (out_dir / "MILESTONES.md").exists()
+
+    with (
+        patch("src.reports.mailer._load_parsed_history", return_value=[]) as mock_hist,
+        patch("src.reports.mailer._load_artist_tags_map", return_value={}) as mock_tags,
+        patch("src.reports.mailer.write_file"),
+    ):
+        results, errors = dispatch_report_emails(
+            ["daily", "weekly"],
+            output_dir=str(out_dir),
+            dry_run=True,
+        )
+    assert len(results) == 2
+    assert errors == []
+    mock_hist.assert_called_once_with(str(out_dir))
+    mock_tags.assert_called_once_with(str(out_dir))

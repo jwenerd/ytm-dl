@@ -90,7 +90,16 @@ def parse_home_item(result: dict) -> dict | None:
     return None
 
 
-def fetch_rich_home_sections(client, limit: int = 50) -> list[dict]:
+def fetch_home_browse(client) -> dict:
+    """Fetches the raw initial ``FEmusic_home`` browse payload."""
+    return client._send_request("browse", {"browseId": "FEmusic_home"})
+
+
+def fetch_rich_home_sections(
+    client,
+    limit: int = 50,
+    home_response: dict | None = None,
+) -> list[dict]:
     """
     Fetches the home browse endpoint and continuations, extracting:
     - Shelf title, strapline, thumbnail, browse_id, and item_size
@@ -98,7 +107,7 @@ def fetch_rich_home_sections(client, limit: int = 50) -> list[dict]:
     """
     endpoint = "browse"
     body = {"browseId": "FEmusic_home"}
-    response = client._send_request(endpoint, body)
+    response = fetch_home_browse(client) if home_response is None else home_response
 
     raw_sections = list(nav(response, SINGLE_COLUMN_TAB + SECTION_LIST, True) or [])
     section_list = nav(response, [*SINGLE_COLUMN_TAB, "sectionListRenderer"], True) or {}
@@ -375,6 +384,8 @@ def sync_all_home_shelves(
     max_workers: int = 8,
     run_time: datetime | None = None,
     run_id: str | None = None,
+    home_response: dict | None = None,
+    shelves: list[dict] | None = None,
 ) -> list[dict]:
     """
     Main entrypoint for Home recommendations:
@@ -392,7 +403,11 @@ def sync_all_home_shelves(
     client = get_thread_client()
 
     print("🔍 Discovering active Home feed shelves...")
-    shelves = fetch_rich_home_sections(client, limit=50)
+    if shelves is None:
+        if home_response is None:
+            shelves = fetch_rich_home_sections(client, limit=50)
+        else:
+            shelves = fetch_rich_home_sections(client, limit=50, home_response=home_response)
     print(f"Discovered {len(shelves)} Home shelves.")
 
     if not shelves:

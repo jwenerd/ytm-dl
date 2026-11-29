@@ -506,3 +506,59 @@ def test_fetch_and_merge_mix_preserves_first_captured_and_tracks_refresh(tmp_pat
     yaml_data = yaml.safe_load((tmp_path / "meta" / "mixes" / "energy_supermix.yaml").read_text())
     assert yaml_data["first_captured"] == "2026-09-01T10:00:00Z"
     assert yaml_data["last_updated"] == "2026-09-12T10:00:00Z"
+
+
+def test_sync_all_mood_mixes_reuses_shared_home_feed(tmp_path, monkeypatch):
+    class MockClient:
+        def _send_request(self, *_args, **_kwargs):
+            raise AssertionError("Should not re-fetch FEmusic_home when shared payload provided")
+
+        def get_home(self, limit=25):
+            raise AssertionError("Should not call get_home when home_sections provided")
+
+        def get_playlist(self, playlist_id, limit=400):
+            return {
+                "title": "My Supermix",
+                "tracks": [
+                    {"videoId": "v_shared", "title": "Shared Track", "artists": [{"name": "A"}]}
+                ],
+            }
+
+    shared_raw = {
+        "contents": {
+            "singleColumnBrowseResultsRenderer": {
+                "tabs": [
+                    {
+                        "tabRenderer": {
+                            "content": {
+                                "sectionListRenderer": {
+                                    "header": {"chipCloudRenderer": {"chips": []}}
+                                }
+                            }
+                        }
+                    }
+                ]
+            }
+        }
+    }
+    shared_sections = [
+        {
+            "title": "Mixed for you",
+            "contents": [
+                {"title": "My Supermix", "playlistId": "VLRD_SHARED", "description": "Mix"}
+            ],
+        }
+    ]
+
+    monkeypatch.setattr("src.mood_mixes.get_thread_client", lambda: MockClient())
+    results = sync_all_mood_mixes(
+        output_base_dir=str(tmp_path / "mixes_shared"),
+        max_workers=1,
+        run_time=datetime(2026, 9, 12, 10, 0, 0, tzinfo=UTC),
+        run_id="gh-3",
+        home_response=shared_raw,
+        home_sections=shared_sections,
+    )
+    assert len(results) == 1
+    assert results[0]["mix_slug"] == "my_supermix"
+    assert results[0]["title"] == "My Supermix"

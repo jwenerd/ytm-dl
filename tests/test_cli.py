@@ -137,6 +137,7 @@ def test_do_updates_frequent_and_all_flows(monkeypatch, capsys):
     write_meta_mock = MagicMock()
     monkeypatch.setattr("src.cli.write_meta", write_meta_mock)
     monkeypatch.setattr("src.cli.do_search_suggestions", lambda: "search/suggest_by_letter")
+    monkeypatch.setattr("src.cli._load_shared_home_feed", lambda: ({}, []))
     monkeypatch.setattr("src.cli.sync_all_mood_mixes", MagicMock())
     monkeypatch.setattr("src.cli.sync_all_home_shelves", MagicMock())
 
@@ -192,3 +193,19 @@ def test_do_updates_frequent_and_all_flows(monkeypatch, capsys):
     out2 = capsys.readouterr().out
     assert "Warning: Failed to enrich artist tags: tags boom" in out2
     assert "Warning: Failed to evaluate listening reports: reports boom" in out2
+
+
+def test_load_shared_home_feed(monkeypatch):
+    fake_client = object()
+    monkeypatch.setattr("src.cli.get_thread_client", lambda: fake_client)
+    monkeypatch.setattr(
+        "src.cli.fetch_home_browse", lambda c: {"client": c is fake_client, "ok": True}
+    )
+    monkeypatch.setattr(
+        "src.cli.fetch_rich_home_sections",
+        lambda _c, limit=50, home_response=None: [{"title": "Quick picks", "raw": home_response}],
+    )
+    raw, sections = cli._load_shared_home_feed()
+    assert raw == {"client": True, "ok": True}
+    assert sections[0]["title"] == "Quick picks"
+    assert sections[0]["raw"] is raw
