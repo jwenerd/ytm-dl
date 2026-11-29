@@ -1,7 +1,7 @@
 daily:
-  archive_file: reports/archive/daily/2026/2026-11-27.md
-  last_generated_at: '2026-11-28T09:19:24.571133+00:00'
-  last_period: '2026-11-27'
+  archive_file: reports/archive/daily/2026/2026-11-28.md
+  last_generated_at: '2026-11-29T08:09:54.124356+00:00'
+  last_period: '2026-11-28'
   live_file: reports/daily.md
 monthly:
   archive_file: reports/archive/monthly/2026/2026-10.md
@@ -11,14 +11,18 @@ monthly:
 playlist:
   daily_radar_id: PLd8VL-RVFUnw
   last_period_ids:
-  - P3TjJby083g
-  - 4NclXNcCTqM
-  - -UGbOqadHb0
-  - OiKuW3xXwmA
-  track_count: 16
-  updated_period: '2026-11-27'
+  - Mnf1yfYOwUE
+  - 9Zyr0IDaRXQ
+  - E6EtluMrdU4
+  - i2JxwZT3FG0
+  track_count: 20
+  updated_period: '2026-11-28'
   url: https://music.youtube.com/playlist?list=PLd8VL-RVFUnw
   video_ids:
+  - Mnf1yfYOwUE
+  - 9Zyr0IDaRXQ
+  - E6EtluMrdU4
+  - i2JxwZT3FG0
   - P3TjJby083g
   - 4NclXNcCTqM
   - -UGbOqadHb0
@@ -57,7 +61,20 @@ recent_radar_by_period:
   - OiKuW3xXwmA
   - MPREb_UvQC3HTMJdp
   - Yt0kHiRsnHA
+  '2026-11-28':
+  - Mnf1yfYOwUE
+  - 9Zyr0IDaRXQ
+  - E6EtluMrdU4
+  - i2JxwZT3FG0
+  - MPREb_uOmIgJatpvA
+  - EbPWPRQWo6o
 recent_radar_ids:
+- Mnf1yfYOwUE
+- 9Zyr0IDaRXQ
+- E6EtluMrdU4
+- i2JxwZT3FG0
+- MPREb_uOmIgJatpvA
+- EbPWPRQWo6o
 - P3TjJby083g
 - 4NclXNcCTqM
 - -UGbOqadHb0

@@ -1,31 +1,28 @@
-# Daily Listening Log: 2026-11-27
+# Daily Listening Log: 2026-11-28
 *Recorded via ytm-dl | Crate-Digger Daily*
 
 **[▶ Play Rolling Daily Radar Playlist](https://music.youtube.com/playlist?list=PLd8VL-RVFUnw)**
 
-- **Stats**: 28 plays · 1h 58m · 11 artists · 1 new artists
+- **Stats**: 5 plays · 26m · 2 artists · 1 new artists
 
-**The Spin:** High-lonesome D.C. bluegrass in Tokyo collides with Kingston ska, American primitive guitar, and an ambient milestone.
+**The Spin:** Twenty-six minutes of pure weightlessness, drifting from 36’s minimalist ambient rooms into Spiritualized’s cathedral-sized space-rock.
 
-The Country Gentlemen commandeered the turntable for nearly two-thirds of this session, laying down a brisk bluegrass foundation. From there, the crate-digging swerved into Prince Buster's ska, Hiroshi Suzuki's Tokyo jazz-fusion, and Aphex Twin's drift.
+Short, focused, and completely unhurried. You toggled between two masters of atmosphere—anchoring the turntable with three sequential *Room* meditations from British producer 36 before launching into orbit with first-timer Spiritualized.
 
 ## On the Turntable
-- **Heavy Rotation:** The Country Gentlemen (17) · PRINCE BUSTER (2) · Ry Cooder (2) · Ivan the Tolerable (1) · Aphex Twin (1)
-- **First-Time Spins:** Barbara Nicole
-- **Fresh Likes:** **[He Will Set Your Fields On Fire (Live)](https://music.youtube.com/watch?v=ekINmAXNyaM)** — The Country Gentlemen
+- **Heavy Rotation:** 36 (3) · Spiritualized (2).
+- **First-Time Spins:** Spiritualized.
 
-> **🔗 Lineage & Personnel:** John Fahey birthed American primitive guitar on Takoma Records, and William Tyler (ex-Lambchop, Silver Jews) carries that open-tuned torch today. Pairing them with Ry Cooder makes for an unvarnished fretwork clinic.
+> **🌱 First-Timer Spotlight:** Jason Pierce formed Spiritualized in 1990 after Spacemen 3 fractured, trading garage-drone grit for orchestral sweep. Dropping straight into 1992’s *Lazer Guided Melodies* ("Shine a Light") and 1997’s *Ladies and Gentlemen We Are Floating in Space* gives you the full gospel-shoegaze blueprint.
 
-> **📼 Tape & Soundtrack Check:** Sixteen plays came from The Country Gentlemen's *Live In Japan*, where D.C. bluegrass turned "Yesterday" and "Country Roads" into Tokyo barnburners—earning a fresh like on "He Will Set Your Fields On Fire (Live)."
-
-> **🏅 Milestones & Obsessions:** Aphex Twin's *Selected Ambient Works Volume II* crossed 25 plays today. After 17 tracks of flatpicking and ska, sinking into Richard D. James's 1994 beatless monolith is the ultimate late-night reset.
+> **🔗 Lineage & Personnel:** Both artists here are essentially one-man sonic architects obsessing over texture. Where Dennis Huddleston (36) builds quiet, tape-warped sanctuaries on his 3six Recordings imprint, Pierce layers strings, brass, and choir vocals until the room levitates.
 
 ## Today's Radar
-- **[Footin' It](https://music.youtube.com/watch?v=P3TjJby083g)** — George Benson — *Crisp 1970s jazz-guitar with greasy organ-trio pocket. Bridges Ry Cooder's fretwork and Hiroshi Suzuki's fusion.*
-- **[Slim and The Devil](https://music.youtube.com/watch?v=4NclXNcCTqM)** — Willie Watson — *Ex-Old Crow Medicine Show picker stripping folk to raw voice and strings. Pairs naturally with Fahey and The Country Gentlemen.*
-- **[Ladies and gentlemen we are floating in space](https://music.youtube.com/watch?v=-UGbOqadHb0)** — Spiritualized — *1997 gospel-shoegaze swelling with strings and fuzz. Orbits the same weightless headspace as your SAW II milestone.*
+- **[North Cormorant Obscurity](https://music.youtube.com/watch?v=Mnf1yfYOwUE)** — Rykard — *Hazy, sun-bleached synths and crisp downtempo breaks straight out of the Boards of Canada school. It’s the natural bridge between 36’s nocturnal drift and a warmer groove.*
+- **[Equinox](https://music.youtube.com/watch?v=9Zyr0IDaRXQ)** — John Coltrane — *A moody 1960 Atlantic session centerpiece where Coltrane’s tenor stretches over McCoy Tyner’s minor-key modal chords. If Spiritualized’s slow-burn tension hit, this jazz standard hits the same nerve.*
+- **[Mr. White](https://music.youtube.com/watch?v=E6EtluMrdU4)** — Khruangbin — *Houston’s trio glides through reverb-drenched surf guitar and Thai-funk basslines off 2015’s The Universe Smiles Upon You. It keeps the spacious pacing alive while adding hip-sway.*
 
 ## Deep Cuts & Long Spins
-- **Liked & Forgotten:** **[Black (feat. Norah Jones)](https://music.youtube.com/watch?v=OiKuW3xXwmA)** — Danger Mouse, Daniele Luppi — *Liked April 2025, untouched since September 10. Morricone-soaked Spaghetti Western noir pairing Norah Jones's smoky croon with desert-twang guitar.*
-- **Full Album:** **[Movements](https://music.youtube.com/browse/MPREb_UvQC3HTMJdp)** — Solar Fields — *2009 Ultimae psybient landmark of patient, shimmering synth architecture. Ideal front-to-back listening if you're chasing that Aphex Twin glow.*
-- **Long Spin:** **[Justice -  Cross (Full album)](https://music.youtube.com/watch?v=Yt0kHiRsnHA)** — Justice — *2007 Ed Banger electro-house classic packing distorted slap-bass and cathedral synths. Hit play to trade acoustic strings for club voltage.*
+- **Liked & Forgotten:** **[Satellite Friend - "Shameful Joy" live at CAKO Studios](https://music.youtube.com/watch?v=i2JxwZT3FG0)** — Satellite Friend — *Liked in May 2025 and untouched since September. Its intimate live-room warmth deserves a fresh needle drop right after today’s studio-heavy ambient drift.*
+- **Full Album:** **[Portraits](https://music.youtube.com/browse/MPREb_uOmIgJatpvA)** — Maribou State — *This 2015 Counter Records debut weaves organic percussion, soulful vocal chops, and lush UK electronics. Front to back, it’s a masterclass in unhurried headphone architecture.*
+- **Long Spin:** **[Phish: 11/16/94 Mike's › Simple](https://music.youtube.com/watch?v=EbPWPRQWo6o)** — Sco — *Captured live in Ann Arbor during Phish’s fiery Fall ’94 run, this segue shifts from jagged bass-driven tension into wide-open bliss. Queue it when 26 minutes isn’t enough.*
