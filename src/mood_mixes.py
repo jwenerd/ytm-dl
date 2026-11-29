@@ -252,6 +252,36 @@ def merge_catalog_tracks(
     )
 
 
+def _resolve_mix_slug(mix_info: dict) -> str:
+    """Resolves a non-empty filename slug for a mood/core mix."""
+    return (
+        slugify(mix_info.get("title") or "")
+        or slugify(mix_info.get("playlist_id") or "")
+        or "mood_mix"
+    )
+
+
+def _assign_unique_mix_slugs(mixes: list[dict]) -> list[tuple[dict, str]]:
+    """Assigns deterministic, collision-free slugs for mixes prior to parallel writes."""
+    used: set[str] = set()
+    assigned: list[tuple[dict, str]] = []
+    for mix in mixes:
+        base = _resolve_mix_slug(mix)
+        slug = base
+        if slug in used:
+            chip_slug = slugify(mix.get("mood_chip") or "")
+            if chip_slug and f"{base}_{chip_slug}" not in used:
+                slug = f"{base}_{chip_slug}"
+            else:
+                suffix = 2
+                while f"{base}_{suffix}" in used:
+                    suffix += 1
+                slug = f"{base}_{suffix}"
+        used.add(slug)
+        assigned.append((mix, slug))
+    return assigned
+
+
 def fetch_and_merge_mix(
     mix_info: dict,
     output_base_dir: str = "output/mixes",
@@ -259,6 +289,7 @@ def fetch_and_merge_mix(
     limit: int = 400,
     run_time: datetime | None = None,
     run_id: str | None = None,
+    mix_slug: str | None = None,
 ) -> dict:
     """Fetches playlist tracks, merges with cumulative catalog, and writes files."""
     client = get_thread_client()
@@ -271,11 +302,11 @@ def fetch_and_merge_mix(
     res = client.get_playlist(playlist_id, limit=limit)
     raw_tracks = res.get("tracks", [])
 
-    mix_slug = slugify(mix_info.get("title", playlist_id))
+    mix_slug = mix_slug or _resolve_mix_slug(mix_info)
     csv_path, yaml_path = get_catalog_paths(output_base_dir, mix_slug, meta_base_dir)
 
     existing_rows, existing_lookup = read_existing_catalog(csv_path)
-    merged_tracks, new_count, _ = merge_catalog_tracks(
+    merged_tracks, new_count, updated_count = merge_catalog_tracks(
         existing_rows, existing_lookup, raw_tracks, captured_at
     )
 
@@ -300,6 +331,7 @@ def fetch_and_merge_mix(
         "total_unique_tracks": len(merged_tracks),
         "new_tracks_latest_run": new_count,
         "latest_batch_size": len(raw_tracks),
+        "first_captured": captured_at,
         "last_updated": captured_at,
         "run_id": run_id,
     }
@@ -311,6 +343,7 @@ def fetch_and_merge_mix(
         "mix_slug": mix_slug,
         "total_tracks": len(merged_tracks),
         "new_tracks": new_count,
+        "updated_tracks": updated_count,
         "batch_size": len(raw_tracks),
     }
 
@@ -345,7 +378,10 @@ def sync_all_mood_mixes(
 
     print(f"🚀 Fetching & merging {len(all_mixes)} mixes (concurrency: {max_workers})...")
 
-    def worker(mix_info):
+    assigned_mixes = _assign_unique_mix_slugs(all_mixes)
+
+    def worker(item: tuple[dict, str]):
+        mix_info, assigned_slug = item
         try:
             return fetch_and_merge_mix(
                 mix_info,
@@ -354,13 +390,14 @@ def sync_all_mood_mixes(
                 limit=400,
                 run_time=run_time,
                 run_id=run_id,
+                mix_slug=assigned_slug,
             )
         except Exception as e:
             print(f"Error syncing {mix_info.get('title')}: {e}")
             return None
 
     with concurrent.futures.ThreadPoolExecutor(max_workers=max_workers) as executor:
-        results = list(executor.map(worker, all_mixes))
+        results = list(executor.map(worker, assigned_mixes))
 
     results = [r for r in results if r is not None]
 
@@ -387,5 +424,10 @@ def sync_all_mood_mixes(
                 log_message=log,
                 details=mix_details,
             )
+    else:
+        updated_mixes = [r for r in results if r.get("updated_tracks", 0) > 0]
+        if updated_mixes:
+            log = f"🎛️ Mixes: 🔄 Refreshed {len(updated_mixes)} mix catalog(s)"
+            ChangeTracker.record(emoji="🎛️", label="Mixes", count=0, log_message=log)
 
     return results
