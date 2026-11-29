@@ -2,7 +2,7 @@
 
 [<- README](README.md)
 
-`Updated: 2026-11-29` | `Plays: 69,194` | `Hours: 6,985.0h` | `Artists: 4,690` | `Unlocked: 4,757`
+`Updated: 2026-11-29` | `Plays: 69,239` | `Hours: 6,987.9h` | `Artists: 4,692` | `Unlocked: 4,757`
 
 ---
 
@@ -13,14 +13,16 @@
 |---|---|---:|---:|---|
 | Acid Pauli | `BREAKOUT` | 43 | 34 | First 30d |
 | Bonobo | `SURGE` | 22 | 22 | 3.5x vs 90d |
+| The Sweet Enoughs | `SURGE` | 21 | 20 | 10.2x vs 90d |
 | The Country Gentlemen | `SURGE` | 17 | 17 | 8.4x vs 90d |
+| L'Eclair | `BREAKOUT` | 14 | 14 | First 30d |
 | Octave Cat | `SURGE` | 14 | 14 | 5.7x vs 90d |
 
 ### Album Binges & Taste Phases
 - `ALBUM` **Live In Japan** — The Country Gentlemen (16 plays, 16 tracks / 7d)
 - `ALBUM` **2026/10/04 Milwaukee, WI** — Octave Cat (14 plays, 14 tracks / 7d)
-- `ALBUM` **Mystic Meltdown** — Acid Pauli (11 plays, 11 tracks / 7d)
-- `PHASE` **Nu Jazz** (6.2x baseline, 29 plays) · **Trip Hop** (5.8x baseline, 29 plays) · **New Age** (3.9x baseline, 14 plays) · **Downtempo** (2.9x baseline, 86 plays)
+- `ALBUM` **Confusions** — L'Eclair (14 plays, 14 tracks / 7d)
+- `PHASE` **Nu Jazz** (5.6x baseline, 29 plays) · **Trip Hop** (5.2x baseline, 29 plays) · **New Age** (3.5x baseline, 14 plays) · **Jazz-Funk** (2.8x baseline, 21 plays)
 
 ---
 
@@ -28,11 +30,11 @@
 
 | Target | Tag | Progress | Remaining |
 |---|---|---|---:|
-| **Library** — 4,700 artists | `HOT` | `[#########-] 4,690/4,700` | 10 artists |
+| **The Sweet Enoughs** — 25 plays | `HOT` | `[#########-] 23/25` | 2 plays |
+| **Library** — 4,700 artists | `HOT` | `[#########-] 4,692/4,700` | 8 artists |
 | **Ivan the Tolerable** — 200 tracks | `HOT` | `[#########-] 198/200` | 2 tracks |
 | **RAYE** — 25 plays | `HOT` | `[#########-] 24/25` | 1 play |
 | **Parcels** — 25 tracks | `HOT` | `[#########-] 23/25` | 2 tracks |
-| **Tim Hecker** — 25 plays | `HOT` | `[#########-] 24/25` | 1 play |
 | **Not Gentle On My Mind — Chuck Darwin & the Knuckle Draggers** — 70 plays | `HOT` | `[#########-] 69/70` | 1 play |
 | **Lagartijeando** — 25 plays | `SMALL` | `[#########-] 22/25` | 3 plays |
 | **Ultramarine — Loscil & Lawrence English** — 10 plays | `TRACK` | `[########--] 8/10` | 2 plays |
@@ -81,9 +83,9 @@
 
 | Metric | Value | Date / Period |
 |---|---:|---|
-| Total Plays | 69,194 | Since 2024-01 |
-| Total Hours | 6,985.0h | Since 2024-01 |
-| Unique Artists | 4,690 | Since 2024-01 |
+| Total Plays | 69,239 | Since 2024-01 |
+| Total Hours | 6,987.9h | Since 2024-01 |
+| Unique Artists | 4,692 | Since 2024-01 |
 | Longest Streak | 153 days | Ended 2026-09-22 |
 | Peak Day | 502 plays | 2024-08-20 |
 | Peak Week | 2,219 plays | 2026-W27 |
