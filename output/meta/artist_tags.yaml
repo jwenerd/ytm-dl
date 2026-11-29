@@ -1188,6 +1188,22 @@ artists:
     - Tribal House
     - Techno
     tagged_at: '2026-11-26'
+  aoife o'donovan:
+    country: US
+    era: 2010s
+    is_uploader: false
+    moods:
+    - intimate
+    - lyrical
+    - warm
+    name: Aoife O'Donovan
+    primary_genre: Folk & Bluegrass
+    source: gemini
+    subgenres:
+    - Progressive Bluegrass
+    - Contemporary Folk
+    - Americana
+    tagged_at: '2026-11-29'
   aparde:
     country: DE
     era: 2010s
@@ -3865,6 +3881,22 @@ artists:
     - Reggae
     - Roots Reggae
     tagged_at: '2026-11-26'
+  cherry poppin' daddies:
+    country: US
+    era: 1990s
+    is_uploader: false
+    moods:
+    - energetic
+    - lively
+    - playful
+    name: Cherry Poppin' Daddies
+    primary_genre: Rock
+    source: gemini
+    subgenres:
+    - Swing Revival
+    - Ska Punk
+    - Neo-Swing
+    tagged_at: '2026-11-29'
   chet atkins:
     country: US
     era: 1950s
@@ -26090,5 +26122,5 @@ artists:
     tagged_at: '2026-11-26'
 meta:
   schema_version: 1
-  total_tagged: 1659
-  updated_at: '2026-11-27T21:59:38.867718+00:00'
+  total_tagged: 1661
+  updated_at: '2026-11-29T09:09:30.570238+00:00'

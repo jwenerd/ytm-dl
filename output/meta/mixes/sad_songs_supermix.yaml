@@ -2,12 +2,12 @@ title: Sad Songs Supermix
 mood_chip: Sad
 playlist_id: RDTMAK5uy_mZvWCHQ-KwmUM_ZMeZNRF93nKrLafqFp0
 description: ''
-featured_artists: Hank Williams, Colter Wall, George Jones, Sturgill Simpson
+featured_artists: Mac DeMarco, Fink, Brian Eno, Jerry Lee Lewis
 author: YouTube Music
 year: '2026'
-total_unique_tracks: 4341
-new_tracks_latest_run: 26
+total_unique_tracks: 4375
+new_tracks_latest_run: 34
 latest_batch_size: 500
 first_captured: '2026-11-29T08:35:13Z'
-last_updated: '2026-11-29T08:35:13Z'
-run_id: gh-7141
+last_updated: '2026-11-29T09:09:06Z'
+run_id: gh-7142
