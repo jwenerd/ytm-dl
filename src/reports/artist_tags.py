@@ -16,6 +16,7 @@ import yaml
 
 from src.reports.generator import get_google_ai_api_key
 from src.reports.telemetry import clean_and_split_artists, read_csv_rows
+from src.util import get_user_timezone
 
 logger = logging.getLogger(__name__)
 
@@ -28,6 +29,7 @@ DEFAULT_MIN_PLAYS = 5
 DEFAULT_BATCH_SIZE = 50
 DEFAULT_MAX_ARTISTS_PER_RUN = 150
 MAX_CONSECUTIVE_FAILURES = 3
+_RETRYABLE_STATUS_CODES = (408, 429, 500, 502, 503, 504)
 
 CANONICAL_GENRES = (
     "Jazz",
@@ -145,13 +147,13 @@ def collect_catalog_artists(
 
     for row in rows:
         for name in clean_and_split_artists(row.get("artists")):
-            low = name.lower()
-            counts[low] += 1
-            casing_counts[low][name] += 1
+            norm_key = _normalize_artist_key(name)
+            counts[norm_key] += 1
+            casing_counts[norm_key][name] += 1
 
     qualifying = [
-        (low, casing_counts[low].most_common(1)[0][0], count)
-        for low, count in counts.items()
+        (norm_key, casing_counts[norm_key].most_common(1)[0][0], count)
+        for norm_key, count in counts.items()
         if count >= min_plays
     ]
     qualifying.sort(key=lambda item: (-item[2], item[1].lower()))
@@ -259,15 +261,27 @@ def fetch_artist_tags_batch(
             resp = requests.post(
                 ARTIST_TAGS_GEMINI_URL, headers=headers, json=payload, timeout=timeout
             )
-            if resp.status_code in (429, 500, 502, 503, 504) and attempt < max_retries:
+            if resp.status_code in _RETRYABLE_STATUS_CODES and attempt < max_retries:
                 time.sleep(min(2 ** (attempt + 1), 8))
                 continue
             resp.raise_for_status()
             data = resp.json()
-            parts = (data.get("candidates") or [{}])[0].get("content", {}).get("parts", [])
-            if not parts or "text" not in parts[0]:
+            candidates = data.get("candidates") or []
+            candidate = candidates[0] if candidates and isinstance(candidates[0], dict) else None
+            if not candidate:
                 return []
-            parsed = json.loads(parts[0]["text"])
+            if candidate.get("finishReason") == "MAX_TOKENS":
+                logger.warning("Gemini artist tagging truncated at MAX_TOKENS.")
+                return []
+            parts = candidate.get("content", {}).get("parts", [])
+            text_parts = [
+                p["text"]
+                for p in parts
+                if isinstance(p, dict) and p.get("text") and not p.get("thought")
+            ]
+            if not text_parts:
+                return []
+            parsed = json.loads("\n".join(text_parts))
             if not isinstance(parsed, list):
                 return []
             return [_normalize_tag_record(item) for item in parsed if isinstance(item, dict)]
@@ -317,9 +331,14 @@ def enrich_artist_tags(
     meta_path = os.path.join(output_dir, "meta", "artist_tags.yaml")
     store = read_artist_tags(meta_path)
     artists_map = store["artists"]
+    cached_norm_keys = {_normalize_artist_key(k) for k in artists_map}
 
     qualifying = collect_catalog_artists(output_dir, min_plays=min_plays)
-    uncached = [(low, name, count) for (low, name, count) in qualifying if low not in artists_map]
+    uncached = [
+        (norm_key, name, count)
+        for (norm_key, name, count) in qualifying
+        if norm_key not in cached_norm_keys
+    ]
 
     if not uncached or not api_key:
         return {
@@ -329,8 +348,12 @@ def enrich_artist_tags(
         }
 
     targets = uncached if max_artists is None else uncached[:max_artists]
-    tagged_date = (now_dt or datetime.now(UTC)).date().strftime("%Y-%m-%d")
+    ref_dt = now_dt or datetime.now(UTC)
+    if ref_dt.tzinfo is None:
+        ref_dt = ref_dt.replace(tzinfo=UTC)
+    tagged_date = ref_dt.astimezone(get_user_timezone()).date().strftime("%Y-%m-%d")
     newly_tagged = 0
+    newly_unmatched = 0
     total_batches = (len(targets) + batch_size - 1) // batch_size
     consecutive_failures = 0
 
@@ -343,10 +366,10 @@ def enrich_artist_tags(
 
         batch_added = 0
         unmatched: list[str] = []
-        for low, canonical, _ in batch:
-            tag = by_lower.get(low) or by_norm.get(_normalize_artist_key(canonical))
+        for norm_key, canonical, _ in batch:
+            tag = by_lower.get(canonical.lower()) or by_norm.get(norm_key)
             if tag:
-                artists_map[low] = {
+                artists_map[norm_key] = {
                     "name": canonical,
                     "primary_genre": tag["primary_genre"],
                     "subgenres": tag["subgenres"],
@@ -361,6 +384,19 @@ def enrich_artist_tags(
                 batch_added += 1
             else:
                 unmatched.append(canonical)
+                if results:
+                    artists_map[norm_key] = {
+                        "name": canonical,
+                        "primary_genre": "Other",
+                        "subgenres": [],
+                        "era": "Unknown",
+                        "country": "Unknown",
+                        "moods": [],
+                        "is_uploader": False,
+                        "source": "unmatched",
+                        "tagged_at": tagged_date,
+                    }
+                    newly_unmatched += 1
 
         if results and unmatched:
             logger.warning(
@@ -371,7 +407,7 @@ def enrich_artist_tags(
                 ", ".join(unmatched[:5]),
             )
 
-        if batch_added > 0:
+        if batch_added > 0 or (results and unmatched):
             write_artist_tags(meta_path, store, now_dt=now_dt)
 
         print(
@@ -395,7 +431,7 @@ def enrich_artist_tags(
 
     return {
         "tagged": newly_tagged,
-        "remaining": max(0, len(uncached) - newly_tagged),
+        "remaining": max(0, len(uncached) - newly_tagged - newly_unmatched),
         "total_cached": len(artists_map),
     }
 

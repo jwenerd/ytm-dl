@@ -9,7 +9,7 @@ from typing import Any
 
 import yaml
 
-from src.reports.artist_tags import read_artist_tags
+from src.reports.artist_tags import _normalize_artist_key, read_artist_tags
 from src.reports.telemetry import (
     clean_and_split_artists,
     clean_artist_display,
@@ -208,9 +208,11 @@ def _safe_duration(raw: Any) -> int:
 
 def _load_artist_tags_map(output_dir: str) -> dict[str, Any]:
     tags_path = os.path.join(output_dir, "meta", "artist_tags.yaml")
-    tags = read_artist_tags(tags_path)
-    artists = tags.get("artists")
-    return dict(artists) if isinstance(artists, dict) else {}
+    artists = read_artist_tags(tags_path).get("artists") or {}
+    resolved = dict(artists)
+    for k, v in artists.items():
+        resolved.setdefault(_normalize_artist_key(k), v)
+    return resolved
 
 
 def _uploader_keys_from_tags(tags_map: dict[str, Any]) -> set[str]:
