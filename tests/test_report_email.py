@@ -2,11 +2,14 @@
 
 from src.reports.email_template import (
     EMAIL_THEMES,
+    _format_inline,
+    _format_liner_target,
     _parse_table,
     _render_callout_card,
     _render_liner_notes,
     _render_obi_ledger,
     _render_obsessions_block,
+    _sanitize_url,
     markdown_to_email_html,
 )
 
@@ -258,3 +261,47 @@ def test_weekly_monthly_editions_preheader_and_obsessions():
     assert "+1 more unlocked" in monthly_html
     assert "ytm-dl monthly log" in monthly_html
     assert len(monthly_html.encode("utf-8")) < 102400
+
+
+def test_format_inline_tokenization_and_url_allowlist():
+    out = _format_inline(
+        "Code `a * b * c` and [Live *Set*](https://music.youtube.com/watch?v=ab*cd*ef) "
+        "and [Wiki](https://github.com/jwenerd/ytm-dl/wiki/Guide_(v1)) "
+        "and [Phish](https://evil.example/phish) "
+        "and [Insecure](http://music.youtube.com/watch?v=v1) "
+        "with **bold**."
+    )
+    # Asterisks inside code span must remain literal, not converted to <em>
+    code_part = out.split("</code>")[0]
+    assert "a * b * c" in code_part
+    assert "<em" not in code_part
+
+    # Allowlisted URL with asterisks keeps href intact while italicizing link text
+    assert 'href="https://music.youtube.com/watch?v=ab*cd*ef"' in out
+    assert 'Live <em style="font-style: italic;' in out
+
+    # Balanced parentheses in allowlisted URL are preserved
+    assert 'href="https://github.com/jwenerd/ytm-dl/wiki/Guide_(v1)"' in out
+
+    # Disallowed host and non-HTTPS URL render as plain escaped text without <a>
+    assert "evil.example" not in out
+    assert "Phish" in out
+    assert "http://music.youtube.com" not in out
+    assert "Insecure" in out
+    assert "<strong" in out
+
+    # Direct URL sanitizer edge cases (empty, control chars/quotes, disallowed scheme/host)
+    assert _sanitize_url("") is None
+    assert _sanitize_url("https://music.youtube.com/watch?v=a\nb") is None
+    assert _sanitize_url('https://music.youtube.com/watch?v=a"b') is None
+    assert _sanitize_url("javascript:alert(1)") is None
+
+    # Disallowed URL in _format_liner_target falls back to unlinked formatted label
+    unlinked = _format_liner_target(
+        {"label": "**Blocked Target**", "url": "https://evil.example/x"}, EMAIL_THEMES[0]
+    )
+    assert "<a " not in unlinked
+    assert "Blocked Target</strong>" in unlinked
+
+    # Disallowed playlist URL in OBI ledger does not render CTA button
+    assert _render_obi_ledger({}, EMAIL_THEMES[0], playlist_url="https://evil.example/pl") == ""
