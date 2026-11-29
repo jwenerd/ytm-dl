@@ -1,0 +1,66 @@
+import concurrent.futures
+
+from src.meta import MetaStore, _format_human_size, file_sizes, write_api_meta
+
+
+def test_format_human_size():
+    assert _format_human_size(0) == "0B"
+    assert _format_human_size(512) == "512B"
+    assert _format_human_size(1536) == "1.5K"
+    assert _format_human_size(20480) == "20K"
+    assert _format_human_size(2 * 1024**2) == "2.0M"
+    assert _format_human_size(3 * 1024**3) == "3.0G"
+    assert _format_human_size(2 * 1024**4) == "2.0T"
+    assert _format_human_size(15 * 1024**4) == "15T"
+
+
+def test_file_sizes_handles_spaces_shell_chars_empty_and_multichunk(tmp_path):
+    empty_file = tmp_path / "empty.csv"
+    empty_file.write_bytes(b"")
+    assert file_sizes(str(empty_file)) == {"lines": 0, "size": "0B"}
+
+    tricky_file = tmp_path / "bad file; echo PWNED.csv"
+    tricky_file.write_text("col1,col2\n1,2\n", encoding="utf-8")
+    assert file_sizes(str(tricky_file)) == {"lines": 2, "size": "14B"}
+
+    # > 65536 bytes to exercise multi-chunk binary read loop
+    large_file = tmp_path / "large file.csv"
+    large_file.write_bytes((b"a" * 1023 + b"\n") * 70)
+    res = file_sizes(str(large_file))
+    assert res["lines"] == 70
+    assert res["size"] == "70K"
+
+
+def test_metastore_thread_safety_snapshot_and_reset():
+    MetaStore.reset()
+    try:
+
+        def worker(idx: int) -> None:
+            MetaStore.get("concurrent_test").add(f"k{idx}", idx)
+
+        with concurrent.futures.ThreadPoolExecutor(max_workers=8) as executor:
+            list(executor.map(worker, range(200)))
+
+        store = MetaStore.get("concurrent_test")
+        snap = store.snapshot()
+        assert len(snap) == 200
+        assert snap["k0"] == 0
+        assert snap["k199"] == 199
+
+        # Mutating returned snapshot does not mutate store internal dict
+        snap["extra"] = "ignored"
+        assert "extra" not in store.snapshot()
+    finally:
+        MetaStore.reset()
+
+
+def test_write_api_meta(tmp_path, monkeypatch):
+    MetaStore.reset()
+    written = {}
+    monkeypatch.setattr("src.meta.write_file", lambda p, c: written.__setitem__(p, c))
+    MetaStore.get("api").add("get_history", {"method": "get_history", "records_length": 5})
+
+    write_api_meta()
+    assert "tmp/step_output/api_info.md" in written
+    assert "get_history" in written["tmp/step_output/api_info.md"]
+    MetaStore.reset()

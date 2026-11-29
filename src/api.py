@@ -213,7 +213,7 @@ def suggest_search(search):
 class ApiMethod:
     @staticmethod
     def save_api_artifact():
-        data = MetaStore.get("api_results").data
+        data = MetaStore.get("api_results").snapshot()
         if len(data) == 0:
             return
         time_str = strftime("%Y_%m_%d_%H_%M")

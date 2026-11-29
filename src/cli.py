@@ -12,7 +12,7 @@ from src.api import (
 )
 from src.changes import ChangeTracker
 from src.home_catalog import sync_all_home_shelves
-from src.meta import write_meta
+from src.meta import MetaStore, write_meta
 from src.mood_mixes import sync_all_mood_mixes
 from src.output import Output, update_search_suggestions
 
@@ -34,6 +34,7 @@ def do_updates(option: str, extra_args: list[str] | None = None) -> None:
         extra_args = sys.argv[2:]
 
     ChangeTracker.reset()
+    MetaStore.reset()
     if option not in [
         "all",
         "frequent",

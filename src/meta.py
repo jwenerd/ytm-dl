@@ -1,5 +1,5 @@
 import os
-import subprocess
+import threading
 from glob import glob
 from typing import ClassVar
 
@@ -67,12 +67,25 @@ class MetaOutput:
         write_output_file(f"meta/{self.file}", yaml.dump(self.meta_dict))
 
 
-def file_sizes(file):
-    cmds = " && ".join([f"wc -l {file}", f"du -h {file}", f"wc -c {file}"])
-    file_meta_cmd = f"({cmds}) | xargs -n2 | cut -d ' ' -f 1"
-    lines, size, _size_bytes = subprocess.check_output([file_meta_cmd], shell=True).decode().split()
+def _format_human_size(num_bytes: int) -> str:
+    if num_bytes < 1024:
+        return f"{num_bytes}B"
+    size = float(num_bytes)
+    for unit in ("K", "M", "G"):
+        size /= 1024.0
+        if size < 1024.0:
+            return f"{size:.1f}{unit}" if size < 10 else f"{round(size)}{unit}"
+    size /= 1024.0
+    return f"{size:.1f}T" if size < 10 else f"{round(size)}T"
 
-    return {"lines": int(lines), "size": size}
+
+def file_sizes(file):
+    size_bytes = os.path.getsize(file)
+    lines = 0
+    with open(file, "rb") as f:
+        while chunk := f.read(65536):
+            lines += chunk.count(b"\n")
+    return {"lines": lines, "size": _format_human_size(size_bytes)}
 
 
 def file_list():
@@ -132,7 +145,7 @@ def write_readme():
 
 
 def write_auth_meta():
-    auth_info = MetaStore.get("auth").data.get("info")
+    auth_info = MetaStore.get("auth").snapshot().get("info")
     if not auth_info or "captured_at" not in auth_info:
         from .api import get_auth_info
 
@@ -156,7 +169,7 @@ def write_auth_meta():
 
 
 def write_api_meta():
-    data = list(MetaStore.get("api").data.values())
+    data = list(MetaStore.get("api").snapshot().values())
     md = md_lines("### 🤖 API Info", md_table(data))
     write_file("tmp/step_output/api_info.md", md)
 
@@ -183,17 +196,30 @@ def write_meta(updated=False, run_option=""):
 
 
 class MetaStore:
+    _instances_lock: ClassVar[threading.Lock] = threading.Lock()
     instances: ClassVar[dict] = {}
 
-    @staticmethod
-    def get(name):
-        if MetaStore.instances.get(name, None) is None:
-            MetaStore.instances[name] = MetaStore(name)
-        return MetaStore.instances[name]
+    @classmethod
+    def reset(cls) -> None:
+        with cls._instances_lock:
+            cls.instances.clear()
+
+    @classmethod
+    def get(cls, name):
+        with cls._instances_lock:
+            if name not in cls.instances or cls.instances[name] is None:
+                cls.instances[name] = cls(name)
+            return cls.instances[name]
 
     def __init__(self, name):
         self.name = name
+        self._lock = threading.Lock()
         self.data = {}
 
     def add(self, key, value):
-        self.data[key] = value
+        with self._lock:
+            self.data[key] = value
+
+    def snapshot(self) -> dict:
+        with self._lock:
+            return dict(self.data)
