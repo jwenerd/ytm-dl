@@ -19,7 +19,7 @@ Welcome to `ytm-dl`! This document provides architectural context, development w
 ## 2. Repository Structure
 
 ytm-dl/
-├── ytm-dl.py                     # Main CLI entrypoint and execution orchestrator
+├── ytm-dl.py                     # Thin executable CLI shim delegating to src/cli.py
 ├── scripts/                      # Developer and agent workflow automation
 │   ├── dev.py                   # Unified pre-flight CI check, lint, format, and test CLI
 │   ├── check_boundaries.py      # Branch boundary and secret leak enforcement
@@ -28,6 +28,7 @@ ytm-dl/
 │   ├── api.py                   # ytmusicapi client wrapper, auth handling, API call dispatch
 │   ├── catalog.py               # Shared tabular catalog export engine
 │   ├── changes.py               # Runtime changes and step summary tracker
+│   ├── cli.py                   # CLI orchestration and subcommand routing
 │   ├── history_partition.py     # Partitioning history CSV into monthly archives
 │   ├── home_catalog.py          # Recommendations and home catalog extraction
 │   ├── mapping.py               # Marshmallow schemas, field mappings, timestamp/run_id enrichment
@@ -40,6 +41,7 @@ ytm-dl/
 │   │   ├── aggregator.py        # Thin context-assembly orchestration facade
 │   │   ├── artist_tags.py       # Incremental artist genre, era & country enricher
 │   │   ├── candidates.py        # Radar, Liked & Forgotten, Full Album & Long Spin extractors
+│   │   ├── charts.py            # 24-week GitHub heatmap and 2026+ Mermaid trend charts
 │   │   ├── email_template.py    # Editorial Zine / Vinyl OBI dark-mode HTML email renderer
 │   │   ├── generator.py         # Lightweight Gemini REST client (requests)
 │   │   ├── mailer.py            # Report mailer and webhook dispatcher
@@ -160,19 +162,19 @@ source venv/bin/activate
 4. **Metadata & Artifacts**: Writes API execution metadata, file statistics, step summaries, and raw API responses to `artifacts/api_results_<timestamp>.yaml`.
 
 ### 4.2. Schema & Mapping Layer (`src/mapping.py`)
-- **Marshmallow Schemas**: `SongSchema`, `HistorySchema`, `LikedSongSchema`, `ArtistSchema`, `AlbumSchema`, `HomeSchema`.
+- **Marshmallow Schemas**: `SongSchema`, `HistorySchema`, `LikedSongSchema`, `ArtistSchema`, `AlbumSchema`, `HomeCatalogItemSchema`, `MoodMixTrackSchema`.
 - **Primary Keys**:
-  - Songs / History / Liked Songs: `videoId`
+  - Songs / History / Liked Songs / Mood Mix Tracks: `videoId`
   - Artists / Albums: `browseId`
-  - Home: `id` (resolved from `browseId`, `playlistId`, or `videoId`)
+  - Home Catalog Items: `id` (resolved from `videoId`, `playlistId`, `browseId`, or `podcastId`)
 - **Timestamp Enrichment**:
   - `history.csv`: Uses `snap_relative_played_at()` to convert relative YTM strings (`Today`, `Yesterday`, `This week`, `Last week`, `Month Year`) into ISO UTC midnight timestamps (`YYYY-MM-DDTHH:MM:SSZ`).
-  - `home.csv` & `liked_songs.csv`: Attaches `captured_at` or `liked_at` and `run_id`.
+  - `liked_songs.csv`: Attaches `liked_at` and `run_id`.
+  - `home/` & `mixes/`: Attaches `first_seen` and `last_seen` timestamps via `src/catalog.py`.
 
 ### 4.3. Prepend & Sequence Matching (`src/prepend.py`)
 - **History Alignment**: YouTube Music history does not provide precise timestamps for historical plays. `find_history_overlap()` uses `difflib.SequenceMatcher` to find where newly fetched plays join the existing head of `history.csv`, avoiding duplicated plays while capturing repeated song listens.
 - **Collection Deduplication**: Deduplicates collections (liked songs, library subscriptions/artists/albums) by primary key while preserving new additions at the top of the CSV.
-- **Home Feed**: Snapshots each execution with current timestamp and prepends entire batch.
 
 ### 4.4. Monthly History Partitioning (`src/history_partition.py`)
 - Master history lives in `output/history.csv`.
@@ -201,12 +203,13 @@ source venv/bin/activate
 
 | Task | Package File | Facade / Entry Point | Function / Section |
 |---|---|---|---|
+| **CLI orchestration & routing** | `src/cli.py` | `ytm-dl.py` | `do_updates`, `ytmusic_to_file`, `do_search_suggestions` |
 | **Add or update data schemas** | `src/mapping.py` | — | `SongSchema`, `HistorySchema`, `LikedSongSchema`, etc. |
 | **Modify API call or client auth** | `src/api.py` | `src/api.py` | `ApiMethod`, `get_auth_info`, `validate_auth` |
 | **Update history alignment & prepend** | `src/prepend.py` | `src/output.py` | `find_history_overlap`, `prepend_rows_for_file` |
 | **Modify monthly history partitioning** | `src/history_partition.py` | `src/history_partition.py` | `partition_history_csv` |
-| **Home feed & recommendation catalogs** | `src/home_catalog.py` | `ytm-dl.py` | `sync_home_catalogs`, `parse_home_item` |
-| **Mood and energy mix discovery** | `src/mood_mixes.py` | `ytm-dl.py` | `sync_all_mood_mixes` |
+| **Home feed & recommendation catalogs** | `src/home_catalog.py` | `src/cli.py` | `sync_all_home_shelves`, `parse_home_item` |
+| **Mood and energy mix discovery** | `src/mood_mixes.py` | `src/cli.py` | `sync_all_mood_mixes` |
 | **Listening telemetry & cadence windows** | `src/reports/telemetry.py` | `src/reports/aggregator.py` | `aggregate_listening_telemetry`, `get_cadence_window` |
 | **Radar, Forgotten & Long-Form picks** | `src/reports/candidates.py` | `src/reports/aggregator.py` | `extract_radar_candidates`, `extract_forgotten_favorites`, `extract_long_form_picks` |
 | **AI report prompts & Crate-Digger voice** | `src/reports/prompt.py` | `src/reports/rotator.py` | `build_report_prompt`, `generate_fallback_report` |

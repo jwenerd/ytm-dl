@@ -17,7 +17,6 @@ from src.output import (
 def test_get_file_display():
     assert get_file_display("history") == ("🕒", "History")
     assert get_file_display("liked_songs") == ("❤️", "Liked Songs")
-    assert get_file_display("home") == ("🏠", "Home Feed")
     assert get_file_display("library_songs") == ("🎵", "Library Songs")
     assert get_file_display("library_albums") == ("💿", "Library Albums")
     assert get_file_display("library_artists") == ("👤", "Library Artists")
@@ -134,18 +133,6 @@ def test_update_search_suggestions_logs(tmp_path, monkeypatch):
         assert res is None
         assert "🔤 Search Suggestions: ☕ Up to date" in mock_stdout.getvalue()
         assert len(ChangeTracker.get_changes()) == 1  # Unchanged, no new record
-
-
-def test_get_words_from_suggestions(monkeypatch):
-    monkeypatch.setattr(
-        "src.output.read_search_suggestions",
-        lambda: {"a": ["apple pie", "apricot"], "b": ["banana"]},
-    )
-    from src.output import get_words_from_suggestions
-
-    words = get_words_from_suggestions(size_gt=3)
-    assert "apple" in words
-    assert "banana" in words
 
 
 def test_read_last_history_sync_at(tmp_path):

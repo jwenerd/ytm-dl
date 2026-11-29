@@ -76,10 +76,6 @@ def file_exists(file):
     return os.path.isfile(file)
 
 
-def new_file(file):
-    return not file_exists(file)
-
-
 def file_hash(file):
     file = output_path(file)
     if not file_exists(file):

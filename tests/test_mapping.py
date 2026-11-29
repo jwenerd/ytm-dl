@@ -4,7 +4,6 @@ from src.mapping import (
     AlbumSchema,
     ArtistSchema,
     HistorySchema,
-    HomeSchema,
     LikedSongSchema,
     Mapping,
     SongSchema,
@@ -41,7 +40,6 @@ def test_schema_primary_keys():
     assert HistorySchema.primary_key == "videoId"
     assert ArtistSchema.primary_key == "browseId"
     assert AlbumSchema.primary_key == "browseId"
-    assert HomeSchema.primary_key == "id"
 
 
 def test_mapping_columns_and_key_index():
@@ -134,42 +132,6 @@ def test_history_mapping_rows():
     row = rows[0]
     key_idx = mapping.key_index
     assert row[key_idx] == "vid123"
-
-
-def test_home_mapping_rows():
-    sample_home_records = [
-        {
-            "home": "Listen again",
-            "home_index": "1",
-            "type": "Song",
-            "title": "Track 1",
-            "artists": [{"name": "Artist X"}],
-            "description": "Featured track",
-            "id": "vid999",
-        }
-    ]
-    mapping = Mapping("home", sample_home_records)
-    assert mapping.columns == [
-        "home",
-        "home_index",
-        "type",
-        "title",
-        "artists",
-        "description",
-        "id",
-        "captured_at",
-        "run_id",
-    ]
-    rows = mapping.get_rows()
-    assert len(rows) == 1
-    row = rows[0]
-    assert row[0] == "Listen again"
-    assert row[3] == "Track 1"
-    assert row[4] == "Artist X"
-    assert row[6] == "vid999"
-    # Verify captured_at and run_id are populated
-    assert row[7] != ""
-    assert row[8] != ""
 
 
 def test_snap_relative_played_at_timezone_and_nocturnal(monkeypatch):

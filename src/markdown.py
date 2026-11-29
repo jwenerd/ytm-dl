@@ -12,10 +12,6 @@ def md_lines(*args):
     return "\n\n".join([recs(a) for a in args])
 
 
-def md_expand(summary, inner):
-    return ["<details>", "<summary>", summary, "</summary>", inner, "</details>"]
-
-
 def md_table(data):
     if len(data) == 0:
         return ""

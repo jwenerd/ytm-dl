@@ -54,7 +54,6 @@ PREPEND_FILES = [
 FILE_DISPLAY: dict[str, tuple[str, str]] = {
     "history": ("🕒", "History"),
     "liked_songs": ("❤️", "Liked Songs"),
-    "home": ("🏠", "Home Feed"),
     "library_songs": ("🎵", "Library Songs"),
     "library_albums": ("💿", "Library Albums"),
     "library_artists": ("👤", "Library Artists"),
@@ -78,8 +77,6 @@ def get_file_display(file_name: str) -> tuple[str, str]:
 
 # todo: rename this output
 class Output:
-    readme_written = False
-
     def __init__(self, file, records, meta=None, run_time=None):
         if meta is None:
             meta = {}
@@ -216,9 +213,7 @@ class Output:
         length_rows = len(self.rows)
 
         if self.prepend:
-            if self.file == "home":
-                log = f"{emoji} {label}: ✨ +{length_rows} items captured"
-            elif self.file == "history":
+            if self.file == "history":
                 log = f"{emoji} {label}: ✨ +{length_rows} plays added"
             else:
                 log = f"{emoji} {label}: ✨ +{length_rows} added"
@@ -241,13 +236,6 @@ def read_search_suggestions():
     if data is None:
         data = {}
     return data
-
-
-def get_words_from_suggestions(size_gt=3):
-    data = read_search_suggestions()
-    words = [" ".join(i).split() for i in list(data.values())]
-    words = [w for word_list in words for w in word_list]
-    return [word for word in set(words) if len(word) > size_gt]
 
 
 def update_search_suggestions(search_results):
