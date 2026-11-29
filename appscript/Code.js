@@ -6,10 +6,24 @@ function doGet() {
   return ContentService.createTextOutput('🤠');
 }
 
+function _constantTimeEqual(a, b) {
+  if (typeof a !== "string" || typeof b !== "string") {
+    return false;
+  }
+  const len = Math.max(a.length, b.length);
+  let diff = a.length ^ b.length;
+  for (let i = 0; i < len; i++) {
+    const ca = i < a.length ? a.charCodeAt(i) : 0;
+    const cb = i < b.length ? b.charCodeAt(i) : 0;
+    diff |= ca ^ cb;
+  }
+  return diff === 0;
+}
+
 function authorized(request, body) {
   const queryPasskey = request && request.parameter && request.parameter.passkey;
   const bodyPasskey = body && body.passkey;
-  return queryPasskey === PASSKEY || bodyPasskey === PASSKEY;
+  return _constantTimeEqual(queryPasskey, PASSKEY) || _constantTimeEqual(bodyPasskey, PASSKEY);
 }
 
 function doPost(request) {
@@ -28,7 +42,7 @@ function doPost(request) {
 
   // 1. Direct email dispatch from ReportMailer (separate process)
   if (body.action === "send_email" || body.html_body) {
-    const emailResult = dispatchEmailFromPayload(body, request.parameter);
+    const emailResult = dispatchEmailFromPayload(body);
     return ContentService
       .createTextOutput(JSON.stringify(emailResult))
       .setMimeType(ContentService.MimeType.JSON);
@@ -91,8 +105,8 @@ function saveCSVs() {
   return results;
 }
 
-function dispatchEmailFromPayload(body, params) {
-  const recipient = (body && body.recipient) || (params && params.recipient) || Session.getEffectiveUser().getEmail();
+function dispatchEmailFromPayload(body) {
+  const recipient = Session.getEffectiveUser().getEmail();
   const htmlBody = (body && body.html_body) || "";
 
   if (!htmlBody) {
@@ -143,12 +157,32 @@ function __gh_req(url) {
     .getDataAsString();
 }
 
+function _escapeSpreadsheetFormula(value) {
+  if (typeof value === "string" && value.length > 0 && /^[=+\-@\t\r]/.test(value)) {
+    return "'" + value;
+  }
+  return value;
+}
+
 function _updateFile(file, id) {
   const url = `https://api.github.com/repos/${REPO}/contents/output/${file}.csv?ref=main-output`;
-  const gSheetDoc = SpreadsheetApp.openById(id);
-
   const data = Utilities.parseCsv(__gh_req(url));
-  const wsht = gSheetDoc.getSheetByName("Sheet1").clearContents();
-  wsht.getRange(1, 1, data.length, data[0].length).setValues(data);
-  return "updated " + file + " - count: " + data.length;
+  if (!data || data.length === 0 || !data[0] || data[0].length === 0) {
+    throw new Error("Empty or invalid CSV for " + file);
+  }
+
+  const colCount = data[0].length;
+  const sanitizedRows = data.map((row) => {
+    const normalized = row.slice(0, colCount);
+    while (normalized.length < colCount) {
+      normalized.push("");
+    }
+    return normalized.map(_escapeSpreadsheetFormula);
+  });
+
+  const gSheetDoc = SpreadsheetApp.openById(id);
+  const wsht = gSheetDoc.getSheetByName("Sheet1");
+  wsht.clearContents();
+  wsht.getRange(1, 1, sanitizedRows.length, colCount).setValues(sanitizedRows);
+  return "updated " + file + " - count: " + sanitizedRows.length;
 }
