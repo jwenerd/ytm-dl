@@ -1,3 +1,4 @@
+import pytest
 import yaml
 
 from src.catalog import (
@@ -164,3 +165,17 @@ def test_get_catalog_paths():
     )
     assert csv_custom == "output/home/quick_picks.csv"
     assert yaml_custom == "custom/meta/quick_picks.yaml"
+
+
+def test_read_catalog_propagates_corrupt_csv_error(tmp_path):
+    bad_csv = tmp_path / "corrupt.csv"
+    bad_csv.write_bytes(b"\xff\xfeinvalid_utf8")
+    with pytest.raises(UnicodeDecodeError):
+        read_catalog(str(bad_csv))
+
+
+def test_write_catalog_csv_atomic_and_lf(tmp_path):
+    csv_path = tmp_path / "atomic.csv"
+    write_catalog_csv(str(csv_path), ["id", "title"], [{"id": "1", "title": "Song"}])
+    assert not (tmp_path / "atomic.csv.tmp").exists()
+    assert b"\r\n" not in csv_path.read_bytes()

@@ -17,17 +17,14 @@ def read_catalog(csv_path: str, key_field: str = "id") -> tuple[list[dict], dict
     if not file_exists(csv_path):
         return rows, lookup
 
-    try:
-        with open(csv_path, encoding="utf-8") as f:
-            reader = csv.DictReader(f)
-            for row in reader:
-                key_val = row.get(key_field)
-                if key_val:
-                    row_dict = dict(row)
-                    rows.append(row_dict)
-                    lookup[key_val] = row_dict
-    except Exception as e:
-        print(f"Warning: Failed to read existing catalog at {csv_path}: {e}")
+    with open(csv_path, encoding="utf-8") as f:
+        reader = csv.DictReader(f)
+        for row in reader:
+            key_val = row.get(key_field)
+            if key_val:
+                row_dict = dict(row)
+                rows.append(row_dict)
+                lookup[key_val] = row_dict
     return rows, lookup
 
 
@@ -84,10 +81,12 @@ def write_catalog_csv(csv_path: str, columns: list[str], rows: list[dict]):
     Atomically writes the catalog CSV file with specified column ordering.
     """
     create_directory(os.path.dirname(csv_path))
-    with open(csv_path, "w", newline="", encoding="utf-8") as f:
+    tmp_path = f"{csv_path}.tmp"
+    with open(tmp_path, "w", newline="", encoding="utf-8") as f:
         writer = csv.DictWriter(f, fieldnames=columns, extrasaction="ignore", lineterminator="\n")
         writer.writeheader()
         writer.writerows(rows)
+    os.replace(tmp_path, csv_path)
 
 
 def write_catalog_yaml(yaml_path: str, meta: dict):

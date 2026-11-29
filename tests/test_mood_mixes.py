@@ -1,5 +1,8 @@
 import os
 import tempfile
+from datetime import UTC, datetime
+
+import yaml
 
 from src.mapping import MoodMixTrackSchema
 from src.mood_mixes import (
@@ -425,3 +428,81 @@ def test_sync_all_mood_mixes_destinations(tmp_path, monkeypatch):
     assert (tmp_path / "mixes" / "energy_supermix.csv").exists()
     assert (tmp_path / "meta" / "mixes" / "energy_supermix.yaml").exists()
     assert not (tmp_path / "mixes" / "energy_supermix.yaml").exists()
+
+
+def test_assign_unique_mix_slugs_collisions_and_emoji_fallback():
+    from src.mood_mixes import _assign_unique_mix_slugs, _resolve_mix_slug
+
+    assert _resolve_mix_slug({"title": "🔥", "playlist_id": "PL_99"}) == "pl_99"
+    assert _resolve_mix_slug({"title": "🔥", "playlist_id": "🔥"}) == "mood_mix"
+
+    mixes = [
+        {"title": "Chill Supermix", "playlist_id": "PL1", "mood_chip": "Relax"},
+        {"title": "Chill Supermix", "playlist_id": "PL2", "mood_chip": "Focus"},
+        {"title": "Chill Supermix", "playlist_id": "PL3", "mood_chip": "Focus"},
+        {"title": "Chill Supermix", "playlist_id": "PL4", "mood_chip": "Focus"},
+    ]
+    assigned = [slug for _, slug in _assign_unique_mix_slugs(mixes)]
+    assert assigned == [
+        "chill_supermix",
+        "chill_supermix_focus",
+        "chill_supermix_2",
+        "chill_supermix_3",
+    ]
+
+
+def test_fetch_and_merge_mix_preserves_first_captured_and_tracks_refresh(tmp_path, monkeypatch):
+    from src.changes import ChangeTracker
+
+    class MockClient:
+        def get_playlist(self, playlist_id, limit=400):
+            return {
+                "title": "Energy Supermix",
+                "tracks": [
+                    {
+                        "videoId": "vid_energy",
+                        "title": "Energy Track",
+                        "artists": [{"name": "Energy Artist"}],
+                        "album": {"name": "Energy Album"},
+                        "duration": "2:30",
+                        "duration_seconds": 150,
+                    }
+                ],
+            }
+
+    monkeypatch.setattr("src.mood_mixes.get_thread_client", lambda: MockClient())
+    monkeypatch.setattr(
+        "src.mood_mixes.discover_all_supermixes",
+        lambda _client: [
+            {"title": "Energy Supermix", "playlist_id": "PL_energy", "mood_chip": "Workout"}
+        ],
+    )
+
+    output_dir = str(tmp_path / "mixes")
+    ChangeTracker.reset()
+    res1 = sync_all_mood_mixes(
+        output_base_dir=output_dir,
+        max_workers=1,
+        run_time=datetime(2026, 9, 1, 10, 0, 0, tzinfo=UTC),
+        run_id="gh-1",
+    )
+    assert res1[0]["updated_tracks"] == 0
+    assert ChangeTracker.get_changes()[0].count == 1
+
+    ChangeTracker.reset()
+    res2 = sync_all_mood_mixes(
+        output_base_dir=output_dir,
+        max_workers=1,
+        run_time=datetime(2026, 9, 12, 10, 0, 0, tzinfo=UTC),
+        run_id="gh-2",
+    )
+    assert res2[0]["new_tracks"] == 0
+    assert res2[0]["updated_tracks"] == 1
+    changes = ChangeTracker.get_changes()
+    assert len(changes) == 1
+    assert changes[0].count == 0
+    assert "Refreshed 1 mix catalog(s)" in changes[0].log_message
+
+    yaml_data = yaml.safe_load((tmp_path / "meta" / "mixes" / "energy_supermix.yaml").read_text())
+    assert yaml_data["first_captured"] == "2026-09-01T10:00:00Z"
+    assert yaml_data["last_updated"] == "2026-09-12T10:00:00Z"

@@ -412,3 +412,60 @@ def test_parse_home_item_branches(monkeypatch):
     )
     item_flat = {"musicResponsiveListItemRenderer": {"title": "Flat Song"}}
     assert parse_home_item(item_flat) == {"title": "Flat Song", "type": "Song"}
+
+
+def test_assign_unique_shelf_slugs_collisions_and_empty():
+    from src.home_catalog import _assign_unique_shelf_slugs
+
+    shelves = [
+        {"title": "Quick picks"},
+        {"title": "Quick Picks!"},
+        {"title": "🔥"},
+        {"title": "🎧"},
+    ]
+    assigned = [slug for _, slug in _assign_unique_shelf_slugs(shelves)]
+    assert assigned == [
+        "quick_picks",
+        "quick_picks_2",
+        "home_recommendations",
+        "home_recommendations_2",
+    ]
+
+
+def test_sync_all_home_shelves_tracks_refresh_when_no_new_items(tmp_path, monkeypatch):
+    from src.changes import ChangeTracker
+
+    output_dir = str(tmp_path / "home")
+    shelves_payload = [
+        {
+            "title": "Quick picks",
+            "contents": [{"videoId": "q1", "title": "Track 1"}],
+        }
+    ]
+    monkeypatch.setattr("src.home_catalog.get_thread_client", lambda: MagicMock())
+    monkeypatch.setattr(
+        "src.home_catalog.fetch_rich_home_sections", lambda _c, limit=50: shelves_payload
+    )
+
+    ChangeTracker.reset()
+    sync_all_home_shelves(
+        output_base_dir=output_dir,
+        max_workers=1,
+        run_time=datetime(2026, 9, 12, 10, 0, 0, tzinfo=UTC),
+        run_id="gh-1",
+    )
+    assert len(ChangeTracker.get_changes()) == 1
+    assert ChangeTracker.get_changes()[0].count == 1
+
+    # Second run with identical item -> new_items=0, updated_items=1
+    ChangeTracker.reset()
+    sync_all_home_shelves(
+        output_base_dir=output_dir,
+        max_workers=1,
+        run_time=datetime(2026, 9, 12, 11, 0, 0, tzinfo=UTC),
+        run_id="gh-2",
+    )
+    changes = ChangeTracker.get_changes()
+    assert len(changes) == 1
+    assert changes[0].count == 0
+    assert "Refreshed 1 shelf catalog(s)" in changes[0].log_message

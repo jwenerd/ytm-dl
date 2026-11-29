@@ -285,18 +285,33 @@ def _update_home_item_row(row: dict, item: dict) -> None:
             row["type"] = resolved
 
 
+def _assign_unique_shelf_slugs(shelves: list[dict]) -> list[tuple[dict, str]]:
+    """Assigns deterministic, collision-free slugs for home shelves prior to parallel writes."""
+    used: set[str] = set()
+    assigned: list[tuple[dict, str]] = []
+    for shelf in shelves:
+        base = slugify(shelf.get("title") or "") or "home_recommendations"
+        slug = base
+        suffix = 2
+        while slug in used:
+            slug = f"{base}_{suffix}"
+            suffix += 1
+        used.add(slug)
+        assigned.append((shelf, slug))
+    return assigned
+
+
 def sync_home_shelf(
     shelf: dict,
     output_base_dir: str,
     run_time: datetime,
     run_id: str,
     meta_base_dir: str | None = None,
+    slug: str | None = None,
 ) -> dict:
     """Merges a single home shelf into its continuous catalog files (<slug>.csv and .yaml)."""
     title = shelf["title"]
-    slug = slugify(title)
-    if not slug:
-        slug = "home_recommendations"
+    slug = slug or slugify(title) or "home_recommendations"
 
     csv_path, yaml_path = get_catalog_paths(output_base_dir, slug, meta_base_dir)
     captured_at = run_time.strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -388,7 +403,10 @@ def sync_all_home_shelves(
         f"🚀 Merging {len(shelves)} Home shelves into living catalogs (concurrency: {max_workers})..."
     )
 
-    def worker(shelf_info):
+    assigned_shelves = _assign_unique_shelf_slugs(shelves)
+
+    def worker(item: tuple[dict, str]):
+        shelf_info, assigned_slug = item
         try:
             return sync_home_shelf(
                 shelf_info,
@@ -396,13 +414,14 @@ def sync_all_home_shelves(
                 meta_base_dir=meta_base_dir,
                 run_time=run_time,
                 run_id=run_id,
+                slug=assigned_slug,
             )
         except Exception as e:
             print(f"Error syncing Home shelf '{shelf_info.get('title')}': {e}")
             return None
 
     with concurrent.futures.ThreadPoolExecutor(max_workers=max_workers) as executor:
-        results = list(executor.map(worker, shelves))
+        results = list(executor.map(worker, assigned_shelves))
 
     results = [r for r in results if r is not None]
 
@@ -440,5 +459,10 @@ def sync_all_home_shelves(
                 log_message=log,
                 details=shelf_details,
             )
+    else:
+        updated_shelves = [r for r in results if r["updated_items"] > 0]
+        if updated_shelves:
+            log = f"🏠 Home: 🔄 Refreshed {len(updated_shelves)} shelf catalog(s)"
+            ChangeTracker.record(emoji="🏠", label="Home", count=0, log_message=log)
 
     return results
