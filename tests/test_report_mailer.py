@@ -1,5 +1,6 @@
 """Unit tests for src/reports/mailer.py"""
 
+import json
 import os
 from unittest.mock import MagicMock, patch
 
@@ -10,6 +11,8 @@ from src.reports.mailer import (
     ReportMailer,
     _extract_report_date,
     _parse_period_to_date,
+    _redact_secrets,
+    _split_webhook_passkey,
     dispatch_report_emails,
     load_generated_cadences,
     run_mail_cli,
@@ -337,3 +340,79 @@ def test_batch_dispatch_generated_file_and_cli(mock_post, mock_sleep, tmp_path):
             ["--generated", "--generated-file", str(gen_file), "--output-dir", str(out_dir)]
         )
     assert err_exit.value.code == 1
+
+
+def test_split_webhook_passkey_and_redact_secrets():
+    clean, pk = _split_webhook_passkey(
+        "https://script.google.com/exec?foo=bar&passkey=abc123&passkey=dup&baz=1"
+    )
+    assert clean == "https://script.google.com/exec?foo=bar&baz=1"
+    assert pk == "abc123"
+
+    plain, no_pk = _split_webhook_passkey("https://script.google.com/exec")
+    assert plain == "https://script.google.com/exec"
+    assert no_pk is None
+
+    redacted = _redact_secrets(
+        "failed for https://x.test/exec?passkey=abc123 with body abc123",
+        secret="abc123",
+    )
+    assert "abc123" not in redacted
+    assert "passkey=***" in redacted
+
+
+@patch("requests.post")
+def test_mailer_send_strips_passkey_and_rejects_http200_error(mock_post, tmp_path):
+    report_file = tmp_path / "reports" / "daily.md"
+    report_file.parent.mkdir(parents=True)
+    report_file.write_text("# Daily Listening Log: 2026-10-20\nBody", encoding="utf-8")
+
+    mailer = ReportMailer(cadence="daily", output_dir=str(tmp_path))
+    webhook_url = "https://script.google.com/macros/s/id/exec?passkey=SUPER_SECRET_123&mode=1"
+
+    ok_resp = MagicMock(ok=True, status_code=200)
+    ok_resp.json.return_value = {"status": "success"}
+    mock_post.return_value = ok_resp
+
+    res = mailer.send(webhook_url=webhook_url)
+    assert res["status"] == "sent"
+    called_url = mock_post.call_args[0][0]
+    assert "passkey" not in called_url
+    assert "SUPER_SECRET_123" not in called_url
+    assert called_url == "https://script.google.com/macros/s/id/exec?mode=1"
+    sent_payload = json.loads(mock_post.call_args[1]["data"])
+    assert sent_payload["passkey"] == "SUPER_SECRET_123"
+
+    # HTTP 200 with plain text "😵" (e.g. NOT_FOUND body) must raise without leaking passkey
+    bad_text_resp = MagicMock(ok=True, status_code=200, text="😵")
+    bad_text_resp.json.side_effect = ValueError("not json")
+    mock_post.return_value = bad_text_resp
+    with pytest.raises(RuntimeError, match="error payload with status 200") as exc_text:
+        mailer.send(webhook_url=webhook_url, max_retries=0)
+    assert "SUPER_SECRET_123" not in str(exc_text.value)
+
+    # HTTP 200 with {"status": "error"} must also raise
+    err_json_resp = MagicMock(ok=True, status_code=200, text='{"status": "error"}')
+    err_json_resp.json.return_value = {"status": "error", "message": "denied SUPER_SECRET_123"}
+    mock_post.return_value = err_json_resp
+    with pytest.raises(RuntimeError, match="error payload with status 200") as exc_json:
+        mailer.send(webhook_url=webhook_url, max_retries=0)
+    assert "SUPER_SECRET_123" not in str(exc_json.value)
+
+
+@patch("requests.post")
+def test_mailer_send_redacts_request_exception(mock_post, tmp_path):
+    report_file = tmp_path / "reports" / "daily.md"
+    report_file.parent.mkdir(parents=True)
+    report_file.write_text("# Daily Listening Log: 2026-10-20\nBody", encoding="utf-8")
+
+    mailer = ReportMailer(cadence="daily", output_dir=str(tmp_path))
+    webhook_url = "https://script.google.com/exec?passkey=SUPER_SECRET_123"
+    mock_post.side_effect = requests.Timeout(
+        f"Max retries exceeded calling {webhook_url} with token SUPER_SECRET_123"
+    )
+
+    with pytest.raises(requests.Timeout) as exc_info:
+        mailer.send(webhook_url=webhook_url, max_retries=0)
+    assert "SUPER_SECRET_123" not in str(exc_info.value)
+    assert "passkey=***" in str(exc_info.value)

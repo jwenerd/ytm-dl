@@ -13,6 +13,7 @@ import re
 import time
 from datetime import date
 from typing import Any
+from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
 import requests
 
@@ -33,6 +34,31 @@ from src.util import write_file
 logger = logging.getLogger(__name__)
 VALID_CADENCES = ("daily", "weekly", "monthly")
 _RETRYABLE_STATUS_CODES = (429, 500, 502, 503, 504)
+
+
+def _split_webhook_passkey(url: str) -> tuple[str, str | None]:
+    """Extract any ``passkey`` query parameter from a webhook URL."""
+    parts = urlsplit(url)
+    query_pairs = parse_qsl(parts.query, keep_blank_values=True)
+    passkey: str | None = None
+    kept_pairs: list[tuple[str, str]] = []
+    for key, value in query_pairs:
+        if key == "passkey" and passkey is None:
+            passkey = value
+        elif key != "passkey":
+            kept_pairs.append((key, value))
+    clean_url = urlunsplit(parts._replace(query=urlencode(kept_pairs)))
+    return clean_url, passkey
+
+
+def _redact_secrets(text: str, secret: str | None = None) -> str:
+    """Scrub query passkeys and known secret values from log/error text."""
+    cleaned = re.sub(r"([?&]passkey=)[^&\s\"']+", r"\1***", text)
+    if secret:
+        cleaned = cleaned.replace(secret, "***")
+    return cleaned
+
+
 _REPORT_DATE_RE = re.compile(r"\b(\d{4}-\d{2}-\d{2})\b")
 _REPORT_WEEK_RE = re.compile(r"\b(\d{4})-W(\d{2})\b")
 _REPORT_MONTH_RE = re.compile(r"\b(\d{4})-(\d{2})(?!-\d)\b")
@@ -248,12 +274,16 @@ class ReportMailer:
             msg = "Missing webhook URL. Set YTM_SHEET_UPDATE_URL or pass webhook_url."
             raise ValueError(msg)
 
+        clean_url, passkey = _split_webhook_passkey(url)
+
         payload: dict[str, Any] = {
             "action": "send_email",
             "cadence": self.cadence,
             "subject": subject,
             "html_body": html_content,
         }
+        if passkey:
+            payload["passkey"] = passkey
         if recipient:
             payload["recipient"] = recipient
 
@@ -263,13 +293,14 @@ class ReportMailer:
 
         for attempt in range(attempts):
             try:
-                response = requests.post(url, data=body, headers=headers, timeout=timeout)
+                response = requests.post(clean_url, data=body, headers=headers, timeout=timeout)
             except requests.RequestException as exc:
+                safe_err = _redact_secrets(str(exc), passkey)
                 if attempt + 1 >= attempts:
-                    raise
+                    raise type(exc)(safe_err) from None
                 logger.warning(
                     "Webhook request failed (%s); retrying (%d/%d)...",
-                    exc,
+                    safe_err,
                     attempt + 1,
                     attempts - 1,
                 )
@@ -293,7 +324,17 @@ class ReportMailer:
             res_json = {"raw_response": response.text}
 
         if not response.ok:
-            msg = f"Webhook returned status {response.status_code}: {res_json}"
+            msg = _redact_secrets(
+                f"Webhook returned status {response.status_code}: {res_json}",
+                passkey,
+            )
+            raise RuntimeError(msg)
+
+        if not isinstance(res_json, dict) or res_json.get("status") not in ("success", "queued"):
+            msg = _redact_secrets(
+                f"Webhook returned error payload with status {response.status_code}: {res_json}",
+                passkey,
+            )
             raise RuntimeError(msg)
 
         return {
@@ -356,8 +397,9 @@ def dispatch_report_emails(
             )
             results.append(res)
         except Exception as exc:
-            logger.error("Failed to dispatch %s report email: %s", cad, exc)
-            errors.append({"cadence": cad, "error": str(exc)})
+            safe_exc = _redact_secrets(str(exc))
+            logger.error("Failed to dispatch %s report email: %s", cad, safe_exc)
+            errors.append({"cadence": cad, "error": safe_exc})
 
     return results, errors
 

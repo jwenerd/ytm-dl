@@ -171,10 +171,40 @@ jobs:
         env:
           YTM_SHEET_UPDATE_URL: ${{ secrets.YTM_SHEET_UPDATE_URL }}
         run: |
-          true || 🫡
           echo "::group::Update Google Sheets (Async Dispatch)"
-          curl -s -L -f -d '' "$YTM_SHEET_UPDATE_URL"
-          echo ""
+          python - <<'PY'
+          import os
+          import sys
+          import requests
+          from src.reports.mailer import _redact_secrets, _split_webhook_passkey
+
+          url = os.environ.get("YTM_SHEET_UPDATE_URL", "")
+          if not url:
+              print("YTM_SHEET_UPDATE_URL is empty", file=sys.stderr)
+              sys.exit(1)
+
+          clean_url, passkey = _split_webhook_passkey(url)
+          payload = {"passkey": passkey} if passkey else {}
+          try:
+              resp = requests.post(clean_url, json=payload, timeout=30, allow_redirects=True)
+          except requests.RequestException as exc:
+              print(_redact_secrets(f"Request failed: {exc}", passkey), file=sys.stderr)
+              sys.exit(1)
+
+          try:
+              data = resp.json()
+          except Exception:
+              data = {"raw": resp.text}
+
+          if not resp.ok or not isinstance(data, dict) or data.get("status") not in ("queued", "success"):
+              print(
+                  _redact_secrets(f"Unexpected response ({resp.status_code}): {data}", passkey),
+                  file=sys.stderr,
+              )
+              sys.exit(1)
+
+          print(data)
+          PY
           echo "::endgroup::"
       - name: Dispatch Report Emails ✉️
         id: dispatch-email

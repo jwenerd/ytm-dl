@@ -27,7 +27,7 @@ The project is managed locally and deployed using Google's Command Line Apps Scr
 |---|---|
 | **Script ID** | `1S7m53A6j9-4qEqgyUObpQTBqwc2mq2f-ndwsJ5Ui0qiB4ef-4ufayzZI` |
 | **Clasp Config** | [appscript/.clasp.json](file:///Users/jared/projects/ytm-dl/appscript/.clasp.json) |
-| **Active Deployment ID** | `AKfycbxkFOjKQWxI9EifEg00ZMsNbfE-FQu-EMqXlC0tUZfIgrBbBDJN7WTl2W4HLVuo8B7Xxw` |
+| **Active Deployment ID** | `<DEPLOYMENT_ID>` (lookup via `npx @google/clasp deployments`) |
 | **Deployment Name** | `ReportMailer v6` |
 | **Secret Mapping** | GitHub Secret `YTM_SHEET_UPDATE_URL` points directly to this deployment's `/exec` URL |
 | **Execution Identity** | `USER_DEPLOYING` (runs with the script owner's Google account permissions) |
@@ -60,7 +60,7 @@ npx @google/clasp push
 
 # 2. Redeploy the existing production deployment in-place
 npx @google/clasp deploy \
-  -i AKfycbxkFOjKQWxI9EifEg00ZMsNbfE-FQu-EMqXlC0tUZfIgrBbBDJN7WTl2W4HLVuo8B7Xxw \
+  -i <DEPLOYMENT_ID> \
   -d "Async CSV sync with instant ACK"
 ```
 
