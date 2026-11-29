@@ -85,7 +85,7 @@ def write_catalog_csv(csv_path: str, columns: list[str], rows: list[dict]):
     """
     create_directory(os.path.dirname(csv_path))
     with open(csv_path, "w", newline="", encoding="utf-8") as f:
-        writer = csv.DictWriter(f, fieldnames=columns, extrasaction="ignore")
+        writer = csv.DictWriter(f, fieldnames=columns, extrasaction="ignore", lineterminator="\n")
         writer.writeheader()
         writer.writerows(rows)
 

@@ -92,7 +92,9 @@ def partition_history_csv(
         rows = month_rows.get(month, [])
         month_file = os.path.join(output_dir, f"{month}.csv")
         with open(month_file, "w", newline="", encoding="utf-8") as f_out:
-            writer = csv.writer(f_out, delimiter=",", quoting=csv.QUOTE_MINIMAL)
+            writer = csv.writer(
+                f_out, delimiter=",", quoting=csv.QUOTE_MINIMAL, lineterminator="\n"
+            )
             writer.writerow(header)
             if rows:
                 writer.writerows(rows)
