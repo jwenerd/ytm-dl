@@ -35,7 +35,7 @@ All exported datasets reside on the dedicated `main-output` branch:
 | **Listening History** | [`output/history.csv`](https://github.com/jwenerd/ytm-dl/blob/main-output/output/history.csv) | Continuous sequence-aligned playback history with ISO UTC timestamps |
 | **Monthly Archive** | [`output/history/YYYY-MM.csv`](https://github.com/jwenerd/ytm-dl/tree/main-output/output/history) | Partitioned historical listening history by calendar month |
 | **Liked Songs** | [`output/liked_songs.csv`](https://github.com/jwenerd/ytm-dl/blob/main-output/output/liked_songs.csv) | Deduplicated liked tracks with like timestamps |
-| **Home Feed Radar** | [`output/home.csv`](https://github.com/jwenerd/ytm-dl/blob/main-output/output/home.csv) | Periodic snapshots of recommendation shelves & quick picks |
+| **Home Feed Radar** | [`output/home/`](https://github.com/jwenerd/ytm-dl/tree/main-output/output/home) | Living catalogs of recommendation shelves & quick picks |
 | **Mood & Energy Mixes** | [`output/mixes/`](https://github.com/jwenerd/ytm-dl/tree/main-output/output/mixes) | Catalogs for Supermix, Energy, Focus, Relax, and Workout mixes |
 | **Library Songs** | [`output/library_songs.csv`](https://github.com/jwenerd/ytm-dl/blob/main-output/output/library_songs.csv) | Saved library tracks |
 | **Library Artists** | [`output/library_artists.csv`](https://github.com/jwenerd/ytm-dl/blob/main-output/output/library_artists.csv) | Subscribed library artists |

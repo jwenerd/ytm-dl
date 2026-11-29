@@ -1,4 +1,3 @@
-import operator
 import os
 from datetime import UTC, date, datetime, timedelta
 
@@ -94,20 +93,6 @@ class AlbumSchema(BaseSchema):
     browseId = fields.Str()
 
 
-class HomeSchema(BaseSchema):
-    primary_key = "id"
-
-    home = fields.Str()
-    home_index = fields.Str()
-    type = fields.Str()
-    title = fields.Str()
-    artists = ExtractNameStr()
-    description = fields.Str()
-    id = fields.Str()
-    captured_at = fields.Str()
-    run_id = fields.Str()
-
-
 class HomeCatalogItemSchema(BaseSchema):
     primary_key = "id"
 
@@ -165,7 +150,6 @@ class MoodMixTrackSchema(SongSchema):
 
 
 SCHEMA_MAPPING = {
-    "home": HomeSchema,
     "home_catalog_item": HomeCatalogItemSchema,
     "history": HistorySchema,
     "liked_songs": LikedSongSchema,
@@ -373,29 +357,6 @@ def clamp_history_rows_played_at(
     return rows
 
 
-def enrich_home_records(records, run_time=None, run_id=None):
-    """
-    Enriches home feed records with ISO UTC captured_at timestamp and run_id.
-    """
-    if not records:
-        return records
-
-    if run_time is None:
-        run_time = datetime.now(UTC)
-    run_id = get_run_id(run_time, run_id)
-    captured_at = run_time.strftime("%Y-%m-%dT%H:%M:%SZ")
-
-    for record in records:
-        if not isinstance(record, dict):
-            continue
-        if "captured_at" not in record or not record["captured_at"]:
-            record["captured_at"] = captured_at
-        if "run_id" not in record or not record["run_id"]:
-            record["run_id"] = run_id
-
-    return records
-
-
 def enrich_liked_songs_records(records, run_time=None, run_id=None):
     """
     Enriches liked songs records with ISO UTC liked_at timestamp and run_id.
@@ -424,7 +385,6 @@ class Mapping:
         self.file: str = file
         self.records: list = records
         self.schema = self._find_schema()
-        self.get_values = operator.itemgetter(*(self.columns))
 
     @property
     def columns(self):
@@ -461,8 +421,6 @@ class Mapping:
         records = self.records
         if self.file == "history":
             records = enrich_history_records(records, run_time=run_time)
-        elif self.file == "home":
-            records = enrich_home_records(records, run_time=run_time)
         elif self.file == "liked_songs":
             records = enrich_liked_songs_records(records, run_time=run_time)
         rows = self.schema.dump(records, many=True)
