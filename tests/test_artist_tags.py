@@ -352,8 +352,12 @@ def test_enrich_artist_tags_resilience_limits_and_cli_validation(
             api_key="test-key",
             delay_seconds=0,
         )
-    assert res == {"tagged": 1, "remaining": 3, "total_cached": 1}
+    # Don't Stop tagged + Missed Artist cached as unmatched => 2 remaining, 2 cached
+    assert res == {"tagged": 1, "remaining": 2, "total_cached": 2}
     assert "Missed Artist" in caplog.text
+    saved = read_artist_tags(os.path.join(output_dir, "meta", "artist_tags.yaml"))
+    assert saved["artists"]["missed artist"]["source"] == "unmatched"
+    assert saved["artists"]["missed artist"]["primary_genre"] == "Other"
 
     # Consecutive empty batch responses abort early via circuit breaker
     caplog.clear()
@@ -368,7 +372,7 @@ def test_enrich_artist_tags_resilience_limits_and_cli_validation(
         delay_seconds=0.1,
         max_consecutive_failures=2,
     )
-    assert cb_res == {"tagged": 0, "remaining": 3, "total_cached": 1}
+    assert cb_res == {"tagged": 0, "remaining": 2, "total_cached": 2}
     assert mock_fetch.call_count == 2
     mock_sleep.assert_called_once_with(0.1)
     assert "consecutive failed batches" in caplog.text
@@ -380,5 +384,135 @@ def test_enrich_artist_tags_resilience_limits_and_cli_validation(
 
     monkeypatch.setattr("src.reports.artist_tags.get_google_ai_api_key", lambda: None)
     warn_res = run_enrich_cli(["--output-dir", output_dir, "--min-plays", "5"])
-    assert warn_res == {"tagged": 0, "remaining": 3, "total_cached": 1}
+    assert warn_res == {"tagged": 0, "remaining": 2, "total_cached": 2}
     assert "GOOGLE_AI_API_KEY not set" in capsys.readouterr().out
+
+
+@patch("src.reports.artist_tags.time.sleep")
+@patch("src.reports.artist_tags.requests.post")
+def test_fetch_artist_tags_batch_thought_parts_max_tokens_and_408(mock_post, mock_sleep, caplog):
+    # Skips thought=True part and retries on 408
+    resp_408 = MagicMock(status_code=408)
+    resp_thought = MagicMock(status_code=200)
+    resp_thought.raise_for_status.return_value = None
+    resp_thought.json.return_value = {
+        "candidates": [
+            {
+                "content": {
+                    "parts": [
+                        {"thought": True, "text": "Let me think..."},
+                        {
+                            "text": json.dumps(
+                                [
+                                    {
+                                        "name": "Miles Davis",
+                                        "primary_genre": "Jazz",
+                                        "subgenres": ["Bebop"],
+                                        "era": "1950s",
+                                        "country": "US",
+                                        "moods": ["cool"],
+                                        "is_uploader": False,
+                                    }
+                                ]
+                            )
+                        },
+                    ]
+                }
+            }
+        ]
+    }
+    mock_post.side_effect = [resp_408, resp_thought]
+    res = fetch_artist_tags_batch(["Miles Davis"], api_key="k", max_retries=1)
+    assert len(res) == 1
+    assert res[0]["primary_genre"] == "Jazz"
+    mock_sleep.assert_called_once()
+
+    # Empty candidates list -> []
+    resp_no_cands = MagicMock(status_code=200)
+    resp_no_cands.raise_for_status.return_value = None
+    resp_no_cands.json.return_value = {"candidates": []}
+    mock_post.side_effect = [resp_no_cands]
+    assert fetch_artist_tags_batch(["Miles Davis"], api_key="k", max_retries=0) == []
+
+    # MAX_TOKENS finishReason -> logs warning and returns []
+    resp_trunc = MagicMock(status_code=200)
+    resp_trunc.raise_for_status.return_value = None
+    resp_trunc.json.return_value = {"candidates": [{"finishReason": "MAX_TOKENS"}]}
+    mock_post.side_effect = [resp_trunc]
+    with caplog.at_level(logging.WARNING):
+        assert fetch_artist_tags_batch(["Miles Davis"], api_key="k", max_retries=0) == []
+    assert "MAX_TOKENS" in caplog.text
+
+
+@patch("src.reports.artist_tags.fetch_artist_tags_batch")
+def test_collect_and_enrich_normalization_and_local_timezone(mock_fetch, tmp_path, monkeypatch):
+    monkeypatch.setenv("YTM_TIMEZONE", "America/Denver")
+    output_dir = str(tmp_path)
+    _write_history(
+        output_dir,
+        [
+            ("Don't Stop", 3),
+            ("Don\u2019t Stop", 3),
+            ("Legacy\u2019s Band", 5),
+            ("Night Owl", 6),
+        ],
+    )
+
+    qualifying = collect_catalog_artists(output_dir, min_plays=5)
+    keys = [k for k, _, _ in qualifying]
+    assert "don't stop" in keys
+
+    # Legacy unnormalized key in artist_tags.yaml must be treated as already cached
+    meta_path = os.path.join(output_dir, "meta", "artist_tags.yaml")
+    write_artist_tags(
+        meta_path,
+        {
+            "artists": {
+                "Legacy\u2019s Band": {
+                    "name": "Legacy\u2019s Band",
+                    "primary_genre": "Rock",
+                    "subgenres": [],
+                    "era": "1990s",
+                    "country": "US",
+                    "moods": [],
+                    "is_uploader": False,
+                    "source": "manual",
+                    "tagged_at": "2026-11-20",
+                }
+            }
+        },
+    )
+
+    mock_fetch.return_value = [
+        {
+            "name": "Don't Stop",
+            "primary_genre": "Rock",
+            "subgenres": ["Classic Rock"],
+            "era": "1970s",
+            "country": "GB",
+            "moods": ["upbeat"],
+            "is_uploader": False,
+        },
+        {
+            "name": "Night Owl",
+            "primary_genre": "Jazz",
+            "subgenres": ["Modal"],
+            "era": "1960s",
+            "country": "US",
+            "moods": ["late-night"],
+            "is_uploader": False,
+        },
+    ]
+
+    # 01:00 UTC Nov 27 (naive) == 6:00 PM MST Nov 26 -> tagged_at must be 2026-11-26
+    res = enrich_artist_tags(
+        output_dir=output_dir,
+        min_plays=5,
+        api_key="test-key",
+        now_dt=datetime(2026, 11, 27, 1, 0, 0),
+        delay_seconds=0,
+    )
+    assert res["tagged"] == 2
+    assert res["remaining"] == 0
+    saved = read_artist_tags(meta_path)
+    assert saved["artists"]["night owl"]["tagged_at"] == "2026-11-26"
