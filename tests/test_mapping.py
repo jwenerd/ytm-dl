@@ -219,3 +219,30 @@ def test_clamp_history_rows_played_at(monkeypatch):
     )
     assert future_head_rows[0][2].endswith("T00:00:00Z")
     assert future_head_rows[0][2] != "2099-12-31T00:00:00Z"
+
+
+def test_extract_name_str_null_and_mixed_inputs():
+    from src.mapping import ExtractNameStr
+
+    field = ExtractNameStr()
+    assert field._serialize([{"name": None}, {}, {"name": "Khruangbin"}], None, None) == (
+        "Khruangbin"
+    )
+    assert field._serialize([{"name": "  B  "}, "Solo Artist", 123, ""], None, None) == (
+        "B, Solo Artist"
+    )
+    assert field._serialize({"name": None}, None, None) == ""
+    assert field._serialize({}, None, None) == ""
+    assert field._serialize({"name": "  Album X  "}, None, None) == "Album X"
+    assert field._serialize(None, None, None) is None
+
+
+def test_snap_relative_played_at_nocturnal_weeks(monkeypatch):
+    monkeypatch.setenv("YTM_TIMEZONE", "America/Denver")
+    # Monday 01:30 AM MDT (07:30 UTC on Monday 2026-10-19) -> effective date is Sunday 2026-10-18
+    monday_nocturnal = datetime(2026, 10, 19, 7, 30, 0, tzinfo=UTC)
+    assert snap_relative_played_at("Today", monday_nocturnal) == "2026-10-18T00:00:00Z"
+    assert snap_relative_played_at("This week", monday_nocturnal) == "2026-10-12T00:00:00Z"
+    assert snap_relative_played_at("Last week", monday_nocturnal) == "2026-10-05T00:00:00Z"
+    assert snap_relative_played_at(None, monday_nocturnal) == "2026-10-18T00:00:00Z"
+    assert snap_relative_played_at("unrecognized", monday_nocturnal) == "2026-10-18T00:00:00Z"

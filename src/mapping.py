@@ -19,13 +19,20 @@ class ExtractNameStr(fields.String):
         key = "name"
         if isinstance(value, list):
             value = self._join_list_value(value, key)
-        if isinstance(value, dict) and key in value:
-            value = value[key]
+        elif isinstance(value, dict):
+            raw = value.get(key)
+            value = raw.strip() if isinstance(raw, str) else ""
         return super()._serialize(value, attr, data, **kwargs)
 
     def _join_list_value(self, values, key="name"):
-        plucked = sorted({t[key] for t in values})
-        return ", ".join(plucked)
+        plucked: set[str] = set()
+        for item in values:
+            raw = item.get(key) if isinstance(item, dict) else item
+            if isinstance(raw, str):
+                cleaned = raw.strip()
+                if cleaned:
+                    plucked.add(cleaned)
+        return ", ".join(sorted(plucked))
 
 
 class SongSchema(BaseSchema):
@@ -209,16 +216,16 @@ def snap_relative_played_at(played_str, run_time=None):
         local_date = run_time
         is_nocturnal = False
 
+    effective_date = local_date - timedelta(days=1) if is_nocturnal else local_date
+
     if not played_str or not isinstance(played_str, str):
-        ref_date = local_date - timedelta(days=1) if is_nocturnal else local_date
-        return f"{ref_date.isoformat()}T00:00:00Z"
+        return f"{effective_date.isoformat()}T00:00:00Z"
 
     cleaned = played_str.strip().lower()
 
     if cleaned == "today":
         # If running during nocturnal hours (< 4am local), late-night music belongs to previous day
-        target_date = local_date - timedelta(days=1) if is_nocturnal else local_date
-        return f"{target_date.isoformat()}T00:00:00Z"
+        return f"{effective_date.isoformat()}T00:00:00Z"
 
     if cleaned == "yesterday":
         # If running during nocturnal hours, YTM's 'Yesterday' was the evening of the concluding day
@@ -227,13 +234,13 @@ def snap_relative_played_at(played_str, run_time=None):
         return f"{target_date.isoformat()}T00:00:00Z"
 
     if cleaned == "this week":
-        # Snap to Monday (start) of current week
-        target_date = local_date - timedelta(days=local_date.weekday())
+        # Snap to Monday (start) of effective listening week
+        target_date = effective_date - timedelta(days=effective_date.weekday())
         return f"{target_date.isoformat()}T00:00:00Z"
 
     if cleaned == "last week":
-        # Snap to Monday (start) of previous week
-        target_date = local_date - timedelta(days=local_date.weekday() + 7)
+        # Snap to Monday (start) of previous listening week
+        target_date = effective_date - timedelta(days=effective_date.weekday() + 7)
         return f"{target_date.isoformat()}T00:00:00Z"
 
     # Check for "<Month> <Year>" (e.g. "August 2026" or "Feb 2025")
@@ -253,8 +260,7 @@ def snap_relative_played_at(played_str, run_time=None):
         pass
 
     # Default fallback: snap to effective date at midnight
-    ref_date = local_date - timedelta(days=1) if is_nocturnal else local_date
-    return f"{ref_date.isoformat()}T00:00:00Z"
+    return f"{effective_date.isoformat()}T00:00:00Z"
 
 
 def get_run_id(run_time=None, run_id=None):

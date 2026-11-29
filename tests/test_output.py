@@ -4,6 +4,7 @@ import os
 from datetime import UTC, datetime
 from unittest.mock import patch
 
+import pytest
 import yaml
 
 from src.output import (
@@ -227,3 +228,79 @@ def test_history_sync_window_bracketing_e2e(tmp_path, monkeypatch):
     ]
     meta_3 = yaml.safe_load((tmp_path / "meta" / "history").read_text(encoding="utf-8"))
     assert meta_3["Sync"]["last_sync_at"] == "2026-11-27T01:44:29Z"
+
+
+def test_output_atomic_utf8_lf_and_multiline_prepend(tmp_path, monkeypatch):
+    def mock_output_path(file=""):
+        if len(file) > 0:
+            return os.path.join(str(tmp_path), file)
+        return str(tmp_path)
+
+    monkeypatch.setattr("src.output.output_path", mock_output_path)
+    monkeypatch.setattr("src.meta.output_path", mock_output_path)
+    monkeypatch.setattr("src.util.output_path", mock_output_path)
+
+    initial = [
+        {
+            "title": "Cafè\nLine Two",
+            "artists": [{"name": "Øne & Twø"}],
+            "album": {"name": "Álbum"},
+            "duration": "3:10",
+            "duration_seconds": 190,
+            "videoId": "vid_old",
+        }
+    ]
+    assert Output("liked_songs", initial).write_files() == "liked_songs"
+
+    csv_path = tmp_path / "liked_songs.csv"
+    raw_bytes = csv_path.read_bytes()
+    assert b"\r\n" not in raw_bytes
+    assert "Cafè\nLine Two".encode() in raw_bytes
+
+    # Prepend another UTF-8 track while preserving multiline quoted record
+    updated = [
+        {
+            "title": "Nü Track",
+            "artists": [{"name": "Khruangbin"}],
+            "album": {"name": "Mordechai"},
+            "duration": "4:00",
+            "duration_seconds": 240,
+            "videoId": "vid_new",
+        },
+        *initial,
+    ]
+    assert Output("liked_songs", updated).write_files() == "liked_songs"
+    raw_bytes_after = csv_path.read_bytes()
+    assert b"\r\n" not in raw_bytes_after
+
+    with open(csv_path, encoding="utf-8", newline="") as f:
+        rows = list(csv.DictReader(f))
+    assert [(r["videoId"], r["title"]) for r in rows] == [
+        ("vid_new", "Nü Track"),
+        ("vid_old", "Cafè\nLine Two"),
+    ]
+
+    # Simulate failure mid-prepend: original CSV remains intact
+    snapshot_before = csv_path.read_bytes()
+    out_fail = Output(
+        "liked_songs",
+        [
+            {
+                "title": "Broken",
+                "artists": [{"name": "X"}],
+                "album": {"name": "Y"},
+                "duration": "1:00",
+                "duration_seconds": 60,
+                "videoId": "vid_fail",
+            }
+        ],
+    )
+    out_fail.rows = out_fail.mapping.get_rows()
+
+    def boom(_src, _dst):
+        raise OSError("simulated replace failure")
+
+    monkeypatch.setattr("os.replace", boom)
+    with pytest.raises(OSError, match="simulated replace failure"):
+        out_fail.prepend_to_csv()
+    assert csv_path.read_bytes() == snapshot_before

@@ -65,11 +65,18 @@ def find_history_overlap(existing_ids, new_ids, max_window=15, min_ratio=0.75):
     if not existing_ids:
         return len(new_ids)
 
+    min_exact_window = min(3, len(existing_ids))
+    indices = (
+        range(len(new_ids) - len(existing_ids), -1, -1)
+        if len(existing_ids) < 3 and len(new_ids) > len(existing_ids)
+        else range(len(new_ids))
+    )
+
     # 1. Look for exact sequence matches
-    for i in range(len(new_ids)):
+    for i in indices:
         candidate = new_ids[i:]
         window = min(len(candidate), len(existing_ids), max_window)
-        if window == 0:
+        if window < min_exact_window:
             continue
         if candidate[:window] == existing_ids[:window]:
             return i
@@ -116,7 +123,7 @@ def prepend_rows_for_file(csv_file, new_rows, is_history=False, key_index=None):
         if not existing_ids:
             return new_rows
 
-        new_ids = [row[key_index] for row in new_rows if len(row) > key_index]
+        new_ids = [row[key_index] if len(row) > key_index else "" for row in new_rows]
         start_index = find_history_overlap(existing_ids, new_ids)
 
         if start_index is None:

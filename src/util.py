@@ -81,15 +81,17 @@ def file_hash(file):
     if not file_exists(file):
         return ""
 
-    with open(file) as f:
+    with open(file, "rb") as f:
         data = f.read()
-    return hashlib.sha256(data.encode()).hexdigest()
+    return hashlib.sha256(data).hexdigest()
 
 
 def write_file(file, content):
     create_directory(os.path.dirname(file))
-    with open(file, "w") as f:
+    tmp_path = f"{file}.tmp"
+    with open(tmp_path, "w", encoding="utf-8") as f:
         f.write(str(content))
+    os.replace(tmp_path, file)
 
 
 def write_output_yaml(file, records):
@@ -98,7 +100,7 @@ def write_output_yaml(file, records):
 
 def read_output_yaml(file):
     try:
-        with open(output_path(file)) as f:
+        with open(output_path(file), encoding="utf-8") as f:
             return yaml.safe_load(f)
     except OSError:
         return None

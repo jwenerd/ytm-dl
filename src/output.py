@@ -1,6 +1,5 @@
 import csv
 import os.path
-import shutil
 from datetime import UTC, datetime
 
 import yaml
@@ -11,6 +10,7 @@ from .mapping import Mapping, clamp_history_rows_played_at
 from .meta import MetaOutput
 from .prepend import get_existing_head_played_at, prepend_rows_for_file
 from .util import (
+    create_directory,
     file_exists,
     file_hash,
     get_effective_listening_date,
@@ -94,28 +94,28 @@ class Output:
         self.rows = []
 
     def write_csv(self):
-        with open(self.csv_file_with_path, "w", newline="") as csvfile:
-            writer = csv.writer(csvfile, delimiter=",", quoting=csv.QUOTE_MINIMAL)
+        create_directory(os.path.dirname(self.csv_file_with_path))
+        tmp_path = f"{self.csv_file_with_path}.tmp"
+        with open(tmp_path, "w", newline="", encoding="utf-8") as csvfile:
+            writer = csv.writer(
+                csvfile, delimiter=",", quoting=csv.QUOTE_MINIMAL, lineterminator="\n"
+            )
             writer.writerows([self.mapping.columns, *self.rows])
+        os.replace(tmp_path, self.csv_file_with_path)
 
     def prepend_to_csv(self):
-        # first copy the existing csv
-        prev_file = f"{self.csv_file_with_path}.old"
-        shutil.move(self.csv_file_with_path, prev_file)
-
-        # write a csv the newly added values
-        self.write_csv()
-
-        # move all the values from the previous file to the new file; open in append
-        # mode so starts at the end of the file
-        with open(prev_file) as old_file, open(self.csv_file_with_path, "a+") as new_file:
-            for index, line in enumerate(old_file):
-                if index == 0:
-                    continue
-                new_file.write(line)
-
-        # lastly - delete the old data
-        os.unlink(prev_file)
+        create_directory(os.path.dirname(self.csv_file_with_path))
+        tmp_path = f"{self.csv_file_with_path}.tmp"
+        with open(tmp_path, "w", newline="", encoding="utf-8") as new_file:
+            writer = csv.writer(
+                new_file, delimiter=",", quoting=csv.QUOTE_MINIMAL, lineterminator="\n"
+            )
+            writer.writerows([self.mapping.columns, *self.rows])
+            with open(self.csv_file_with_path, newline="", encoding="utf-8") as old_file:
+                reader = csv.reader(old_file, delimiter=",")
+                next(reader, None)
+                writer.writerows(reader)
+        os.replace(tmp_path, self.csv_file_with_path)
 
     def update_rows_for_prepend(self):
         is_history = self.file == "history"

@@ -124,3 +124,33 @@ def test_get_existing_head_played_at(tmp_path):
         encoding="utf-8",
     )
     assert get_existing_head_played_at(str(valid)) == date(2026, 11, 26)
+
+
+def test_find_history_overlap_tail_coincidence_and_short_existing():
+    # 1-song and 2-song tail coincidences must not falsely match when existing has >=3 rows
+    existing = ["top_song", "s2", "s3", "s4", "s5"]
+    assert find_history_overlap(existing, [f"n{i}" for i in range(49)] + ["top_song"]) is None
+    assert find_history_overlap(existing, ["n0", "n1", "top_song", "s2"]) is None
+
+    # 1-row existing_ids prefers oldest match when song is replayed earlier in new batch
+    assert find_history_overlap(["song_A"], ["song_C", "song_A", "song_B", "song_A"]) == 3
+
+
+def test_prepend_rows_for_history_short_row_alignment(tmp_path):
+    csv_file = tmp_path / "history.csv"
+    with open(csv_file, "w", newline="") as f:
+        writer = csv.writer(f)
+        writer.writerow(["title", "artist", "videoId"])
+        writer.writerow(["Song 2", "Artist 2", "vid2"])
+        writer.writerow(["Song 3", "Artist 3", "vid3"])
+        writer.writerow(["Song 4", "Artist 4", "vid4"])
+
+    new_rows = [
+        ["MalformedShortRow"],
+        ["Song 1", "Artist 1", "vid1"],
+        ["Song 2", "Artist 2", "vid2"],
+        ["Song 3", "Artist 3", "vid3"],
+        ["Song 4", "Artist 4", "vid4"],
+    ]
+    rows_to_prepend = prepend_rows_for_file(str(csv_file), new_rows, is_history=True, key_index=2)
+    assert rows_to_prepend == [["MalformedShortRow"], ["Song 1", "Artist 1", "vid1"]]
