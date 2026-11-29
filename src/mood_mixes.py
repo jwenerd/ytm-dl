@@ -30,9 +30,13 @@ def is_supermix_or_core_mix(title: str) -> bool:
     return "supermix" in cleaned or cleaned in CORE_HOME_MIX_TITLES
 
 
-def discover_mood_chips(client) -> list[tuple[str, str]]:
+def discover_mood_chips(client, home_response: dict | None = None) -> list[tuple[str, str]]:
     """Extracts active mood chips (Relax, Focus, Energize, etc.) from home feed."""
-    raw = client._send_request("browse", {"browseId": "FEmusic_home"})
+    raw = (
+        client._send_request("browse", {"browseId": "FEmusic_home"})
+        if home_response is None
+        else home_response
+    )
     chips = []
     try:
         header_chips = (
@@ -123,12 +127,15 @@ def discover_chip_supermixes(client, chip_name: str, chip_params: str) -> list[d
     return supermixes
 
 
-def discover_home_core_mixes(client) -> list[dict]:
+def discover_home_core_mixes(
+    client,
+    home_sections: list[dict] | None = None,
+) -> list[dict]:
     """Finds My Supermix and core algorithmic mixes (Discover, Replay, etc.) on Home."""
     home_mixes = []
     try:
-        home_sections = client.get_home(limit=25)
-        for sec in home_sections:
+        sections = client.get_home(limit=25) if home_sections is None else home_sections
+        for sec in sections:
             sec_title = sec.get("title", "")
             if sec_title in ["Mixed for you", "Fresh finds, old favorites"]:
                 for item in sec.get("contents", []):
@@ -151,20 +158,24 @@ def discover_home_core_mixes(client) -> list[dict]:
     return home_mixes
 
 
-def discover_all_supermixes(client) -> list[dict]:
+def discover_all_supermixes(
+    client,
+    home_response: dict | None = None,
+    home_sections: list[dict] | None = None,
+) -> list[dict]:
     """Scans all mood chips and home feed to build master list of Supermixes & Core Mixes."""
     all_mixes = []
     seen_ids = set()
 
     # 1. Home mixes
-    for mix in discover_home_core_mixes(client):
+    for mix in discover_home_core_mixes(client, home_sections=home_sections):
         pid = mix["playlist_id"]
         if pid not in seen_ids:
             seen_ids.add(pid)
             all_mixes.append(mix)
 
     # 2. Mood Chip supermixes
-    chips = discover_mood_chips(client)
+    chips = discover_mood_chips(client, home_response=home_response)
     for chip_name, chip_params in chips:
         for mix in discover_chip_supermixes(client, chip_name, chip_params):
             pid = mix["playlist_id"]
@@ -354,6 +365,8 @@ def sync_all_mood_mixes(
     max_workers: int = 8,
     run_time: datetime | None = None,
     run_id: str | None = None,
+    home_response: dict | None = None,
+    home_sections: list[dict] | None = None,
 ) -> list[dict]:
     """
     Main entry point: Discovers, fetches in parallel, and merges all Supermixes & Core Home Mixes.
@@ -369,7 +382,14 @@ def sync_all_mood_mixes(
     client = get_thread_client()
 
     print("🔍 Discovering Supermixes and Core Home Mixes...")
-    all_mixes = discover_all_supermixes(client)
+    if home_response is None and home_sections is None:
+        all_mixes = discover_all_supermixes(client)
+    else:
+        all_mixes = discover_all_supermixes(
+            client,
+            home_response=home_response,
+            home_sections=home_sections,
+        )
     print(f"Discovered {len(all_mixes)} Supermixes & Core Mixes.")
 
     if not all_mixes:

@@ -9,12 +9,14 @@ import yaml
 
 from src.reports.aggregator import assemble_report_context
 from src.reports.generator import generate_report
+from src.reports.milestones import _load_artist_tags_map, _load_parsed_history
 from src.reports.playlist import (
     extract_featured_entity_ids,
     extract_playlist_video_ids,
     inject_playlist_banner,
     sync_daily_radar_playlist,
 )
+from src.reports.telemetry import read_csv_rows
 from src.util import get_effective_listening_date, get_user_timezone
 
 logger = logging.getLogger(__name__)
@@ -268,6 +270,11 @@ def run_reports(
     )
 
     generated_cadences = []
+    loaded_shared = False
+    shared_history: list[dict] = []
+    shared_likes: list[dict] = []
+    shared_parsed_rows: list[tuple[date, dict[str, str]]] = []
+    shared_tags_map: dict = {}
 
     for cad in cadences_to_check:
         is_forced = bool(force_cadence and force_cadence.lower() in (cad, "all"))
@@ -276,6 +283,13 @@ def run_reports(
         )
 
         if is_forced or should_run:
+            if not loaded_shared:
+                shared_history = read_csv_rows(os.path.join(output_dir, "history.csv"))
+                shared_likes = read_csv_rows(os.path.join(output_dir, "liked_songs.csv"))
+                shared_parsed_rows = _load_parsed_history(output_dir)
+                shared_tags_map = _load_artist_tags_map(output_dir)
+                loaded_shared = True
+
             if is_forced:
                 period_key, computed_target, _ = get_target_period_info(
                     cad, now_dt, use_effective_date=False
@@ -285,7 +299,16 @@ def run_reports(
                 use_date.strftime("%Y-%m-%d") if (cad == "daily" and target_date) else period_key
             )
             recent_ids = _get_prior_excluded_ids(meta, effective_key) if cad == "daily" else None
-            ctx = assemble_report_context(output_dir, cad, use_date, excluded_radar_ids=recent_ids)
+            ctx = assemble_report_context(
+                output_dir,
+                cad,
+                use_date,
+                excluded_radar_ids=recent_ids,
+                all_history=shared_history,
+                all_likes=shared_likes,
+                parsed_rows=shared_parsed_rows,
+                tags_map=shared_tags_map,
+            )
             if ctx["telemetry"]["total_tracks"] == 0:
                 logger.info(
                     "Skipping %s report for period %s: no listening activity",

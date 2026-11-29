@@ -19,13 +19,13 @@ import requests
 
 from src.reports.email_template import markdown_to_email_html
 from src.reports.milestones import (
+    _load_artist_tags_map,
+    _load_parsed_history,
     detect_obsessions,
     evaluate_milestones,
     format_major_milestone_subject_tag,
     get_period_milestones,
-    read_milestones,
     select_email_almost_there,
-    sync_milestones,
 )
 from src.reports.rotator import read_reports_meta
 from src.reports.telemetry import get_cadence_dates
@@ -143,39 +143,57 @@ class ReportMailer:
         with open(self.report_path, encoding="utf-8") as f:
             return f.read()
 
-    def build_milestone_context(self, md_content: str) -> dict[str, Any]:
+    def build_milestone_context(
+        self,
+        md_content: str,
+        *,
+        parsed_rows: list[tuple[date, dict[str, str]]] | None = None,
+        tags_map: dict[str, Any] | None = None,
+    ) -> dict[str, Any]:
         """
-        Ensures milestones are synced from `history.csv` before generating email output,
+        Computes read-only milestone and obsession context from `history.csv`,
         returning period milestones plus On Deck targets (daily) or Obsessions (weekly/monthly).
         """
         history_path = os.path.join(self.output_dir, "history.csv")
         if not os.path.isfile(history_path):
             return {"cadence": self.cadence}
 
-        sync_milestones(output_dir=self.output_dir)
-        store = read_milestones(os.path.join(self.output_dir, "meta", "milestones.yaml"))
+        effective_rows = (
+            _load_parsed_history(self.output_dir) if parsed_rows is None else parsed_rows
+        )
+        effective_tags = _load_artist_tags_map(self.output_dir) if tags_map is None else tags_map
+
         target_date = _extract_report_date(md_content)
         if target_date is None:
             reports_meta = read_reports_meta(os.path.join(self.output_dir, "meta", "reports.yaml"))
             last_period = (reports_meta.get(self.cadence) or {}).get("last_period")
             if last_period:
                 target_date = _parse_period_to_date(str(last_period))
-        if target_date is None and store["meta"].get("last_history_date"):
-            target_date = date.fromisoformat(store["meta"]["last_history_date"])
+
+        eval_store, _, _, almost_there = evaluate_milestones(
+            output_dir=self.output_dir,
+            reference_date=target_date,
+            backfill=False,
+            parsed_rows=effective_rows,
+            tags_map=effective_tags,
+        )
+        if target_date is None and eval_store["meta"].get("last_history_date"):
+            target_date = date.fromisoformat(eval_store["meta"]["last_history_date"])
 
         period_ms: list[dict[str, Any]] = []
         end_date: date | None = None
         if target_date is not None and self.cadence in VALID_CADENCES:
             start_date, end_date = get_cadence_dates(self.cadence, target_date)
             limit = 8 if self.cadence in ("weekly", "monthly") else 6
-            period_ms = get_period_milestones(self.output_dir, start_date, end_date, limit=limit)
+            period_ms = get_period_milestones(
+                self.output_dir,
+                start_date,
+                end_date,
+                limit=limit,
+                store=eval_store,
+            )
 
         if self.cadence == "daily":
-            _, _, _, almost_there = evaluate_milestones(
-                output_dir=self.output_dir,
-                reference_date=target_date,
-                backfill=False,
-            )
             return {
                 "cadence": self.cadence,
                 "milestones": period_ms,
@@ -187,7 +205,12 @@ class ReportMailer:
             "milestones": period_ms,
         }
         if end_date is not None:
-            obs = detect_obsessions(self.output_dir, reference_date=end_date)
+            obs = detect_obsessions(
+                self.output_dir,
+                reference_date=end_date,
+                parsed_rows=effective_rows,
+                tags_map=effective_tags,
+            )
             if any(
                 obs.get(k)
                 for k in ("tracks_on_repeat", "artist_signals", "album_binges", "taste_phases")
@@ -221,15 +244,16 @@ class ReportMailer:
         self,
         save_preview: bool = True,
         context: dict[str, Any] | None = None,
+        md_content: str | None = None,
     ) -> tuple[str, str]:
         """
         Renders the markdown report into standalone, responsive HTML.
         Saves a local preview copy in tmp/ (never in output/ to avoid committing).
         Returns (html_content, preview_path).
         """
-        md_content = self.read_markdown()
-        effective_ctx = self.build_milestone_context(md_content) if context is None else context
-        html_content = markdown_to_email_html(md_content, context=effective_ctx or None)
+        raw_md = self.read_markdown() if md_content is None else md_content
+        effective_ctx = self.build_milestone_context(raw_md) if context is None else context
+        html_content = markdown_to_email_html(raw_md, context=effective_ctx or None)
 
         preview_path = os.path.join("tmp", f"email_preview_{self.cadence}.html")
         if save_preview:
@@ -249,15 +273,25 @@ class ReportMailer:
         timeout: int = 30,
         max_retries: int = 2,
         retry_backoff: float = 1.0,
+        parsed_rows: list[tuple[date, dict[str, str]]] | None = None,
+        tags_map: dict[str, Any] | None = None,
     ) -> dict[str, Any]:
         """
         Renders the HTML report and dispatches it via Google Apps Script webhook.
         Retries transient network errors and 429/5xx responses before failing.
         """
         md_content = self.read_markdown()
-        ctx = self.build_milestone_context(md_content)
+        ctx = self.build_milestone_context(
+            md_content,
+            parsed_rows=parsed_rows,
+            tags_map=tags_map,
+        )
         subject = self.extract_subject(md_content, milestones=ctx.get("milestones"))
-        html_content, preview_path = self.render_html(save_preview=True, context=ctx)
+        html_content, preview_path = self.render_html(
+            save_preview=True,
+            context=ctx,
+            md_content=md_content,
+        )
 
         if dry_run:
             logger.info("Dry-run email render complete. Subject: %s", subject)
@@ -385,6 +419,12 @@ def dispatch_report_emails(
     results: list[dict[str, Any]] = []
     errors: list[dict[str, str]] = []
 
+    shared_rows: list[tuple[date, dict[str, str]]] | None = None
+    shared_tags: dict[str, Any] | None = None
+    if ordered and os.path.isfile(os.path.join(output_dir, "history.csv")):
+        shared_rows = _load_parsed_history(output_dir)
+        shared_tags = _load_artist_tags_map(output_dir)
+
     for idx, cad in enumerate(ordered):
         if idx > 0 and not dry_run and delay_seconds > 0:
             time.sleep(delay_seconds)
@@ -394,6 +434,8 @@ def dispatch_report_emails(
                 webhook_url=webhook_url,
                 recipient=recipient,
                 dry_run=dry_run,
+                parsed_rows=shared_rows,
+                tags_map=shared_tags,
             )
             results.append(res)
         except Exception as exc:

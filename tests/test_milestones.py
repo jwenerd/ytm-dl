@@ -700,3 +700,38 @@ def test_get_period_milestones_priority_ranking(tmp_path):
     ]
     assert ranked[3]["threshold"] == 30
     assert ranked[4]["threshold"] == 14
+
+
+def test_case_sensitive_videoid_keys_and_local_timezone_updated_date(monkeypatch, tmp_path):
+    monkeypatch.setenv("YTM_TIMEZONE", "America/Denver")
+    out_dir = str(tmp_path)
+    history_path = os.path.join(out_dir, "history.csv")
+
+    # Two distinct Base64url YouTube IDs differing only by ASCII case, played 3 times each
+    rows_csv = ["title,artists,album,duration_seconds,videoId,played_at"]
+    for vid, title in [("AbCdEfGhIjK", "Upper Track"), ("abcdefghijk", "Lower Track")]:
+        for _ in range(3):
+            rows_csv.append(f'"{title}","Case Artist","LP",180,{vid},2026-11-28T12:00:00Z')
+    # Add 23 more distinct IDs so artist_tracks hits threshold 25 (would only be 24 if collapsed)
+    for i in range(23):
+        rows_csv.append(f'"Track {i}","Case Artist","LP",180,extra_{i},2026-11-28T12:00:00Z')
+    with open(history_path, "w", encoding="utf-8") as f:
+        f.write("\n".join(rows_csv) + "\n")
+
+    store, newly, _, _ = evaluate_milestones(
+        out_dir, reference_date=date(2026, 11, 28), backfill=False
+    )
+    assert any(u["category"] == "artist_tracks" and u["threshold"] == 25 for u in newly), (
+        "Distinct-case videoIds collapsed and failed to reach 25 unique artist tracks"
+    )
+
+    obs = detect_obsessions(out_dir, reference_date=date(2026, 11, 28))
+    repeat_titles = {item["title"]: item["plays_7d"] for item in obs["tracks_on_repeat"]}
+    assert repeat_titles == {"Upper Track": 3, "Lower Track": 3}
+
+    # Naive UTC 2026-11-29T02:00:00 -> 2026-11-28T19:00:00 in America/Denver
+    sync_milestones(output_dir=out_dir, now_dt=datetime(2026, 11, 29, 2, 0, 0))
+    md_text = (tmp_path / "MILESTONES.md").read_text(encoding="utf-8")
+    assert "Updated: 2026-11-28" in md_text
+    ranked_ms = get_period_milestones(out_dir, date(2026, 11, 1), date(2026, 11, 30), store=store)
+    assert ranked_ms

@@ -56,6 +56,11 @@ def assemble_report_context(
     cadence: str,
     target_date: date | datetime | None = None,
     excluded_radar_ids: set[str] | None = None,
+    *,
+    all_history: list[dict] | None = None,
+    all_likes: list[dict] | None = None,
+    parsed_rows: list[tuple[date, dict[str, str]]] | None = None,
+    tags_map: dict | None = None,
 ) -> dict:
     """
     Assembles the full context dictionary needed by the prompt builder and report generator.
@@ -75,12 +80,12 @@ def assemble_report_context(
 
     # 1. Read history and separate prior artist catalog from active slice
     history_path = os.path.join(output_dir, "history.csv")
-    all_history = read_csv_rows(history_path)
-    history_slice = filter_history_for_cadence(all_history, cadence, target)
+    effective_history = read_csv_rows(history_path) if all_history is None else all_history
+    history_slice = filter_history_for_cadence(effective_history, cadence, target)
 
     prior_artists: set[str] = set()
     all_history_artists: set[str] = set()
-    for row in all_history:
+    for row in effective_history:
         names = [a.lower() for a in clean_and_split_artists(row.get("artists"))]
         all_history_artists.update(names)
         ts = parse_iso_timestamp(row.get("played_at"))
@@ -89,8 +94,8 @@ def assemble_report_context(
 
     # 2. Read liked songs
     liked_path = os.path.join(output_dir, "liked_songs.csv")
-    all_likes = read_csv_rows(liked_path)
-    liked_slice = filter_rows_by_timestamp(all_likes, "liked_at", start_dt, end_dt)
+    effective_likes = read_csv_rows(liked_path) if all_likes is None else all_likes
+    liked_slice = filter_rows_by_timestamp(effective_likes, "liked_at", start_dt, end_dt)
 
     # 3. Compute telemetry
     telemetry = aggregate_listening_telemetry(
@@ -115,8 +120,8 @@ def assemble_report_context(
     radar_ids = {c["id"] for c in radar_candidates}
     forgotten_candidates = extract_forgotten_favorites(
         output_dir=output_dir,
-        all_history=all_history,
-        all_likes=all_likes,
+        all_history=effective_history,
+        all_likes=effective_likes,
         target_date=target,
         excluded_ids=(excluded_radar_ids or set()) | radar_ids | played_video_ids,
         max_candidates=3,
@@ -131,7 +136,12 @@ def assemble_report_context(
     )
 
     obsessions = (
-        detect_obsessions(output_dir, reference_date=target)
+        detect_obsessions(
+            output_dir,
+            reference_date=target,
+            parsed_rows=parsed_rows,
+            tags_map=tags_map,
+        )
         if cadence.lower() in ("weekly", "monthly")
         else {}
     )

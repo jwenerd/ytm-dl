@@ -294,6 +294,35 @@ def test_sync_all_home_shelves_orchestration(tmp_path, monkeypatch):
     assert results[0]["slug"] == "quick_picks"
     assert results[0]["new_items"] == 1
 
+    # Shared home_response and pre-parsed shelves skip duplicate FEmusic_home requests
+    mock_client._send_request.reset_mock()
+    raw_payload = mock_client._send_request.return_value
+    res_from_raw = sync_all_home_shelves(
+        output_base_dir=str(tmp_path / "home_raw"),
+        max_workers=1,
+        run_time=fixed_time,
+        run_id="gh-124",
+        home_response=raw_payload,
+    )
+    assert len(res_from_raw) == 1
+    mock_client._send_request.assert_not_called()
+
+    preparsed = [
+        {
+            "title": "Quick picks",
+            "contents": [{"title": "Pre Track", "videoId": "pre1"}],
+        }
+    ]
+    res_from_shelves = sync_all_home_shelves(
+        output_base_dir=str(tmp_path / "home_shelves"),
+        max_workers=1,
+        run_time=fixed_time,
+        run_id="gh-125",
+        shelves=preparsed,
+    )
+    assert len(res_from_shelves) == 1
+    mock_client._send_request.assert_not_called()
+
     assert (tmp_path / "home" / "quick_picks.csv").exists()
     assert (tmp_path / "meta" / "home" / "quick_picks.yaml").exists()
     assert not (tmp_path / "home" / "quick_picks.yaml").exists()

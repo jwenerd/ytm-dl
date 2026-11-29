@@ -6,15 +6,24 @@ import sys
 from src.api import (
     ApiMethod,
     AuthenticationExpiredError,
+    get_thread_client,
     report_auth_failure,
     suggest_search,
     validate_auth,
 )
 from src.changes import ChangeTracker
-from src.home_catalog import sync_all_home_shelves
+from src.home_catalog import fetch_home_browse, fetch_rich_home_sections, sync_all_home_shelves
 from src.meta import MetaStore, write_meta
 from src.mood_mixes import sync_all_mood_mixes
 from src.output import Output, update_search_suggestions
+
+
+def _load_shared_home_feed() -> tuple[dict, list[dict]]:
+    """Fetches `FEmusic_home` once for sharing across mood mix and home shelf syncs."""
+    client = get_thread_client()
+    home_response = fetch_home_browse(client)
+    home_sections = fetch_rich_home_sections(client, limit=50, home_response=home_response)
+    return home_response, home_sections
 
 
 def ytmusic_to_file(file: str):
@@ -127,8 +136,9 @@ def do_updates(option: str, extra_args: list[str] | None = None) -> None:
         search_res = do_search_suggestions()
         if search_res:
             files_written.append(search_res)
-        sync_all_mood_mixes()
-        sync_all_home_shelves()
+        home_response, home_sections = _load_shared_home_feed()
+        sync_all_mood_mixes(home_response=home_response, home_sections=home_sections)
+        sync_all_home_shelves(shelves=home_sections)
         try:
             from src.reports.artist_tags import enrich_artist_tags
 

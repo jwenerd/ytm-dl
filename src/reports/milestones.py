@@ -653,7 +653,7 @@ def evaluate_milestones(
         title = (row.get("title") or "").strip()
         vid = (row.get("videoId") or "").strip()
         artist_display = clean_artist_display(row.get("artists"))
-        track_key = vid.lower() if vid else (f"title:{title.lower()}" if title else "")
+        track_key = f"vid:{vid}" if vid else (f"title:{title.lower()}" if title else "")
 
         row_genres: set[str] = set()
         row_eras: set[str] = set()
@@ -895,7 +895,7 @@ def detect_obsessions(
         vid = (row.get("videoId") or "").strip()
         artist_display = clean_artist_display(row.get("artists"))
         split_artists = clean_and_split_artists(row.get("artists"))
-        track_key = vid.lower() if vid else f"title:{title.lower()}|{artist_display.lower()}"
+        track_key = f"vid:{vid}" if vid else f"title:{title.lower()}|{artist_display.lower()}"
 
         in_7d = d7_start <= play_date <= ref_date
         in_14d = d14_start <= play_date <= ref_date
@@ -1344,14 +1344,20 @@ def get_period_milestones(
     start_date: date,
     end_date: date,
     limit: int = 6,
+    *,
+    store: dict[str, Any] | None = None,
 ) -> list[dict[str, Any]]:
     """Returns non-backfilled milestones crossed within [start_date, end_date], ranked by significance."""
-    store = read_milestones(os.path.join(output_dir, "meta", "milestones.yaml"))
+    effective_store = (
+        read_milestones(os.path.join(output_dir, "meta", "milestones.yaml"))
+        if store is None
+        else store
+    )
     start_iso = start_date.isoformat()
     end_iso = end_date.isoformat()
     matched = [
         entry
-        for entry in (store.get("unlocked") or {}).values()
+        for entry in (effective_store.get("unlocked") or {}).values()
         if not entry.get("backfilled") and start_iso <= str(entry.get("date", "")) <= end_iso
     ]
     matched.sort(
@@ -1401,7 +1407,11 @@ def sync_milestones(
     )
 
     effective_now = now_dt or datetime.now(UTC)
-    updated_date = (reference_date or effective_now.date()).isoformat()
+    if effective_now.tzinfo is None:
+        effective_now = effective_now.replace(tzinfo=UTC)
+    updated_date = (
+        reference_date or effective_now.astimezone(get_user_timezone()).date()
+    ).isoformat()
 
     yaml_changed = (
         not prev_exists
