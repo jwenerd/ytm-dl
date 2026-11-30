@@ -155,9 +155,31 @@ def do_updates(option: str, extra_args: list[str] | None = None) -> None:
 
     files_written = set(filter(None, files_written))
     history_updated = any("history" in str(f) for f in files_written)
+    likes_updated = any("liked_songs" in str(f) for f in files_written)
 
-    # Sync deterministic milestones & obsessions only when history changed or output is missing
-    if history_updated or not os.path.isfile("output/MILESTONES.md"):
+    # Sync recommendation discovery ledger & badges before milestones/reports
+    discovery_changed = False
+    if history_updated or likes_updated or not os.path.isfile("output/meta/discovery.yaml"):
+        try:
+            from src.reports.discovery import sync_discovery
+
+            disc_res = sync_discovery(output_dir="output")
+            discovery_changed = bool(disc_res.get("changed"))
+            if disc_res["new_hits"] > 0 or disc_res["new_badges"] > 0:
+                ChangeTracker.record(
+                    emoji="🎯",
+                    label="Discovery Hits",
+                    count=disc_res["new_hits"] + disc_res["new_badges"],
+                    log_message=(
+                        f"✨ Logged {disc_res['new_hits']} discovery hit(s) "
+                        f"and {disc_res['new_badges']} badge unlock(s)"
+                    ),
+                )
+        except Exception as e:
+            print(f"Warning: Failed to sync discovery: {e}")
+
+    # Sync deterministic milestones & obsessions when history/discovery changed or output is missing
+    if history_updated or discovery_changed or not os.path.isfile("output/MILESTONES.md"):
         try:
             from src.reports.milestones import sync_milestones
 
@@ -193,6 +215,13 @@ def do_updates(option: str, extra_args: list[str] | None = None) -> None:
                 count=len(reports_generated),
                 log_message=f"✨ {', '.join(r.capitalize() for r in reports_generated)} report{'s' if len(reports_generated) > 1 else ''} generated",
             )
+            if "daily" in reports_generated:
+                try:
+                    from src.reports.milestones import sync_milestones
+
+                    sync_milestones(output_dir="output")
+                except Exception as e:
+                    print(f"Warning: Failed to refresh milestones after daily report: {e}")
     except Exception as e:
         print(f"Warning: Failed to evaluate listening reports: {e}")
 

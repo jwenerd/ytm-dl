@@ -8,15 +8,17 @@ from datetime import UTC, date, datetime, timedelta
 import yaml
 
 from src.reports.aggregator import assemble_report_context
+from src.reports.discovery import get_discovery_summary, record_daily_radar_picks
 from src.reports.generator import generate_report
-from src.reports.milestones import _load_artist_tags_map, _load_parsed_history
+from src.reports.milestones import _load_artist_tags_map
 from src.reports.playlist import (
+    build_playlist_description,
     extract_featured_entity_ids,
     extract_playlist_video_ids,
     inject_playlist_banner,
     sync_daily_radar_playlist,
 )
-from src.reports.telemetry import read_csv_rows
+from src.reports.telemetry import load_parsed_history, read_csv_rows
 from src.util import get_effective_listening_date, get_user_timezone
 
 logger = logging.getLogger(__name__)
@@ -254,7 +256,7 @@ def run_reports(
     """
     Evaluates cadences and generates due reports.
     Periods with zero listening activity (total_tracks == 0) are skipped.
-    For daily reports, syncs the rolling 25-track YTM Daily Radar playlist and
+    For daily reports, syncs the rolling 350-track YTM Daily Radar playlist and
     tracks featured songs, albums, and sets per period to avoid day-over-day repetition.
     """
     if now_dt is None:
@@ -286,7 +288,7 @@ def run_reports(
             if not loaded_shared:
                 shared_history = read_csv_rows(os.path.join(output_dir, "history.csv"))
                 shared_likes = read_csv_rows(os.path.join(output_dir, "liked_songs.csv"))
-                shared_parsed_rows = _load_parsed_history(output_dir)
+                shared_parsed_rows = load_parsed_history(output_dir)
                 shared_tags_map = _load_artist_tags_map(output_dir)
                 loaded_shared = True
 
@@ -322,8 +324,28 @@ def run_reports(
 
             if cad == "daily":
                 picked_song_ids = extract_playlist_video_ids(content, ctx)
+                record_daily_radar_picks(
+                    output_dir=output_dir,
+                    period_key=effective_key,
+                    md_content=content,
+                    context=ctx,
+                    playlist_ids=picked_song_ids,
+                    now_dt=now_dt,
+                )
                 if sync_playlist:
-                    playlist_url = sync_daily_radar_playlist(picked_song_ids, effective_key, meta)
+                    radar_hits_count = get_discovery_summary(output_dir)["radar_hits"]
+                    pl_desc = build_playlist_description(
+                        content,
+                        ctx,
+                        effective_key,
+                        radar_hits_count=radar_hits_count,
+                    )
+                    playlist_url = sync_daily_radar_playlist(
+                        picked_song_ids,
+                        effective_key,
+                        meta,
+                        description=pl_desc,
+                    )
                     if playlist_url:
                         content = inject_playlist_banner(content, playlist_url)
                 featured_all_ids = extract_featured_entity_ids(content, picked_song_ids)

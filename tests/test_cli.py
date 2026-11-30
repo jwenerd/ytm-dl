@@ -141,11 +141,22 @@ def test_do_updates_frequent_and_all_flows(monkeypatch, capsys):
     monkeypatch.setattr("src.cli.sync_all_mood_mixes", MagicMock())
     monkeypatch.setattr("src.cli.sync_all_home_shelves", MagicMock())
 
-    # 1. Full 'all' run with tagged artists, milestones unlocked, and report generated
+    # 1. Full 'all' run with tagged artists, discovery hits, milestones unlocked, and report generated
     monkeypatch.setattr("src.cli.ytmusic_to_file", lambda f: f if f == "history" else None)
     monkeypatch.setattr(
         "src.reports.artist_tags.enrich_artist_tags",
         lambda **_kw: {"tagged": 3, "remaining": 0, "total_cached": 10},
+    )
+    monkeypatch.setattr(
+        "src.reports.discovery.sync_discovery",
+        lambda **_kw: {
+            "changed": True,
+            "new_hits": 2,
+            "new_badges": 1,
+            "radar_hits": 2,
+            "radar_likes": 0,
+            "shelf_hits": 0,
+        },
     )
     monkeypatch.setattr(
         "src.reports.milestones.sync_milestones",
@@ -158,6 +169,7 @@ def test_do_updates_frequent_and_all_flows(monkeypatch, capsys):
     cli.do_updates("all", [])
     labels = [r.label for r in ChangeTracker.get_changes()]
     assert "Artist Tags" in labels
+    assert "Discovery Hits" in labels
     assert "Milestones" in labels
     assert "Listening Reports" in labels
     assert written_files["tmp/reports_generated.txt"] == "daily\nweekly\n"
@@ -165,6 +177,10 @@ def test_do_updates_frequent_and_all_flows(monkeypatch, capsys):
 
     # 2. Frequent run hitting warning exception paths and write_file failure
     monkeypatch.setattr("src.cli.ytmusic_to_file", lambda f: f if f == "history" else None)
+    monkeypatch.setattr(
+        "src.reports.discovery.sync_discovery",
+        lambda **_kw: (_ for _ in ()).throw(RuntimeError("disc boom")),
+    )
     monkeypatch.setattr(
         "src.reports.milestones.sync_milestones",
         lambda **_kw: (_ for _ in ()).throw(RuntimeError("ms boom")),
@@ -176,11 +192,17 @@ def test_do_updates_frequent_and_all_flows(monkeypatch, capsys):
     )
     cli.do_updates("frequent", [])
     out = capsys.readouterr().out
+    assert "Warning: Failed to sync discovery: disc boom" in out
     assert "Warning: Failed to sync milestones: ms boom" in out
+    assert "Warning: Failed to refresh milestones after daily report: ms boom" in out
 
     # 3. All run hitting artist_tags & run_reports exception warning paths
     monkeypatch.setattr("src.cli.ytmusic_to_file", lambda _f: None)
     monkeypatch.setattr("os.path.isfile", lambda _p: True)
+    monkeypatch.setattr(
+        "src.reports.discovery.sync_discovery",
+        lambda **_kw: {"changed": False, "new_hits": 0, "new_badges": 0},
+    )
     monkeypatch.setattr(
         "src.reports.artist_tags.enrich_artist_tags",
         lambda **_kw: (_ for _ in ()).throw(RuntimeError("tags boom")),

@@ -735,3 +735,98 @@ def test_case_sensitive_videoid_keys_and_local_timezone_updated_date(monkeypatch
     assert "Updated: 2026-11-28" in md_text
     ranked_ms = get_period_milestones(out_dir, date(2026, 11, 1), date(2026, 11, 30), store=store)
     assert ranked_ms
+
+
+def test_discovery_linear_milestones_almost_there_and_scoreboard(tmp_path):
+    from src.reports.discovery import write_discovery
+
+    output_dir = str(tmp_path)
+    _write_history(
+        output_dir,
+        [("Song", "Artist", "", "180", "v_base", "2026-12-01T12:00:00Z")],
+    )
+    disc_store = {
+        "meta": {"schema_version": 1, "tracking_started_at": "2026-12-01", "updated_at": ""},
+        "radar_picks": {f"vr{i}": {"kind": "radar_song"} for i in range(10)},
+        "hits": {
+            **{
+                f"vr{i}": {
+                    "tier": "radar",
+                    "kind": "radar_song",
+                    "title": f"Radar Hit {i}",
+                    "artist": "Radar Artist",
+                    "source": "daily_radar",
+                    "pitched_date": "2026-12-01",
+                    "first_played_date": f"2026-12-0{min(9, i + 1)}",
+                    "liked_date": f"2026-12-0{min(9, i + 1)}" if i < 5 else "",
+                    "same_day": i == 0,
+                    "url": f"https://music.youtube.com/watch?v=vr{i}",
+                }
+                for i in range(5)
+            },
+            **{
+                f"vs{i}": {
+                    "tier": "shelf",
+                    "kind": "shelf_song",
+                    "title": f"Shelf Hit {i}",
+                    "artist": "Shelf Artist",
+                    "source": "discover_mix",
+                    "pitched_date": "2026-12-01",
+                    "first_played_date": "2026-12-04",
+                    "liked_date": "",
+                    "same_day": False,
+                    "url": f"https://music.youtube.com/watch?v=vs{i}",
+                }
+                for i in range(8)  # crosses 5 and hits 8/10 (ratio 0.60 -> Almost There!)
+            },
+        },
+        "badges": {
+            "same_day_spin": {
+                "title": "🎯 Same-Day Spin",
+                "count": 3,
+                "first_date": "2026-12-01",
+                "latest_date": "2026-12-05",
+                "latest_detail": "Radar Hit 0 — Radar Artist",
+                "events": [{"key": "same_day:vr0", "date": "2026-12-01", "detail": "x"}],
+            }
+        },
+    }
+    write_discovery(os.path.join(output_dir, "meta", "discovery.yaml"), disc_store)
+
+    res = sync_milestones(output_dir=output_dir, reference_date=date(2026, 12, 6))
+    assert res["newly_unlocked"] >= 3
+
+    ms_store = read_milestones(os.path.join(output_dir, "meta", "milestones.yaml"))
+    assert "discovery:radar_plays:5" in ms_store["unlocked"]
+    assert "discovery:radar_likes:5" in ms_store["unlocked"]
+    assert "discovery:shelf_discoveries:5" in ms_store["unlocked"]
+
+    md_text = (tmp_path / "MILESTONES.md").read_text(encoding="utf-8")
+    assert "## Discovery & Radar Scoreboard" in md_text
+    assert "`Radar Hits: 5` | `Radar Likes: 5` | `Shelf Hits: 8` | `Hit Rate: 50.0%`" in md_text
+    assert "### Discovery Badges" in md_text
+    assert "×3" in md_text
+    assert "### Recent Recommendation Hits" in md_text
+    assert "`DAILY RADAR`" in md_text
+    assert "`discover_mix`" in md_text
+    assert "Same-Day · ♥ Liked" in md_text
+    assert "**Discover Shelves** — 10 hits" in md_text
+    assert "`RADAR`" in md_text
+    assert "`DISCOVERY`" in md_text
+
+    # Radar milestones outrank routine track_plays in get_period_milestones
+    period_ms = get_period_milestones(output_dir, date(2026, 12, 1), date(2026, 12, 10))
+    assert period_ms[0]["category"] in ("radar_plays", "radar_likes")
+
+    # Historical reference_date filters out future discovery hits and ignores malformed dates
+    disc_store["hits"]["vr_future"] = {
+        "tier": "radar",
+        "first_played_date": "2026-12-20",
+        "liked_date": "bad-date",
+    }
+    _, _, _, almost_early = evaluate_milestones(
+        output_dir,
+        reference_date=date(2026, 12, 2),
+        discovery_store=disc_store,
+    )
+    assert not any("Discover Shelves" in item["label"] for item in almost_early)
