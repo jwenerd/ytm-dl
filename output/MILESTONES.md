@@ -2,7 +2,7 @@
 
 [<- README](README.md)
 
-`Updated: 2026-11-30` | `Plays: 69,319` | `Hours: 6,992.5h` | `Artists: 4,715` | `Unlocked: 4,768`
+`Updated: 2026-11-30` | `Plays: 69,328` | `Hours: 6,993.2h` | `Artists: 4,719` | `Unlocked: 4,768`
 
 ---
 
@@ -18,8 +18,8 @@
 |---|---|---:|---:|---|
 | Acid Pauli | `BREAKOUT` | 43 | 34 | First 30d |
 | The Sweet Enoughs | `SURGE` | 25 | 20 | 12.1x vs 90d |
-| Bonobo | `SURGE` | 22 | 22 | 3.5x vs 90d |
 | ProleteR | `SURGE` | 19 | 19 | 9.3x vs 90d |
+| Bonobo | `SURGE` | 18 | 18 | 2.7x vs 90d |
 | The Country Gentlemen | `SURGE` | 17 | 17 | 8.4x vs 90d |
 | L'Eclair | `BREAKOUT` | 14 | 14 | First 30d |
 
@@ -27,7 +27,7 @@
 - `ALBUM` **Live In Japan** — The Country Gentlemen (16 plays, 16 tracks / 7d)
 - `ALBUM` **Marshmallow** — The Sweet Enoughs (15 plays, 10 tracks / 7d)
 - `ALBUM` **Cross** — Justice (15 plays, 9 tracks / 7d)
-- `PHASE` **Instrumental Hip-Hop** (8.7x baseline, 23 plays) · **Electro Swing** (8.0x baseline, 21 plays) · **Lounge** (5.8x baseline, 31 plays) · **Hip-Hop** (5.8x baseline, 23 plays)
+- `PHASE` **Instrumental Hip-Hop** (8.9x baseline, 23 plays) · **Electro Swing** (8.2x baseline, 21 plays) · **Hip-Hop** (6.0x baseline, 23 plays) · **Lounge** (5.4x baseline, 29 plays)
 
 ---
 
@@ -60,15 +60,15 @@
 
 | Target | Tag | Progress | Remaining |
 |---|---|---|---:|
+| **Library** — 7,000h | `HOT` | `[#########-] 6,993/7,000h` | 7h |
 | **Gramatik** — 50 plays | `HOT` | `[#########-] 49/50` | 1 play |
 | **The Avalanches** — 25 plays | `HOT` | `[#########-] 24/25` | 1 play |
-| **Library** — 7,000h | `HOT` | `[#########-] 6,992/7,000h` | 8h |
 | **Call to Arms — Sturgill Simpson** — 50 plays | `HOT` | `[#########-] 49/50` | 1 play |
 | **ProleteR** — 25 tracks | `HOT` | `[#########-] 22/25` | 3 tracks |
 | **Daft Punk** — 25 tracks | `HOT` | `[########--] 21/25` | 4 tracks |
-| **Lagartijeando** — 25 plays | `SMALL` | `[#########-] 22/25` | 3 plays |
-| **Ultramarine — Loscil & Lawrence English** — 10 plays | `TRACK` | `[########--] 8/10` | 2 plays |
-| **& Mina Shankha** — 25 plays | `RARE` | `[#########-] 22/25` | 3 plays (World & Latin) |
+| **Changes — Tony Rice** — 10 plays | `DUSTY` | `[########--] 8/10` | 2 plays (124d idle) |
+| **One Toke Over the Line — Brewer & Shipley** — 20 plays | `TRACK` | `[########--] 18/20` | 2 plays |
+| **Hank Mobley** — 25 plays | `SMALL` | `[#########-] 22/25` | 3 plays |
 
 ---
 
@@ -113,9 +113,9 @@
 
 | Metric | Value | Date / Period |
 |---|---:|---|
-| Total Plays | 69,319 | Since 2024-01 |
-| Total Hours | 6,992.5h | Since 2024-01 |
-| Unique Artists | 4,715 | Since 2024-01 |
+| Total Plays | 69,328 | Since 2024-01 |
+| Total Hours | 6,993.2h | Since 2024-01 |
+| Unique Artists | 4,719 | Since 2024-01 |
 | Longest Streak | 153 days | Ended 2026-09-22 |
 | Peak Day | 502 plays | 2024-08-20 |
 | Peak Week | 2,219 plays | 2026-W27 |
