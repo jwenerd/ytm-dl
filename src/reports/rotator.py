@@ -256,7 +256,7 @@ def run_reports(
     """
     Evaluates cadences and generates due reports.
     Periods with zero listening activity (total_tracks == 0) are skipped.
-    For daily reports, syncs the rolling 25-track YTM Daily Radar playlist and
+    For daily reports, syncs the rolling 350-track YTM Daily Radar playlist and
     tracks featured songs, albums, and sets per period to avoid day-over-day repetition.
     """
     if now_dt is None:
