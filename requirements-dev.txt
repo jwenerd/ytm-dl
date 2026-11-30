@@ -1,5 +1,5 @@
 diff-cover>=11.0.4
-packaging==26.3
+packaging==26.4
 pre-commit>=4.7.0
 pytest>=9.2.0
 pytest-cov>=7.1.0
