@@ -10,14 +10,12 @@ from typing import Any
 
 from src.reports.artist_tags import _normalize_artist_key
 from src.reports.milestones import (
-    _atomic_write_text,
     _escape_cell,
     _load_artist_tags_map,
-    _load_parsed_history,
     _safe_duration,
 )
-from src.reports.telemetry import clean_and_split_artists
-from src.util import get_user_timezone
+from src.reports.telemetry import clean_and_split_artists, load_parsed_history
+from src.util import get_user_timezone, write_file
 
 TASTE_WINDOWS: tuple[tuple[str, str, int], ...] = (
     ("14d", "Past 2 Weeks", 14),
@@ -289,7 +287,7 @@ def aggregate_taste_windows(
     table_limit: int = DEFAULT_TABLE_LIMIT,
 ) -> dict[str, Any]:
     """Aggregates rolling 14d, 30d, 90d, and 180d genre, subgenre, and mood distributions."""
-    effective_rows = _load_parsed_history(output_dir) if parsed_rows is None else parsed_rows
+    effective_rows = load_parsed_history(output_dir) if parsed_rows is None else parsed_rows
     effective_tags = _load_artist_tags_map(output_dir) if tags_map is None else tags_map
     tagged_artists = _count_valid_tagged_artists(effective_tags)
 
@@ -591,7 +589,7 @@ def sync_taste(
 
     updated = md != existing_md
     if updated:
-        _atomic_write_text(md_path, md)
+        write_file(md_path, md)
 
     return {
         "updated": updated,

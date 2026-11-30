@@ -10,6 +10,7 @@ from src.reports.candidates import (
     extract_long_form_picks,
     extract_radar_candidates,
 )
+from src.reports.discovery import get_period_discovery
 from src.reports.milestones import detect_obsessions, get_period_milestones
 from src.reports.telemetry import (
     aggregate_listening_telemetry,
@@ -156,4 +157,5 @@ def assemble_report_context(
         "long_form_picks": long_form_picks,
         "milestones": get_period_milestones(output_dir, start_date, end_date),
         "obsessions": obsessions,
+        "discovery": get_period_discovery(output_dir, start_date, end_date),
     }

@@ -42,12 +42,13 @@ ytm-dl/
 │   │   ├── artist_tags.py       # Incremental artist genre, era & country enricher
 │   │   ├── candidates.py        # Radar, Liked & Forgotten, Full Album & Long Spin extractors
 │   │   ├── charts.py            # 24-week GitHub heatmap and 2026+ Mermaid trend charts
+│   │   ├── discovery.py         # Forward-only recommendation hit ledger & counted badges
 │   │   ├── email_template.py    # Editorial Zine / Vinyl OBI dark-mode HTML email renderer
 │   │   ├── generator.py         # Lightweight Gemini REST client (requests)
 │   │   ├── mailer.py            # Report mailer and webhook dispatcher
 │   │   ├── milestones.py        # Linear listening milestones, obsession surges & MILESTONES.md
 │   │   ├── palettes.py          # 10 rotating record-label color palettes (modulo day-of-month)
-│   │   ├── playlist.py          # Self-updating rolling 25-track YTM Daily Radar playlist sync
+│   │   ├── playlist.py          # Self-updating rolling 350-track YTM Daily Radar playlist sync
 │   │   ├── prompt.py            # Crate-Digger prompt engineering & deterministic fallback
 │   │   ├── rotator.py           # Lazy-man cron cadence checker, 7-day dedupe & archive rotation
 │   │   ├── taste.py             # Rolling 2w/1m/3m/6m genres, subgenres & moods report (TASTE.md)
@@ -61,6 +62,7 @@ ytm-dl/
 │   ├── test_branch_boundaries.py
 │   ├── test_coverage_formatter.py
 │   ├── test_dev_runner.py
+│   ├── test_discovery.py
 │   ├── test_history_partition.py
 │   ├── test_mapping.py
 │   ├── test_milestones.py
@@ -194,7 +196,8 @@ source venv/bin/activate
 - **Lazy-Man Cron**: During standard sync runs (`frequent` or `all`), `src/reports/rotator.py` checks `output/meta/reports.yaml` to detect if a new day, ISO week, or month threshold has elapsed.
 - **Archive Rotation**: Previous reports are automatically rotated to `output/reports/archive/{cadence}/YYYY/{period}.md` and indexed in `output/reports/README.md`.
 - **Recommendation Shelves & Deep Cuts**: Correlates listening history against 5 song radar shelves (`your_daily_discover`, `discover_mix`, `new_releases`, `quick_picks`, `mixed_for_you`), surfaces **Liked & Forgotten** gems (`>=90d` old likes + `forgotten_favorites` / `archive_mix` unplayed in 60 days), and recommends a **Full Album** (`albums_for_you`) and **Long Spin** (`long_listens` / `live_performances`).
-- **Rolling Daily Radar Playlist**: `src/reports/playlist.py` automatically creates/updates a private `⚡ Daily Radar (ytm-dl)` playlist (rolling 25-track FIFO cap) on YouTube Music and tracks 7-day period exclusions in `output/meta/reports.yaml`.
+- **Rolling Daily Radar Playlist**: `src/reports/playlist.py` automatically creates/updates a private `⚡ Daily Radar (ytm-dl)` playlist (rolling 350-track cap, newest at top via incremental `addToTop=True` updates, no auto-clearing, and a daily one-off recommendation pitch description) on YouTube Music and tracks 7-day period exclusions in `output/meta/reports.yaml`.
+- **Discovery Attribution & Counted Badges**: `src/reports/discovery.py` maintains a forward-only ledger (`output/meta/discovery.yaml`) attributing Daily Radar hits (Tier 2) and discover-shelf hits (Tier 1), awarding 6 cumulative `×N` Crate-Digger badges (`Same-Day Spin`, `Clean Sweep`, `Instant Classic`, `Down the Rabbit Hole`, `Front-to-Back`, `Time Capsule`), and feeding `+5` linear discovery milestones (`radar_plays`, `radar_likes`, `shelf_discoveries`) into `MILESTONES.md` and listening reports.
 - **Editorial Zine Email & Rotating Palettes**: `src/reports/email_template.py` renders an Editorial Zine / Vinyl OBI Strip layout styled by 10 record-label palettes in `src/reports/palettes.py` rotating via `(day_of_month - 1) % 10`.
 - **Zero-Dependency Gemini Client**: Uses `requests` with `gemini-4-hydrogen` (`thinkingLevel: "medium"`) for listening reports and `gemini-3.8-flash` for bulk artist tagging via `GOOGLE_AI_API_KEY`. Gracefully falls back to deterministic markdown when offline.
 - **CLI Commands**:
@@ -215,7 +218,8 @@ source venv/bin/activate
 | **Listening telemetry & cadence windows** | `src/reports/telemetry.py` | `src/reports/aggregator.py` | `aggregate_listening_telemetry`, `get_cadence_window` |
 | **Radar, Forgotten & Long-Form picks** | `src/reports/candidates.py` | `src/reports/aggregator.py` | `extract_radar_candidates`, `extract_forgotten_favorites`, `extract_long_form_picks` |
 | **AI report prompts & Crate-Digger voice** | `src/reports/prompt.py` | `src/reports/rotator.py` | `build_report_prompt`, `generate_fallback_report` |
-| **Rolling Daily Radar YTM playlist** | `src/reports/playlist.py` | `src/reports/rotator.py` | `sync_daily_radar_playlist`, `extract_playlist_video_ids` |
+| **Rolling Daily Radar YTM playlist** | `src/reports/playlist.py` | `src/reports/rotator.py` | `sync_daily_radar_playlist`, `build_playlist_description`, `extract_playlist_video_ids` |
+| **Discovery hits & counted badges** | `src/reports/discovery.py` | `src/cli.py` & `src/reports/rotator.py` | `sync_discovery`, `evaluate_discovery`, `record_daily_radar_picks`, `get_period_discovery` |
 | **Report HTML email & rotating palettes** | `src/reports/email_template.py` & `src/reports/palettes.py` | `src/reports/mailer.py` | `markdown_to_email_html`, `select_email_theme` |
 | **Report mailer & webhook dispatch** | `src/reports/mailer.py` | `ytm-dl.py mail` | `ReportMailer.send` |
 | **Artist genre, era & country tags** | `src/reports/artist_tags.py` | `ytm-dl.py enrich` | `enrich_artist_tags`, `collect_catalog_artists`, `run_enrich_cli` |

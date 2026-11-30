@@ -29,10 +29,12 @@ def build_report_prompt(context: dict) -> str:
     long_form = context.get("long_form_picks") or {"albums": [], "long_sets": []}
     milestones = context.get("milestones") or []
     obsessions = context.get("obsessions") or {}
+    discovery = context.get("discovery") or {}
     has_obsessions = any(
         obsessions.get(k)
         for k in ("tracks_on_repeat", "artist_signals", "album_binges", "taste_phases")
     )
+    has_discovery = any(discovery.get(k) for k in ("radar_hits", "shelf_hits", "badge_events"))
 
     data_summary = {
         "cadence": cadence,
@@ -46,6 +48,8 @@ def build_report_prompt(context: dict) -> str:
         data_summary["milestones"] = milestones
     if has_obsessions:
         data_summary["obsessions"] = obsessions
+    if has_discovery:
+        data_summary["discovery"] = discovery
     raw_json = json.dumps(data_summary, indent=2)
 
     stats_line = (
@@ -122,6 +126,7 @@ Output MUST follow this exact Markdown layout (no extra H2 sections, no markdown
 - `> **⚡ Double-Take / Hard Left Turn:** ...` (Cover/standard `version_collisions`, wild genre whiplash, or repeat earworms)
 - `> **🌱 First-Timer Spotlight:** ...` (Quick record-clerk intro to the coolest brand-new artist in `new_artists`)
 - `> **📼 Tape & Soundtrack Check:** ...` (Concert bootleg dates/venues, live jams, or soundtrack/album deep dives)
+- `> **🎯 Radar Hit / Discovery:** ...` (Celebrate any Daily Radar picks spun in `discovery.radar_hits`—calling out likes, same-day spins, or badge counts like `Same-Day Spin ×4`—and note discover-shelf hits or weekly/monthly hit rate if present)
 - `> **🏅 Milestones & Obsessions:** ...` (Highlight any newly crossed `milestones` or active `obsessions` surges/loops in this window, if present)
 Separate each blockquote card with a blank line!]
 
@@ -245,6 +250,36 @@ def generate_fallback_report(context: dict) -> str:
         lines.append(
             f"> **🏅 Milestone Unlocked:** {ms['entity']} crossed {int(ms['threshold']):,} "
             f"({ms['category'].replace('_', ' ')}) on {ms['date']}."
+        )
+        lines.append("")
+
+    discovery = context.get("discovery") or {}
+    radar_hits = discovery.get("radar_hits") or []
+    shelf_hits = discovery.get("shelf_hits") or []
+    badge_events = discovery.get("badge_events") or []
+    if radar_hits:
+        top_hit = radar_hits[0]
+        extras: list[str] = []
+        if top_hit.get("same_day"):
+            extras.append("same-day spin")
+        if top_hit.get("liked_date"):
+            extras.append("liked")
+        badge_note = (
+            f" ({badge_events[0]['title']} ×{badge_events[0]['total_count']})"
+            if badge_events
+            else ""
+        )
+        suffix = f" ({', '.join(extras)})" if extras else ""
+        lines.append(
+            f"> **🎯 Radar Hit:** Pulled {_format_md_link(top_hit['title'], top_hit.get('url'))} "
+            f"by {top_hit['artist']} straight off the Daily Radar crate{suffix}{badge_note}."
+        )
+        lines.append("")
+    elif shelf_hits:
+        top_shelf = shelf_hits[0]
+        lines.append(
+            f"> **🎯 Discovery Hit:** Spun {_format_md_link(top_shelf['title'], top_shelf.get('url'))} "
+            f"by {top_shelf['artist']} from your `{top_shelf['source']}` shelf."
         )
         lines.append("")
 

@@ -44,6 +44,7 @@ def test_assemble_report_context_and_new_artists(monkeypatch, tmp_path):
     assert "long_form_picks" in ctx
     assert "milestones" in ctx
     assert ctx["obsessions"] == {}
+    assert ctx["discovery"] == {}
 
     ctx_weekly = assemble_report_context(output_dir, "weekly", date(2026, 10, 19))
     assert "window_14d_plays" in ctx_weekly["obsessions"]

@@ -153,6 +153,13 @@ def test_run_reports_lazy_man_flow_with_playlist_banner(mock_gen, mock_sync, tmp
     generated = run_reports(output_dir=output_dir, now_dt=now_dt)
     assert generated == ["daily", "weekly", "monthly"]
     mock_sync.assert_called_once()
+    assert "description" in mock_sync.call_args.kwargs
+    assert "Pick" in mock_sync.call_args.kwargs["description"]
+
+    from src.reports.discovery import read_discovery
+
+    disc_store = read_discovery(os.path.join(output_dir, "meta", "discovery.yaml"))
+    assert "vid_pick1" in disc_store["radar_picks"]
 
     with open(os.path.join(output_dir, "reports", "daily.md")) as f:
         daily_text = f.read()
