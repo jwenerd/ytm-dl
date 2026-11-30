@@ -54,12 +54,19 @@ def do_updates(option: str, extra_args: list[str] | None = None) -> None:
         "mail",
         "enrich",
         "milestones",
+        "taste",
     ]:
         print(
-            "Option must be all, frequent, mixes, home, auth, report, mail, enrich, or milestones"
+            "Option must be all, frequent, mixes, home, auth, report, mail, enrich, milestones, or taste"
         )
         print("  given: " + str(option))
         sys.exit(1)
+
+    if option == "taste":
+        from src.reports.taste import run_taste_cli
+
+        run_taste_cli(extra_args)
+        return
 
     if option == "milestones":
         from src.reports.milestones import run_milestones_cli
@@ -152,6 +159,19 @@ def do_updates(option: str, extra_args: list[str] | None = None) -> None:
                 )
         except Exception as e:
             print(f"Warning: Failed to enrich artist tags: {e}")
+        try:
+            from src.reports.taste import sync_taste
+
+            taste_res = sync_taste(output_dir="output")
+            if taste_res["updated"]:
+                ChangeTracker.record(
+                    emoji="🎨",
+                    label="Taste Profile",
+                    count=1,
+                    log_message="✨ Updated taste profile (TASTE.md)",
+                )
+        except Exception as e:
+            print(f"Warning: Failed to sync taste profile: {e}")
 
     files_written = set(filter(None, files_written))
     history_updated = any("history" in str(f) for f in files_written)

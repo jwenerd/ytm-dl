@@ -64,3 +64,17 @@ def test_write_api_meta(tmp_path, monkeypatch):
     assert "tmp/step_output/api_info.md" in written
     assert "get_history" in written["tmp/step_output/api_info.md"]
     MetaStore.reset()
+
+
+def test_write_readme_includes_taste_quick_link(monkeypatch):
+    written = {}
+    monkeypatch.setattr("src.meta.write_files_index", lambda: None)
+    monkeypatch.setattr("src.meta.build_readme_charts_markdown", lambda _p: "")
+    monkeypatch.setattr(
+        "src.meta.write_output_file", lambda name, content: written.__setitem__(name, content)
+    )
+
+    from src.meta import write_readme
+
+    write_readme()
+    assert "[🎨 Taste](TASTE.md)" in written["README.md"]
