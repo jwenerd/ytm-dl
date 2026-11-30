@@ -339,28 +339,47 @@ def _load_liked_dates(
     return liked_by_vid
 
 
-def _load_discover_shelf_index(output_dir: str) -> dict[str, dict[str, Any]]:
+def _load_discover_shelf_index(
+    output_dir: str,
+) -> tuple[dict[str, dict[str, Any]], dict[tuple[str, str], dict[str, Any]]]:
     tz = get_user_timezone()
-    index: dict[str, dict[str, Any]] = {}
+    song_index: dict[str, dict[str, Any]] = {}
+    album_index: dict[tuple[str, str], dict[str, Any]] = {}
     for rel_path, shelf_name in DISCOVER_SHELVES:
         for row in read_csv_rows(os.path.join(output_dir, rel_path)):
             item_type = (row.get("type") or "").strip().lower()
-            if item_type in ("album", "playlist"):
+            if item_type == "playlist":
                 continue
-            vid = (row.get("videoId") or row.get("id") or "").strip()
+            eid = (row.get("videoId") or row.get("id") or "").strip()
             ts = parse_iso_timestamp(row.get("first_seen"))
-            if not vid or not ts:
+            if not eid or not ts:
                 continue
             fs_date = get_effective_listening_date(ts, tz=tz)
-            existing = index.get(vid)
+            title = (row.get("title") or "").strip()
+            artist_display = clean_artist_display(row.get("artists") or "")
+            if item_type == "album":
+                split_artists = clean_and_split_artists(artist_display)
+                if title and split_artists:
+                    alb_key = (title.lower(), split_artists[0].lower())
+                    existing_alb = album_index.get(alb_key)
+                    if existing_alb is None or fs_date < existing_alb["first_seen_date"]:
+                        album_index[alb_key] = {
+                            "id": eid,
+                            "shelf": shelf_name,
+                            "title": title,
+                            "artist": artist_display,
+                            "first_seen_date": fs_date,
+                        }
+                continue
+            existing = song_index.get(eid)
             if existing is None or fs_date < existing["first_seen_date"]:
-                index[vid] = {
+                song_index[eid] = {
                     "shelf": shelf_name,
-                    "title": (row.get("title") or "").strip(),
-                    "artist": clean_artist_display(row.get("artists") or ""),
+                    "title": title,
+                    "artist": artist_display,
                     "first_seen_date": fs_date,
                 }
-    return index
+    return song_index, album_index
 
 
 def _record_badge_event(
@@ -430,7 +449,7 @@ def evaluate_discovery(
 
     effective_rows = _load_parsed_history(output_dir) if parsed_rows is None else parsed_rows
     liked_by_vid = _load_liked_dates(output_dir, all_likes=all_likes)
-    shelf_index = _load_discover_shelf_index(output_dir)
+    shelf_index, shelf_album_index = _load_discover_shelf_index(output_dir)
 
     radar_picks: dict[str, dict[str, Any]] = store["radar_picks"]
     hits: dict[str, dict[str, Any]] = store["hits"]
@@ -441,6 +460,7 @@ def evaluate_discovery(
 
     first_play_by_vid: dict[str, date] = {}
     first_play_by_artist: dict[str, date] = {}
+    first_play_by_album: dict[tuple[str, str], date] = {}
     artist_play_dates: dict[str, list[date]] = defaultdict(list)
 
     album_picks_by_key: dict[tuple[str, str], tuple[str, dict[str, Any], date]] = {}
@@ -467,6 +487,11 @@ def evaluate_discovery(
             if low not in first_play_by_artist:
                 first_play_by_artist[low] = play_date
             artist_play_dates[low].append(play_date)
+        album_low = (row.get("album") or "").strip().lower()
+        if album_low and split_artists:
+            alb_k = (album_low, split_artists[0].lower())
+            if alb_k not in first_play_by_album:
+                first_play_by_album[alb_k] = play_date
 
         if play_date < tracking_start:
             continue
@@ -495,10 +520,10 @@ def evaluate_discovery(
                     hits[vid] = hit_entry
                     new_hits.append({"id": vid, **hit_entry})
 
-        # Tier 2b: Full Album pick match
-        album = (row.get("album") or "").strip().lower()
-        if album and split_artists:
-            alb_match = album_picks_by_key.get((album, split_artists[0].lower()))
+        # Tier 2b: Full Album pick match (or Tier 1 albums_for_you shelf album hit)
+        if album_low and split_artists:
+            alb_key = (album_low, split_artists[0].lower())
+            alb_match = album_picks_by_key.get(alb_key)
             if alb_match is not None:
                 aid, alb_pick, pitched_dt = alb_match
                 if play_date >= pitched_dt:
@@ -520,6 +545,29 @@ def evaluate_discovery(
                         }
                         hits[aid] = hit_entry
                         new_hits.append({"id": aid, **hit_entry})
+            elif alb_key in shelf_album_index:
+                shelf_alb = shelf_album_index[alb_key]
+                aid = shelf_alb["id"]
+                fs_date = shelf_alb["first_seen_date"]
+                if (
+                    play_date >= fs_date
+                    and first_play_by_album.get(alb_key, play_date) >= fs_date
+                    and aid not in hits
+                ):
+                    hit_entry = {
+                        "tier": "shelf",
+                        "kind": "shelf_album",
+                        "title": shelf_alb["title"],
+                        "artist": shelf_alb["artist"],
+                        "source": shelf_alb["shelf"],
+                        "pitched_date": fs_date.isoformat(),
+                        "first_played_date": play_date.isoformat(),
+                        "liked_date": "",
+                        "same_day": False,
+                        "url": ytm_entity_url(aid),
+                    }
+                    hits[aid] = hit_entry
+                    new_hits.append({"id": aid, **hit_entry})
 
         # Tier 1: Discover Shelf organic hit (Daily Radar takes precedence)
         if vid and vid in shelf_index and vid not in radar_picks:

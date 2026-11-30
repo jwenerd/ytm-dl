@@ -290,8 +290,24 @@ def test_discovery_no_backfill_tiers_mood_exclusion_and_all_six_badges(tmp_path)
                 "videoId": "",
                 "title": "Deep LP",
                 "artists": "Album Band",
-                "first_seen": "2026-12-01T00:00:00Z",
-            }
+                "first_seen": "2026-12-01T12:00:00Z",
+            },
+            {
+                "type": "album",
+                "id": "MPREb_shelf_lp",
+                "videoId": "",
+                "title": "Shelf LP",
+                "artists": "Vinyl Quartet",
+                "first_seen": "2026-12-02T12:00:00Z",
+            },
+            {
+                "type": "playlist",
+                "id": "PL_skip",
+                "videoId": "",
+                "title": "Skip Playlist",
+                "artists": "Various",
+                "first_seen": "2026-12-02T12:00:00Z",
+            },
         ],
     )
     _write_csv(
@@ -327,8 +343,9 @@ def test_discovery_no_backfill_tiers_mood_exclusion_and_all_six_badges(tmp_path)
         ("LP Track 3", "Album Band", "Deep LP", "v_lp3", "2026-12-02T08:10:00Z"),
         ("LP Track 4", "Album Band", "Deep LP", "v_lp4", "2026-12-02T08:15:00Z"),
         ("LP Track 5", "Album Band", "Deep LP", "v_lp5", "2026-12-02T08:20:00Z"),
-        # Discover shelf hit + mood mix play (mood mix must NOT be credited) + preplayed (NOT credited)
+        # Discover shelf hit + albums_for_you shelf album hit + mood mix play (excluded) + preplayed (excluded)
         ("Shelf Gem", "Shelf Artist", "", "v_shelf1", "2026-12-03T12:00:00Z"),
+        ("Opener", "Vinyl Quartet", "Shelf LP", "v_slp_1", "2026-12-03T12:30:00Z"),
         ("Mood Cut", "Mood Act", "", "v_mood_only", "2026-12-03T13:00:00Z"),
         ("Already Heard", "Old Act", "", "v_preplayed", "2026-12-03T14:00:00Z"),
         # Day 2 Radar hits (same-day x2 & clean sweep x2)
@@ -343,11 +360,15 @@ def test_discovery_no_backfill_tiers_mood_exclusion_and_all_six_badges(tmp_path)
     assert res["radar_hits"] == 5  # v_r1, v_fg1, MPREb_lp1, v_r2, v_r3
     assert res["radar_likes"] == 1
     assert (
-        res["shelf_hits"] == 1
-    )  # only v_shelf1 (not v_mood_only, not v_preplayed, not v_r1 duplicate)
+        res["shelf_hits"] == 2
+    )  # v_shelf1 + MPREb_shelf_lp (not v_mood_only, not v_preplayed, not v_r1 duplicate)
 
     store = read_discovery(os.path.join(output_dir, "meta", "discovery.yaml"))
     assert store["hits"]["v_r1"]["tier"] == "radar"  # Radar beats discover shelf
+    assert store["hits"]["MPREb_lp1"]["tier"] == "radar"  # Radar Full Album beats albums_for_you
+    assert store["hits"]["MPREb_shelf_lp"]["tier"] == "shelf"
+    assert store["hits"]["MPREb_shelf_lp"]["kind"] == "shelf_album"
+    assert store["hits"]["MPREb_shelf_lp"]["source"] == "albums_for_you"
     assert "v_mood_only" not in store["hits"]
     assert "v_preplayed" not in store["hits"]
 
@@ -379,7 +400,7 @@ def test_discovery_no_backfill_tiers_mood_exclusion_and_all_six_badges(tmp_path)
 
     period_disc = get_period_discovery(output_dir, date(2026, 12, 1), date(2026, 12, 5))
     assert len(period_disc["radar_hits"]) == 5
-    assert len(period_disc["shelf_hits"]) == 1
+    assert len(period_disc["shelf_hits"]) == 2
     assert any(
         b["badge_id"] == "clean_sweep" and b["total_count"] == 2
         for b in period_disc["badge_events"]
