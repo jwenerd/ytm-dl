@@ -107,6 +107,16 @@ def read_artist_tags(meta_path: str) -> dict[str, Any]:
         return _default_store()
 
 
+def load_artist_tags_map(output_dir: str) -> dict[str, Any]:
+    """Loads `output/meta/artist_tags.yaml` artists indexed by raw and normalized keys."""
+    tags_path = os.path.join(output_dir, "meta", "artist_tags.yaml")
+    artists = read_artist_tags(tags_path).get("artists") or {}
+    resolved = dict(artists)
+    for k, v in artists.items():
+        resolved.setdefault(normalize_artist_key(k), v)
+    return resolved
+
+
 def write_artist_tags(
     meta_path: str,
     store: dict[str, Any],
@@ -147,7 +157,7 @@ def collect_catalog_artists(
 
     for row in rows:
         for name in clean_and_split_artists(row.get("artists")):
-            norm_key = _normalize_artist_key(name)
+            norm_key = normalize_artist_key(name)
             counts[norm_key] += 1
             casing_counts[norm_key][name] += 1
 
@@ -204,7 +214,8 @@ def _dedupe_str_list(values: Any, *, lower: bool = False, limit: int = 3) -> lis
     return result
 
 
-def _normalize_artist_key(name: str) -> str:
+def normalize_artist_key(name: str) -> str:
+    """Normalizes an artist name for case-, unicode-, apostrophe-, and dash-insensitive lookup."""
     cleaned = unicodedata.normalize("NFKC", name).lower()
     cleaned = re.sub(r"[\u2018\u2019\u201b`´]", "'", cleaned)
     cleaned = re.sub(r"[\u2010-\u2015\u2212]", "-", cleaned)
@@ -331,7 +342,7 @@ def enrich_artist_tags(
     meta_path = os.path.join(output_dir, "meta", "artist_tags.yaml")
     store = read_artist_tags(meta_path)
     artists_map = store["artists"]
-    cached_norm_keys = {_normalize_artist_key(k) for k in artists_map}
+    cached_norm_keys = {normalize_artist_key(k) for k in artists_map}
 
     qualifying = collect_catalog_artists(output_dir, min_plays=min_plays)
     uncached = [
@@ -362,7 +373,7 @@ def enrich_artist_tags(
         names = [name for _, name, _ in batch]
         results = fetch_artist_tags_batch(names, api_key=api_key)
         by_lower = {r["name"].lower(): r for r in results if r.get("name")}
-        by_norm = {_normalize_artist_key(r["name"]): r for r in results if r.get("name")}
+        by_norm = {normalize_artist_key(r["name"]): r for r in results if r.get("name")}
 
         batch_added = 0
         unmatched: list[str] = []

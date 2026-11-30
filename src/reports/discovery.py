@@ -13,6 +13,7 @@ from src.reports.telemetry import (
     clean_and_split_artists,
     clean_artist_display,
     load_parsed_history,
+    parse_date,
     parse_iso_timestamp,
     read_csv_rows,
     ytm_entity_url,
@@ -63,16 +64,6 @@ def _default_store() -> dict[str, Any]:
 
 def _local_today(now_dt: datetime | None = None) -> date:
     return get_effective_listening_date(now_dt, tz=get_user_timezone())
-
-
-def _parse_date(raw: Any) -> date | None:
-    text = str(raw or "").strip()
-    if len(text) >= 10:
-        try:
-            return date.fromisoformat(text[:10])
-        except ValueError:
-            return None
-    return None
 
 
 def read_discovery(meta_path: str) -> dict[str, Any]:
@@ -149,7 +140,7 @@ def record_daily_radar_picks(
     if not store["meta"].get("tracking_started_at"):
         store["meta"]["tracking_started_at"] = today.isoformat()
 
-    pitched_dt = _parse_date(period_key) or today
+    pitched_dt = parse_date(period_key) or today
     pitched_str = pitched_dt.isoformat()
 
     radar_by_id = {
@@ -425,7 +416,7 @@ def evaluate_discovery(
     default_start = reference_date or _local_today(now_dt)
     if not store["meta"].get("tracking_started_at"):
         store["meta"]["tracking_started_at"] = default_start.isoformat()
-    tracking_start = _parse_date(store["meta"]["tracking_started_at"]) or default_start
+    tracking_start = parse_date(store["meta"]["tracking_started_at"]) or default_start
 
     effective_rows = load_parsed_history(output_dir) if parsed_rows is None else parsed_rows
     liked_by_vid = _load_liked_dates(output_dir, all_likes=all_likes)
@@ -446,7 +437,7 @@ def evaluate_discovery(
     album_picks_by_key: dict[tuple[str, str], tuple[str, dict[str, Any], date]] = {}
     for aid, pick in radar_picks.items():
         if pick.get("kind") == "full_album":
-            p_dt = _parse_date(pick.get("pitched_date"))
+            p_dt = parse_date(pick.get("pitched_date"))
             alb_title = str(pick.get("title") or "").strip().lower()
             alb_artists = clean_and_split_artists(pick.get("artist"))
             if p_dt and alb_title and alb_artists:
@@ -479,7 +470,7 @@ def evaluate_discovery(
         # Tier 2a: Daily Radar song / forgotten / long_spin hit
         if vid and vid in radar_picks and radar_picks[vid].get("kind") != "full_album":
             pick = radar_picks[vid]
-            pitched_dt = _parse_date(pick.get("pitched_date")) or tracking_start
+            pitched_dt = parse_date(pick.get("pitched_date")) or tracking_start
             if play_date >= pitched_dt:
                 existing_hit = hits.get(vid)
                 if not existing_hit or existing_hit.get("tier") != "radar":
@@ -577,7 +568,7 @@ def evaluate_discovery(
     for eid, hit in hits.items():
         if hit.get("tier") == "radar" and hit.get("kind") != "full_album":
             liked_dt = liked_by_vid.get(eid)
-            pitched_dt = _parse_date(hit.get("pitched_date"))
+            pitched_dt = parse_date(hit.get("pitched_date"))
             if liked_dt and pitched_dt and liked_dt >= pitched_dt and not hit.get("liked_date"):
                 hit["liked_date"] = liked_dt.isoformat()
 
@@ -592,7 +583,7 @@ def evaluate_discovery(
         if hit.get("tier") != "radar":
             continue
         detail = f"{hit['title']} — {hit['artist']}" if hit.get("artist") else str(hit["title"])
-        pitched_dt = _parse_date(hit.get("pitched_date"))
+        pitched_dt = parse_date(hit.get("pitched_date"))
 
         if hit.get("same_day"):
             _record_badge_event(
@@ -614,7 +605,7 @@ def evaluate_discovery(
                 detail=detail,
             )
 
-        liked_dt = _parse_date(hit.get("liked_date"))
+        liked_dt = parse_date(hit.get("liked_date"))
         if liked_dt and pitched_dt and 0 <= (liked_dt - pitched_dt).days <= 2:
             _record_badge_event(
                 badges,

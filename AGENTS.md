@@ -66,6 +66,7 @@ ytm-dl/
 │   ├── test_history_partition.py
 │   ├── test_mapping.py
 │   ├── test_milestones.py
+│   ├── test_module_boundaries.py
 │   ├── test_prepend.py
 │   ├── test_report_aggregator.py
 │   ├── test_report_candidates.py
@@ -215,14 +216,15 @@ source venv/bin/activate
 | **Modify monthly history partitioning** | `src/history_partition.py` | `src/history_partition.py` | `partition_history_csv` |
 | **Home feed & recommendation catalogs** | `src/home_catalog.py` | `src/cli.py` | `sync_all_home_shelves`, `parse_home_item` |
 | **Mood and energy mix discovery** | `src/mood_mixes.py` | `src/cli.py` | `sync_all_mood_mixes` |
-| **Listening telemetry & cadence windows** | `src/reports/telemetry.py` | `src/reports/aggregator.py` | `aggregate_listening_telemetry`, `get_cadence_window` |
+| **Listening telemetry & cadence windows** | `src/reports/telemetry.py` | `src/reports/telemetry.py` & `aggregator.py` | `aggregate_listening_telemetry`, `get_cadence_window`, `load_parsed_history`, `parse_date`, `safe_duration` |
+| **Markdown table & progress-bar helpers** | `src/markdown.py` | `src/markdown.py` | `md_lines`, `md_table`, `escape_cell`, `ascii_bar` |
 | **Radar, Forgotten & Long-Form picks** | `src/reports/candidates.py` | `src/reports/aggregator.py` | `extract_radar_candidates`, `extract_forgotten_favorites`, `extract_long_form_picks` |
 | **AI report prompts & Crate-Digger voice** | `src/reports/prompt.py` | `src/reports/rotator.py` | `build_report_prompt`, `generate_fallback_report` |
 | **Rolling Daily Radar YTM playlist** | `src/reports/playlist.py` | `src/reports/rotator.py` | `sync_daily_radar_playlist`, `build_playlist_description`, `extract_playlist_video_ids` |
 | **Discovery hits & counted badges** | `src/reports/discovery.py` | `src/cli.py` & `src/reports/rotator.py` | `sync_discovery`, `evaluate_discovery`, `record_daily_radar_picks`, `get_period_discovery` |
 | **Report HTML email & rotating palettes** | `src/reports/email_template.py` & `src/reports/palettes.py` | `src/reports/mailer.py` | `markdown_to_email_html`, `select_email_theme` |
 | **Report mailer & webhook dispatch** | `src/reports/mailer.py` | `ytm-dl.py mail` | `ReportMailer.send` |
-| **Artist genre, era & country tags** | `src/reports/artist_tags.py` | `ytm-dl.py enrich` | `enrich_artist_tags`, `collect_catalog_artists`, `run_enrich_cli` |
+| **Artist genre, era & country tags** | `src/reports/artist_tags.py` | `ytm-dl.py enrich` | `enrich_artist_tags`, `collect_catalog_artists`, `load_artist_tags_map`, `normalize_artist_key`, `run_enrich_cli` |
 | **Milestones & obsession tracker** | `src/reports/milestones.py` | `ytm-dl.py milestones` | `evaluate_milestones`, `detect_obsessions`, `sync_milestones`, `run_milestones_cli` |
 | **Taste profile (genres/subgenres/moods)** | `src/reports/taste.py` | `ytm-dl.py taste` | `aggregate_taste_windows`, `render_taste_markdown`, `sync_taste`, `run_taste_cli` |
 | **Branch boundary & secret protection** | `scripts/check_boundaries.py` | `scripts/dev.py` | `is_boundary_violation`, `main` |
