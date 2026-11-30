@@ -191,31 +191,31 @@ def _find_existing_playlist_id(client: Any, title: str = DEFAULT_PLAYLIST_TITLE)
 def _compute_top_insert_delta(
     existing_ids: list[str],
     desired_ids: list[str],
-) -> tuple[set[str], list[str]]:
+) -> tuple[set[int], list[str]]:
     """
-    Computes the minimal `(remove_ids, add_top_ids)` so that removing `remove_ids` from
-    `existing_ids` and inserting `add_top_ids` at the top yields `desired_ids`.
+    Computes the minimal `(remove_indices, add_top_ids)` so that removing `remove_indices` from
+    `existing_ids` (including any accidental duplicates) and inserting `add_top_ids` at the top
+    yields `desired_ids`.
     """
     desired_set = set(desired_ids)
-    kept_candidates = [vid for vid in existing_ids if vid in desired_set]
+    kept_candidates = [(idx, vid) for idx, vid in enumerate(existing_ids) if vid in desired_set]
 
+    matched_indices: set[int] = set()
     matched_suffix_len = 0
     kept_idx = len(kept_candidates) - 1
     for vid in reversed(desired_ids):
-        while kept_idx >= 0 and kept_candidates[kept_idx] != vid:
+        while kept_idx >= 0 and kept_candidates[kept_idx][1] != vid:
             kept_idx -= 1
         if kept_idx >= 0:
+            matched_indices.add(kept_candidates[kept_idx][0])
             matched_suffix_len += 1
             kept_idx -= 1
         else:
             break
 
-    kept_suffix = (
-        set(desired_ids[len(desired_ids) - matched_suffix_len :]) if matched_suffix_len else set()
-    )
-    remove_ids = {vid for vid in existing_ids if vid not in kept_suffix}
+    remove_indices = {idx for idx in range(len(existing_ids)) if idx not in matched_indices}
     add_top_ids = desired_ids[: len(desired_ids) - matched_suffix_len]
-    return remove_ids, add_top_ids
+    return remove_indices, add_top_ids
 
 
 def sync_daily_radar_playlist(
@@ -279,8 +279,8 @@ def sync_daily_radar_playlist(
             return url
 
         pl = client.get_playlist(playlist_id, limit=max_tracks + 50)
-        existing_tracks = pl.get("tracks") or []
-        existing_ids = [t["videoId"] for t in existing_tracks if t.get("videoId")]
+        existing_tracks = [t for t in (pl.get("tracks") or []) if t.get("videoId")]
+        existing_ids = [t["videoId"] for t in existing_tracks]
 
         # Merge persisted backup IDs in case a prior run failed mid-update
         backup_ids = playlist_meta.get("video_ids") or []
@@ -294,15 +294,27 @@ def sync_daily_radar_playlist(
         desired_ids = list(dict.fromkeys(deduped_new + prior_pool))[:max_tracks]
 
         if desired_ids != existing_ids:
-            remove_ids, add_top_ids = _compute_top_insert_delta(existing_ids, desired_ids)
+            remove_indices, add_top_ids = _compute_top_insert_delta(existing_ids, desired_ids)
             removable = [
-                t for t in existing_tracks if t.get("videoId") in remove_ids and t.get("setVideoId")
+                t
+                for idx, t in enumerate(existing_tracks)
+                if idx in remove_indices and t.get("setVideoId")
             ]
+            unremovable_ids = {
+                t["videoId"]
+                for idx, t in enumerate(existing_tracks)
+                if idx in remove_indices and not t.get("setVideoId")
+            }
             if removable:
                 client.remove_playlist_items(playlist_id, removable)
             client.edit_playlist(playlist_id, description=effective_description, addToTop=True)
-            if add_top_ids:
-                client.add_playlist_items(playlist_id, videoIds=add_top_ids, duplicates=False)
+            safe_add_top = [vid for vid in add_top_ids if vid not in unremovable_ids]
+            if safe_add_top:
+                # YTM executes sequential ACTION_ADD_VIDEO at index 0 when addToTop=True,
+                # so reversing the batch preserves desired_ids order at the top.
+                client.add_playlist_items(
+                    playlist_id, videoIds=list(reversed(safe_add_top)), duplicates=False
+                )
         elif playlist_meta.get("description") != effective_description:
             client.edit_playlist(playlist_id, description=effective_description, addToTop=True)
 

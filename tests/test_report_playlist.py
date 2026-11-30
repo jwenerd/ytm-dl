@@ -186,9 +186,10 @@ def test_sync_daily_radar_playlist_create_rolling_noop_and_recovery():
         [{"videoId": "v2", "setVideoId": "sv2"}, {"videoId": "v3", "setVideoId": "sv3"}],
     )
     client.edit_playlist.assert_called_once_with("PL_RADAR_1", description="Pitch 2", addToTop=True)
+    # Reversed batch so sequential addToTop=True inserts v_new1 at index 0
     client.add_playlist_items.assert_called_once_with(
         "PL_RADAR_1",
-        videoIds=["v_new1", "v_new2", "v2"],
+        videoIds=["v2", "v_new2", "v_new1"],
         duplicates=False,
     )
 
@@ -261,3 +262,42 @@ def test_sync_daily_radar_playlist_create_rolling_noop_and_recovery():
     client.get_playlist.side_effect = RuntimeError("API glitch")
     fallback_url = sync_daily_radar_playlist(["v9"], "2026-11-25", meta, client=client)
     assert fallback_url == "https://music.youtube.com/playlist?list=PL_RADAR_1"
+
+
+def test_sync_daily_radar_playlist_dedupes_existing_and_skips_unremovable():
+    client = MagicMock()
+    # Duplicate v1 (keeps last v1, removes first v1) + unremovable greyed-out v_stuck (no setVideoId)
+    client.get_playlist.return_value = {
+        "tracks": [
+            {"videoId": "v1", "setVideoId": "sv1_dup"},
+            {"videoId": "v_stuck"},
+            {"videoId": "v1", "setVideoId": "sv1_keep"},
+        ]
+    }
+    meta = {
+        "playlist": {
+            "daily_radar_id": "PL_DEDUPE",
+            "url": "https://music.youtube.com/playlist?list=PL_DEDUPE",
+            "updated_period": "2026-11-24",
+            "video_ids": ["v1"],
+            "last_period_ids": ["v1"],
+        }
+    }
+    sync_daily_radar_playlist(
+        ["v_fresh", "v_stuck"],
+        "2026-11-25",
+        meta,
+        client=client,
+        max_tracks=10,
+        description="Pitch dedupe",
+    )
+    client.remove_playlist_items.assert_called_once_with(
+        "PL_DEDUPE",
+        [{"videoId": "v1", "setVideoId": "sv1_dup"}],
+    )
+    # v_stuck is skipped from add_playlist_items because it could not be removed
+    client.add_playlist_items.assert_called_once_with(
+        "PL_DEDUPE",
+        videoIds=["v_fresh"],
+        duplicates=False,
+    )
