@@ -486,3 +486,52 @@ def test_evening_local_timezone_shelf_and_like_dates_align_with_history(monkeypa
     store = read_discovery(os.path.join(output_dir, "meta", "discovery.yaml"))
     assert store["hits"]["v_eve"]["pitched_date"] == "2026-12-02"
     assert store["hits"]["v_nrad"]["liked_date"] == "2026-12-02"
+
+
+def test_nocturnal_refresh_prunes_replaced_picks_for_clean_sweep(tmp_path):
+    output_dir = str(tmp_path)
+    sync_discovery(output_dir, reference_date=date(2026, 12, 1))
+
+    # First run for 2026-12-01 pitches v_old1, v_old2
+    record_daily_radar_picks(
+        output_dir,
+        "2026-12-01",
+        "## Today's Radar\n"
+        "- **[Old 1](https://music.youtube.com/watch?v=v_old1)** — A\n"
+        "- **[Old 2](https://music.youtube.com/watch?v=v_old2)** — B\n",
+        {},
+        ["v_old1", "v_old2"],
+        now_dt=datetime(2026, 12, 2, 7, 0, tzinfo=UTC),
+    )
+    # Mark v_old2 as also pitched on an earlier day so it is retained with only 2026-11-30
+    store_mid = read_discovery(os.path.join(output_dir, "meta", "discovery.yaml"))
+    store_mid["radar_picks"]["v_old2"]["period_keys"].append("2026-11-30")
+    write_discovery(os.path.join(output_dir, "meta", "discovery.yaml"), store_mid)
+
+    # Nocturnal refresh for 2026-12-01 replaces picks with v_new1, v_new2
+    record_daily_radar_picks(
+        output_dir,
+        "2026-12-01",
+        "## Today's Radar\n"
+        "- **[New 1](https://music.youtube.com/watch?v=v_new1)** — C\n"
+        "- **[New 2](https://music.youtube.com/watch?v=v_new2)** — D\n",
+        {},
+        ["v_new1", "v_new2"],
+        now_dt=datetime(2026, 12, 2, 9, 0, tzinfo=UTC),
+    )
+    store = read_discovery(os.path.join(output_dir, "meta", "discovery.yaml"))
+    assert "v_old1" not in store["radar_picks"]
+    assert store["radar_picks"]["v_old2"]["period_keys"] == ["2026-11-30"]
+
+    # Playing only v_new1 and v_new2 achieves Clean Sweep for 2026-12-01
+    _write_history(
+        output_dir,
+        [
+            ("New 2", "D", "", "v_new2", "2026-12-02T00:00:00Z"),
+            ("New 1", "C", "", "v_new1", "2026-12-02T00:00:00Z"),
+        ],
+    )
+    sync_discovery(output_dir, reference_date=date(2026, 12, 2))
+    final_store = read_discovery(os.path.join(output_dir, "meta", "discovery.yaml"))
+    assert final_store["badges"]["clean_sweep"]["count"] == 1
+    assert final_store["badges"]["clean_sweep"]["latest_detail"] == "2026-12-01 (2/2 picks)"

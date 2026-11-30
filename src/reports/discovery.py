@@ -255,8 +255,25 @@ def record_daily_radar_picks(
             )
 
     radar_picks = store["radar_picks"]
+    hits = store["hits"]
+    current_ids = {eid for eid, *_ in candidates_to_record}
     newly_recorded = 0
     changed = not prev_exists
+
+    # Prune replaced picks from the same period (e.g. nocturnal refresh) so Clean Sweep & hit rate stay accurate
+    for eid in list(radar_picks):
+        if eid in current_ids:
+            continue
+        existing = radar_picks[eid]
+        prev_periods = list(existing.get("period_keys") or [])
+        if period_key in prev_periods:
+            remaining_periods = [p for p in prev_periods if p != period_key]
+            changed = True
+            if not remaining_periods and eid not in hits:
+                del radar_picks[eid]
+            else:
+                existing["period_keys"] = remaining_periods
+
     for eid, kind, title, artist, shelf, in_playlist in candidates_to_record:
         existing = radar_picks.get(eid)
         if isinstance(existing, dict):
