@@ -166,6 +166,10 @@ def test_run_reports_lazy_man_flow_with_playlist_banner(mock_gen, mock_sync, tmp
     assert "Play Rolling Daily Radar Playlist" in daily_text
     assert "PL_RADAR" in daily_text
 
+    with open(os.path.join(output_dir, "reports", "README.md")) as f:
+        reports_readme = f.read()
+    assert "[TASTE.md](../TASTE.md)" in reports_readme
+
     meta = read_reports_meta(os.path.join(output_dir, "meta", "reports.yaml"))
     assert meta["recent_radar_ids"] == ["vid_pick1"]
 

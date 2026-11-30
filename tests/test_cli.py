@@ -63,6 +63,11 @@ def test_do_updates_subcommand_delegation(monkeypatch):
     cli.do_updates("mail", ["--dry-run"])
     mail_mock.assert_called_once_with(["--dry-run"])
 
+    taste_mock = MagicMock()
+    monkeypatch.setattr("src.reports.taste.run_taste_cli", taste_mock)
+    cli.do_updates("taste", ["--output-dir", "output"])
+    taste_mock.assert_called_once_with(["--output-dir", "output"])
+
 
 def test_do_updates_report_subcommand(monkeypatch, capsys):
     monkeypatch.setattr("src.reports.rotator.run_reports", lambda **_kw: ["daily", "weekly"])
@@ -148,6 +153,10 @@ def test_do_updates_frequent_and_all_flows(monkeypatch, capsys):
         lambda **_kw: {"tagged": 3, "remaining": 0, "total_cached": 10},
     )
     monkeypatch.setattr(
+        "src.reports.taste.sync_taste",
+        lambda **_kw: {"updated": True, "tagged_artists": 10, "windows_rendered": 4},
+    )
+    monkeypatch.setattr(
         "src.reports.discovery.sync_discovery",
         lambda **_kw: {
             "changed": True,
@@ -169,6 +178,7 @@ def test_do_updates_frequent_and_all_flows(monkeypatch, capsys):
     cli.do_updates("all", [])
     labels = [r.label for r in ChangeTracker.get_changes()]
     assert "Artist Tags" in labels
+    assert "Taste Profile" in labels
     assert "Discovery Hits" in labels
     assert "Milestones" in labels
     assert "Listening Reports" in labels
@@ -208,12 +218,17 @@ def test_do_updates_frequent_and_all_flows(monkeypatch, capsys):
         lambda **_kw: (_ for _ in ()).throw(RuntimeError("tags boom")),
     )
     monkeypatch.setattr(
+        "src.reports.taste.sync_taste",
+        lambda **_kw: (_ for _ in ()).throw(RuntimeError("taste boom")),
+    )
+    monkeypatch.setattr(
         "src.reports.rotator.run_reports",
         lambda **_kw: (_ for _ in ()).throw(RuntimeError("reports boom")),
     )
     cli.do_updates("all", [])
     out2 = capsys.readouterr().out
     assert "Warning: Failed to enrich artist tags: tags boom" in out2
+    assert "Warning: Failed to sync taste profile: taste boom" in out2
     assert "Warning: Failed to evaluate listening reports: reports boom" in out2
 
 

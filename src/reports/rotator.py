@@ -220,6 +220,7 @@ def update_reports_readme(output_dir: str) -> None:
         "| **Daily** | [daily.md](daily.md) | Yesterday's spin, rolling radar picks, resurfaced like & full LP/set |",
         "| **Weekly** | [weekly.md](weekly.md) | Weekly crate digest, top rotations & weekend radar queue |",
         "| **Monthly** | [monthly.md](monthly.md) | Monthly crate retrospective, new artist discoveries & deep cuts |",
+        "| **Taste Profile** | [TASTE.md](../TASTE.md) | Rolling 2w / 1m / 3m / 6m genres, subgenres & moods |",
         "",
         "## 🏛️ Archive",
         "",
