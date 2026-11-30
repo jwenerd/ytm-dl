@@ -29,6 +29,16 @@ def test_build_playlist_description_from_markdown_and_fallbacks():
     assert "Tight London jazz-funk keys" in desc
     assert "(7 Radar hits · 2026-11-24)" in desc
 
+    # Hyphenated artist names (Drive-By Truckers, Jay-Z) must not split on internal hyphens
+    hyphen_md = (
+        "## Today's Radar\n"
+        "- **[Decoration Day](https://music.youtube.com/watch?v=v_dbt)** — Drive-By Truckers — *Southern rock storytelling.*\n"
+    )
+    desc_hyphen = build_playlist_description(hyphen_md, {}, "2026-11-24")
+    assert desc_hyphen == (
+        'Why not spin "Decoration Day" by Drive-By Truckers? Southern rock storytelling. (2026-11-24)'
+    )
+
     # Fallback to radar_candidates when markdown has no parseable radar bullet (breaks at next H2)
     ctx_fallback = {
         "radar_candidates": [

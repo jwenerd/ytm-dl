@@ -43,7 +43,9 @@ BADGE_DEFINITIONS: dict[str, str] = {
 
 _WATCH_ID_RE = re.compile(r"https://music\.youtube\.com/watch\?v=([A-Za-z0-9_-]+)")
 _ALBUM_ID_RE = re.compile(r"https://music\.youtube\.com/browse/(MPREb_[A-Za-z0-9_-]+)")
-_BULLET_META_RE = re.compile(r"\*\*\[([^\]]+)\]\([^)]+\)\*\*\s*[—-]\s*([^—*\n]+)")
+_BULLET_META_RE = re.compile(
+    r"\*\*\[([^\]]+)\]\([^)]+\)\*\*(?:\s*—\s*|\s+-\s+)(.+?)(?=\s*—|\s+-\s+|\s*\*|$)"
+)
 
 
 def _default_store() -> dict[str, Any]:

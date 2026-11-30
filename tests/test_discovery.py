@@ -115,7 +115,7 @@ def test_record_daily_radar_picks_all_kinds_and_merge(tmp_path):
 
 ## Today's Radar
 - **[Sweet Echo](https://music.youtube.com/watch?v=v_rad1)** — Ezra Collective — *London jazz.*
-- **[Fallback Cut](https://music.youtube.com/watch?v=v_rad2)** — Nubya Garcia — *Sax heat.*
+- **[Fallback Cut](https://music.youtube.com/watch?v=v_rad2)** — Drive-By Truckers — *Southern heat.*
 
 ## Deep Cuts & Long Spins
 - **Liked & Forgotten:** **[Dusty Gem](https://music.youtube.com/watch?v=v_fg1)** — Ryo Fukui — *Classic.*
@@ -160,7 +160,7 @@ def test_record_daily_radar_picks_all_kinds_and_merge(tmp_path):
     store = read_discovery(os.path.join(output_dir, "meta", "discovery.yaml"))
     assert store["meta"]["tracking_started_at"] == "2026-12-02"
     assert store["radar_picks"]["v_rad1"]["kind"] == "radar_song"
-    assert store["radar_picks"]["v_rad2"]["artist"] == "Nubya Garcia"
+    assert store["radar_picks"]["v_rad2"]["artist"] == "Drive-By Truckers"
     assert store["radar_picks"]["v_fg1"]["kind"] == "forgotten_song"
     assert store["radar_picks"]["MPREb_alb1"]["kind"] == "full_album"
     assert store["radar_picks"]["MPREb_alb1"]["in_playlist"] is False
