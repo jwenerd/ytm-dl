@@ -194,6 +194,7 @@ def test_do_updates_frequent_and_all_flows(monkeypatch, capsys):
     out = capsys.readouterr().out
     assert "Warning: Failed to sync discovery: disc boom" in out
     assert "Warning: Failed to sync milestones: ms boom" in out
+    assert "Warning: Failed to refresh milestones after daily report: ms boom" in out
 
     # 3. All run hitting artist_tags & run_reports exception warning paths
     monkeypatch.setattr("src.cli.ytmusic_to_file", lambda _f: None)

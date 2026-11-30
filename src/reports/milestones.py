@@ -10,7 +10,12 @@ from typing import Any
 import yaml
 
 from src.reports.artist_tags import _normalize_artist_key, read_artist_tags
-from src.reports.discovery import get_discovery_summary, read_discovery
+from src.reports.discovery import (
+    _parse_date,
+    get_discovery_summary,
+    read_discovery,
+    sync_discovery,
+)
 from src.reports.telemetry import (
     clean_and_split_artists,
     clean_artist_display,
@@ -843,15 +848,23 @@ def evaluate_milestones(
         else discovery_store
     )
     disc_hits = effective_discovery.get("hits") or {}
-    radar_hit_rows = sorted(
-        [
-            (str(e.get("first_played_date") or ""), eid)
-            for eid, e in disc_hits.items()
-            if e.get("tier") == "radar" and e.get("first_played_date")
-        ]
-    )
+
+    def _valid_disc_dates(tier_filter: str, field: str) -> list[date]:
+        dates: list[date] = []
+        for entry in disc_hits.values():
+            if entry.get("tier") != tier_filter:
+                continue
+            parsed_d = _parse_date(entry.get(field))
+            if parsed_d is None:
+                continue
+            if reference_date is not None and parsed_d > reference_date:
+                continue
+            dates.append(parsed_d)
+        dates.sort()
+        return dates
+
     radar_plays_count = 0
-    for d_str, _ in radar_hit_rows:
+    for hit_d in _valid_disc_dates("radar", "first_played_date"):
         prev_rp = radar_plays_count
         radar_plays_count += 1
         for t in _crossed("radar_plays", prev_rp, radar_plays_count):
@@ -862,19 +875,12 @@ def evaluate_milestones(
                 category="radar_plays",
                 entity="Daily Radar",
                 threshold=t,
-                unlock_date=date.fromisoformat(d_str[:10]),
+                unlock_date=hit_d,
                 backfill=backfill,
             )
 
-    radar_like_rows = sorted(
-        [
-            (str(e.get("liked_date") or ""), eid)
-            for eid, e in disc_hits.items()
-            if e.get("tier") == "radar" and e.get("liked_date")
-        ]
-    )
     radar_likes_count = 0
-    for d_str, _ in radar_like_rows:
+    for like_d in _valid_disc_dates("radar", "liked_date"):
         prev_rl = radar_likes_count
         radar_likes_count += 1
         for t in _crossed("radar_likes", prev_rl, radar_likes_count):
@@ -885,19 +891,12 @@ def evaluate_milestones(
                 category="radar_likes",
                 entity="Daily Radar",
                 threshold=t,
-                unlock_date=date.fromisoformat(d_str[:10]),
+                unlock_date=like_d,
                 backfill=backfill,
             )
 
-    shelf_hit_rows = sorted(
-        [
-            (str(e.get("first_played_date") or ""), eid)
-            for eid, e in disc_hits.items()
-            if e.get("tier") == "shelf" and e.get("first_played_date")
-        ]
-    )
     shelf_discoveries_count = 0
-    for d_str, _ in shelf_hit_rows:
+    for shelf_d in _valid_disc_dates("shelf", "first_played_date"):
         prev_sd = shelf_discoveries_count
         shelf_discoveries_count += 1
         for t in _crossed("shelf_discoveries", prev_sd, shelf_discoveries_count):
@@ -908,7 +907,7 @@ def evaluate_milestones(
                 category="shelf_discoveries",
                 entity="Discover Shelves",
                 threshold=t,
-                unlock_date=date.fromisoformat(d_str[:10]),
+                unlock_date=shelf_d,
                 backfill=backfill,
             )
 
@@ -1523,6 +1522,8 @@ def _period_milestone_priority(entry: dict[str, Any]) -> int:
         return 2
     if cat == "streak_days":
         return 2 if int(entry.get("threshold") or 0) >= 30 else 1
+    if cat in ("radar_plays", "radar_likes"):
+        return 1
     return 0
 
 
@@ -1645,6 +1646,9 @@ def run_milestones_cli(argv: list[str] | None = None) -> dict[str, Any]:
     parser.add_argument("--output-dir", default="output")
     parser.add_argument("--backfill", action="store_true")
     args = parser.parse_args(argv)
+
+    if not args.backfill:
+        sync_discovery(output_dir=args.output_dir)
 
     res = sync_milestones(output_dir=args.output_dir, backfill=args.backfill)
     mode = "backfill" if args.backfill else "sync"

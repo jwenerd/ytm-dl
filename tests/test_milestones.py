@@ -813,3 +813,20 @@ def test_discovery_linear_milestones_almost_there_and_scoreboard(tmp_path):
     assert "**Discover Shelves** — 10 hits" in md_text
     assert "`RADAR`" in md_text
     assert "`DISCOVERY`" in md_text
+
+    # Radar milestones outrank routine track_plays in get_period_milestones
+    period_ms = get_period_milestones(output_dir, date(2026, 12, 1), date(2026, 12, 10))
+    assert period_ms[0]["category"] in ("radar_plays", "radar_likes")
+
+    # Historical reference_date filters out future discovery hits and ignores malformed dates
+    disc_store["hits"]["vr_future"] = {
+        "tier": "radar",
+        "first_played_date": "2026-12-20",
+        "liked_date": "bad-date",
+    }
+    _, _, _, almost_early = evaluate_milestones(
+        output_dir,
+        reference_date=date(2026, 12, 2),
+        discovery_store=disc_store,
+    )
+    assert not any("Discover Shelves" in item["label"] for item in almost_early)

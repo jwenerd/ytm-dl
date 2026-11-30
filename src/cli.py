@@ -215,6 +215,13 @@ def do_updates(option: str, extra_args: list[str] | None = None) -> None:
                 count=len(reports_generated),
                 log_message=f"✨ {', '.join(r.capitalize() for r in reports_generated)} report{'s' if len(reports_generated) > 1 else ''} generated",
             )
+            if "daily" in reports_generated:
+                try:
+                    from src.reports.milestones import sync_milestones
+
+                    sync_milestones(output_dir="output")
+                except Exception as e:
+                    print(f"Warning: Failed to refresh milestones after daily report: {e}")
     except Exception as e:
         print(f"Warning: Failed to evaluate listening reports: {e}")
 
