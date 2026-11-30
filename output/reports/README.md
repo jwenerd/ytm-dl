@@ -9,6 +9,7 @@ Automated crate-digger listening logs, resurfaced gems, and rolling radar picks 
 | **Daily** | [daily.md](daily.md) | Yesterday's spin, rolling radar picks, resurfaced like & full LP/set |
 | **Weekly** | [weekly.md](weekly.md) | Weekly crate digest, top rotations & weekend radar queue |
 | **Monthly** | [monthly.md](monthly.md) | Monthly crate retrospective, new artist discoveries & deep cuts |
+| **Taste Profile** | [TASTE.md](../TASTE.md) | Rolling 2w / 1m / 3m / 6m artists, genres, subgenres & moods |
 
 ## 🏛️ Archive
 
@@ -16,6 +17,7 @@ Automated crate-digger listening logs, resurfaced gems, and rolling radar picks 
 
 | Period | Report Link |
 | :--- | :--- |
+| 2026-11-29 | [2026-11-29](archive/daily/2026/2026-11-29.md) |
 | 2026-11-28 | [2026-11-28](archive/daily/2026/2026-11-28.md) |
 | 2026-11-27 | [2026-11-27](archive/daily/2026/2026-11-27.md) |
 | 2026-11-26 | [2026-11-26](archive/daily/2026/2026-11-26.md) |

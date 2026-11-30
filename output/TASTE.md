@@ -447,7 +447,7 @@ xychart-beta horizontal
 | Singer-Songwriter | 175 | 3.8% | 10.4h | 19 | Bill Staines, Cat Stevens, Bob Dylan |
 | Jam Rock | 171 | 3.7% | 38.6h | 2 | Phish, The Disco Biscuits |
 | Folk | 153 | 3.3% | 8.7h | 21 | Alice Gerrard, John Prine, Bob Dylan |
-| Drone | 150 | 3.3% | 18.7h | 23 | loscil, Bvdub, zakè |
+| Drone | 150 | 3.3% | 18.7h | 23 | loscil, zakè, Bvdub |
 | Funk | 139 | 3.0% | 9.3h | 28 | Skinshape, Dr. John, Delvon Lamarr Organ Trio |
 | Experimental | 138 | 3.0% | 14.0h | 3 | Ivan the Tolerable, John Zorn, John Cage |
 | Contemporary Folk | 136 | 3.0% | 7.8h | 12 | Bill Staines, Andy Reiner, Joan Baez |
