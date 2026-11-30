@@ -9,9 +9,9 @@ from typing import Any
 
 import yaml
 
-from src.reports.artist_tags import _normalize_artist_key, read_artist_tags
+from src.markdown import ascii_bar, escape_cell
+from src.reports.artist_tags import load_artist_tags_map
 from src.reports.discovery import (
-    _parse_date,
     get_discovery_summary,
     read_discovery,
     sync_discovery,
@@ -20,6 +20,8 @@ from src.reports.telemetry import (
     clean_and_split_artists,
     clean_artist_display,
     load_parsed_history,
+    parse_date,
+    safe_duration,
     ytm_watch_url,
 )
 from src.util import get_user_timezone, write_file
@@ -198,22 +200,6 @@ def write_milestones(
     }
     dumped = yaml.safe_dump(payload, sort_keys=True, indent=2, allow_unicode=True)
     write_file(meta_path, dumped)
-
-
-def _safe_duration(raw: Any) -> int:
-    try:
-        return max(0, int(raw or 0))
-    except (ValueError, TypeError):
-        return 0
-
-
-def _load_artist_tags_map(output_dir: str) -> dict[str, Any]:
-    tags_path = os.path.join(output_dir, "meta", "artist_tags.yaml")
-    artists = read_artist_tags(tags_path).get("artists") or {}
-    resolved = dict(artists)
-    for k, v in artists.items():
-        resolved.setdefault(_normalize_artist_key(k), v)
-    return resolved
 
 
 def _uploader_keys_from_tags(tags_map: dict[str, Any]) -> set[str]:
@@ -599,7 +585,7 @@ def evaluate_milestones(
     unlocked = store["unlocked"]
     newly_unlocked: list[dict[str, Any]] = []
 
-    effective_tags = _load_artist_tags_map(output_dir) if tags_map is None else tags_map
+    effective_tags = load_artist_tags_map(output_dir) if tags_map is None else tags_map
     uploader_keys = _uploader_keys_from_tags(effective_tags)
     effective_rows = load_parsed_history(output_dir) if parsed_rows is None else parsed_rows
 
@@ -622,7 +608,7 @@ def evaluate_milestones(
     era_plays: Counter[str] = Counter()
 
     for play_date, row in effective_rows:
-        dur = _safe_duration(row.get("duration_seconds"))
+        dur = safe_duration(row.get("duration_seconds"))
 
         prev_plays = total_plays
         total_plays += 1
@@ -833,7 +819,7 @@ def evaluate_milestones(
         for entry in disc_hits.values():
             if entry.get("tier") != tier_filter:
                 continue
-            parsed_d = _parse_date(entry.get(field))
+            parsed_d = parse_date(entry.get(field))
             if parsed_d is None:
                 continue
             if reference_date is not None and parsed_d > reference_date:
@@ -951,7 +937,7 @@ def detect_obsessions(
     d90_start = ref_date - timedelta(days=103)
     breakout_cutoff = ref_date - timedelta(days=30)
 
-    tags_map = _load_artist_tags_map(output_dir) if tags_map is None else tags_map
+    tags_map = load_artist_tags_map(output_dir) if tags_map is None else tags_map
     uploader_keys = _uploader_keys_from_tags(tags_map)
 
     window_14d_plays = 0
@@ -1182,20 +1168,9 @@ def detect_obsessions(
     }
 
 
-def _escape_cell(text: str) -> str:
-    return str(text).replace("|", "\\|")
-
-
-def _ascii_bar(ratio: float, width: int = 10) -> str:
-    filled = max(0, min(width, round(ratio * width)))
-    if ratio < 1.0 and filled >= width:
-        filled = width - 1
-    return "[" + ("#" * filled) + ("-" * (width - filled)) + "]"
-
-
 def _format_milestone_text(entry: dict[str, Any]) -> str:
     cat = entry.get("category", "")
-    entity = _escape_cell(str(entry.get("entity", "")))
+    entity = escape_cell(str(entry.get("entity", "")))
     threshold = int(entry.get("threshold") or 0)
     templates = {
         "catalog_plays": f"**{threshold:,}** total plays",
@@ -1314,10 +1289,10 @@ def render_milestones_markdown(
                 ]
             )
             for item in tracks_rep:
-                t_title = _escape_cell(item["title"]).replace("[", "(").replace("]", ")")
+                t_title = escape_cell(item["title"]).replace("[", "(").replace("]", ")")
                 t_cell = f"[{t_title}]({item['url']})" if item.get("url") else t_title
                 lines.append(
-                    f"| {t_cell} | {_escape_cell(item['artist'])} | "
+                    f"| {t_cell} | {escape_cell(item['artist'])} | "
                     f"{item['plays_7d']} | {item['peak_day']} |"
                 )
             lines.append("")
@@ -1332,7 +1307,7 @@ def render_milestones_markdown(
             )
             for item in artist_sigs:
                 lines.append(
-                    f"| {_escape_cell(item['artist'])} | `{item['signal']}` | "
+                    f"| {escape_cell(item['artist'])} | `{item['signal']}` | "
                     f"{item['plays_14d']} | {item['unique_tracks_14d']} | {item['context']} |"
                 )
             lines.append("")
@@ -1341,13 +1316,13 @@ def render_milestones_markdown(
             lines.append("### Album Binges & Taste Phases")
             for alb in album_binges:
                 lines.append(
-                    f"- `ALBUM` **{_escape_cell(alb['album'])}** — "
-                    f"{_escape_cell(alb['artist'])} ({alb['plays_7d']} plays, "
+                    f"- `ALBUM` **{escape_cell(alb['album'])}** — "
+                    f"{escape_cell(alb['artist'])} ({alb['plays_7d']} plays, "
                     f"{alb['unique_tracks_7d']} tracks / 7d)"
                 )
             if taste_phases:
                 phase_parts = " · ".join(
-                    f"**{_escape_cell(p['label'])}** ({p['lift']:.1f}x baseline, "
+                    f"**{escape_cell(p['label'])}** ({p['lift']:.1f}x baseline, "
                     f"{p['plays_14d']} plays)"
                     for p in taste_phases
                 )
@@ -1383,9 +1358,9 @@ def render_milestones_markdown(
             for badge in disc_badges:
                 count_str = f"×{int(badge['count']):,}"
                 lines.append(
-                    f"| `{_escape_cell(badge['title'])}` | {count_str} | "
+                    f"| `{escape_cell(badge['title'])}` | {count_str} | "
                     f"{badge.get('latest_date', '')} | "
-                    f"{_escape_cell(str(badge.get('latest_detail', '')))} |"
+                    f"{escape_cell(str(badge.get('latest_detail', '')))} |"
                 )
             lines.append("")
 
@@ -1405,9 +1380,9 @@ def render_milestones_markdown(
                     else f"`{hit.get('source', 'shelf')}`"
                 )
                 h_title = (
-                    _escape_cell(str(hit.get("title") or "")).replace("[", "(").replace("]", ")")
+                    escape_cell(str(hit.get("title") or "")).replace("[", "(").replace("]", ")")
                 )
-                h_artist = _escape_cell(str(hit.get("artist") or ""))
+                h_artist = escape_cell(str(hit.get("artist") or ""))
                 track_link = f"[{h_title}]({hit['url']})" if hit.get("url") else h_title
                 track_cell = f"{track_link} — {h_artist}" if h_artist else track_link
                 notes: list[str] = []
@@ -1433,10 +1408,10 @@ def render_milestones_markdown(
             ]
         )
         for item in almost_there:
-            bar = _ascii_bar(item["ratio"])
+            bar = ascii_bar(item["ratio"])
             tag = item.get("tag", "HOT")
             lines.append(
-                f"| {_escape_cell(item['label'])} | `{tag}` | `{bar} {item['progress']}` | "
+                f"| {escape_cell(item['label'])} | `{tag}` | `{bar} {item['progress']}` | "
                 f"{item['remaining_display']} |"
             )
         lines.append("")
@@ -1556,7 +1531,7 @@ def sync_milestones(
     prev_last_date = prev_store["meta"].get("last_history_date", "")
 
     effective_rows = load_parsed_history(output_dir) if parsed_rows is None else parsed_rows
-    tags_map = _load_artist_tags_map(output_dir)
+    tags_map = load_artist_tags_map(output_dir)
     discovery_store = read_discovery(os.path.join(output_dir, "meta", "discovery.yaml"))
     discovery_summary = get_discovery_summary(output_dir, store=discovery_store)
 

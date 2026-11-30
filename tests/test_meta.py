@@ -78,3 +78,16 @@ def test_write_readme_includes_taste_quick_link(monkeypatch):
 
     write_readme()
     assert "[🎨 Taste](TASTE.md)" in written["README.md"]
+
+
+def test_markdown_escape_cell_and_ascii_bar():
+    from src.markdown import ascii_bar, escape_cell
+
+    assert escape_cell("A | B") == "A \\| B"
+    assert escape_cell("Line 1\r\nLine 2\nLine | 3") == "Line 1 Line 2 Line \\| 3"
+    assert ascii_bar(0.0) == "[----------]"
+    assert ascii_bar(0.5) == "[#####-----]"
+    assert ascii_bar(0.99) == "[#########-]"
+    assert ascii_bar(1.0) == "[##########]"
+    assert ascii_bar(0.5, width=0) == "[]"
+    assert ascii_bar(float("nan")) == "[]"

@@ -13,8 +13,10 @@ from src.reports.telemetry import (
     format_duration,
     format_period_label,
     get_cadence_window,
+    parse_date,
     parse_iso_timestamp,
     read_csv_rows,
+    safe_duration,
     ytm_entity_url,
     ytm_watch_url,
 )
@@ -187,3 +189,18 @@ def test_aggregate_listening_telemetry():
     assert len(res["version_collisions"]) == 1
     assert res["version_collisions"][0]["title"] == "The World Is Waiting for the Sunrise"
     assert res["new_likes"][0]["url"] == "https://music.youtube.com/watch?v=vid-like-1"
+
+
+def test_parse_date_and_safe_duration():
+    assert parse_date("2026-11-27T12:00:00Z") == date(2026, 11, 27)
+    assert parse_date("2026-11-27T23:30:00-07:00") == date(2026, 11, 28)
+    assert parse_date("2026-11-27") == date(2026, 11, 27)
+    assert parse_date("2026-11-27-corrupt") is None
+    assert parse_date("not-a-date-at-all") is None
+    assert parse_date("2026-11") is None
+    assert parse_date(None) is None
+
+    assert safe_duration("185") == 185
+    assert safe_duration(-10) == 0
+    assert safe_duration("bad") == 0
+    assert safe_duration(None) == 0

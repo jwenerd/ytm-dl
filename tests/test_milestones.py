@@ -8,7 +8,6 @@ from src.reports.milestones import (
     _crossed,
     _next_tier,
     _prev_tier,
-    _safe_duration,
     _step_ratio,
     detect_obsessions,
     evaluate_milestones,
@@ -22,6 +21,7 @@ from src.reports.milestones import (
     sync_milestones,
     write_milestones,
 )
+from src.reports.telemetry import safe_duration
 
 
 def _write_history(output_dir: str, rows: list[tuple[str, str, str, str, str, str]]) -> None:
@@ -101,9 +101,9 @@ def test_atomic_store_corrupt_yaml_and_safe_duration(tmp_path, monkeypatch):
         f.write("::: [invalid")
     assert read_milestones(meta_path)["unlocked"] == {}
 
-    assert _safe_duration("240") == 240
-    assert _safe_duration("bad") == 0
-    assert _safe_duration(None) == 0
+    assert safe_duration("240") == 240
+    assert safe_duration("bad") == 0
+    assert safe_duration(None) == 0
 
 
 def test_evaluate_milestones_backfill_tiers_depth_and_almost_there(tmp_path):

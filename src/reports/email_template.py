@@ -10,7 +10,8 @@ import re
 from typing import Any
 from urllib.parse import urlparse
 
-from src.reports.milestones import _ascii_bar, format_milestone_summary
+from src.markdown import ascii_bar
+from src.reports.milestones import format_milestone_summary
 from src.reports.palettes import (
     EMAIL_THEMES,
     EmailTheme,
@@ -460,7 +461,7 @@ def _render_liner_notes(
         for item in almost_there:
             tag = _escape(str(item.get("tag") or "HOT"))
             target_cell = _format_liner_target(item, theme)
-            bar = _ascii_bar(float(item.get("ratio") or 0.0))
+            bar = ascii_bar(float(item.get("ratio") or 0.0))
             prog = _escape(str(item.get("progress") or ""))
             rem = _escape(str(item.get("remaining_display") or ""))
             rows_html.append(

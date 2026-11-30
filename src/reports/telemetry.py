@@ -5,6 +5,7 @@ import os
 import re
 from collections import Counter
 from datetime import UTC, date, datetime, time, timedelta
+from typing import Any
 
 from src.util import get_user_timezone
 
@@ -69,6 +70,26 @@ def parse_iso_timestamp(ts_str: str | None) -> datetime | None:
         return dt.astimezone(UTC)
     except (ValueError, TypeError):
         return None
+
+
+def parse_date(raw: Any) -> date | None:
+    """Parses a `YYYY-MM-DD` date or full ISO timestamp (converted to UTC) into a `date`."""
+    text = str(raw or "").strip()
+    if len(text) == 10:
+        try:
+            return date.fromisoformat(text)
+        except ValueError:
+            return None
+    ts = parse_iso_timestamp(text)
+    return ts.date() if ts else None
+
+
+def safe_duration(raw: Any) -> int:
+    """Coerces a raw duration value to a non-negative integer number of seconds."""
+    try:
+        return max(0, int(raw or 0))
+    except (ValueError, TypeError):
+        return 0
 
 
 def format_duration(seconds: int) -> str:
@@ -245,11 +266,7 @@ def aggregate_listening_telemetry(
     liked_plays_count = 0
 
     for row in history_slice:
-        try:
-            sec = int(row.get("duration_seconds") or 0)
-        except ValueError:
-            sec = 0
-        total_seconds += sec
+        total_seconds += safe_duration(row.get("duration_seconds"))
 
         raw_artist = row.get("artists", "")
         split_names = clean_and_split_artists(raw_artist)

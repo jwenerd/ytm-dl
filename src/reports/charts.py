@@ -1,6 +1,5 @@
 """GitHub-native Markdown charts (24-week heatmap and 2026+ monthly trends) for output/README.md."""
 
-import contextlib
 import glob
 import math
 import os
@@ -8,7 +7,7 @@ import re
 from collections import Counter
 from datetime import date, datetime, timedelta
 
-from src.reports.telemetry import parse_iso_timestamp, read_csv_rows
+from src.reports.telemetry import parse_iso_timestamp, read_csv_rows, safe_duration
 from src.util import get_user_timezone
 
 _MONTH_FILE_RE = re.compile(r"^(\d{4})-(\d{2})\.csv$")
@@ -40,8 +39,7 @@ def load_monthly_history_stats(output_dir: str, min_year: int = 2026) -> list[di
         total_seconds = 0
         active_dates: set[date] = set()
         for row in rows:
-            with contextlib.suppress(ValueError):
-                total_seconds += int(row.get("duration_seconds") or 0)
+            total_seconds += safe_duration(row.get("duration_seconds"))
             ts = parse_iso_timestamp(row.get("played_at"))
             if ts:
                 active_dates.add(ts.date())

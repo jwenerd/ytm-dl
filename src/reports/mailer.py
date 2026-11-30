@@ -17,9 +17,9 @@ from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
 import requests
 
+from src.reports.artist_tags import load_artist_tags_map
 from src.reports.email_template import markdown_to_email_html
 from src.reports.milestones import (
-    _load_artist_tags_map,
     detect_obsessions,
     evaluate_milestones,
     format_major_milestone_subject_tag,
@@ -160,7 +160,7 @@ class ReportMailer:
         effective_rows = (
             load_parsed_history(self.output_dir) if parsed_rows is None else parsed_rows
         )
-        effective_tags = _load_artist_tags_map(self.output_dir) if tags_map is None else tags_map
+        effective_tags = load_artist_tags_map(self.output_dir) if tags_map is None else tags_map
 
         target_date = _extract_report_date(md_content)
         if target_date is None:
@@ -422,7 +422,7 @@ def dispatch_report_emails(
     shared_tags: dict[str, Any] | None = None
     if ordered and os.path.isfile(os.path.join(output_dir, "history.csv")):
         shared_rows = load_parsed_history(output_dir)
-        shared_tags = _load_artist_tags_map(output_dir)
+        shared_tags = load_artist_tags_map(output_dir)
 
     for idx, cad in enumerate(ordered):
         if idx > 0 and not dry_run and delay_seconds > 0:

@@ -516,3 +516,23 @@ def test_collect_and_enrich_normalization_and_local_timezone(mock_fetch, tmp_pat
     assert res["remaining"] == 0
     saved = read_artist_tags(meta_path)
     assert saved["artists"]["night owl"]["tagged_at"] == "2026-11-26"
+
+
+def test_normalize_artist_key_and_load_artist_tags_map(tmp_path):
+    from src.reports.artist_tags import load_artist_tags_map, normalize_artist_key
+
+    assert normalize_artist_key("  D\u2019Angelo \u2014 Live ") == "d'angelo - live"
+
+    output_dir = str(tmp_path)
+    meta_path = os.path.join(output_dir, "meta", "artist_tags.yaml")
+    write_artist_tags(
+        meta_path,
+        {
+            "artists": {
+                "D\u2019Angelo": {"name": "D'Angelo", "primary_genre": "Soul & R&B"},
+            }
+        },
+    )
+    resolved = load_artist_tags_map(output_dir)
+    assert resolved["D\u2019Angelo"]["primary_genre"] == "Soul & R&B"
+    assert resolved["d'angelo"]["primary_genre"] == "Soul & R&B"

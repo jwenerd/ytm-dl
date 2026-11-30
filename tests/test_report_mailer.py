@@ -444,7 +444,7 @@ def test_mailer_single_read_and_shared_history_preloading(tmp_path):
 
     with (
         patch("src.reports.mailer.load_parsed_history", return_value=[]) as mock_hist,
-        patch("src.reports.mailer._load_artist_tags_map", return_value={}) as mock_tags,
+        patch("src.reports.mailer.load_artist_tags_map", return_value={}) as mock_tags,
         patch("src.reports.mailer.write_file"),
     ):
         results, errors = dispatch_report_emails(

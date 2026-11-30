@@ -8,13 +8,9 @@ from collections import Counter, defaultdict
 from datetime import date, datetime, timedelta
 from typing import Any
 
-from src.reports.artist_tags import _normalize_artist_key
-from src.reports.milestones import (
-    _escape_cell,
-    _load_artist_tags_map,
-    _safe_duration,
-)
-from src.reports.telemetry import clean_and_split_artists, load_parsed_history
+from src.markdown import escape_cell
+from src.reports.artist_tags import load_artist_tags_map, normalize_artist_key
+from src.reports.telemetry import clean_and_split_artists, load_parsed_history, safe_duration
 from src.util import get_user_timezone, write_file
 
 TASTE_WINDOWS: tuple[tuple[str, str, int], ...] = (
@@ -68,7 +64,7 @@ def _count_valid_tagged_artists(tags_map: dict[str, Any]) -> int:
             continue
         if entry.get("is_uploader") or entry.get("source") == "unmatched":
             continue
-        seen.add(_normalize_artist_key(key))
+        seen.add(normalize_artist_key(key))
     return len(seen)
 
 
@@ -106,7 +102,7 @@ def _aggregate_single_window(
     artist_casing: dict[str, Counter[str]] = defaultdict(Counter)
 
     for _, row in window_rows:
-        dur = _safe_duration(row.get("duration_seconds"))
+        dur = safe_duration(row.get("duration_seconds"))
         split_artists = clean_and_split_artists(row.get("artists"))
 
         matched_valid = False
@@ -118,7 +114,7 @@ def _aggregate_single_window(
         }
 
         for name in split_artists:
-            norm_key = _normalize_artist_key(name)
+            norm_key = normalize_artist_key(name)
             artist_casing[norm_key][name] += 1
             entry = tags_map.get(norm_key) or tags_map.get(name.lower())
             if not isinstance(entry, dict):
@@ -288,7 +284,7 @@ def aggregate_taste_windows(
 ) -> dict[str, Any]:
     """Aggregates rolling 14d, 30d, 90d, and 180d genre, subgenre, and mood distributions."""
     effective_rows = load_parsed_history(output_dir) if parsed_rows is None else parsed_rows
-    effective_tags = _load_artist_tags_map(output_dir) if tags_map is None else tags_map
+    effective_tags = load_artist_tags_map(output_dir) if tags_map is None else tags_map
     tagged_artists = _count_valid_tagged_artists(effective_tags)
 
     if not effective_rows or tagged_artists == 0:
@@ -457,8 +453,8 @@ def _render_dimension_section(
         )
 
     for item in items:
-        label = _escape_cell(item["label"])
-        top_art = _escape_cell(", ".join(item["top_artists"])) if item["top_artists"] else "—"
+        label = escape_cell(item["label"])
+        top_art = escape_cell(", ".join(item["top_artists"])) if item["top_artists"] else "—"
         if show_delta:
             lines.append(
                 f"| {label} | {item['plays']:,} | {item['share_pct']:.1f}% | "
@@ -514,14 +510,14 @@ def render_taste_markdown(
         lines.extend(["---", "", "## ⚡ Shifting Now (Past 2 Weeks vs. 6-Month Baseline)", ""])
         if rising:
             up_str = " · ".join(
-                f"**{_escape_cell(r['label'])}** ({r['share_14d']:.1f}% vs. {r['share_180d']:.1f}%, "
+                f"**{escape_cell(r['label'])}** ({r['share_14d']:.1f}% vs. {r['share_180d']:.1f}%, "
                 f"`+{r['delta_pp']:.1f}pp`)"
                 for r in rising
             )
             lines.append(f"- **Rising:** {up_str}")
         if cooling:
             dn_str = " · ".join(
-                f"**{_escape_cell(c['label'])}** ({c['share_14d']:.1f}% vs. {c['share_180d']:.1f}%, "
+                f"**{escape_cell(c['label'])}** ({c['share_14d']:.1f}% vs. {c['share_180d']:.1f}%, "
                 f"`{c['delta_pp']:.1f}pp`)"
                 for c in cooling
             )
