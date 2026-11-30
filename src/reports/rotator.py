@@ -8,9 +8,11 @@ from datetime import UTC, date, datetime, timedelta
 import yaml
 
 from src.reports.aggregator import assemble_report_context
+from src.reports.discovery import get_discovery_summary, record_daily_radar_picks
 from src.reports.generator import generate_report
 from src.reports.milestones import _load_artist_tags_map, _load_parsed_history
 from src.reports.playlist import (
+    build_playlist_description,
     extract_featured_entity_ids,
     extract_playlist_video_ids,
     inject_playlist_banner,
@@ -322,8 +324,28 @@ def run_reports(
 
             if cad == "daily":
                 picked_song_ids = extract_playlist_video_ids(content, ctx)
+                record_daily_radar_picks(
+                    output_dir=output_dir,
+                    period_key=effective_key,
+                    md_content=content,
+                    context=ctx,
+                    playlist_ids=picked_song_ids,
+                    now_dt=now_dt,
+                )
                 if sync_playlist:
-                    playlist_url = sync_daily_radar_playlist(picked_song_ids, effective_key, meta)
+                    radar_hits_count = get_discovery_summary(output_dir)["radar_hits"]
+                    pl_desc = build_playlist_description(
+                        content,
+                        ctx,
+                        effective_key,
+                        radar_hits_count=radar_hits_count,
+                    )
+                    playlist_url = sync_daily_radar_playlist(
+                        picked_song_ids,
+                        effective_key,
+                        meta,
+                        description=pl_desc,
+                    )
                     if playlist_url:
                         content = inject_playlist_banner(content, playlist_url)
                 featured_all_ids = extract_featured_entity_ids(content, picked_song_ids)

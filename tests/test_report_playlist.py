@@ -4,11 +4,60 @@ from unittest.mock import MagicMock, patch
 
 from src.reports.playlist import (
     DEFAULT_PLAYLIST_TITLE,
+    ROLLING_PLAYLIST_LIMIT,
+    build_playlist_description,
     extract_featured_entity_ids,
     extract_playlist_video_ids,
     inject_playlist_banner,
     sync_daily_radar_playlist,
 )
+
+
+def test_rolling_limit_is_350():
+    assert ROLLING_PLAYLIST_LIMIT == 350
+
+
+def test_build_playlist_description_from_markdown_and_fallbacks():
+    md = """# Daily Listening Log: 2026-11-24
+*Recorded via ytm-dl | Crate-Digger Daily*
+
+## Today's Radar
+- **[Sweet Echo](https://music.youtube.com/watch?v=vid_r1)** — Ezra Collective — *Tight London jazz-funk keys that pair cleanly with yesterday's groove.*
+"""
+    desc = build_playlist_description(md, {}, "2026-11-24", radar_hits_count=7)
+    assert desc.startswith('Why not spin "Sweet Echo" by Ezra Collective?')
+    assert "Tight London jazz-funk keys" in desc
+    assert "(7 Radar hits · 2026-11-24)" in desc
+
+    # Fallback to radar_candidates when markdown has no parseable radar bullet (breaks at next H2)
+    ctx_fallback = {
+        "radar_candidates": [
+            {"id": "v1", "title": "Cosmic Jam", "artists": "Octave Cat", "shelf": "discover_mix"}
+        ]
+    }
+    desc_fb = build_playlist_description(
+        "## Today's Radar\nNo bullets here.\n## Deep Cuts\n- **[Skip](https://music.youtube.com/watch?v=v9)** — X\n",
+        ctx_fallback,
+        "2026-11-24",
+        radar_hits_count=0,
+    )
+    assert (
+        desc_fb
+        == 'Why not spin "Cosmic Jam" by Octave Cat? Fresh off your discover mix shelf. (2026-11-24)'
+    )
+
+    # Empty fallback + truncation
+    desc_empty = build_playlist_description("# Empty\n", {}, "2026-11-24")
+    assert desc_empty == "Daily Radar picks (2026-11-24)"
+
+    long_md = (
+        "## Today's Radar\n"
+        "- **[Very Long Title](https://music.youtube.com/watch?v=v1)** — Artist Name — "
+        f"*{'word ' * 60}*\n"
+    )
+    desc_trunc = build_playlist_description(long_md, {}, "2026-11-24", max_length=120)
+    assert len(desc_trunc) <= 120
+    assert desc_trunc.endswith("… (2026-11-24)")
 
 
 def test_extract_playlist_and_featured_entity_ids():
@@ -91,15 +140,21 @@ def test_sync_daily_radar_playlist_create_rolling_noop_and_recovery():
     assert found_url == "https://music.youtube.com/playlist?list=PL_FOUND"
     discover_client.create_playlist.assert_not_called()
 
-    # First-time creation
+    # First-time creation configures addToTop=True
     client = MagicMock()
     client.get_library_playlists.return_value = [{"title": "Other", "playlistId": "PL_OTHER"}]
     client.create_playlist.return_value = "PL_RADAR_1"
-    url = sync_daily_radar_playlist(["v1", "v2", "v1"], "2026-11-23", meta, client=client)
+    url = sync_daily_radar_playlist(
+        ["v1", "v2", "v1"], "2026-11-23", meta, client=client, description="Pitch 1"
+    )
     assert url == "https://music.youtube.com/playlist?list=PL_RADAR_1"
     assert meta["playlist"]["video_ids"] == ["v1", "v2"]
+    assert meta["playlist"]["description"] == "Pitch 1"
+    client.edit_playlist.assert_called_once_with("PL_RADAR_1", addToTop=True)
 
-    # Next-day rolling update (prepends new, deduplicates, caps at max_tracks=4)
+    # Next-day incremental top-insert: existing=[v1, v2, v3], desired=[v_new1, v_new2, v2, v1]
+    # Keeps v1 in place, removes only v2 (reordered to top) and v3 (overflow), adds [v_new1, v_new2, v2] to top
+    client.edit_playlist.reset_mock()
     client.get_playlist.return_value = {
         "tracks": [
             {"videoId": "v1", "setVideoId": "sv1"},
@@ -113,17 +168,24 @@ def test_sync_daily_radar_playlist_create_rolling_noop_and_recovery():
         meta,
         client=client,
         max_tracks=4,
+        description="Pitch 2",
     )
     assert url2 == "https://music.youtube.com/playlist?list=PL_RADAR_1"
+    client.remove_playlist_items.assert_called_once_with(
+        "PL_RADAR_1",
+        [{"videoId": "v2", "setVideoId": "sv2"}, {"videoId": "v3", "setVideoId": "sv3"}],
+    )
+    client.edit_playlist.assert_called_once_with("PL_RADAR_1", description="Pitch 2", addToTop=True)
     client.add_playlist_items.assert_called_once_with(
         "PL_RADAR_1",
-        videoIds=["v_new1", "v_new2", "v2", "v1"],
+        videoIds=["v_new1", "v_new2", "v2"],
         duplicates=False,
     )
 
-    # Same-period nocturnal refresh with identical picks -> NO-OP short-circuit (0 destructive calls!)
+    # Same-period nocturnal refresh with identical picks and same description -> NO-OP short-circuit
     client.remove_playlist_items.reset_mock()
     client.add_playlist_items.reset_mock()
+    client.edit_playlist.reset_mock()
     client.get_playlist.return_value = {
         "tracks": [
             {"videoId": "v_new1", "setVideoId": "sv1"},
@@ -138,21 +200,50 @@ def test_sync_daily_radar_playlist_create_rolling_noop_and_recovery():
         meta,
         client=client,
         max_tracks=4,
+        description="Pitch 2",
     )
     client.remove_playlist_items.assert_not_called()
     client.add_playlist_items.assert_not_called()
+    client.edit_playlist.assert_not_called()
 
-    # Same-period nocturnal refresh with updated picks -> replaces earlier 2026-11-24 picks instead of stacking
+    # Identical picks with new description updates description only
+    sync_daily_radar_playlist(
+        ["v_new1", "v_new2", "v2"],
+        "2026-11-24",
+        meta,
+        client=client,
+        max_tracks=4,
+        description="Pitch 2b",
+    )
+    client.remove_playlist_items.assert_not_called()
+    client.add_playlist_items.assert_not_called()
+    client.edit_playlist.assert_called_once_with(
+        "PL_RADAR_1", description="Pitch 2b", addToTop=True
+    )
+
+    # Same-period nocturnal refresh with updated picks -> removes only old same-day picks & inserts v_refresh at top
+    client.remove_playlist_items.reset_mock()
+    client.add_playlist_items.reset_mock()
+    client.edit_playlist.reset_mock()
     sync_daily_radar_playlist(
         ["v_refresh"],
         "2026-11-24",
         meta,
         client=client,
         max_tracks=4,
+        description="Pitch 3",
+    )
+    client.remove_playlist_items.assert_called_once_with(
+        "PL_RADAR_1",
+        [
+            {"videoId": "v_new1", "setVideoId": "sv1"},
+            {"videoId": "v_new2", "setVideoId": "sv2"},
+            {"videoId": "v2", "setVideoId": "sv4"},
+        ],
     )
     client.add_playlist_items.assert_called_once_with(
         "PL_RADAR_1",
-        videoIds=["v_refresh", "v1"],
+        videoIds=["v_refresh"],
         duplicates=False,
     )
 

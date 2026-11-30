@@ -10,6 +10,7 @@ from typing import Any
 import yaml
 
 from src.reports.artist_tags import _normalize_artist_key, read_artist_tags
+from src.reports.discovery import get_discovery_summary, read_discovery
 from src.reports.telemetry import (
     clean_and_split_artists,
     clean_artist_display,
@@ -32,6 +33,9 @@ _TIERS: dict[str, tuple[tuple[int, ...], int, int]] = {
     "track_plays": ((), 10, 10),
     "album_plays": ((), 25, 25),
     "streak_days": ((7, 14), 30, 30),
+    "radar_plays": ((), 5, 5),
+    "radar_likes": ((), 5, 5),
+    "shelf_discoveries": ((), 5, 5),
 }
 
 _CATEGORY_CODE: dict[str, str] = {
@@ -44,6 +48,9 @@ _CATEGORY_CODE: dict[str, str] = {
     "track_plays": "TRACK",
     "album_plays": "ALBUM",
     "streak_days": "STREAK",
+    "radar_plays": "RADAR",
+    "radar_likes": "RADAR",
+    "shelf_discoveries": "DISCOVERY",
 }
 
 
@@ -337,6 +344,9 @@ def _build_almost_there(
     tags_map: dict[str, Any],
     genre_plays: Counter[str],
     era_plays: Counter[str],
+    radar_plays_count: int = 0,
+    radar_likes_count: int = 0,
+    shelf_discoveries_count: int = 0,
 ) -> list[dict[str, Any]]:
     hot_cands: list[dict[str, Any]] = []
     small_cands: list[dict[str, Any]] = []
@@ -423,6 +433,33 @@ def _build_almost_there(
             days_since=0,
         )
         if cand and cand["ratio"] >= 0.50:
+            hot_cands.append(cand)
+
+    for tier, key, curr, unit_label, noun, title_prefix in (
+        ("radar_plays", "discovery:radar_plays", radar_plays_count, "plays", "play", "Daily Radar"),
+        ("radar_likes", "discovery:radar_likes", radar_likes_count, "likes", "like", "Daily Radar"),
+        (
+            "shelf_discoveries",
+            "discovery:shelf_discoveries",
+            shelf_discoveries_count,
+            "hits",
+            "hit",
+            "Discover Shelves",
+        ),
+    ):
+        nxt_d = _next_tier(tier, curr)
+        cand = _make_cand(
+            key=key,
+            entity_key=key,
+            category="discovery",
+            tier=tier,
+            label=f"**{title_prefix}** — {nxt_d:,} {unit_label}",
+            curr=curr,
+            nxt=nxt_d,
+            noun=noun,
+            days_since=0,
+        )
+        if cand and cand["ratio"] >= 0.60:
             hot_cands.append(cand)
 
     for low, last_d in artist_last_date.items():
@@ -567,6 +604,7 @@ def evaluate_milestones(
     *,
     parsed_rows: list[tuple[date, dict[str, str]]] | None = None,
     tags_map: dict[str, Any] | None = None,
+    discovery_store: dict[str, Any] | None = None,
 ) -> tuple[dict[str, Any], list[dict[str, Any]], dict[str, Any], list[dict[str, Any]]]:
     """
     Replays `history.csv` chronologically to record listening milestones, peak records,
@@ -799,6 +837,81 @@ def evaluate_milestones(
     artist_display_by_low = {
         low: counter.most_common(1)[0][0] for low, counter in artist_casing.items()
     }
+    effective_discovery = (
+        read_discovery(os.path.join(output_dir, "meta", "discovery.yaml"))
+        if discovery_store is None
+        else discovery_store
+    )
+    disc_hits = effective_discovery.get("hits") or {}
+    radar_hit_rows = sorted(
+        [
+            (str(e.get("first_played_date") or ""), eid)
+            for eid, e in disc_hits.items()
+            if e.get("tier") == "radar" and e.get("first_played_date")
+        ]
+    )
+    radar_plays_count = 0
+    for d_str, _ in radar_hit_rows:
+        prev_rp = radar_plays_count
+        radar_plays_count += 1
+        for t in _crossed("radar_plays", prev_rp, radar_plays_count):
+            _record_unlock(
+                unlocked,
+                newly_unlocked,
+                key=f"discovery:radar_plays:{t}",
+                category="radar_plays",
+                entity="Daily Radar",
+                threshold=t,
+                unlock_date=date.fromisoformat(d_str[:10]),
+                backfill=backfill,
+            )
+
+    radar_like_rows = sorted(
+        [
+            (str(e.get("liked_date") or ""), eid)
+            for eid, e in disc_hits.items()
+            if e.get("tier") == "radar" and e.get("liked_date")
+        ]
+    )
+    radar_likes_count = 0
+    for d_str, _ in radar_like_rows:
+        prev_rl = radar_likes_count
+        radar_likes_count += 1
+        for t in _crossed("radar_likes", prev_rl, radar_likes_count):
+            _record_unlock(
+                unlocked,
+                newly_unlocked,
+                key=f"discovery:radar_likes:{t}",
+                category="radar_likes",
+                entity="Daily Radar",
+                threshold=t,
+                unlock_date=date.fromisoformat(d_str[:10]),
+                backfill=backfill,
+            )
+
+    shelf_hit_rows = sorted(
+        [
+            (str(e.get("first_played_date") or ""), eid)
+            for eid, e in disc_hits.items()
+            if e.get("tier") == "shelf" and e.get("first_played_date")
+        ]
+    )
+    shelf_discoveries_count = 0
+    for d_str, _ in shelf_hit_rows:
+        prev_sd = shelf_discoveries_count
+        shelf_discoveries_count += 1
+        for t in _crossed("shelf_discoveries", prev_sd, shelf_discoveries_count):
+            _record_unlock(
+                unlocked,
+                newly_unlocked,
+                key=f"discovery:shelf_discoveries:{t}",
+                category="shelf_discoveries",
+                entity="Discover Shelves",
+                threshold=t,
+                unlock_date=date.fromisoformat(d_str[:10]),
+                backfill=backfill,
+            )
+
     total_hours = total_seconds // 3600
     almost_there = _build_almost_there(
         ref_date=ref_date,
@@ -817,6 +930,9 @@ def evaluate_milestones(
         tags_map=effective_tags,
         genre_plays=genre_plays,
         era_plays=era_plays,
+        radar_plays_count=radar_plays_count,
+        radar_likes_count=radar_likes_count,
+        shelf_discoveries_count=shelf_discoveries_count,
     )
 
     summary_stats = {
@@ -1113,6 +1229,9 @@ def _format_milestone_text(entry: dict[str, Any]) -> str:
         "track_plays": f"**{entity}** — {threshold:,} plays",
         "album_plays": f"**{entity}** — {threshold:,} plays",
         "streak_days": f"**{threshold:,}** consecutive days",
+        "radar_plays": f"**Daily Radar** — {threshold:,} picks spun",
+        "radar_likes": f"**Daily Radar** — {threshold:,} picks liked",
+        "shelf_discoveries": f"**Discover Shelves** — {threshold:,} hits",
     }
     return templates.get(cat, f"**{entity}** — {threshold:,}")
 
@@ -1171,6 +1290,7 @@ def render_milestones_markdown(
     almost_there: list[dict[str, Any]],
     obsessions: dict[str, Any],
     updated_date: str,
+    discovery_summary: dict[str, Any] | None = None,
 ) -> str:
     """Renders `output/MILESTONES.md` in minimal/brutalist GitHub Flavored Markdown."""
     unlocked = store.get("unlocked") or {}
@@ -1254,6 +1374,73 @@ def render_milestones_markdown(
                     for p in taste_phases
                 )
                 lines.append(f"- `PHASE` {phase_parts}")
+            lines.append("")
+
+    if discovery_summary and discovery_summary.get("tracking_started_at"):
+        lines.extend(
+            [
+                "---",
+                "",
+                "## Discovery & Radar Scoreboard",
+                "",
+                (
+                    f"`Tracking Since: {discovery_summary['tracking_started_at']}` | "
+                    f"`Radar Hits: {discovery_summary['radar_hits']:,}` | "
+                    f"`Radar Likes: {discovery_summary['radar_likes']:,}` | "
+                    f"`Shelf Hits: {discovery_summary['shelf_hits']:,}` | "
+                    f"`Hit Rate: {discovery_summary['hit_rate_pct']:.1f}%`"
+                ),
+                "",
+            ]
+        )
+        disc_badges = discovery_summary.get("badges") or []
+        if disc_badges:
+            lines.extend(
+                [
+                    "### Discovery Badges",
+                    "| Badge | Count | Latest | Trigger |",
+                    "|---|---:|---|---|",
+                ]
+            )
+            for badge in disc_badges:
+                count_str = f"×{int(badge['count']):,}"
+                lines.append(
+                    f"| `{_escape_cell(badge['title'])}` | {count_str} | "
+                    f"{badge.get('latest_date', '')} | "
+                    f"{_escape_cell(str(badge.get('latest_detail', '')))} |"
+                )
+            lines.append("")
+
+        recent_hits = (discovery_summary.get("recent_hits") or [])[:15]
+        if recent_hits:
+            lines.extend(
+                [
+                    "### Recent Recommendation Hits",
+                    "| Date | Source | Track | Notes |",
+                    "|---|---|---|---|",
+                ]
+            )
+            for hit in recent_hits:
+                src = (
+                    "`DAILY RADAR`"
+                    if hit.get("tier") == "radar"
+                    else f"`{hit.get('source', 'shelf')}`"
+                )
+                h_title = (
+                    _escape_cell(str(hit.get("title") or "")).replace("[", "(").replace("]", ")")
+                )
+                h_artist = _escape_cell(str(hit.get("artist") or ""))
+                track_link = f"[{h_title}]({hit['url']})" if hit.get("url") else h_title
+                track_cell = f"{track_link} — {h_artist}" if h_artist else track_link
+                notes: list[str] = []
+                if hit.get("same_day"):
+                    notes.append("Same-Day")
+                if hit.get("liked_date"):
+                    notes.append("♥ Liked")
+                notes_str = " · ".join(notes) if notes else "-"
+                lines.append(
+                    f"| {hit.get('first_played_date', '')} | {src} | {track_cell} | {notes_str} |"
+                )
             lines.append("")
 
     if almost_there:
@@ -1388,6 +1575,8 @@ def sync_milestones(
 
     parsed_rows = _load_parsed_history(output_dir)
     tags_map = _load_artist_tags_map(output_dir)
+    discovery_store = read_discovery(os.path.join(output_dir, "meta", "discovery.yaml"))
+    discovery_summary = get_discovery_summary(output_dir, store=discovery_store)
 
     store, newly_unlocked, summary_stats, almost_there = evaluate_milestones(
         output_dir=output_dir,
@@ -1395,6 +1584,7 @@ def sync_milestones(
         backfill=backfill,
         parsed_rows=parsed_rows,
         tags_map=tags_map,
+        discovery_store=discovery_store,
     )
     obs_ref = reference_date
     if obs_ref is None and store["meta"].get("last_history_date"):
@@ -1428,6 +1618,7 @@ def sync_milestones(
         almost_there=almost_there,
         obsessions=obsessions,
         updated_date=updated_date,
+        discovery_summary=discovery_summary,
     )
     md_path = os.path.join(output_dir, "MILESTONES.md")
     existing_md = ""

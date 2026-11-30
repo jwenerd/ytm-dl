@@ -156,8 +156,27 @@ def test_build_report_prompt_crate_digger():
         assert "Full Album" in prompt
         assert "Long Spin" in prompt
         assert "Milestones & Obsessions" in prompt
+        assert "Radar Hit / Discovery" in prompt
         assert '"obsessions"' in prompt
         assert cadence.upper() in prompt
+
+    ctx_disc = sample_context("daily")
+    ctx_disc["discovery"] = {
+        "radar_hits": [
+            {
+                "id": "v_hit",
+                "title": "Radar Cut",
+                "artist": "Discovery Artist",
+                "url": "https://music.youtube.com/watch?v=v_hit",
+                "same_day": True,
+                "liked_date": "2026-10-18",
+            }
+        ],
+        "shelf_hits": [],
+        "badge_events": [{"title": "🎯 Same-Day Spin", "total_count": 4}],
+    }
+    prompt_disc = build_report_prompt(ctx_disc)
+    assert '"discovery"' in prompt_disc
 
 
 def test_generate_fallback_report_all_branches():
@@ -179,6 +198,42 @@ def test_generate_fallback_report_all_branches():
         assert "**Full Album:**" in fallback
         assert "**Long Spin:**" in fallback
         assert "Milestone Unlocked" in fallback
+
+    ctx_disc_rad = sample_context("daily")
+    ctx_disc_rad["discovery"] = {
+        "radar_hits": [
+            {
+                "title": "Radar Cut",
+                "artist": "Discovery Artist",
+                "url": "https://music.youtube.com/watch?v=v_hit",
+                "same_day": True,
+                "liked_date": "2026-10-18",
+            }
+        ],
+        "shelf_hits": [],
+        "badge_events": [{"title": "🎯 Same-Day Spin", "total_count": 2}],
+    }
+    fb_rad = generate_fallback_report(ctx_disc_rad)
+    assert "🎯 Radar Hit:" in fb_rad
+    assert "same-day spin, liked" in fb_rad
+    assert "🎯 Same-Day Spin ×2" in fb_rad
+
+    ctx_disc_shelf = sample_context("daily")
+    ctx_disc_shelf["discovery"] = {
+        "radar_hits": [],
+        "shelf_hits": [
+            {
+                "title": "Shelf Cut",
+                "artist": "Shelf Artist",
+                "source": "discover_mix",
+                "url": "https://music.youtube.com/watch?v=v_sh",
+            }
+        ],
+        "badge_events": [],
+    }
+    fb_shelf = generate_fallback_report(ctx_disc_shelf)
+    assert "🎯 Discovery Hit:" in fb_shelf
+    assert "`discover_mix`" in fb_shelf
 
     # Collision branch + live branch + zero-activity branch
     ctx_col = sample_context("daily")
