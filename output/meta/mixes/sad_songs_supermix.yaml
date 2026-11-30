@@ -2,12 +2,13 @@ title: Sad Songs Supermix
 mood_chip: Sad
 playlist_id: RDTMAK5uy_mZvWCHQ-KwmUM_ZMeZNRF93nKrLafqFp0
 description: ''
-featured_artists: Sturgill Simpson, Charley Crockett, Colter Wall, Wayne Hancock
+featured_artists: The Drifting Cowboys, George Jones, Merle Haggard, Hank Williams
+  Jr.
 author: YouTube Music
 year: '2026'
-total_unique_tracks: 4586
-new_tracks_latest_run: 9
+total_unique_tracks: 4588
+new_tracks_latest_run: 2
 latest_batch_size: 500
 first_captured: '2026-11-29T08:35:13Z'
-last_updated: '2026-11-30T03:19:34Z'
-run_id: gh-7154
+last_updated: '2026-11-30T04:12:02Z'
+run_id: gh-7155

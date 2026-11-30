@@ -4,8 +4,8 @@ API:
     order: recently_added
   method: get_library_songs
   records_length: 524
-  time: 3.27
+  time: 2.68
 CSV File:
-  lines: 8563
-  lines_added: 8
-  size: 751K
+  lines: 8591
+  lines_added: 28
+  size: 755K

@@ -10,6 +10,8 @@
 
 ## ⚡ Shifting Now (Past 2 Weeks vs. 6-Month Baseline)
 
+- **Rising Artists:** **Acid Pauli** (8.4% vs. 0.2%, `+8.2pp`) · **The Sweet Enoughs** (4.9% vs. 0.1%, `+4.8pp`) · **Bonobo** (4.3% vs. 0.4%, `+3.9pp`)
+- **Cooling Artists:** **Phish** (0.4% vs. 3.0%, `-2.6pp`) · **loscil** (0.0% vs. 1.9%, `-1.9pp`) · **Mac DeMarco** (0.0% vs. 1.2%, `-1.2pp`)
 - **Rising:** **Electronic & Downtempo** (35.9% vs. 12.1%, `+23.8pp`) · **hypnotic** (33.2% vs. 9.8%, `+23.4pp`) · **Jazz** (18.4% vs. 5.8%, `+12.6pp`)
 - **Cooling:** **Rock** (3.8% vs. 17.9%, `-14.1pp`) · **Folk & Bluegrass** (6.3% vs. 20.1%, `-13.8pp`) · **Country & Americana** (6.6% vs. 13.3%, `-6.7pp`)
 
@@ -17,7 +19,50 @@
 
 ## Past 2 Weeks
 
-`2026-11-16 → 2026-11-29` · **365/526** plays tagged (69%) · threshold: ≥ 8 plays
+`2026-11-16 → 2026-11-29` · **291** artists · **365/526** plays tagged (69%) · threshold: ≥ 8 plays
+
+### Artists
+
+```mermaid
+xychart-beta horizontal
+    title "Top Artists — Past 2 Weeks"
+    x-axis ["Acid Pauli", "The Sweet Enoughs", "Bonobo", "ProleteR", "Justice", "The Country Gentlemen", "Octave Cat", "L'Eclair", "Green-House", "Okonski"]
+    y-axis "Plays" 0 --> 50
+    bar [43, 25, 22, 19, 18, 17, 14, 14, 11, 10]
+```
+
+<details>
+<summary>Artists Breakdown (top 25 of 31 qualifying · 260 below 3 plays hidden)</summary>
+
+| Artist | Plays | Share | Δ vs. 6m | Hours | Tracks | Genre |
+| :--- | ---: | ---: | ---: | ---: | ---: | :--- |
+| Acid Pauli | 43 | 8.4% | +8.2pp | 3.3h | 34 | Electronic & Downtempo |
+| The Sweet Enoughs | 25 | 4.9% | +4.8pp | 1.6h | 20 | Jazz |
+| Bonobo | 22 | 4.3% | +3.9pp | 1.3h | 22 | Electronic & Downtempo |
+| ProleteR | 19 | 3.7% | +3.6pp | 1.0h | 19 | Hip-Hop |
+| Justice | 18 | 3.5% | +2.7pp | 1.2h | 12 | Electronic & Downtempo |
+| The Country Gentlemen | 17 | 3.3% | +3.2pp | 0.9h | 17 | Folk & Bluegrass |
+| Octave Cat | 14 | 2.7% | +2.6pp | 1.7h | 14 | Jazz |
+| L'Eclair | 14 | 2.7% | +2.6pp | 0.9h | 14 | Funk |
+| Green-House | 11 | 2.1% | +1.9pp | 0.7h | 11 | Ambient |
+| Okonski | 10 | 1.9% | +1.8pp | 0.6h | 9 | Jazz |
+| Ivan the Tolerable | 9 | 1.8% | +0.3pp | 0.9h | 8 | Rock |
+| RAYE | 8 | 1.6% | +1.5pp | 0.6h | 6 | Soul & R&B |
+| Grateful Dead | 5 | 1.0% | -0.5pp | 0.5h | 5 | Jam Band |
+| Surprise Chef | 5 | 1.0% | +0.8pp | 0.3h | 5 | Soul & R&B |
+| Brian Eno | 5 | 1.0% | +0.8pp | 0.2h | 5 | Ambient |
+| The Disco Biscuits | 4 | 0.8% | +0.3pp | 0.9h | 4 | Jam Band |
+| Aphex Twin | 4 | 0.8% | +0.7pp | 0.3h | 4 | Electronic & Downtempo |
+| El Búho | 4 | 0.8% | +0.7pp | 0.3h | 4 | Electronic & Downtempo |
+| John R. Miller | 4 | 0.8% | +0.6pp | 0.3h | 4 | Country & Americana |
+| Waylon Jennings | 4 | 0.8% | +0.4pp | 0.2h | 3 | Country & Americana |
+| Le Mellotron | 3 | 0.6% | +0.6pp | 2.7h | 2 | — |
+| Raz Ohara | 3 | 0.6% | +0.6pp | 0.4h | 3 | — |
+| 36 | 3 | 0.6% | +0.5pp | 0.3h | 3 | Ambient |
+| George Lewis | 3 | 0.6% | +0.6pp | 0.3h | 2 | Jazz |
+| Dolly Parton | 3 | 0.6% | +0.4pp | 0.2h | 3 | Country & Americana |
+
+</details>
 
 ### Genres
 
@@ -137,7 +182,50 @@ xychart-beta horizontal
 
 ## Past Month
 
-`2026-10-31 → 2026-11-29` · **442/626** plays tagged (71%) · threshold: ≥ 9 plays
+`2026-10-31 → 2026-11-29` · **338** artists · **442/626** plays tagged (71%) · threshold: ≥ 9 plays
+
+### Artists
+
+```mermaid
+xychart-beta horizontal
+    title "Top Artists — Past Month"
+    x-axis ["Acid Pauli", "The Sweet Enoughs", "Bonobo", "ProleteR", "Justice", "The Country Gentlemen", "Green-House", "Octave Cat", "L'Eclair", "Grateful Dead"]
+    y-axis "Plays" 0 --> 50
+    bar [43, 25, 22, 19, 18, 17, 16, 14, 14, 10]
+```
+
+<details>
+<summary>Artists Breakdown (top 25 of 39 qualifying · 299 below 3 plays hidden)</summary>
+
+| Artist | Plays | Share | Δ vs. 6m | Hours | Tracks | Genre |
+| :--- | ---: | ---: | ---: | ---: | ---: | :--- |
+| Acid Pauli | 43 | 7.0% | +6.8pp | 3.3h | 34 | Electronic & Downtempo |
+| The Sweet Enoughs | 25 | 4.1% | +4.0pp | 1.6h | 20 | Jazz |
+| Bonobo | 22 | 3.6% | +3.2pp | 1.3h | 22 | Electronic & Downtempo |
+| ProleteR | 19 | 3.1% | +3.0pp | 1.0h | 19 | Hip-Hop |
+| Justice | 18 | 2.9% | +2.1pp | 1.2h | 12 | Electronic & Downtempo |
+| The Country Gentlemen | 17 | 2.8% | +2.7pp | 0.9h | 17 | Folk & Bluegrass |
+| Green-House | 16 | 2.6% | +2.4pp | 1.1h | 11 | Ambient |
+| Octave Cat | 14 | 2.3% | +2.2pp | 1.7h | 14 | Jazz |
+| L'Eclair | 14 | 2.3% | +2.2pp | 0.9h | 14 | Funk |
+| Grateful Dead | 10 | 1.6% | +0.1pp | 0.8h | 9 | Jam Band |
+| DJ Frane | 10 | 1.6% | +1.6pp | 0.6h | 10 | Hip-Hop |
+| Okonski | 10 | 1.6% | +1.5pp | 0.6h | 9 | Jazz |
+| The Disco Biscuits | 9 | 1.5% | +1.0pp | 2.1h | 9 | Jam Band |
+| Ivan the Tolerable | 9 | 1.5% | 0.0pp | 0.9h | 8 | Rock |
+| Mecánica Clásica | 9 | 1.5% | +1.5pp | 0.6h | 9 | Electronic & Downtempo |
+| Skinshape | 9 | 1.5% | +0.8pp | 0.6h | 9 | Soul & R&B |
+| RAYE | 8 | 1.3% | +1.2pp | 0.6h | 6 | Soul & R&B |
+| Surprise Chef | 5 | 0.8% | +0.6pp | 0.3h | 5 | Soul & R&B |
+| Brian Eno | 5 | 0.8% | +0.6pp | 0.2h | 5 | Ambient |
+| Floating Points | 4 | 0.7% | +0.5pp | 0.4h | 4 | Electronic & Downtempo |
+| Aphex Twin | 4 | 0.7% | +0.6pp | 0.3h | 4 | Electronic & Downtempo |
+| El Búho | 4 | 0.7% | +0.6pp | 0.3h | 4 | Electronic & Downtempo |
+| John R. Miller | 4 | 0.7% | +0.5pp | 0.3h | 4 | Country & Americana |
+| Nicola Cruz | 4 | 0.7% | +0.6pp | 0.3h | 4 | Electronic & Downtempo |
+| Waylon Jennings | 4 | 0.7% | +0.3pp | 0.2h | 3 | Country & Americana |
+
+</details>
 
 ### Genres
 
@@ -257,7 +345,50 @@ xychart-beta horizontal
 
 ## Past 3 Months
 
-`2026-09-01 → 2026-11-29` · **4,589/5,856** plays tagged (78%) · threshold: ≥ 92 plays
+`2026-09-01 → 2026-11-29` · **1,893** artists · **4,589/5,856** plays tagged (78%) · threshold: ≥ 92 plays
+
+### Artists
+
+```mermaid
+xychart-beta horizontal
+    title "Top Artists — Past 3 Months"
+    x-axis ["Grateful Dead", "Phish", "Ivan the Tolerable", "Bill Staines", "Justice", "Ween", "loscil", "John Hartford", "Green-House", "Shpongle"]
+    y-axis "Plays" 0 --> 174
+    bar [151, 145, 88, 74, 64, 62, 61, 60, 53, 51]
+```
+
+<details>
+<summary>Artists Breakdown (top 25 of 495 qualifying · 1,398 below 3 plays hidden)</summary>
+
+| Artist | Plays | Share | Hours | Tracks | Genre |
+| :--- | ---: | ---: | ---: | ---: | :--- |
+| Grateful Dead | 151 | 2.6% | 14.3h | 95 | Jam Band |
+| Phish | 145 | 2.5% | 32.5h | 126 | Jam Band |
+| Ivan the Tolerable | 88 | 1.5% | 9.7h | 54 | Rock |
+| Bill Staines | 74 | 1.3% | 4.1h | 71 | Folk & Bluegrass |
+| Justice | 64 | 1.1% | 4.8h | 39 | Electronic & Downtempo |
+| Ween | 62 | 1.1% | 3.5h | 41 | Rock |
+| loscil | 61 | 1.1% | 7.2h | 39 | Ambient |
+| John Hartford | 60 | 1.0% | 3.6h | 42 | Folk & Bluegrass |
+| Green-House | 53 | 0.9% | 3.4h | 32 | Ambient |
+| Shpongle | 51 | 0.9% | 5.1h | 41 | Electronic & Downtempo |
+| Bonobo | 49 | 0.8% | 3.3h | 45 | Electronic & Downtempo |
+| John Zorn | 48 | 0.8% | 2.0h | 48 | Jazz |
+| The Stanley Brothers | 47 | 0.8% | 2.0h | 30 | Folk & Bluegrass |
+| Flore Laurentienne | 46 | 0.8% | 3.3h | 31 | Classical |
+| Floating Points | 43 | 0.7% | 3.6h | 28 | Electronic & Downtempo |
+| Acid Pauli | 43 | 0.7% | 3.3h | 34 | Electronic & Downtempo |
+| David Grisman | 39 | 0.7% | 2.8h | 21 | Folk & Bluegrass |
+| The Who | 38 | 0.7% | 2.1h | 32 | Rock |
+| Piero Piccioni | 36 | 0.6% | 1.5h | 34 | Soundtrack |
+| Billy Strings | 34 | 0.6% | 2.5h | 29 | Folk & Bluegrass |
+| Foxy Shazam | 34 | 0.6% | 2.2h | 22 | Rock |
+| Foghorn Stringband | 34 | 0.6% | 1.8h | 34 | Folk & Bluegrass |
+| Hazel Dickens | 33 | 0.6% | 1.6h | 32 | Folk & Bluegrass |
+| Jerry Garcia | 32 | 0.6% | 2.5h | 23 | Jam Band |
+| Elton John | 32 | 0.6% | 2.3h | 20 | Pop |
+
+</details>
 
 ### Genres
 
@@ -316,7 +447,7 @@ xychart-beta horizontal
 | Singer-Songwriter | 175 | 3.8% | 10.4h | 19 | Bill Staines, Cat Stevens, Bob Dylan |
 | Jam Rock | 171 | 3.7% | 38.6h | 2 | Phish, The Disco Biscuits |
 | Folk | 153 | 3.3% | 8.7h | 21 | Alice Gerrard, John Prine, Bob Dylan |
-| Drone | 150 | 3.3% | 18.7h | 23 | loscil, zakè, Bvdub |
+| Drone | 150 | 3.3% | 18.7h | 23 | loscil, Bvdub, zakè |
 | Funk | 139 | 3.0% | 9.3h | 28 | Skinshape, Dr. John, Delvon Lamarr Organ Trio |
 | Experimental | 138 | 3.0% | 14.0h | 3 | Ivan the Tolerable, John Zorn, John Cage |
 | Contemporary Folk | 136 | 3.0% | 7.8h | 12 | Bill Staines, Andy Reiner, Joan Baez |
@@ -379,7 +510,50 @@ xychart-beta horizontal
 
 ## Past 6 Months
 
-`2026-06-03 → 2026-11-29` · **21,587/25,262** plays tagged (86%) · threshold: ≥ 432 plays
+`2026-06-03 → 2026-11-29` · **4,622** artists · **21,587/25,262** plays tagged (86%) · threshold: ≥ 432 plays
+
+### Artists
+
+```mermaid
+xychart-beta horizontal
+    title "Top Artists — Past 6 Months"
+    x-axis ["Phish", "loscil", "Grateful Dead", "Ivan the Tolerable", "Mac DeMarco", "Ween", "Sierra Ferrell", "John Hartford", "Justice", "Tony Rice"]
+    y-axis "Plays" 0 --> 860
+    bar [747, 485, 370, 365, 304, 250, 216, 200, 189, 176]
+```
+
+<details>
+<summary>Artists Breakdown (top 25 of 1445 qualifying · 3,177 below 3 plays hidden)</summary>
+
+| Artist | Plays | Share | Hours | Tracks | Genre |
+| :--- | ---: | ---: | ---: | ---: | :--- |
+| Phish | 747 | 3.0% | 151.8h | 454 | Jam Band |
+| loscil | 485 | 1.9% | 57.0h | 133 | Ambient |
+| Grateful Dead | 370 | 1.5% | 37.3h | 185 | Jam Band |
+| Ivan the Tolerable | 365 | 1.5% | 31.7h | 198 | Rock |
+| Mac DeMarco | 304 | 1.2% | 14.0h | 160 | Rock |
+| Ween | 250 | 1.0% | 15.1h | 94 | Rock |
+| Sierra Ferrell | 216 | 0.9% | 12.8h | 38 | Country & Americana |
+| John Hartford | 200 | 0.8% | 11.2h | 67 | Folk & Bluegrass |
+| Justice | 189 | 0.8% | 13.9h | 77 | Electronic & Downtempo |
+| Tony Rice | 176 | 0.7% | 10.3h | 101 | Folk & Bluegrass |
+| Billy Strings | 174 | 0.7% | 13.8h | 101 | Folk & Bluegrass |
+| Skinshape | 173 | 0.7% | 10.7h | 63 | Soul & R&B |
+| David Grisman | 172 | 0.7% | 12.1h | 81 | Folk & Bluegrass |
+| Shpongle | 167 | 0.7% | 15.1h | 47 | Electronic & Downtempo |
+| Sturgill Simpson | 157 | 0.6% | 12.8h | 59 | Country & Americana |
+| Jerry Garcia | 150 | 0.6% | 11.0h | 69 | Jam Band |
+| Hermanos Gutiérrez | 150 | 0.6% | 8.9h | 65 | World & Latin |
+| Norman Blake | 150 | 0.6% | 8.4h | 66 | Folk & Bluegrass |
+| Charley Crockett | 142 | 0.6% | 7.8h | 46 | Country & Americana |
+| John Prine | 132 | 0.5% | 7.4h | 54 | Country & Americana |
+| Fleetwood Mac | 128 | 0.5% | 9.8h | 46 | Rock |
+| The Devil Makes Three | 125 | 0.5% | 7.0h | 44 | Country & Americana |
+| Little Feat | 119 | 0.5% | 8.9h | 40 | Rock |
+| Paul Simon | 119 | 0.5% | 7.3h | 28 | Folk & Bluegrass |
+| The Disco Biscuits | 115 | 0.5% | 26.9h | 83 | Jam Band |
+
+</details>
 
 ### Genres
 
