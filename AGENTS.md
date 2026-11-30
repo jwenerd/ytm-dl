@@ -51,7 +51,7 @@ ytm-dl/
 │   │   ├── playlist.py          # Self-updating rolling 350-track YTM Daily Radar playlist sync
 │   │   ├── prompt.py            # Crate-Digger prompt engineering & deterministic fallback
 │   │   ├── rotator.py           # Lazy-man cron cadence checker, 7-day dedupe & archive rotation
-│   │   ├── taste.py             # Rolling 2w/1m/3m/6m genres, subgenres & moods report (TASTE.md)
+│   │   ├── taste.py             # Rolling 2w/1m/3m/6m artists, genres, subgenres & moods report (TASTE.md)
 │   │   └── telemetry.py         # Cadence windows, artist hygiene & listening telemetry metrics
 │   ├── util.py                  # File I/O, hash calculation, dict helpers
 │   └── cloud_functions/         # Webhook handler (Google Cloud Functions) to trigger GitHub Actions
@@ -226,7 +226,7 @@ source venv/bin/activate
 | **Report mailer & webhook dispatch** | `src/reports/mailer.py` | `ytm-dl.py mail` | `ReportMailer.send` |
 | **Artist genre, era & country tags** | `src/reports/artist_tags.py` | `ytm-dl.py enrich` | `enrich_artist_tags`, `collect_catalog_artists`, `load_artist_tags_map`, `normalize_artist_key`, `run_enrich_cli` |
 | **Milestones & obsession tracker** | `src/reports/milestones.py` | `ytm-dl.py milestones` | `evaluate_milestones`, `detect_obsessions`, `sync_milestones`, `run_milestones_cli` |
-| **Taste profile (genres/subgenres/moods)** | `src/reports/taste.py` | `ytm-dl.py taste` | `aggregate_taste_windows`, `render_taste_markdown`, `sync_taste`, `run_taste_cli` |
+| **Taste profile (artists/genres/subgenres/moods)** | `src/reports/taste.py` | `ytm-dl.py taste` | `aggregate_taste_windows`, `render_taste_markdown`, `sync_taste`, `run_taste_cli` |
 | **Branch boundary & secret protection** | `scripts/check_boundaries.py` | `scripts/dev.py` | `is_boundary_violation`, `main` |
 | **Developer CLI runner & pre-flight** | `scripts/dev.py` | `scripts/dev.py` | `cmd_check`, `cmd_fix`, `cmd_lint`, `cmd_test` |
 | **PR coverage formatting & sticky comments**| `scripts/format_pr_coverage.py` | `.github/workflows/pr.yml` | `generate_pr_comment`, `main` |
