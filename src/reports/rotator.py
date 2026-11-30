@@ -10,7 +10,7 @@ import yaml
 from src.reports.aggregator import assemble_report_context
 from src.reports.discovery import get_discovery_summary, record_daily_radar_picks
 from src.reports.generator import generate_report
-from src.reports.milestones import _load_artist_tags_map, _load_parsed_history
+from src.reports.milestones import _load_artist_tags_map
 from src.reports.playlist import (
     build_playlist_description,
     extract_featured_entity_ids,
@@ -18,7 +18,7 @@ from src.reports.playlist import (
     inject_playlist_banner,
     sync_daily_radar_playlist,
 )
-from src.reports.telemetry import read_csv_rows
+from src.reports.telemetry import load_parsed_history, read_csv_rows
 from src.util import get_effective_listening_date, get_user_timezone
 
 logger = logging.getLogger(__name__)
@@ -288,7 +288,7 @@ def run_reports(
             if not loaded_shared:
                 shared_history = read_csv_rows(os.path.join(output_dir, "history.csv"))
                 shared_likes = read_csv_rows(os.path.join(output_dir, "liked_songs.csv"))
-                shared_parsed_rows = _load_parsed_history(output_dir)
+                shared_parsed_rows = load_parsed_history(output_dir)
                 shared_tags_map = _load_artist_tags_map(output_dir)
                 loaded_shared = True
 

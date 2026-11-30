@@ -11,8 +11,8 @@ logger = logging.getLogger(__name__)
 DEFAULT_PLAYLIST_TITLE = "⚡ Daily Radar (ytm-dl)"
 ROLLING_PLAYLIST_LIMIT = 350
 
-_WATCH_ID_RE = re.compile(r"https://music\.youtube\.com/watch\?v=([A-Za-z0-9_-]+)")
-_ALBUM_ID_RE = re.compile(r"https://music\.youtube\.com/browse/(MPREb_[A-Za-z0-9_-]+)")
+WATCH_ID_RE = re.compile(r"https://music\.youtube\.com/watch\?v=([A-Za-z0-9_-]+)")
+ALBUM_ID_RE = re.compile(r"https://music\.youtube\.com/browse/(MPREb_[A-Za-z0-9_-]+)")
 _LONG_FORM_LINE_RE = re.compile(
     r"^(?:[-*]\s*)?\*\*(?:Long Spin|Full Album):?\*\*:?",
     re.IGNORECASE,
@@ -114,7 +114,7 @@ def extract_playlist_video_ids(
         if in_pick_section and _LONG_FORM_LINE_RE.match(stripped):
             continue
         if in_pick_section:
-            for match in _WATCH_ID_RE.findall(stripped):
+            for match in WATCH_ID_RE.findall(stripped):
                 if match not in long_set_ids and match not in found_ids:
                     found_ids.append(match)
                     if len(found_ids) >= max_new:
@@ -146,10 +146,10 @@ def extract_featured_entity_ids(md_content: str, playlist_ids: list[str]) -> lis
             in_pick_section = True
             continue
         if in_pick_section:
-            for vid in _WATCH_ID_RE.findall(stripped):
+            for vid in WATCH_ID_RE.findall(stripped):
                 if vid not in featured:
                     featured.append(vid)
-            for aid in _ALBUM_ID_RE.findall(stripped):
+            for aid in ALBUM_ID_RE.findall(stripped):
                 if aid not in featured:
                     featured.append(aid)
     return featured

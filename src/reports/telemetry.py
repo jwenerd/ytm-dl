@@ -94,6 +94,17 @@ def read_csv_rows(filepath: str) -> list[dict[str, str]]:
         return []
 
 
+def load_parsed_history(output_dir: str) -> list[tuple[date, dict[str, str]]]:
+    """Loads `history.csv` in chronological (oldest-first) order as `(play_date, row)` tuples."""
+    rows = read_csv_rows(os.path.join(output_dir, "history.csv"))
+    parsed: list[tuple[date, dict[str, str]]] = []
+    for row in reversed(rows):
+        ts = parse_iso_timestamp(row.get("played_at"))
+        if ts:
+            parsed.append((ts.date(), row))
+    return parsed
+
+
 def get_cadence_dates(cadence: str, target_date: date) -> tuple[date, date]:
     """Returns (start_date, end_date) inclusive calendar dates for a cadence."""
     cadence = cadence.lower()

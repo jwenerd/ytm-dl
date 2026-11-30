@@ -8,15 +8,17 @@ from typing import Any
 
 import yaml
 
+from src.reports.playlist import ALBUM_ID_RE, WATCH_ID_RE
 from src.reports.telemetry import (
     clean_and_split_artists,
     clean_artist_display,
+    load_parsed_history,
     parse_iso_timestamp,
     read_csv_rows,
     ytm_entity_url,
     ytm_watch_url,
 )
-from src.util import get_effective_listening_date, get_user_timezone
+from src.util import get_effective_listening_date, get_user_timezone, write_file
 
 SCHEMA_VERSION = 1
 
@@ -41,8 +43,6 @@ BADGE_DEFINITIONS: dict[str, str] = {
     "time_capsule": "🕰️ Time Capsule",
 }
 
-_WATCH_ID_RE = re.compile(r"https://music\.youtube\.com/watch\?v=([A-Za-z0-9_-]+)")
-_ALBUM_ID_RE = re.compile(r"https://music\.youtube\.com/browse/(MPREb_[A-Za-z0-9_-]+)")
 _BULLET_META_RE = re.compile(
     r"\*\*\[([^\]]+)\]\([^)]+\)\*\*(?:\s*—\s*|\s+-\s+)(.+?)(?=\s*—|\s+-\s+|\s*\*|$)"
 )
@@ -59,16 +59,6 @@ def _default_store() -> dict[str, Any]:
         "hits": {},
         "badges": {},
     }
-
-
-def _atomic_write_text(filepath: str, content: str) -> None:
-    parent = os.path.dirname(filepath)
-    if parent:
-        os.makedirs(parent, exist_ok=True)
-    tmp_path = f"{filepath}.tmp"
-    with open(tmp_path, "w", encoding="utf-8") as f:
-        f.write(content)
-    os.replace(tmp_path, filepath)
 
 
 def _local_today(now_dt: datetime | None = None) -> date:
@@ -129,7 +119,7 @@ def write_discovery(
         "badges": dict(store.get("badges") or {}),
     }
     dumped = yaml.safe_dump(payload, sort_keys=True, indent=2, allow_unicode=True)
-    _atomic_write_text(meta_path, dumped)
+    write_file(meta_path, dumped)
 
 
 def _extract_line_title_artist(line: str, target_id: str) -> tuple[str, str]:
@@ -185,7 +175,7 @@ def record_daily_radar_picks(
             continue
         is_forgotten_line = "liked & forgotten" in stripped.lower()
         is_long_spin_line = "long spin" in stripped.lower()
-        for vid in _WATCH_ID_RE.findall(stripped):
+        for vid in WATCH_ID_RE.findall(stripped):
             line_title, line_artist = _extract_line_title_artist(stripped, vid)
             hint = (
                 "forgotten_song"
@@ -193,7 +183,7 @@ def record_daily_radar_picks(
                 else ("long_spin" if is_long_spin_line else "")
             )
             line_meta_by_id.setdefault(vid, (line_title, line_artist, hint))
-        for aid in _ALBUM_ID_RE.findall(stripped):
+        for aid in ALBUM_ID_RE.findall(stripped):
             line_title, line_artist = _extract_line_title_artist(stripped, aid)
             line_meta_by_id.setdefault(aid, (line_title, line_artist, "full_album"))
 
@@ -305,16 +295,6 @@ def record_daily_radar_picks(
         write_discovery(meta_path, store, now_dt=now_dt)
 
     return newly_recorded
-
-
-def _load_parsed_history(output_dir: str) -> list[tuple[date, dict[str, str]]]:
-    rows = read_csv_rows(os.path.join(output_dir, "history.csv"))
-    parsed: list[tuple[date, dict[str, str]]] = []
-    for row in reversed(rows):
-        ts = parse_iso_timestamp(row.get("played_at"))
-        if ts:
-            parsed.append((ts.date(), row))
-    return parsed
 
 
 def _load_liked_dates(
@@ -447,7 +427,7 @@ def evaluate_discovery(
         store["meta"]["tracking_started_at"] = default_start.isoformat()
     tracking_start = _parse_date(store["meta"]["tracking_started_at"]) or default_start
 
-    effective_rows = _load_parsed_history(output_dir) if parsed_rows is None else parsed_rows
+    effective_rows = load_parsed_history(output_dir) if parsed_rows is None else parsed_rows
     liked_by_vid = _load_liked_dates(output_dir, all_likes=all_likes)
     shelf_index, shelf_album_index = _load_discover_shelf_index(output_dir)
 
@@ -825,6 +805,9 @@ def sync_discovery(
     output_dir: str = "output",
     reference_date: date | None = None,
     now_dt: datetime | None = None,
+    *,
+    parsed_rows: list[tuple[date, dict[str, str]]] | None = None,
+    all_likes: list[dict[str, str]] | None = None,
 ) -> dict[str, Any]:
     """Evaluates discovery hits & badges and persists `output/meta/discovery.yaml` when changed."""
     meta_path = os.path.join(output_dir, "meta", "discovery.yaml")
@@ -835,6 +818,8 @@ def sync_discovery(
         output_dir=output_dir,
         reference_date=reference_date,
         now_dt=now_dt,
+        parsed_rows=parsed_rows,
+        all_likes=all_likes,
     )
 
     changed = (

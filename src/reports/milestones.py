@@ -19,11 +19,10 @@ from src.reports.discovery import (
 from src.reports.telemetry import (
     clean_and_split_artists,
     clean_artist_display,
-    parse_iso_timestamp,
-    read_csv_rows,
+    load_parsed_history,
     ytm_watch_url,
 )
-from src.util import get_user_timezone
+from src.util import get_user_timezone, write_file
 
 SCHEMA_VERSION = 1
 
@@ -154,16 +153,6 @@ def _default_store() -> dict[str, Any]:
     }
 
 
-def _atomic_write_text(filepath: str, content: str) -> None:
-    parent = os.path.dirname(filepath)
-    if parent:
-        os.makedirs(parent, exist_ok=True)
-    tmp_path = f"{filepath}.tmp"
-    with open(tmp_path, "w", encoding="utf-8") as f:
-        f.write(content)
-    os.replace(tmp_path, filepath)
-
-
 def read_milestones(meta_path: str) -> dict[str, Any]:
     """Reads `output/meta/milestones.yaml` or returns an initialized store."""
     if not os.path.isfile(meta_path):
@@ -208,7 +197,7 @@ def write_milestones(
         "unlocked": unlocked,
     }
     dumped = yaml.safe_dump(payload, sort_keys=True, indent=2, allow_unicode=True)
-    _atomic_write_text(meta_path, dumped)
+    write_file(meta_path, dumped)
 
 
 def _safe_duration(raw: Any) -> int:
@@ -231,16 +220,6 @@ def _uploader_keys_from_tags(tags_map: dict[str, Any]) -> set[str]:
     return {
         k for k, v in tags_map.items() if isinstance(v, dict) and bool(v.get("is_uploader", False))
     }
-
-
-def _load_parsed_history(output_dir: str) -> list[tuple[date, dict[str, str]]]:
-    rows = read_csv_rows(os.path.join(output_dir, "history.csv"))
-    parsed: list[tuple[date, dict[str, str]]] = []
-    for row in reversed(rows):
-        ts = parse_iso_timestamp(row.get("played_at"))
-        if ts:
-            parsed.append((ts.date(), row))
-    return parsed
 
 
 def _record_unlock(
@@ -622,7 +601,7 @@ def evaluate_milestones(
 
     effective_tags = _load_artist_tags_map(output_dir) if tags_map is None else tags_map
     uploader_keys = _uploader_keys_from_tags(effective_tags)
-    effective_rows = _load_parsed_history(output_dir) if parsed_rows is None else parsed_rows
+    effective_rows = load_parsed_history(output_dir) if parsed_rows is None else parsed_rows
 
     total_plays = 0
     total_seconds = 0
@@ -955,7 +934,7 @@ def detect_obsessions(
     Detects short-term obsession signals (7d track loops & album binges, 14d artist
     surges/breakouts/comebacks, and 14d vs 90d taste phases) with low-activity guards.
     """
-    effective_rows = _load_parsed_history(output_dir) if parsed_rows is None else parsed_rows
+    effective_rows = load_parsed_history(output_dir) if parsed_rows is None else parsed_rows
 
     if not effective_rows:
         return {
@@ -1565,6 +1544,8 @@ def sync_milestones(
     backfill: bool = False,
     reference_date: date | None = None,
     now_dt: datetime | None = None,
+    *,
+    parsed_rows: list[tuple[date, dict[str, str]]] | None = None,
 ) -> dict[str, Any]:
     """Evaluates milestones + obsessions and updates `milestones.yaml` and `MILESTONES.md` when changed."""
     meta_path = os.path.join(output_dir, "meta", "milestones.yaml")
@@ -1574,7 +1555,7 @@ def sync_milestones(
     prev_records = dict(prev_store["records"])
     prev_last_date = prev_store["meta"].get("last_history_date", "")
 
-    parsed_rows = _load_parsed_history(output_dir)
+    effective_rows = load_parsed_history(output_dir) if parsed_rows is None else parsed_rows
     tags_map = _load_artist_tags_map(output_dir)
     discovery_store = read_discovery(os.path.join(output_dir, "meta", "discovery.yaml"))
     discovery_summary = get_discovery_summary(output_dir, store=discovery_store)
@@ -1583,7 +1564,7 @@ def sync_milestones(
         output_dir=output_dir,
         reference_date=reference_date,
         backfill=backfill,
-        parsed_rows=parsed_rows,
+        parsed_rows=effective_rows,
         tags_map=tags_map,
         discovery_store=discovery_store,
     )
@@ -1593,7 +1574,7 @@ def sync_milestones(
     obsessions = detect_obsessions(
         output_dir=output_dir,
         reference_date=obs_ref,
-        parsed_rows=parsed_rows,
+        parsed_rows=effective_rows,
         tags_map=tags_map,
     )
 
@@ -1627,7 +1608,7 @@ def sync_milestones(
         with open(md_path, encoding="utf-8") as f:
             existing_md = f.read()
     if md != existing_md:
-        _atomic_write_text(md_path, md)
+        write_file(md_path, md)
 
     obsessions_count = sum(
         len(obsessions[k])

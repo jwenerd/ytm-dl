@@ -20,7 +20,6 @@ import requests
 from src.reports.email_template import markdown_to_email_html
 from src.reports.milestones import (
     _load_artist_tags_map,
-    _load_parsed_history,
     detect_obsessions,
     evaluate_milestones,
     format_major_milestone_subject_tag,
@@ -28,7 +27,7 @@ from src.reports.milestones import (
     select_email_almost_there,
 )
 from src.reports.rotator import read_reports_meta
-from src.reports.telemetry import get_cadence_dates
+from src.reports.telemetry import get_cadence_dates, load_parsed_history
 from src.util import write_file
 
 logger = logging.getLogger(__name__)
@@ -159,7 +158,7 @@ class ReportMailer:
             return {"cadence": self.cadence}
 
         effective_rows = (
-            _load_parsed_history(self.output_dir) if parsed_rows is None else parsed_rows
+            load_parsed_history(self.output_dir) if parsed_rows is None else parsed_rows
         )
         effective_tags = _load_artist_tags_map(self.output_dir) if tags_map is None else tags_map
 
@@ -422,7 +421,7 @@ def dispatch_report_emails(
     shared_rows: list[tuple[date, dict[str, str]]] | None = None
     shared_tags: dict[str, Any] | None = None
     if ordered and os.path.isfile(os.path.join(output_dir, "history.csv")):
-        shared_rows = _load_parsed_history(output_dir)
+        shared_rows = load_parsed_history(output_dir)
         shared_tags = _load_artist_tags_map(output_dir)
 
     for idx, cad in enumerate(ordered):
