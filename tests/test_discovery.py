@@ -153,7 +153,7 @@ def test_record_daily_radar_picks_all_kinds_and_merge(tmp_path):
         md_content=md,
         context=ctx,
         playlist_ids=["v_rad1", "v_rad2", "v_fg1"],
-        now_dt=datetime(2026, 12, 2, 10, 0, tzinfo=UTC),
+        now_dt=datetime(2026, 12, 2, 14, 0, tzinfo=UTC),
     )
     assert added == 5
 
@@ -434,3 +434,55 @@ def test_discovery_no_backfill_tiers_mood_exclusion_and_all_six_badges(tmp_path)
     upgraded_store = read_discovery(os.path.join(output_dir, "meta", "discovery.yaml"))
     assert upgraded_store["radar_picks"]["v_ls1"]["in_playlist"] is True
     assert upgraded_store["radar_picks"]["v_rawlink"]["title"] == "v_rawlink"
+
+
+def test_evening_local_timezone_shelf_and_like_dates_align_with_history(monkeypatch, tmp_path):
+    """Evening MST timestamps (next-day UTC) must convert to local effective date to match history.csv."""
+    monkeypatch.setenv("YTM_TIMEZONE", "America/Denver")
+    output_dir = str(tmp_path)
+
+    # Nocturnal init at 2026-12-03T08:00:00Z (1:00 AM MST) -> effective listening date 2026-12-02
+    sync_discovery(output_dir, now_dt=datetime(2026, 12, 3, 8, 0, tzinfo=UTC))
+    store_init = read_discovery(os.path.join(output_dir, "meta", "discovery.yaml"))
+    assert store_init["meta"]["tracking_started_at"] == "2026-12-02"
+
+    # Shelf scraped at 6:30 PM MST on Dec 2 -> UTC 2026-12-03T01:30:00Z
+    _write_csv(
+        os.path.join(output_dir, "home", "your_daily_discover.csv"),
+        ["type", "id", "videoId", "title", "artists", "first_seen"],
+        [
+            {
+                "type": "song",
+                "id": "v_eve",
+                "videoId": "v_eve",
+                "title": "Evening Cut",
+                "artists": "Night Band",
+                "first_seen": "2026-12-03T01:30:00Z",
+            }
+        ],
+    )
+    # Radar pick pitched for 2026-12-02 and liked at 7:00 PM MST on Dec 2 (UTC 2026-12-03T02:00:00Z)
+    record_daily_radar_picks(
+        output_dir,
+        "2026-12-02",
+        "## Today's Radar\n- **[Night Radar](https://music.youtube.com/watch?v=v_nrad)** — Dusk\n",
+        {},
+        ["v_nrad"],
+        now_dt=datetime(2026, 12, 3, 2, 0, tzinfo=UTC),
+    )
+    _write_history(
+        output_dir,
+        [
+            ("Evening Cut", "Night Band", "", "v_eve", "2026-12-02T00:00:00Z"),
+            ("Night Radar", "Dusk", "", "v_nrad", "2026-12-02T00:00:00Z"),
+        ],
+    )
+    _write_likes(output_dir, [("Night Radar", "v_nrad", "2026-12-03T02:00:00Z")])
+
+    res = sync_discovery(output_dir, now_dt=datetime(2026, 12, 3, 3, 0, tzinfo=UTC))
+    assert res["shelf_hits"] == 1
+    assert res["radar_hits"] == 1
+    assert res["radar_likes"] == 1
+    store = read_discovery(os.path.join(output_dir, "meta", "discovery.yaml"))
+    assert store["hits"]["v_eve"]["pitched_date"] == "2026-12-02"
+    assert store["hits"]["v_nrad"]["liked_date"] == "2026-12-02"

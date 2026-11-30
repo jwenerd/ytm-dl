@@ -16,7 +16,7 @@ from src.reports.telemetry import (
     ytm_entity_url,
     ytm_watch_url,
 )
-from src.util import get_user_timezone
+from src.util import get_effective_listening_date, get_user_timezone
 
 SCHEMA_VERSION = 1
 
@@ -70,10 +70,7 @@ def _atomic_write_text(filepath: str, content: str) -> None:
 
 
 def _local_today(now_dt: datetime | None = None) -> date:
-    dt = now_dt or datetime.now(UTC)
-    if dt.tzinfo is None:
-        dt = dt.replace(tzinfo=UTC)
-    return dt.astimezone(get_user_timezone()).date()
+    return get_effective_listening_date(now_dt, tz=get_user_timezone())
 
 
 def _parse_date(raw: Any) -> date | None:
@@ -310,19 +307,21 @@ def _load_liked_dates(
         if all_likes is None
         else all_likes
     )
+    tz = get_user_timezone()
     liked_by_vid: dict[str, date] = {}
     for row in rows:
         vid = (row.get("videoId") or "").strip()
         ts = parse_iso_timestamp(row.get("liked_at"))
         if not vid or not ts:
             continue
-        liked_d = ts.date()
+        liked_d = get_effective_listening_date(ts, tz=tz)
         if vid not in liked_by_vid or liked_d < liked_by_vid[vid]:
             liked_by_vid[vid] = liked_d
     return liked_by_vid
 
 
 def _load_discover_shelf_index(output_dir: str) -> dict[str, dict[str, Any]]:
+    tz = get_user_timezone()
     index: dict[str, dict[str, Any]] = {}
     for rel_path, shelf_name in DISCOVER_SHELVES:
         for row in read_csv_rows(os.path.join(output_dir, rel_path)):
@@ -333,7 +332,7 @@ def _load_discover_shelf_index(output_dir: str) -> dict[str, dict[str, Any]]:
             ts = parse_iso_timestamp(row.get("first_seen"))
             if not vid or not ts:
                 continue
-            fs_date = ts.date()
+            fs_date = get_effective_listening_date(ts, tz=tz)
             existing = index.get(vid)
             if existing is None or fs_date < existing["first_seen_date"]:
                 index[vid] = {
