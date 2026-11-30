@@ -2,17 +2,22 @@
 
 [<- README](README.md)
 
-`Updated: 2026-11-29` | `Plays: 69,318` | `Hours: 6,992.5h` | `Artists: 4,715` | `Unlocked: 4,768`
+`Updated: 2026-11-29` | `Plays: 69,319` | `Hours: 6,992.5h` | `Artists: 4,715` | `Unlocked: 4,768`
 
 ---
 
 ## Current Obsessions (14d)
 
+### Tracks on Repeat (7d)
+| Track | Artist | 7d Plays | Peak Day |
+|---|---|---:|---:|
+| [Marshmallow](https://music.youtube.com/watch?v=Mk5gfhXTlHA) | The Sweet Enoughs | 3 | 3 |
+
 ### Artist Signals (14d)
 | Artist | Type | 14d Plays | Tracks | Context |
 |---|---|---:|---:|---|
 | Acid Pauli | `BREAKOUT` | 43 | 34 | First 30d |
-| The Sweet Enoughs | `SURGE` | 24 | 20 | 11.6x vs 90d |
+| The Sweet Enoughs | `SURGE` | 25 | 20 | 12.1x vs 90d |
 | Bonobo | `SURGE` | 22 | 22 | 3.5x vs 90d |
 | ProleteR | `SURGE` | 19 | 19 | 9.3x vs 90d |
 | The Country Gentlemen | `SURGE` | 17 | 17 | 8.4x vs 90d |
@@ -20,9 +25,9 @@
 
 ### Album Binges & Taste Phases
 - `ALBUM` **Live In Japan** — The Country Gentlemen (16 plays, 16 tracks / 7d)
+- `ALBUM` **Marshmallow** — The Sweet Enoughs (15 plays, 10 tracks / 7d)
 - `ALBUM` **Cross** — Justice (15 plays, 9 tracks / 7d)
-- `ALBUM` **2026/10/04 Milwaukee, WI** — Octave Cat (14 plays, 14 tracks / 7d)
-- `PHASE` **Instrumental Hip-Hop** (8.8x baseline, 23 plays) · **Electro Swing** (8.0x baseline, 21 plays) · **Hip-Hop** (5.8x baseline, 23 plays) · **Modal Jazz** (5.7x baseline, 15 plays)
+- `PHASE` **Instrumental Hip-Hop** (8.7x baseline, 23 plays) · **Electro Swing** (8.0x baseline, 21 plays) · **Lounge** (5.8x baseline, 31 plays) · **Hip-Hop** (5.8x baseline, 23 plays)
 
 ---
 
@@ -108,7 +113,7 @@
 
 | Metric | Value | Date / Period |
 |---|---:|---|
-| Total Plays | 69,318 | Since 2024-01 |
+| Total Plays | 69,319 | Since 2024-01 |
 | Total Hours | 6,992.5h | Since 2024-01 |
 | Unique Artists | 4,715 | Since 2024-01 |
 | Longest Streak | 153 days | Ended 2026-09-22 |
