@@ -12265,6 +12265,22 @@ artists:
     - Showtunes
     - Children's Music
     tagged_at: '2026-11-26'
+  l'eclair:
+    country: CH
+    era: 2010s
+    is_uploader: false
+    moods:
+    - hypnotic
+    - groovy
+    - psychedelic
+    name: L'Eclair
+    primary_genre: Funk
+    source: gemini
+    subgenres:
+    - Krautrock
+    - Psych-Funk
+    - Groove
+    tagged_at: '2026-11-29'
   l'indécis:
     country: FR
     era: 2010s
@@ -16204,6 +16220,22 @@ artists:
     - Beatmaker
     - Instrumental Hip-Hop
     tagged_at: '2026-11-26'
+  okonski:
+    country: US
+    era: 2020s
+    is_uploader: false
+    moods:
+    - introspective
+    - warm
+    - soulful
+    name: Okonski
+    primary_genre: Jazz
+    source: gemini
+    subgenres:
+    - Soul Jazz
+    - Spiritual Jazz
+    - Modal Jazz
+    tagged_at: '2026-11-29'
   okuma:
     country: Unknown
     era: 2010s
@@ -23656,6 +23688,22 @@ artists:
     - Gospel
     - Traditional Gospel
     tagged_at: '2026-11-26'
+  the sweet enoughs:
+    country: AU
+    era: 2020s
+    is_uploader: false
+    moods:
+    - lush
+    - relaxing
+    - breezy
+    name: The Sweet Enoughs
+    primary_genre: Jazz
+    source: gemini
+    subgenres:
+    - Exotica
+    - Lounge
+    - Downtempo
+    tagged_at: '2026-11-29'
   the temptations:
     country: US
     era: 1960s
@@ -26122,5 +26170,5 @@ artists:
     tagged_at: '2026-11-26'
 meta:
   schema_version: 1
-  total_tagged: 1661
-  updated_at: '2026-11-29T09:09:30.570238+00:00'
+  total_tagged: 1664
+  updated_at: '2026-11-30T02:13:05.188273+00:00'

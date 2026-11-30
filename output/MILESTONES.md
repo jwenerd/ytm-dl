@@ -2,7 +2,7 @@
 
 [<- README](README.md)
 
-`Updated: 2026-11-29` | `Plays: 69,283` | `Hours: 6,990.4h` | `Artists: 4,703` | `Unlocked: 4,762`
+`Updated: 2026-11-29` | `Plays: 69,318` | `Hours: 6,992.5h` | `Artists: 4,715` | `Unlocked: 4,768`
 
 ---
 
@@ -14,15 +14,40 @@
 | Acid Pauli | `BREAKOUT` | 43 | 34 | First 30d |
 | The Sweet Enoughs | `SURGE` | 24 | 20 | 11.6x vs 90d |
 | Bonobo | `SURGE` | 22 | 22 | 3.5x vs 90d |
+| ProleteR | `SURGE` | 19 | 19 | 9.3x vs 90d |
 | The Country Gentlemen | `SURGE` | 17 | 17 | 8.4x vs 90d |
 | L'Eclair | `BREAKOUT` | 14 | 14 | First 30d |
-| Octave Cat | `SURGE` | 14 | 14 | 5.7x vs 90d |
 
 ### Album Binges & Taste Phases
 - `ALBUM` **Live In Japan** — The Country Gentlemen (16 plays, 16 tracks / 7d)
 - `ALBUM` **Cross** — Justice (15 plays, 9 tracks / 7d)
 - `ALBUM` **2026/10/04 Milwaukee, WI** — Octave Cat (14 plays, 14 tracks / 7d)
-- `PHASE` **Instrumental Hip-Hop** (6.5x baseline, 16 plays) · **Nu Jazz** (5.1x baseline, 29 plays) · **Trip Hop** (4.9x baseline, 30 plays) · **Hip-Hop** (4.3x baseline, 16 plays)
+- `PHASE` **Instrumental Hip-Hop** (8.8x baseline, 23 plays) · **Electro Swing** (8.0x baseline, 21 plays) · **Hip-Hop** (5.8x baseline, 23 plays) · **Modal Jazz** (5.7x baseline, 15 plays)
+
+---
+
+## Discovery & Radar Scoreboard
+
+`Tracking Since: 2026-11-29` | `Radar Hits: 0` | `Radar Likes: 0` | `Shelf Hits: 25` | `Hit Rate: 0.0%`
+
+### Recent Recommendation Hits
+| Date | Source | Track | Notes |
+|---|---|---|---|
+| 2026-11-29 | `albums_for_you` | [À bout de souffle (Breathless)](https://music.youtube.com/browse/MPREb_2Tthi7mXhr8) — Martial Solal | - |
+| 2026-11-29 | `discover_mix` | [Wind Or Vertigo](https://music.youtube.com/watch?v=JGySHufn_FE) — Okonski | - |
+| 2026-11-29 | `discover_mix` | [Vista](https://music.youtube.com/watch?v=2U-bqgCp5HU) — Okonski | - |
+| 2026-11-29 | `your_daily_discover` | [Sweet Echo](https://music.youtube.com/watch?v=XuuL0rvMxOM) — Ezra Collective | - |
+| 2026-11-29 | `discover_mix` | [Summer Storm](https://music.youtube.com/watch?v=FIdXtnL_amw) — Okonski | - |
+| 2026-11-29 | `discover_mix` | [Space 1](https://music.youtube.com/watch?v=Hi_XFhNmaY0) — Nala Sinephro | - |
+| 2026-11-29 | `your_daily_discover` | [Shrimp Dance](https://music.youtube.com/watch?v=AGFeW3HOjZE) — Hiroshi Suzuki | - |
+| 2026-11-29 | `discover_mix` | [Setting Off](https://music.youtube.com/watch?v=ZOhZ0eGiIq4) — Sven Wunder | - |
+| 2026-11-29 | `discover_mix` | [Penny](https://music.youtube.com/watch?v=PZy15EY2uzI) — Okonski | - |
+| 2026-11-29 | `quick_picks` | [Outside Voice](https://music.youtube.com/watch?v=SFAMLxWL1Ts) — Surprise Chef | - |
+| 2026-11-29 | `discover_mix` | [October](https://music.youtube.com/watch?v=9WNCJx0KAbg) — Okonski | - |
+| 2026-11-29 | `your_daily_discover` | [North Cormorant Obscurity](https://music.youtube.com/watch?v=Mnf1yfYOwUE) — Rykard | - |
+| 2026-11-29 | `discover_mix` | [New York Herald Tribune (Bande originale du film "À bout de souffle")](https://music.youtube.com/watch?v=35ZI2pR5spw) — Martial Solal | - |
+| 2026-11-29 | `discover_mix` | [Mountain Top](https://music.youtube.com/watch?v=P6RehBjC9E4) — Cowode, Walterwarm | - |
+| 2026-11-29 | `discover_mix` | [Marshmallow](https://music.youtube.com/watch?v=Mk5gfhXTlHA) — The Sweet Enoughs | - |
 
 ---
 
@@ -30,12 +55,12 @@
 
 | Target | Tag | Progress | Remaining |
 |---|---|---|---:|
-| **Glen Campbell** — 250 plays | `HOT` | `[#########-] 248/250` | 2 plays |
-| **Library** — 7,000h | `HOT` | `[#########-] 6,990/7,000h` | 10h |
-| **Chinese Man** — 25 plays | `HOT` | `[########--] 21/25` | 4 plays |
+| **Gramatik** — 50 plays | `HOT` | `[#########-] 49/50` | 1 play |
+| **The Avalanches** — 25 plays | `HOT` | `[#########-] 24/25` | 1 play |
+| **Library** — 7,000h | `HOT` | `[#########-] 6,992/7,000h` | 8h |
+| **Call to Arms — Sturgill Simpson** — 50 plays | `HOT` | `[#########-] 49/50` | 1 play |
+| **ProleteR** — 25 tracks | `HOT` | `[#########-] 22/25` | 3 tracks |
 | **Daft Punk** — 25 tracks | `HOT` | `[########--] 21/25` | 4 tracks |
-| **Ivan the Tolerable** — 200 tracks | `HOT` | `[#########-] 198/200` | 2 tracks |
-| **D.A.N.C.E. — Justice** — 30 plays | `HOT` | `[########--] 28/30` | 2 plays |
 | **Lagartijeando** — 25 plays | `SMALL` | `[#########-] 22/25` | 3 plays |
 | **Ultramarine — Loscil & Lawrence English** — 10 plays | `TRACK` | `[########--] 8/10` | 2 plays |
 | **& Mina Shankha** — 25 plays | `RARE` | `[#########-] 22/25` | 3 plays (World & Latin) |
@@ -47,10 +72,16 @@
 | Date | Type | Milestone |
 |---|---|---|
 | 2026-11-29 | `CATALOG` | **4,700** unique artists |
+| 2026-11-29 | `ALBUM` | **Nathaniel Rateliff & The Night Sweats — Nathaniel Rateliff & The Night Sweats** — 75 plays |
 | 2026-11-29 | `ARTIST` | **Justice** — 30 hours |
 | 2026-11-29 | `ARTIST` | **The Sweet Enoughs** — 25 plays |
 | 2026-11-29 | `ARTIST` | **ProleteR** — 25 plays |
 | 2026-11-29 | `ALBUM` | **Discovery — Daft Punk** — 25 plays |
+| 2026-11-29 | `DISCOVERY` | **Discover Shelves** — 25 hits |
+| 2026-11-29 | `DISCOVERY` | **Discover Shelves** — 20 hits |
+| 2026-11-29 | `DISCOVERY` | **Discover Shelves** — 15 hits |
+| 2026-11-29 | `DISCOVERY` | **Discover Shelves** — 10 hits |
+| 2026-11-29 | `DISCOVERY` | **Discover Shelves** — 5 hits |
 | 2026-11-27 | `ALBUM` | **Selected Ambient Works Volume II — Aphex Twin** — 25 plays |
 | 2026-11-26 | `ARTIST` | **Justice** — 400 plays |
 | 2026-11-25 | `ALBUM` | **For Educational Purposes Only — Chuck Darwin & the Knuckle Draggers** — 75 plays |
@@ -70,12 +101,6 @@
 | 2026-11-01 | `TRACK` | **Kodachrome — Paul Simon** — 80 plays |
 | 2026-11-01 | `ALBUM` | **Goodbye Yellow Brick Road — Elton John** — 75 plays |
 | 2026-11-01 | `TRACK` | **Killin' It — Foxy Shazam** — 10 plays |
-| 2026-10-30 | `ARTIST` | **Harry Belafonte** — 25 plays |
-| 2026-10-30 | `DEPTH` | **Gogol Bordello** — 25 unique tracks |
-| 2026-10-29 | `DEPTH` | **Phish** — 450 unique tracks |
-| 2026-10-29 | `ARTIST` | **The Disco Biscuits** — 350 plays |
-| 2026-10-29 | `ARTIST` | **Waylon Jennings** — 250 plays |
-| 2026-10-29 | `ARTIST` | **Jerry Reed** — 150 plays |
 
 ---
 
@@ -83,9 +108,9 @@
 
 | Metric | Value | Date / Period |
 |---|---:|---|
-| Total Plays | 69,283 | Since 2024-01 |
-| Total Hours | 6,990.4h | Since 2024-01 |
-| Unique Artists | 4,703 | Since 2024-01 |
+| Total Plays | 69,318 | Since 2024-01 |
+| Total Hours | 6,992.5h | Since 2024-01 |
+| Unique Artists | 4,715 | Since 2024-01 |
 | Longest Streak | 153 days | Ended 2026-09-22 |
 | Peak Day | 502 plays | 2024-08-20 |
 | Peak Week | 2,219 plays | 2026-W27 |

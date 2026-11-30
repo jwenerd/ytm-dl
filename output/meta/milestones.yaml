@@ -2,8 +2,8 @@ meta:
   first_history_date: '2024-01-13'
   last_history_date: '2026-11-29'
   schema_version: 1
-  total_unlocked: 4762
-  updated_at: '2026-11-30T00:19:41.317776+00:00'
+  total_unlocked: 4768
+  updated_at: '2026-11-30T02:13:11.856440+00:00'
 records:
   longest_streak_days: 153
   longest_streak_end: '2026-09-22'
@@ -3595,6 +3595,13 @@ unlocked:
     entity: Nathaniel Rateliff & The Night Sweats — Nathaniel Rateliff & The Night
       Sweats
     threshold: 50
+  album:nathaniel rateliff & the night sweats:nathaniel rateliff & the night sweats:75:
+    backfilled: false
+    category: album_plays
+    date: '2026-11-29'
+    entity: Nathaniel Rateliff & The Night Sweats — Nathaniel Rateliff & The Night
+      Sweats
+    threshold: 75
   album:native american:tony rice:100:
     backfilled: true
     category: album_plays
@@ -18302,6 +18309,36 @@ unlocked:
     date: '2024-06-29'
     entity: Library
     threshold: 9000
+  discovery:shelf_discoveries:10:
+    backfilled: false
+    category: shelf_discoveries
+    date: '2026-11-29'
+    entity: Discover Shelves
+    threshold: 10
+  discovery:shelf_discoveries:15:
+    backfilled: false
+    category: shelf_discoveries
+    date: '2026-11-29'
+    entity: Discover Shelves
+    threshold: 15
+  discovery:shelf_discoveries:20:
+    backfilled: false
+    category: shelf_discoveries
+    date: '2026-11-29'
+    entity: Discover Shelves
+    threshold: 20
+  discovery:shelf_discoveries:25:
+    backfilled: false
+    category: shelf_discoveries
+    date: '2026-11-29'
+    entity: Discover Shelves
+    threshold: 25
+  discovery:shelf_discoveries:5:
+    backfilled: false
+    category: shelf_discoveries
+    date: '2026-11-29'
+    entity: Discover Shelves
+    threshold: 5
   streak:days:120:
     backfilled: true
     category: streak_days
