@@ -3,11 +3,11 @@ API:
     limit: 500
   method: get_liked_songs
   records_length: 600
-  time: 2.5
+  time: 3.31
 CSV File:
-  lines: 2423
-  lines_added: 1
-  size: 282K
+  lines: 2426
+  lines_added: 3
+  size: 283K
 Tracks:
   author:
     id: UCP9K5dVuAVmLQBW43dEDBeA
@@ -15,7 +15,7 @@ Tracks:
   description: Music you like in any YouTube app will show here. You can change this
     in Settings.
   duration: null
-  duration_seconds: 307353
+  duration_seconds: 307372
   id: null
   owned: false
   privacy: PUBLIC

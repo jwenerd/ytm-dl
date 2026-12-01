@@ -4,9 +4,9 @@ daily:
   last_period: '2026-11-30'
   live_file: reports/daily.md
 monthly:
-  archive_file: reports/archive/monthly/2026/2026-10.md
-  last_generated_at: '2026-11-01T06:06:26.261325+00:00'
-  last_period: 2026-10
+  archive_file: reports/archive/monthly/2026/2026-11.md
+  last_generated_at: '2026-12-01T13:19:36.212407+00:00'
+  last_period: 2026-11
   live_file: reports/monthly.md
 playlist:
   daily_radar_id: PLd8VL-RVFUnw

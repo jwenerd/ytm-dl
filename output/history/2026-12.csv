@@ -1,0 +1,6 @@
+title,artists,album,inLibrary,likeStatus,duration,duration_seconds,videoId,played_at,run_id
+Walk Like a Motherfucker,Ghost Funk Orchestra,Walk Like a Motherfucker,False,INDIFFERENT,3:11,191,vAinn3PSo88,2026-12-01T00:00:00Z,gh-7166
+title,artist,album,inLibrary,likeStatus,duration,duration_seconds,video_id,,commit:5c97d16a
+title,artist,album,inLibrary,likeStatus,duration,duration_seconds,link,,commit:5c97d16a
+title,artist,album,inLibrary,likeStatus,duration,duration_seconds,video_id,,gh-85
+title,artist,album,inLibrary,likeStatus,duration,duration_seconds,link,,commit:bbb614e9

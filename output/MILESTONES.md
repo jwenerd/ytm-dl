@@ -2,7 +2,7 @@
 
 [<- README](README.md)
 
-`Updated: 2026-12-01` | `Plays: 69,348` | `Hours: 6,994.7h` | `Artists: 4,724` | `Unlocked: 4,770`
+`Updated: 2026-12-01` | `Plays: 69,349` | `Hours: 6,994.7h` | `Artists: 4,724` | `Unlocked: 4,770`
 
 ---
 
@@ -16,28 +16,29 @@
 ### Artist Signals (14d)
 | Artist | Type | 14d Plays | Tracks | Context |
 |---|---|---:|---:|---|
-| Acid Pauli | `BREAKOUT` | 44 | 35 | First 30d |
+| Acid Pauli | `BREAKOUT` | 29 | 25 | First 30d |
 | The Sweet Enoughs | `SURGE` | 25 | 20 | 12.1x vs 90d |
-| ProleteR | `SURGE` | 19 | 19 | 9.3x vs 90d |
-| Bonobo | `SURGE` | 18 | 18 | 2.7x vs 90d |
+| ProleteR | `SURGE` | 19 | 19 | 10.0x vs 90d |
 | The Country Gentlemen | `SURGE` | 17 | 17 | 8.4x vs 90d |
 | L'Eclair | `BREAKOUT` | 14 | 14 | First 30d |
+| Octave Cat | `SURGE` | 14 | 14 | 5.7x vs 90d |
 
 ### Album Binges & Taste Phases
 - `ALBUM` **Live In Japan** — The Country Gentlemen (16 plays, 16 tracks / 7d)
 - `ALBUM` **Marshmallow** — The Sweet Enoughs (15 plays, 10 tracks / 7d)
 - `ALBUM` **Cross** — Justice (15 plays, 9 tracks / 7d)
-- `PHASE` **Instrumental Hip-Hop** (8.6x baseline, 23 plays) · **Electro Swing** (7.9x baseline, 21 plays) · **Hip-Hop** (5.8x baseline, 23 plays) · **Lounge** (5.2x baseline, 29 plays)
+- `PHASE` **Instrumental Hip-Hop** (9.4x baseline, 23 plays) · **Electro Swing** (8.6x baseline, 21 plays) · **Hip-Hop** (6.4x baseline, 23 plays) · **Modal Jazz** (5.7x baseline, 14 plays)
 
 ---
 
 ## Discovery & Radar Scoreboard
 
-`Tracking Since: 2026-11-29` | `Radar Hits: 0` | `Radar Likes: 0` | `Shelf Hits: 27` | `Hit Rate: 0.0%`
+`Tracking Since: 2026-11-29` | `Radar Hits: 0` | `Radar Likes: 0` | `Shelf Hits: 28` | `Hit Rate: 0.0%`
 
 ### Recent Recommendation Hits
 | Date | Source | Track | Notes |
 |---|---|---|---|
+| 2026-12-01 | `discover_mix` | [Walk Like a Motherfucker](https://music.youtube.com/watch?v=vAinn3PSo88) — Ghost Funk Orchestra | - |
 | 2026-11-30 | `discover_mix` | [Quiero Despertar](https://music.youtube.com/watch?v=6NeRnJMgAPI) — Rodrigo Gallardo | - |
 | 2026-11-30 | `discover_mix` | [Ojos Bonitos](https://music.youtube.com/watch?v=I8EFQgRsOcA) — Mahumen | - |
 | 2026-11-29 | `albums_for_you` | [À bout de souffle (Breathless)](https://music.youtube.com/browse/MPREb_2Tthi7mXhr8) — Martial Solal | - |
@@ -52,7 +53,6 @@
 | 2026-11-29 | `quick_picks` | [Outside Voice](https://music.youtube.com/watch?v=SFAMLxWL1Ts) — Surprise Chef | - |
 | 2026-11-29 | `discover_mix` | [October](https://music.youtube.com/watch?v=9WNCJx0KAbg) — Okonski | - |
 | 2026-11-29 | `your_daily_discover` | [North Cormorant Obscurity](https://music.youtube.com/watch?v=Mnf1yfYOwUE) — Rykard | - |
-| 2026-11-29 | `discover_mix` | [New York Herald Tribune (Bande originale du film "À bout de souffle")](https://music.youtube.com/watch?v=35ZI2pR5spw) — Martial Solal | - |
 
 ---
 
@@ -66,7 +66,7 @@
 | **Gramatik** — 50 plays | `HOT` | `[#########-] 49/50` | 1 play |
 | **The Avalanches** — 25 tracks | `HOT` | `[#########-] 24/25` | 1 track |
 | **El Búho** — 25 tracks | `HOT` | `[#########-] 22/25` | 3 tracks |
-| **Changes — Tony Rice** — 10 plays | `DUSTY` | `[########--] 8/10` | 2 plays (124d idle) |
+| **Changes — Tony Rice** — 10 plays | `DUSTY` | `[########--] 8/10` | 2 plays (125d idle) |
 | **One Toke Over the Line — Brewer & Shipley** — 20 plays | `TRACK` | `[########--] 18/20` | 2 plays |
 | **Hank Mobley** — 25 plays | `SMALL` | `[#########-] 22/25` | 3 plays |
 
@@ -113,7 +113,7 @@
 
 | Metric | Value | Date / Period |
 |---|---:|---|
-| Total Plays | 69,348 | Since 2024-01 |
+| Total Plays | 69,349 | Since 2024-01 |
 | Total Hours | 6,994.7h | Since 2024-01 |
 | Unique Artists | 4,724 | Since 2024-01 |
 | Longest Streak | 153 days | Ended 2026-09-22 |
