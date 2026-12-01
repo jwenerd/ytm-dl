@@ -2,7 +2,7 @@
 
 [<- README](README.md)
 
-`Updated: 2026-12-01` | `Plays: 69,349` | `Hours: 6,994.7h` | `Artists: 4,724` | `Unlocked: 4,770`
+`Updated: 2026-12-01` | `Plays: 69,368` | `Hours: 6,996.1h` | `Artists: 4,724` | `Unlocked: 4,772`
 
 ---
 
@@ -20,39 +20,39 @@
 | The Sweet Enoughs | `SURGE` | 25 | 20 | 12.1x vs 90d |
 | ProleteR | `SURGE` | 19 | 19 | 10.0x vs 90d |
 | The Country Gentlemen | `SURGE` | 17 | 17 | 8.4x vs 90d |
+| Omni Gardens | `SURGE` | 15 | 14 | 4.9x vs 90d |
 | L'Eclair | `BREAKOUT` | 14 | 14 | First 30d |
-| Octave Cat | `SURGE` | 14 | 14 | 5.7x vs 90d |
 
 ### Album Binges & Taste Phases
 - `ALBUM` **Live In Japan** — The Country Gentlemen (16 plays, 16 tracks / 7d)
 - `ALBUM` **Marshmallow** — The Sweet Enoughs (15 plays, 10 tracks / 7d)
 - `ALBUM` **Cross** — Justice (15 plays, 9 tracks / 7d)
-- `PHASE` **Instrumental Hip-Hop** (9.4x baseline, 23 plays) · **Electro Swing** (8.6x baseline, 21 plays) · **Hip-Hop** (6.4x baseline, 23 plays) · **Modal Jazz** (5.7x baseline, 14 plays)
+- `PHASE` **Instrumental Hip-Hop** (9.1x baseline, 23 plays) · **Electro Swing** (8.3x baseline, 21 plays) · **Hip-Hop** (6.2x baseline, 23 plays) · **New Age** (5.9x baseline, 26 plays)
 
 ---
 
 ## Discovery & Radar Scoreboard
 
-`Tracking Since: 2026-11-29` | `Radar Hits: 0` | `Radar Likes: 0` | `Shelf Hits: 28` | `Hit Rate: 0.0%`
+`Tracking Since: 2026-11-29` | `Radar Hits: 0` | `Radar Likes: 0` | `Shelf Hits: 37` | `Hit Rate: 0.0%`
 
 ### Recent Recommendation Hits
 | Date | Source | Track | Notes |
 |---|---|---|---|
 | 2026-12-01 | `discover_mix` | [Walk Like a Motherfucker](https://music.youtube.com/watch?v=vAinn3PSo88) — Ghost Funk Orchestra | - |
+| 2026-12-01 | `discover_mix` | [Sunday Robe](https://music.youtube.com/watch?v=RDvBfoF5tIM) — Omni Gardens | - |
+| 2026-12-01 | `discover_mix` | [Salt Lamp](https://music.youtube.com/watch?v=4tO9-Xpipww) — Omni Gardens | - |
+| 2026-12-01 | `discover_mix` | [Patchouli](https://music.youtube.com/watch?v=PDtDPEM4MrU) — Omni Gardens | - |
+| 2026-12-01 | `discover_mix` | [Paperback Book](https://music.youtube.com/watch?v=r8JqiKIha7Q) — Omni Gardens | - |
+| 2026-12-01 | `discover_mix` | [Our Backyard Fern](https://music.youtube.com/watch?v=lenPspFYMGk) — Omni Gardens | - |
+| 2026-12-01 | `quick_picks` | [Lucky Rosemary](https://music.youtube.com/watch?v=Pu1GqxWRtZY) — Omni Gardens | - |
+| 2026-12-01 | `discover_mix` | [Honeywisp](https://music.youtube.com/watch?v=qyzr_m81u74) — Omni Gardens | - |
+| 2026-12-01 | `quick_picks` | [Grassland](https://music.youtube.com/watch?v=0zZgdznH7zI) — Omni Gardens | - |
+| 2026-12-01 | `discover_mix` | [Autumn Haze](https://music.youtube.com/watch?v=j8LaZkvgR0c) — Omni Gardens | - |
 | 2026-11-30 | `discover_mix` | [Quiero Despertar](https://music.youtube.com/watch?v=6NeRnJMgAPI) — Rodrigo Gallardo | - |
 | 2026-11-30 | `discover_mix` | [Ojos Bonitos](https://music.youtube.com/watch?v=I8EFQgRsOcA) — Mahumen | - |
 | 2026-11-29 | `albums_for_you` | [À bout de souffle (Breathless)](https://music.youtube.com/browse/MPREb_2Tthi7mXhr8) — Martial Solal | - |
 | 2026-11-29 | `discover_mix` | [Wind Or Vertigo](https://music.youtube.com/watch?v=JGySHufn_FE) — Okonski | - |
 | 2026-11-29 | `discover_mix` | [Vista](https://music.youtube.com/watch?v=2U-bqgCp5HU) — Okonski | - |
-| 2026-11-29 | `your_daily_discover` | [Sweet Echo](https://music.youtube.com/watch?v=XuuL0rvMxOM) — Ezra Collective | - |
-| 2026-11-29 | `discover_mix` | [Summer Storm](https://music.youtube.com/watch?v=FIdXtnL_amw) — Okonski | - |
-| 2026-11-29 | `discover_mix` | [Space 1](https://music.youtube.com/watch?v=Hi_XFhNmaY0) — Nala Sinephro | - |
-| 2026-11-29 | `your_daily_discover` | [Shrimp Dance](https://music.youtube.com/watch?v=AGFeW3HOjZE) — Hiroshi Suzuki | - |
-| 2026-11-29 | `discover_mix` | [Setting Off](https://music.youtube.com/watch?v=ZOhZ0eGiIq4) — Sven Wunder | - |
-| 2026-11-29 | `discover_mix` | [Penny](https://music.youtube.com/watch?v=PZy15EY2uzI) — Okonski | - |
-| 2026-11-29 | `quick_picks` | [Outside Voice](https://music.youtube.com/watch?v=SFAMLxWL1Ts) — Surprise Chef | - |
-| 2026-11-29 | `discover_mix` | [October](https://music.youtube.com/watch?v=9WNCJx0KAbg) — Okonski | - |
-| 2026-11-29 | `your_daily_discover` | [North Cormorant Obscurity](https://music.youtube.com/watch?v=Mnf1yfYOwUE) — Rykard | - |
 
 ---
 
@@ -60,10 +60,10 @@
 
 | Target | Tag | Progress | Remaining |
 |---|---|---|---:|
-| **Library** — 7,000h | `HOT` | `[#########-] 6,994/7,000h` | 6h |
+| **Library** — 7,000h | `HOT` | `[#########-] 6,996/7,000h` | 4h |
+| **Omni Gardens** — 25 plays | `HOT` | `[#########-] 23/25` | 2 plays |
 | **Lagartijeando** — 25 plays | `HOT` | `[#########-] 23/25` | 2 plays |
 | **Long Cool Woman (In a Black Dress) (1999 Remaster) — The Hollies** — 10 plays | `HOT` | `[#########-] 9/10` | 1 play |
-| **Gramatik** — 50 plays | `HOT` | `[#########-] 49/50` | 1 play |
 | **The Avalanches** — 25 tracks | `HOT` | `[#########-] 24/25` | 1 track |
 | **El Búho** — 25 tracks | `HOT` | `[#########-] 22/25` | 3 tracks |
 | **Changes — Tony Rice** — 10 plays | `DUSTY` | `[########--] 8/10` | 2 plays (125d idle) |
@@ -76,6 +76,8 @@
 
 | Date | Type | Milestone |
 |---|---|---|
+| 2026-12-01 | `DISCOVERY` | **Discover Shelves** — 35 hits |
+| 2026-12-01 | `DISCOVERY` | **Discover Shelves** — 30 hits |
 | 2026-11-30 | `ARTIST` | **The Hollies** — 25 plays |
 | 2026-11-30 | `ALBUM` | **The Album — ABBA** — 25 plays |
 | 2026-11-29 | `CATALOG` | **4,700** unique artists |
@@ -104,8 +106,6 @@
 | 2026-11-05 | `ARTIST` | **Grateful Dead** — 850 plays |
 | 2026-11-05 | `TRACK` | **Loose Lucy — Grateful Dead** — 10 plays |
 | 2026-11-02 | `DEPTH` | **The Disco Biscuits** — 75 unique tracks |
-| 2026-11-02 | `ALBUM` | **Pablo Honey — Radiohead** — 25 plays |
-| 2026-11-01 | `TRACK` | **Kodachrome — Paul Simon** — 80 plays |
 
 ---
 
@@ -113,8 +113,8 @@
 
 | Metric | Value | Date / Period |
 |---|---:|---|
-| Total Plays | 69,349 | Since 2024-01 |
-| Total Hours | 6,994.7h | Since 2024-01 |
+| Total Plays | 69,368 | Since 2024-01 |
+| Total Hours | 6,996.1h | Since 2024-01 |
 | Unique Artists | 4,724 | Since 2024-01 |
 | Longest Streak | 153 days | Ended 2026-09-22 |
 | Peak Day | 502 plays | 2024-08-20 |

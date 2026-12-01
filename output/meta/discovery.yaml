@@ -1,5 +1,16 @@
 badges: {}
 hits:
+  0zZgdznH7zI:
+    artist: Omni Gardens
+    first_played_date: '2026-12-01'
+    kind: shelf_song
+    liked_date: ''
+    pitched_date: '2026-09-23'
+    same_day: false
+    source: quick_picks
+    tier: shelf
+    title: Grassland
+    url: https://music.youtube.com/watch?v=0zZgdznH7zI
   25GeKyakiGM:
     artist: The Sweet Enoughs
     first_played_date: '2026-11-29'
@@ -44,6 +55,17 @@ hits:
     tier: shelf
     title: Bully Ball
     url: https://music.youtube.com/watch?v=3Kc5DytlnMI
+  4tO9-Xpipww:
+    artist: Omni Gardens
+    first_played_date: '2026-12-01'
+    kind: shelf_song
+    liked_date: ''
+    pitched_date: '2026-09-13'
+    same_day: false
+    source: discover_mix
+    tier: shelf
+    title: Salt Lamp
+    url: https://music.youtube.com/watch?v=4tO9-Xpipww
   6NeRnJMgAPI:
     artist: Rodrigo Gallardo
     first_played_date: '2026-11-30'
@@ -187,6 +209,17 @@ hits:
     tier: shelf
     title: Mountain Top
     url: https://music.youtube.com/watch?v=P6RehBjC9E4
+  PDtDPEM4MrU:
+    artist: Omni Gardens
+    first_played_date: '2026-12-01'
+    kind: shelf_song
+    liked_date: ''
+    pitched_date: '2026-11-05'
+    same_day: false
+    source: discover_mix
+    tier: shelf
+    title: Patchouli
+    url: https://music.youtube.com/watch?v=PDtDPEM4MrU
   PZy15EY2uzI:
     artist: Okonski
     first_played_date: '2026-11-29'
@@ -198,6 +231,28 @@ hits:
     tier: shelf
     title: Penny
     url: https://music.youtube.com/watch?v=PZy15EY2uzI
+  Pu1GqxWRtZY:
+    artist: Omni Gardens
+    first_played_date: '2026-12-01'
+    kind: shelf_song
+    liked_date: ''
+    pitched_date: '2026-09-13'
+    same_day: false
+    source: quick_picks
+    tier: shelf
+    title: Lucky Rosemary
+    url: https://music.youtube.com/watch?v=Pu1GqxWRtZY
+  RDvBfoF5tIM:
+    artist: Omni Gardens
+    first_played_date: '2026-12-01'
+    kind: shelf_song
+    liked_date: ''
+    pitched_date: '2026-11-14'
+    same_day: false
+    source: discover_mix
+    tier: shelf
+    title: Sunday Robe
+    url: https://music.youtube.com/watch?v=RDvBfoF5tIM
   RuawDdIuaPw:
     artist: Okonski
     first_played_date: '2026-11-29'
@@ -253,6 +308,17 @@ hits:
     tier: shelf
     title: Ballerina
     url: https://music.youtube.com/watch?v=bDj3_B51f-U
+  j8LaZkvgR0c:
+    artist: Omni Gardens
+    first_played_date: '2026-12-01'
+    kind: shelf_song
+    liked_date: ''
+    pitched_date: '2026-11-05'
+    same_day: false
+    source: discover_mix
+    tier: shelf
+    title: Autumn Haze
+    url: https://music.youtube.com/watch?v=j8LaZkvgR0c
   k2D7txqmPaQ:
     artist: The Sweet Enoughs
     first_played_date: '2026-11-29'
@@ -286,6 +352,17 @@ hits:
     tier: shelf
     title: Canton Electric
     url: https://music.youtube.com/watch?v=laNhmHbpBYQ
+  lenPspFYMGk:
+    artist: Omni Gardens
+    first_played_date: '2026-12-01'
+    kind: shelf_song
+    liked_date: ''
+    pitched_date: '2026-09-26'
+    same_day: false
+    source: discover_mix
+    tier: shelf
+    title: Our Backyard Fern
+    url: https://music.youtube.com/watch?v=lenPspFYMGk
   pMBl1sfqPVo:
     artist: Nathaniel Rateliff & The Night Sweats
     first_played_date: '2026-11-29'
@@ -297,6 +374,28 @@ hits:
     tier: shelf
     title: A Little Honey
     url: https://music.youtube.com/watch?v=pMBl1sfqPVo
+  qyzr_m81u74:
+    artist: Omni Gardens
+    first_played_date: '2026-12-01'
+    kind: shelf_song
+    liked_date: ''
+    pitched_date: '2026-10-06'
+    same_day: false
+    source: discover_mix
+    tier: shelf
+    title: Honeywisp
+    url: https://music.youtube.com/watch?v=qyzr_m81u74
+  r8JqiKIha7Q:
+    artist: Omni Gardens
+    first_played_date: '2026-12-01'
+    kind: shelf_song
+    liked_date: ''
+    pitched_date: '2026-09-26'
+    same_day: false
+    source: discover_mix
+    tier: shelf
+    title: Paperback Book
+    url: https://music.youtube.com/watch?v=r8JqiKIha7Q
   vAinn3PSo88:
     artist: Ghost Funk Orchestra
     first_played_date: '2026-12-01'
@@ -311,7 +410,7 @@ hits:
 meta:
   schema_version: 1
   tracking_started_at: '2026-11-29'
-  updated_at: '2026-12-01T13:19:31.560394+00:00'
+  updated_at: '2026-12-01T19:19:32.394957+00:00'
 radar_picks:
   -6kWvdgbkoM:
     artist: The Allman Brothers Band

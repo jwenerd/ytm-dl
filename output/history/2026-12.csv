@@ -1,4 +1,23 @@
 title,artists,album,inLibrary,likeStatus,duration,duration_seconds,videoId,played_at,run_id
+Julius,Phish,LivePhish 07/06/98,False,INDIFFERENT,9:42,582,TZbqOSaVumc,2026-12-01T00:00:00Z,gh-7168
+Golgi Apparatus,Phish,LivePhish 07/06/98,False,INDIFFERENT,5:52,352,PIaGoqOiuR0,2026-12-01T00:00:00Z,gh-7168
+Maze,Phish,LivePhish 07/06/98,False,INDIFFERENT,12:04,724,EyaaNzkKjHg,2026-12-01T00:00:00Z,gh-7168
+Roggae,Phish,LivePhish 07/06/98,False,INDIFFERENT,8:29,509,1uE_AtA3PZU,2026-12-01T00:00:00Z,gh-7168
+Train Song,Phish,LivePhish 07/06/98,False,INDIFFERENT,3:33,213,nt3l-vE4iV4,2026-12-01T00:00:00Z,gh-7168
+Autumn Haze,Omni Gardens,Golden Pear,False,INDIFFERENT,3:26,206,j8LaZkvgR0c,2026-12-01T00:00:00Z,gh-7168
+Sunday Robe,Omni Gardens,Golden Pear,False,INDIFFERENT,3:05,185,RDvBfoF5tIM,2026-12-01T00:00:00Z,gh-7168
+Honeywisp,Omni Gardens,Golden Pear,False,INDIFFERENT,3:12,192,qyzr_m81u74,2026-12-01T00:00:00Z,gh-7168
+Lucky Rosemary,Omni Gardens,Golden Pear,False,INDIFFERENT,3:16,196,Pu1GqxWRtZY,2026-12-01T00:00:00Z,gh-7168
+Plant Shop,Omni Gardens,Golden Pear,False,INDIFFERENT,1:29,89,1YoBtEQJ0Cs,2026-12-01T00:00:00Z,gh-7168
+Paperback Book,Omni Gardens,Golden Pear,False,INDIFFERENT,2:34,154,r8JqiKIha7Q,2026-12-01T00:00:00Z,gh-7168
+Our Backyard Fern,Omni Gardens,Golden Pear,False,INDIFFERENT,2:29,149,lenPspFYMGk,2026-12-01T00:00:00Z,gh-7168
+Salt Lamp,Omni Gardens,Golden Pear,False,INDIFFERENT,4:07,247,4tO9-Xpipww,2026-12-01T00:00:00Z,gh-7168
+Patchouli,Omni Gardens,Golden Pear,False,INDIFFERENT,2:43,163,PDtDPEM4MrU,2026-12-01T00:00:00Z,gh-7168
+Grassland,Omni Gardens,Golden Pear,False,INDIFFERENT,2:57,177,0zZgdznH7zI,2026-12-01T00:00:00Z,gh-7168
+Wild Marionberries,Omni Gardens,Golden Pear,False,INDIFFERENT,3:20,200,lAMmDLZWbmM,2026-12-01T00:00:00Z,gh-7168
+Rain Jacket,Omni Gardens,Golden Pear,False,INDIFFERENT,2:55,175,niU1NXpncVU,2026-12-01T00:00:00Z,gh-7168
+Blood Moon,Ghost Funk Orchestra,Night Walker / Death Waltz,False,INDIFFERENT,3:18,198,Zom-jtoWiBA,2026-12-01T00:00:00Z,gh-7168
+Your Man's No Good,Ghost Funk Orchestra,A New Kind Of Love,False,INDIFFERENT,3:19,199,c-Jeg2id47A,2026-12-01T00:00:00Z,gh-7168
 Walk Like a Motherfucker,Ghost Funk Orchestra,Walk Like a Motherfucker,False,INDIFFERENT,3:11,191,vAinn3PSo88,2026-12-01T00:00:00Z,gh-7166
 title,artist,album,inLibrary,likeStatus,duration,duration_seconds,video_id,,commit:5c97d16a
 title,artist,album,inLibrary,likeStatus,duration,duration_seconds,link,,commit:5c97d16a
