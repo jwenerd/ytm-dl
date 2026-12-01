@@ -1,4 +1,24 @@
 title,artists,album,inLibrary,likeStatus,duration,duration_seconds,videoId,played_at,run_id
+Santa Rosa de los Andes,Lagartijeando,Cardos Rodando,False,INDIFFERENT,3:33,213,ZS-SeGAbwbs,2026-11-30T00:00:00Z,gh-7163
+Juku (feat. Rumbo Tumba),El Búho,Balance,False,INDIFFERENT,4:10,250,nwmOE7h0_t4,2026-11-30T00:00:00Z,gh-7163
+Gracias a la Mañana,Rodrigo Gallardo,FuerzAndina,False,INDIFFERENT,3:59,239,M3WLmYXIwEY,2026-11-30T00:00:00Z,gh-7163
+Quiero Despertar,Rodrigo Gallardo,Indómita,False,INDIFFERENT,5:23,323,6NeRnJMgAPI,2026-11-30T00:00:00Z,gh-7163
+Gone Clear,William Tyler,Modern Country,False,INDIFFERENT,6:08,368,J30bzqM4kCg,2026-11-30T00:00:00Z,gh-7163
+No Depression In Heaven,The Carter Family,"No Depression: What It Sounds Like, Vol. 1",False,INDIFFERENT,2:54,174,LuzL8AL9t_g,2026-11-30T00:00:00Z,gh-7163
+Video Killed The Radio Star,The Buggles,The Age Of Plastic,False,INDIFFERENT,4:14,254,qGBohd0V2Mo,2026-11-30T00:00:00Z,gh-7163
+"Yes Sir, I Can Boogie",Baccara,Baccara,False,INDIFFERENT,4:36,276,Q9_6Se3Lri8,2026-11-30T00:00:00Z,gh-7163
+Rich Girl,"Daryl Hall, John Oates",Bigger Than Both Of Us,True,LIKE,2:23,143,IL_LiGCV82g,2026-11-30T00:00:00Z,gh-7163
+Break My Stride,Matthew Wilder,I Don't Speak The Language,False,INDIFFERENT,3:05,185,UhLDA4Wr2GU,2026-11-30T00:00:00Z,gh-7163
+(Sittin' On) the Dock of the Bay,Otis Redding,The Dock of the Bay,False,INDIFFERENT,2:47,167,Zu5chXCp1Ag,2026-11-30T00:00:00Z,gh-7163
+Brown Eyed Girl,Van Morrison,Blowin' Your Mind!,False,INDIFFERENT,3:07,187,nEQmbFWnQeE,2026-11-30T00:00:00Z,gh-7163
+Sunny,Boney M.,Take The Heat Off Me,False,INDIFFERENT,4:03,243,aNKGUaWb0kE,2026-11-30T00:00:00Z,gh-7163
+Long Cool Woman (In a Black Dress) (1999 Remaster),The Hollies,Distant Light (Expanded Edition),False,INDIFFERENT,3:20,200,zqBCGmqgbHU,2026-11-30T00:00:00Z,gh-7163
+Take A Chance On Me,ABBA,The Album,False,INDIFFERENT,4:04,244,DkkQ8dCPiwA,2026-11-30T00:00:00Z,gh-7163
+I Want You Back,Jackson 5,Diana Ross Presents The Jackson 5,False,INDIFFERENT,2:57,177,UvynvnxZJ3Q,2026-11-30T00:00:00Z,gh-7163
+You Make My Dreams (Come True),"Daryl Hall, John Oates",Voices,False,INDIFFERENT,3:11,191,E4CZuj7solw,2026-11-30T00:00:00Z,gh-7163
+Tube,Phish,"2004-06-24 Deer Creek Music Center - Noblesville, IN alac16",False,LIKE,12:41,761,_M6kb28XNTo,2026-11-30T00:00:00Z,gh-7163
+Zeit Loschen,"Acid Pauli, Nannue Tipitier",Get Lost V Mixed by Acid Pauli,False,INDIFFERENT,4:41,281,FYWk39ChrgM,2026-11-30T00:00:00Z,gh-7163
+Ojos Bonitos,Mahumen,EP02,False,INDIFFERENT,6:16,376,I8EFQgRsOcA,2026-11-30T00:00:00Z,gh-7163
 Yembele (Mixed),Samba Mapangala,"Sunflower Sound System: Floating Points, Four Tet, Ben UFO, Avalon Emerson at Head Trip 2026 (DJ Mix)",False,INDIFFERENT,3:40,220,sWF_QzirC1Q,2026-11-30T00:00:00Z,gh-7160
 "ID3 (from Sunflower Sound System: Floating Points, Four Tet, Ben UFO, Avalon Emerson at Head Trip 2026) [Mixed]",ID,"Sunflower Sound System: Floating Points, Four Tet, Ben UFO, Avalon Emerson at Head Trip 2026 (DJ Mix)",False,INDIFFERENT,4:14,254,WZIiJxMfwIU,2026-11-30T00:00:00Z,gh-7160
 Evening (Mixed),Mr. YT,"Sunflower Sound System: Floating Points, Four Tet, Ben UFO, Avalon Emerson at Head Trip 2026 (DJ Mix)",False,INDIFFERENT,4:08,248,G_MDeVP5abE,2026-11-30T00:00:00Z,gh-7160
@@ -622,7 +642,3 @@ El Ultimo Hombre,Skinshape,Chapman's Pool,False,INDIFFERENT,2:57,177,mJ5QFV8k0vM
 Together We Win,Skinshape,Chapman's Pool,False,INDIFFERENT,3:57,237,KNxbawW-bP4,2026-11-01T00:00:00Z,gh-7024
 Underwater,Skinshape,Chapman's Pool,False,INDIFFERENT,3:17,197,YZPeBc3OVos,2026-11-01T00:00:00Z,gh-7024
 Beyond Pluto,Skinshape,Chapman's Pool,False,INDIFFERENT,4:21,261,Y6A6RCY5VnI,2026-11-01T00:00:00Z,gh-7024
-title,artist,album,inLibrary,likeStatus,duration,duration_seconds,video_id,,commit:5c97d16a
-title,artist,album,inLibrary,likeStatus,duration,duration_seconds,link,,commit:5c97d16a
-title,artist,album,inLibrary,likeStatus,duration,duration_seconds,video_id,,gh-85
-title,artist,album,inLibrary,likeStatus,duration,duration_seconds,link,,commit:bbb614e9

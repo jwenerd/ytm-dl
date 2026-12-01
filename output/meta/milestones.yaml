@@ -2,8 +2,8 @@ meta:
   first_history_date: '2024-01-13'
   last_history_date: '2026-11-30'
   schema_version: 1
-  total_unlocked: 4768
-  updated_at: '2026-11-30T19:19:32.772475+00:00'
+  total_unlocked: 4770
+  updated_at: '2026-12-01T04:19:33.833539+00:00'
 records:
   longest_streak_days: 153
   longest_streak_end: '2026-09-22'
@@ -5072,6 +5072,12 @@ unlocked:
     category: album_plays
     date: '2026-05-21'
     entity: That Much Closer to the Sun — Abakus
+    threshold: 25
+  album:the album:abba:25:
+    backfilled: false
+    category: album_plays
+    date: '2026-11-30'
+    entity: The Album — ABBA
     threshold: 25
   album:the aleph:ivan the tolerable:25:
     backfilled: true
@@ -15632,6 +15638,12 @@ unlocked:
     category: artist_plays
     date: '2026-05-11'
     entity: The Highwaymen
+    threshold: 25
+  artist:the hollies:plays:25:
+    backfilled: false
+    category: artist_plays
+    date: '2026-11-30'
+    entity: The Hollies
     threshold: 25
   artist:the hot club of san francisco:plays:25:
     backfilled: true

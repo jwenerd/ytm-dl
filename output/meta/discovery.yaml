@@ -44,6 +44,17 @@ hits:
     tier: shelf
     title: Bully Ball
     url: https://music.youtube.com/watch?v=3Kc5DytlnMI
+  6NeRnJMgAPI:
+    artist: Rodrigo Gallardo
+    first_played_date: '2026-11-30'
+    kind: shelf_song
+    liked_date: ''
+    pitched_date: '2026-10-02'
+    same_day: false
+    source: discover_mix
+    tier: shelf
+    title: Quiero Despertar
+    url: https://music.youtube.com/watch?v=6NeRnJMgAPI
   9WNCJx0KAbg:
     artist: Okonski
     first_played_date: '2026-11-29'
@@ -110,6 +121,17 @@ hits:
     tier: shelf
     title: In Mind
     url: https://music.youtube.com/watch?v=Hu12jG6F7oM
+  I8EFQgRsOcA:
+    artist: Mahumen
+    first_played_date: '2026-11-30'
+    kind: shelf_song
+    liked_date: ''
+    pitched_date: '2026-09-15'
+    same_day: false
+    source: discover_mix
+    tier: shelf
+    title: Ojos Bonitos
+    url: https://music.youtube.com/watch?v=I8EFQgRsOcA
   JGySHufn_FE:
     artist: Okonski
     first_played_date: '2026-11-29'
@@ -278,7 +300,7 @@ hits:
 meta:
   schema_version: 1
   tracking_started_at: '2026-11-29'
-  updated_at: '2026-11-30T10:19:39.181009+00:00'
+  updated_at: '2026-12-01T04:19:28.618373+00:00'
 radar_picks:
   -gaGJWuExjo:
     artist: ProleteR

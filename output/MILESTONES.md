@@ -2,7 +2,7 @@
 
 [<- README](README.md)
 
-`Updated: 2026-11-30` | `Plays: 69,328` | `Hours: 6,993.2h` | `Artists: 4,719` | `Unlocked: 4,768`
+`Updated: 2026-11-30` | `Plays: 69,348` | `Hours: 6,994.7h` | `Artists: 4,724` | `Unlocked: 4,770`
 
 ---
 
@@ -16,7 +16,7 @@
 ### Artist Signals (14d)
 | Artist | Type | 14d Plays | Tracks | Context |
 |---|---|---:|---:|---|
-| Acid Pauli | `BREAKOUT` | 43 | 34 | First 30d |
+| Acid Pauli | `BREAKOUT` | 44 | 35 | First 30d |
 | The Sweet Enoughs | `SURGE` | 25 | 20 | 12.1x vs 90d |
 | ProleteR | `SURGE` | 19 | 19 | 9.3x vs 90d |
 | Bonobo | `SURGE` | 18 | 18 | 2.7x vs 90d |
@@ -27,17 +27,19 @@
 - `ALBUM` **Live In Japan** — The Country Gentlemen (16 plays, 16 tracks / 7d)
 - `ALBUM` **Marshmallow** — The Sweet Enoughs (15 plays, 10 tracks / 7d)
 - `ALBUM` **Cross** — Justice (15 plays, 9 tracks / 7d)
-- `PHASE` **Instrumental Hip-Hop** (8.9x baseline, 23 plays) · **Electro Swing** (8.2x baseline, 21 plays) · **Hip-Hop** (6.0x baseline, 23 plays) · **Lounge** (5.4x baseline, 29 plays)
+- `PHASE` **Instrumental Hip-Hop** (8.6x baseline, 23 plays) · **Electro Swing** (7.9x baseline, 21 plays) · **Hip-Hop** (5.8x baseline, 23 plays) · **Lounge** (5.2x baseline, 29 plays)
 
 ---
 
 ## Discovery & Radar Scoreboard
 
-`Tracking Since: 2026-11-29` | `Radar Hits: 0` | `Radar Likes: 0` | `Shelf Hits: 25` | `Hit Rate: 0.0%`
+`Tracking Since: 2026-11-29` | `Radar Hits: 0` | `Radar Likes: 0` | `Shelf Hits: 27` | `Hit Rate: 0.0%`
 
 ### Recent Recommendation Hits
 | Date | Source | Track | Notes |
 |---|---|---|---|
+| 2026-11-30 | `discover_mix` | [Quiero Despertar](https://music.youtube.com/watch?v=6NeRnJMgAPI) — Rodrigo Gallardo | - |
+| 2026-11-30 | `discover_mix` | [Ojos Bonitos](https://music.youtube.com/watch?v=I8EFQgRsOcA) — Mahumen | - |
 | 2026-11-29 | `albums_for_you` | [À bout de souffle (Breathless)](https://music.youtube.com/browse/MPREb_2Tthi7mXhr8) — Martial Solal | - |
 | 2026-11-29 | `discover_mix` | [Wind Or Vertigo](https://music.youtube.com/watch?v=JGySHufn_FE) — Okonski | - |
 | 2026-11-29 | `discover_mix` | [Vista](https://music.youtube.com/watch?v=2U-bqgCp5HU) — Okonski | - |
@@ -51,8 +53,6 @@
 | 2026-11-29 | `discover_mix` | [October](https://music.youtube.com/watch?v=9WNCJx0KAbg) — Okonski | - |
 | 2026-11-29 | `your_daily_discover` | [North Cormorant Obscurity](https://music.youtube.com/watch?v=Mnf1yfYOwUE) — Rykard | - |
 | 2026-11-29 | `discover_mix` | [New York Herald Tribune (Bande originale du film "À bout de souffle")](https://music.youtube.com/watch?v=35ZI2pR5spw) — Martial Solal | - |
-| 2026-11-29 | `discover_mix` | [Mountain Top](https://music.youtube.com/watch?v=P6RehBjC9E4) — Cowode, Walterwarm | - |
-| 2026-11-29 | `discover_mix` | [Marshmallow](https://music.youtube.com/watch?v=Mk5gfhXTlHA) — The Sweet Enoughs | - |
 
 ---
 
@@ -60,12 +60,12 @@
 
 | Target | Tag | Progress | Remaining |
 |---|---|---|---:|
-| **Library** — 7,000h | `HOT` | `[#########-] 6,993/7,000h` | 7h |
+| **Library** — 7,000h | `HOT` | `[#########-] 6,994/7,000h` | 6h |
+| **Lagartijeando** — 25 plays | `HOT` | `[#########-] 23/25` | 2 plays |
+| **Long Cool Woman (In a Black Dress) (1999 Remaster) — The Hollies** — 10 plays | `HOT` | `[#########-] 9/10` | 1 play |
 | **Gramatik** — 50 plays | `HOT` | `[#########-] 49/50` | 1 play |
-| **The Avalanches** — 25 plays | `HOT` | `[#########-] 24/25` | 1 play |
-| **Call to Arms — Sturgill Simpson** — 50 plays | `HOT` | `[#########-] 49/50` | 1 play |
-| **ProleteR** — 25 tracks | `HOT` | `[#########-] 22/25` | 3 tracks |
-| **Daft Punk** — 25 tracks | `HOT` | `[########--] 21/25` | 4 tracks |
+| **The Avalanches** — 25 tracks | `HOT` | `[#########-] 24/25` | 1 track |
+| **El Búho** — 25 tracks | `HOT` | `[#########-] 22/25` | 3 tracks |
 | **Changes — Tony Rice** — 10 plays | `DUSTY` | `[########--] 8/10` | 2 plays (124d idle) |
 | **One Toke Over the Line — Brewer & Shipley** — 20 plays | `TRACK` | `[########--] 18/20` | 2 plays |
 | **Hank Mobley** — 25 plays | `SMALL` | `[#########-] 22/25` | 3 plays |
@@ -76,6 +76,8 @@
 
 | Date | Type | Milestone |
 |---|---|---|
+| 2026-11-30 | `ARTIST` | **The Hollies** — 25 plays |
+| 2026-11-30 | `ALBUM` | **The Album — ABBA** — 25 plays |
 | 2026-11-29 | `CATALOG` | **4,700** unique artists |
 | 2026-11-29 | `ALBUM` | **Nathaniel Rateliff & The Night Sweats — Nathaniel Rateliff & The Night Sweats** — 75 plays |
 | 2026-11-29 | `ARTIST` | **Justice** — 30 hours |
@@ -104,8 +106,6 @@
 | 2026-11-02 | `DEPTH` | **The Disco Biscuits** — 75 unique tracks |
 | 2026-11-02 | `ALBUM` | **Pablo Honey — Radiohead** — 25 plays |
 | 2026-11-01 | `TRACK` | **Kodachrome — Paul Simon** — 80 plays |
-| 2026-11-01 | `ALBUM` | **Goodbye Yellow Brick Road — Elton John** — 75 plays |
-| 2026-11-01 | `TRACK` | **Killin' It — Foxy Shazam** — 10 plays |
 
 ---
 
@@ -113,9 +113,9 @@
 
 | Metric | Value | Date / Period |
 |---|---:|---|
-| Total Plays | 69,328 | Since 2024-01 |
-| Total Hours | 6,993.2h | Since 2024-01 |
-| Unique Artists | 4,719 | Since 2024-01 |
+| Total Plays | 69,348 | Since 2024-01 |
+| Total Hours | 6,994.7h | Since 2024-01 |
+| Unique Artists | 4,724 | Since 2024-01 |
 | Longest Streak | 153 days | Ended 2026-09-22 |
 | Peak Day | 502 plays | 2024-08-20 |
 | Peak Week | 2,219 plays | 2026-W27 |
