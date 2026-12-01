@@ -2,7 +2,7 @@
 
 [<- README](README.md)
 
-`Updated: 2026-11-30` | `Plays: 69,348` | `Hours: 6,994.7h` | `Artists: 4,724` | `Unlocked: 4,770`
+`Updated: 2026-12-01` | `Plays: 69,348` | `Hours: 6,994.7h` | `Artists: 4,724` | `Unlocked: 4,770`
 
 ---
 
