@@ -2,12 +2,12 @@ title: My Supermix
 mood_chip: Home
 playlist_id: RDTMAK5uy_kset8DisdE7LSD4TNjEVvrKRTmG7a56sY
 description: A mix of songs that span all your tastes. Always updating.
-featured_artists: Joe Pass, Grateful Dead, Kenny Rogers, Ruby Rushton
+featured_artists: Foxy Shazam, Fallgrapp, Hall & Oates, Nathaniel Rateliff
 author: YouTube Music
 year: '2026'
-total_unique_tracks: 12752
-new_tracks_latest_run: 51
+total_unique_tracks: 12848
+new_tracks_latest_run: 96
 latest_batch_size: 500
 first_captured: '2026-11-29T08:35:13Z'
-last_updated: '2026-11-30T10:19:21Z'
-run_id: gh-7157
+last_updated: '2026-12-01T10:19:46Z'
+run_id: gh-7165
