@@ -10,16 +10,16 @@
 
 ## ⚡ Shifting Now (Past 2 Weeks vs. 6-Month Baseline)
 
-- **Rising Artists:** **Acid Pauli** (5.6% vs. 0.2%, `+5.4pp`) · **The Sweet Enoughs** (4.8% vs. 0.1%, `+4.7pp`) · **ProleteR** (3.8% vs. 0.1%, `+3.7pp`)
+- **Rising Artists:** **Acid Pauli** (5.5% vs. 0.2%, `+5.3pp`) · **The Sweet Enoughs** (4.8% vs. 0.1%, `+4.7pp`) · **ProleteR** (3.8% vs. 0.1%, `+3.7pp`)
 - **Cooling Artists:** **loscil** (0.0% vs. 1.9%, `-1.9pp`) · **Phish** (1.5% vs. 2.9%, `-1.4pp`) · **Mac DeMarco** (0.0% vs. 1.2%, `-1.2pp`)
-- **Rising:** **hypnotic** (26.6% vs. 9.9%, `+16.7pp`) · **Electronic & Downtempo** (28.2% vs. 12.3%, `+15.9pp`) · **lush** (15.9% vs. 2.6%, `+13.3pp`)
-- **Cooling:** **Rock** (3.9% vs. 17.9%, `-14.0pp`) · **Folk & Bluegrass** (7.3% vs. 20.2%, `-12.9pp`) · **Country & Americana** (6.5% vs. 13.2%, `-6.7pp`)
+- **Rising:** **hypnotic** (26.2% vs. 9.9%, `+16.3pp`) · **Electronic & Downtempo** (27.8% vs. 12.3%, `+15.5pp`) · **lush** (15.7% vs. 2.6%, `+13.1pp`)
+- **Cooling:** **Rock** (3.9% vs. 17.9%, `-14.0pp`) · **Folk & Bluegrass** (8.7% vs. 20.2%, `-11.5pp`) · **Country & Americana** (6.4% vs. 13.2%, `-6.8pp`)
 
 ---
 
 ## Past 2 Weeks
 
-`2026-11-18 → 2026-12-01` · **286** artists · **383/525** plays tagged (73%) · threshold: ≥ 8 plays
+`2026-11-18 → 2026-12-01` · **294** artists · **389/531** plays tagged (73%) · threshold: ≥ 8 plays
 
 ### Artists
 
@@ -32,16 +32,16 @@ xychart-beta horizontal
 ```
 
 <details>
-<summary>Artists Breakdown (top 25 of 40 qualifying · 246 below 3 plays hidden)</summary>
+<summary>Artists Breakdown (top 25 of 40 qualifying · 254 below 3 plays hidden)</summary>
 
 | Artist | Plays | Share | Δ vs. 6m | Hours | Tracks | Genre |
 | :--- | ---: | ---: | ---: | ---: | ---: | :--- |
-| Acid Pauli | 29 | 5.6% | +5.4pp | 2.4h | 25 | Electronic & Downtempo |
+| Acid Pauli | 29 | 5.5% | +5.3pp | 2.4h | 25 | Electronic & Downtempo |
 | The Sweet Enoughs | 25 | 4.8% | +4.7pp | 1.6h | 20 | Jazz |
 | ProleteR | 20 | 3.8% | +3.7pp | 1.1h | 20 | Hip-Hop |
-| Justice | 18 | 3.5% | +2.7pp | 1.2h | 12 | Electronic & Downtempo |
-| Bonobo | 17 | 3.3% | +2.9pp | 1.0h | 17 | Electronic & Downtempo |
-| The Country Gentlemen | 17 | 3.3% | +3.2pp | 0.9h | 17 | Folk & Bluegrass |
+| Justice | 18 | 3.4% | +2.6pp | 1.2h | 12 | Electronic & Downtempo |
+| Bonobo | 17 | 3.2% | +2.8pp | 1.0h | 17 | Electronic & Downtempo |
+| The Country Gentlemen | 17 | 3.2% | +3.1pp | 0.9h | 17 | Folk & Bluegrass |
 | Omni Gardens | 15 | 2.9% | +2.8pp | 0.7h | 14 | Ambient |
 | Octave Cat | 14 | 2.7% | +2.6pp | 1.7h | 14 | Jazz |
 | L'Eclair | 14 | 2.7% | +2.6pp | 0.9h | 14 | Funk |
@@ -71,7 +71,7 @@ xychart-beta horizontal
     title "Top Genres — Past 2 Weeks"
     x-axis ["Electronic & Downtempo", "Jazz", "Ambient", "Folk & Bluegrass", "Country & Americana", "Soul & R&B", "Hip-Hop", "Funk", "Jam Band", "Rock"]
     y-axis "Plays" 0 --> 125
-    bar [108, 66, 43, 28, 25, 24, 24, 19, 17, 15]
+    bar [108, 66, 43, 34, 25, 24, 24, 19, 17, 15]
 ```
 
 <details>
@@ -79,14 +79,14 @@ xychart-beta horizontal
 
 | Genre | Plays | Share | Δ vs. 6m | Hours | Artists | Top Artists |
 | :--- | ---: | ---: | ---: | ---: | ---: | :--- |
-| Electronic & Downtempo | 108 | 28.2% | +15.9pp | 7.9h | 32 | Acid Pauli, Justice, Bonobo |
-| Jazz | 66 | 17.2% | +11.4pp | 5.2h | 14 | The Sweet Enoughs, Octave Cat, Okonski |
-| Ambient | 43 | 11.2% | +5.5pp | 2.6h | 11 | Omni Gardens, Green-House, Brian Eno |
-| Folk & Bluegrass | 28 | 7.3% | -12.9pp | 1.5h | 11 | The Country Gentlemen, Tony Rice, Chuck Darwin & the Knuckle Draggers |
-| Country & Americana | 25 | 6.5% | -6.7pp | 1.4h | 14 | Waylon Jennings, Dolly Parton, The Carter Family |
-| Soul & R&B | 24 | 6.3% | +1.2pp | 1.5h | 10 | RAYE, Surprise Chef, Nathaniel Rateliff & The Night Sweats |
-| Hip-Hop | 24 | 6.3% | +4.9pp | 1.3h | 4 | ProleteR, tomcbumpz, Chinese Man |
-| Funk | 19 | 5.0% | +2.4pp | 1.2h | 3 | L'Eclair, Ghost Funk Orchestra, Vulfpeck |
+| Electronic & Downtempo | 108 | 27.8% | +15.5pp | 7.9h | 32 | Acid Pauli, Justice, Bonobo |
+| Jazz | 66 | 17.0% | +11.2pp | 5.2h | 14 | The Sweet Enoughs, Octave Cat, Okonski |
+| Ambient | 43 | 11.1% | +5.4pp | 2.6h | 11 | Omni Gardens, Green-House, Brian Eno |
+| Folk & Bluegrass | 34 | 8.7% | -11.5pp | 1.8h | 19 | The Country Gentlemen, The Tony Rice Unit, Tony Rice |
+| Country & Americana | 25 | 6.4% | -6.8pp | 1.4h | 14 | Waylon Jennings, Dolly Parton, The Carter Family |
+| Soul & R&B | 24 | 6.2% | +1.1pp | 1.5h | 10 | RAYE, Surprise Chef, Nathaniel Rateliff & The Night Sweats |
+| Hip-Hop | 24 | 6.2% | +4.8pp | 1.3h | 4 | ProleteR, tomcbumpz, Chinese Man |
+| Funk | 19 | 4.9% | +2.3pp | 1.2h | 3 | L'Eclair, Ghost Funk Orchestra, Vulfpeck |
 | Jam Band | 17 | 4.4% | -3.4pp | 2.7h | 3 | Phish, Grateful Dead, The Disco Biscuits |
 | Rock | 15 | 3.9% | -14.0pp | 1.3h | 6 | Ivan the Tolerable, Simian, J.J. Cale |
 | Pop | 9 | 2.3% | -1.6pp | 0.6h | 7 | Elton John, Mariah Carey, Nancy Sinatra |
@@ -98,39 +98,39 @@ xychart-beta horizontal
 ```mermaid
 xychart-beta horizontal
     title "Top Subgenres — Past 2 Weeks"
-    x-axis ["Downtempo", "New Age", "Lounge", "Psychedelic Electronic", "Tech House", "Ambient", "Bluegrass", "Exotica", "Nu Jazz", "Instrumental Hip-Hop"]
+    x-axis ["Downtempo", "Bluegrass", "New Age", "Lounge", "Psychedelic Electronic", "Tech House", "Ambient", "Exotica", "Nu Jazz", "Instrumental Hip-Hop"]
     y-axis "Plays" 0 --> 104
-    bar [90, 31, 30, 29, 29, 28, 27, 25, 24, 24]
+    bar [90, 32, 31, 30, 29, 29, 28, 25, 24, 24]
 ```
 
 <details>
-<summary>Subgenres Breakdown (top 25 of 42 qualifying · 162 below 2% / 3 plays hidden)</summary>
+<summary>Subgenres Breakdown (top 25 of 42 qualifying · 166 below 2% / 3 plays hidden)</summary>
 
 | Subgenre | Plays | Share | Δ vs. 6m | Hours | Artists | Top Artists |
 | :--- | ---: | ---: | ---: | ---: | ---: | :--- |
-| Downtempo | 90 | 23.5% | +15.5pp | 6.6h | 17 | Acid Pauli, The Sweet Enoughs, Bonobo |
-| New Age | 31 | 8.1% | +7.4pp | 1.8h | 3 | Omni Gardens, Green-House, Hiroshi Yoshimura |
-| Lounge | 30 | 7.8% | +6.9pp | 1.9h | 4 | The Sweet Enoughs, Eric Hilton, Piero Piccioni |
-| Psychedelic Electronic | 29 | 7.6% | +7.4pp | 2.4h | 1 | Acid Pauli |
-| Tech House | 29 | 7.6% | +7.2pp | 2.4h | 1 | Acid Pauli |
-| Ambient | 28 | 7.3% | +4.6pp | 1.7h | 9 | Green-House, Brian Eno, 36 |
-| Bluegrass | 27 | 7.0% | -5.7pp | 1.4h | 8 | The Country Gentlemen, Dolly Parton, Tony Rice |
-| Exotica | 25 | 6.5% | +6.4pp | 1.6h | 1 | The Sweet Enoughs |
-| Nu Jazz | 24 | 6.3% | +5.3pp | 1.5h | 4 | Bonobo, Ezra Collective, Floating Points |
-| Instrumental Hip-Hop | 24 | 6.3% | +5.2pp | 1.3h | 3 | ProleteR, Ours Samplus, tomcbumpz |
-| Jazz-Funk | 23 | 6.0% | +4.4pp | 2.4h | 4 | Octave Cat, Surprise Chef, Sven Wunder |
-| Krautrock | 23 | 6.0% | +4.0pp | 1.9h | 2 | L'Eclair, Ivan the Tolerable |
+| Downtempo | 90 | 23.1% | +15.1pp | 6.6h | 17 | Acid Pauli, The Sweet Enoughs, Bonobo |
+| Bluegrass | 32 | 8.2% | -4.5pp | 1.7h | 16 | The Country Gentlemen, Dolly Parton, Tony Rice |
+| New Age | 31 | 8.0% | +7.3pp | 1.8h | 3 | Omni Gardens, Green-House, Hiroshi Yoshimura |
+| Lounge | 30 | 7.7% | +6.8pp | 1.9h | 4 | The Sweet Enoughs, Eric Hilton, Piero Piccioni |
+| Psychedelic Electronic | 29 | 7.5% | +7.3pp | 2.4h | 1 | Acid Pauli |
+| Tech House | 29 | 7.5% | +7.1pp | 2.4h | 1 | Acid Pauli |
+| Ambient | 28 | 7.2% | +4.5pp | 1.7h | 9 | Green-House, Brian Eno, 36 |
+| Exotica | 25 | 6.4% | +6.3pp | 1.6h | 1 | The Sweet Enoughs |
+| Nu Jazz | 24 | 6.2% | +5.2pp | 1.5h | 4 | Bonobo, Ezra Collective, Floating Points |
+| Instrumental Hip-Hop | 24 | 6.2% | +5.1pp | 1.3h | 3 | ProleteR, Ours Samplus, tomcbumpz |
+| Jazz-Funk | 23 | 5.9% | +4.3pp | 2.4h | 4 | Octave Cat, Surprise Chef, Sven Wunder |
+| Krautrock | 23 | 5.9% | +3.9pp | 1.9h | 2 | L'Eclair, Ivan the Tolerable |
+| Traditional Country | 23 | 5.9% | +3.8pp | 1.2h | 4 | The Country Gentlemen, The Carter Family, Hank Williams |
 | Psychedelic Rock | 22 | 5.7% | -5.3pp | 2.7h | 3 | Ivan the Tolerable, Phish, Grateful Dead |
 | Electro Swing | 22 | 5.7% | +5.3pp | 1.2h | 3 | ProleteR, Parov Stelar, Gramatik |
-| Traditional Country | 22 | 5.7% | +3.6pp | 1.2h | 3 | The Country Gentlemen, The Carter Family, Hank Williams |
-| Trip Hop | 21 | 5.5% | +3.0pp | 1.2h | 4 | Bonobo, Ours Samplus, Chinese Man |
-| Boom Bap | 20 | 5.2% | +4.9pp | 1.1h | 1 | ProleteR |
-| Drone | 20 | 5.2% | +1.2pp | 1.1h | 5 | Omni Gardens, 36, Tim Hecker |
-| Dance-Punk | 19 | 5.0% | +4.0pp | 1.3h | 2 | Justice, LCD Soundsystem |
-| French House | 19 | 5.0% | +3.9pp | 1.3h | 2 | Justice, Daft Punk |
-| Progressive Bluegrass | 19 | 5.0% | -1.1pp | 1.0h | 3 | The Country Gentlemen, The Tony Rice Unit, Nickel Creek |
-| Electro House | 18 | 4.7% | +3.7pp | 1.2h | 1 | Justice |
-| Americana | 17 | 4.4% | -9.7pp | 1.3h | 7 | Grateful Dead, John R. Miller, Nathaniel Rateliff & The Night Sweats |
+| Progressive Bluegrass | 22 | 5.7% | -0.4pp | 1.2h | 5 | The Country Gentlemen, The Tony Rice Unit, Nickel Creek |
+| Trip Hop | 21 | 5.4% | +2.9pp | 1.2h | 4 | Bonobo, Ours Samplus, Chinese Man |
+| Boom Bap | 20 | 5.1% | +4.8pp | 1.1h | 1 | ProleteR |
+| Drone | 20 | 5.1% | +1.1pp | 1.1h | 5 | Omni Gardens, 36, Tim Hecker |
+| Dance-Punk | 19 | 4.9% | +3.9pp | 1.3h | 2 | Justice, LCD Soundsystem |
+| French House | 19 | 4.9% | +3.8pp | 1.3h | 2 | Justice, Daft Punk |
+| Americana | 18 | 4.6% | -9.5pp | 1.4h | 8 | Grateful Dead, John R. Miller, Nathaniel Rateliff & The Night Sweats |
+| Electro House | 18 | 4.6% | +3.6pp | 1.2h | 1 | Justice |
 | Folktronica | 15 | 3.9% | +2.7pp | 1.1h | 6 | Rodrigo Gallardo, El Búho, Lagartijeando |
 | Soundscape | 15 | 3.9% | +3.8pp | 0.7h | 1 | Omni Gardens |
 
@@ -143,37 +143,37 @@ xychart-beta horizontal
     title "Top Moods — Past 2 Weeks"
     x-axis ["hypnotic", "lush", "groovy", "trippy", "energetic", "quirky", "peaceful", "upbeat", "atmospheric", "breezy"]
     y-axis "Plays" 0 --> 118
-    bar [102, 61, 49, 45, 39, 32, 31, 30, 28, 27]
+    bar [102, 61, 49, 45, 39, 32, 31, 30, 28, 28]
 ```
 
 <details>
-<summary>Moods Breakdown (top 25 of 46 qualifying · 82 below 2% / 3 plays hidden)</summary>
+<summary>Moods Breakdown (top 25 of 46 qualifying · 87 below 2% / 3 plays hidden)</summary>
 
 | Mood | Plays | Share | Δ vs. 6m | Hours | Artists | Top Artists |
 | :--- | ---: | ---: | ---: | ---: | ---: | :--- |
-| hypnotic | 102 | 26.6% | +16.7pp | 8.2h | 25 | Acid Pauli, Bonobo, L'Eclair |
-| lush | 61 | 15.9% | +13.3pp | 3.8h | 8 | The Sweet Enoughs, Omni Gardens, Green-House |
-| groovy | 49 | 12.8% | +6.9pp | 3.9h | 17 | Octave Cat, L'Eclair, Surprise Chef |
-| trippy | 45 | 11.7% | +6.3pp | 4.0h | 5 | Acid Pauli, Ivan the Tolerable, Grateful Dead |
-| energetic | 39 | 10.2% | -1.4pp | 3.3h | 9 | Justice, Phish, Ezra Collective |
-| quirky | 32 | 8.4% | +6.2pp | 2.6h | 3 | Acid Pauli, Simian, Piero Umiliani |
-| peaceful | 31 | 8.1% | +6.1pp | 1.8h | 3 | Omni Gardens, Green-House, Hiroshi Yoshimura |
-| upbeat | 30 | 7.8% | +5.2pp | 1.6h | 9 | ProleteR, Les Paul, Prince Buster |
-| atmospheric | 28 | 7.3% | +1.0pp | 1.8h | 8 | Bonobo, Rodrigo Gallardo, William Tyler |
-| breezy | 27 | 7.0% | +4.9pp | 1.7h | 3 | The Sweet Enoughs, Tom Misch, Richard Houghten |
-| relaxing | 25 | 6.5% | +5.6pp | 1.6h | 1 | The Sweet Enoughs |
-| acoustic | 23 | 6.0% | -4.1pp | 1.2h | 5 | The Country Gentlemen, The Carter Family, The Tony Rice Unit |
-| soulful | 21 | 5.5% | -2.0pp | 1.3h | 8 | Okonski, Nathaniel Rateliff & The Night Sweats, Jo.Ke |
-| cinematic | 21 | 5.5% | +1.8pp | 1.2h | 11 | Surprise Chef, 36, Ghost Funk Orchestra |
-| vintage | 21 | 5.5% | +2.6pp | 1.1h | 2 | ProleteR, Daniele Luppi |
-| bouncy | 20 | 5.2% | +4.8pp | 1.1h | 1 | ProleteR |
-| spirited | 20 | 5.2% | +1.8pp | 1.1h | 2 | The Country Gentlemen, Dolly Parton |
-| dreamy | 19 | 5.0% | +2.7pp | 1.1h | 4 | Omni Gardens, Jo.Ke, Boards of Canada |
-| harmonious | 19 | 5.0% | +2.4pp | 1.0h | 3 | The Country Gentlemen, Blue Highway, The Hollies |
-| funky | 18 | 4.7% | -0.1pp | 2.0h | 4 | Octave Cat, Vulfpeck, The Walias |
-| grimy | 18 | 4.7% | +3.8pp | 1.2h | 1 | Justice |
-| pumping | 18 | 4.7% | +3.8pp | 1.2h | 1 | Justice |
-| warm | 18 | 4.7% | -2.5pp | 1.2h | 5 | Okonski, El Búho, Tony Rice |
+| hypnotic | 102 | 26.2% | +16.3pp | 8.2h | 25 | Acid Pauli, Bonobo, L'Eclair |
+| lush | 61 | 15.7% | +13.1pp | 3.8h | 8 | The Sweet Enoughs, Omni Gardens, Green-House |
+| groovy | 49 | 12.6% | +6.7pp | 3.9h | 17 | Octave Cat, L'Eclair, Surprise Chef |
+| trippy | 45 | 11.6% | +6.2pp | 4.0h | 5 | Acid Pauli, Ivan the Tolerable, Grateful Dead |
+| energetic | 39 | 10.0% | -1.6pp | 3.3h | 9 | Justice, Phish, Ezra Collective |
+| quirky | 32 | 8.2% | +6.0pp | 2.6h | 3 | Acid Pauli, Simian, Piero Umiliani |
+| peaceful | 31 | 8.0% | +6.0pp | 1.8h | 3 | Omni Gardens, Green-House, Hiroshi Yoshimura |
+| upbeat | 30 | 7.7% | +5.1pp | 1.6h | 9 | ProleteR, Les Paul, Prince Buster |
+| atmospheric | 28 | 7.2% | +0.9pp | 1.8h | 8 | Bonobo, Rodrigo Gallardo, William Tyler |
+| breezy | 28 | 7.2% | +5.1pp | 1.8h | 4 | The Sweet Enoughs, Tom Misch, Richard Houghten |
+| relaxing | 25 | 6.4% | +5.5pp | 1.6h | 1 | The Sweet Enoughs |
+| acoustic | 25 | 6.4% | -3.7pp | 1.3h | 6 | The Country Gentlemen, The Carter Family, The Tony Rice Unit |
+| soulful | 22 | 5.7% | -1.8pp | 1.4h | 9 | Okonski, Nathaniel Rateliff & The Night Sweats, Jo.Ke |
+| cinematic | 21 | 5.4% | +1.7pp | 1.2h | 11 | Surprise Chef, 36, Ghost Funk Orchestra |
+| spirited | 21 | 5.4% | +2.0pp | 1.2h | 3 | The Country Gentlemen, Dolly Parton, Doyle Lawson |
+| vintage | 21 | 5.4% | +2.5pp | 1.1h | 2 | ProleteR, Daniele Luppi |
+| bouncy | 20 | 5.1% | +4.7pp | 1.1h | 1 | ProleteR |
+| harmonious | 20 | 5.1% | +2.5pp | 1.1h | 4 | The Country Gentlemen, Blue Highway, The Hollies |
+| dreamy | 19 | 4.9% | +2.6pp | 1.1h | 4 | Omni Gardens, Jo.Ke, Boards of Canada |
+| funky | 18 | 4.6% | -0.2pp | 2.0h | 4 | Octave Cat, Vulfpeck, The Walias |
+| grimy | 18 | 4.6% | +3.7pp | 1.2h | 1 | Justice |
+| pumping | 18 | 4.6% | +3.7pp | 1.2h | 1 | Justice |
+| warm | 18 | 4.6% | -2.6pp | 1.2h | 5 | Okonski, El Búho, Tony Rice |
 | playful | 17 | 4.4% | -3.2pp | 1.7h | 7 | Phish, Vulfpeck, Les Paul |
 | psychedelic | 17 | 4.4% | +2.8pp | 1.1h | 2 | L'Eclair, Ghost Funk Orchestra |
 
@@ -183,7 +183,7 @@ xychart-beta horizontal
 
 ## Past Month
 
-`2026-11-02 → 2026-12-01` · **347** artists · **472/660** plays tagged (72%) · threshold: ≥ 10 plays
+`2026-11-02 → 2026-12-01` · **355** artists · **478/666** plays tagged (72%) · threshold: ≥ 10 plays
 
 ### Artists
 
@@ -196,20 +196,20 @@ xychart-beta horizontal
 ```
 
 <details>
-<summary>Artists Breakdown (top 25 of 45 qualifying · 302 below 3 plays hidden)</summary>
+<summary>Artists Breakdown (top 25 of 45 qualifying · 310 below 3 plays hidden)</summary>
 
 | Artist | Plays | Share | Δ vs. 6m | Hours | Tracks | Genre |
 | :--- | ---: | ---: | ---: | ---: | ---: | :--- |
-| Acid Pauli | 44 | 6.8% | +6.6pp | 3.3h | 35 | Electronic & Downtempo |
-| The Sweet Enoughs | 25 | 3.9% | +3.8pp | 1.6h | 20 | Jazz |
+| Acid Pauli | 44 | 6.7% | +6.5pp | 3.3h | 35 | Electronic & Downtempo |
+| The Sweet Enoughs | 25 | 3.8% | +3.7pp | 1.6h | 20 | Jazz |
 | Bonobo | 22 | 3.4% | +3.0pp | 1.3h | 22 | Electronic & Downtempo |
 | ProleteR | 20 | 3.1% | +3.0pp | 1.1h | 20 | Hip-Hop |
 | Green-House | 18 | 2.8% | +2.6pp | 1.2h | 11 | Ambient |
 | Justice | 18 | 2.8% | +2.0pp | 1.2h | 12 | Electronic & Downtempo |
 | The Country Gentlemen | 17 | 2.6% | +2.5pp | 0.9h | 17 | Folk & Bluegrass |
 | Omni Gardens | 15 | 2.3% | +2.2pp | 0.7h | 14 | Ambient |
-| Octave Cat | 14 | 2.2% | +2.1pp | 1.7h | 14 | Jazz |
-| L'Eclair | 14 | 2.2% | +2.1pp | 0.9h | 14 | Funk |
+| Octave Cat | 14 | 2.1% | +2.0pp | 1.7h | 14 | Jazz |
+| L'Eclair | 14 | 2.1% | +2.0pp | 0.9h | 14 | Funk |
 | Grateful Dead | 10 | 1.5% | 0.0pp | 0.8h | 9 | Jam Band |
 | DJ Frane | 10 | 1.5% | +1.5pp | 0.6h | 10 | Hip-Hop |
 | Okonski | 10 | 1.5% | +1.4pp | 0.6h | 9 | Jazz |
@@ -233,9 +233,9 @@ xychart-beta horizontal
 ```mermaid
 xychart-beta horizontal
     title "Top Genres — Past Month"
-    x-axis ["Electronic & Downtempo", "Jazz", "Ambient", "Hip-Hop", "Jam Band", "Folk & Bluegrass", "Country & Americana", "Soul & R&B", "Rock", "Funk"]
+    x-axis ["Electronic & Downtempo", "Jazz", "Ambient", "Folk & Bluegrass", "Hip-Hop", "Jam Band", "Country & Americana", "Soul & R&B", "Rock", "Funk"]
     y-axis "Plays" 0 --> 175
-    bar [152, 69, 48, 34, 31, 29, 26, 25, 21, 21]
+    bar [152, 69, 48, 35, 34, 31, 26, 25, 21, 21]
 ```
 
 <details>
@@ -243,14 +243,14 @@ xychart-beta horizontal
 
 | Genre | Plays | Share | Δ vs. 6m | Hours | Artists | Top Artists |
 | :--- | ---: | ---: | ---: | ---: | ---: | :--- |
-| Electronic & Downtempo | 152 | 32.2% | +19.9pp | 13.8h | 41 | Acid Pauli, Bonobo, Justice |
-| Jazz | 69 | 14.6% | +8.8pp | 5.5h | 16 | The Sweet Enoughs, Octave Cat, Okonski |
-| Ambient | 48 | 10.2% | +4.5pp | 2.9h | 11 | Green-House, Omni Gardens, Brian Eno |
-| Hip-Hop | 34 | 7.2% | +5.8pp | 1.9h | 5 | ProleteR, DJ Frane, tomcbumpz |
-| Jam Band | 31 | 6.6% | -1.2pp | 4.7h | 4 | Grateful Dead, The Disco Biscuits, Phish |
-| Folk & Bluegrass | 29 | 6.1% | -14.1pp | 1.6h | 11 | The Country Gentlemen, Bob Dylan, Tony Rice |
-| Country & Americana | 26 | 5.5% | -7.7pp | 1.5h | 14 | John R. Miller, Waylon Jennings, Dolly Parton |
-| Soul & R&B | 25 | 5.3% | +0.2pp | 1.5h | 11 | RAYE, Surprise Chef, Nathaniel Rateliff & The Night Sweats |
+| Electronic & Downtempo | 152 | 31.8% | +19.5pp | 13.8h | 41 | Acid Pauli, Bonobo, Justice |
+| Jazz | 69 | 14.4% | +8.6pp | 5.5h | 16 | The Sweet Enoughs, Octave Cat, Okonski |
+| Ambient | 48 | 10.0% | +4.3pp | 2.9h | 11 | Green-House, Omni Gardens, Brian Eno |
+| Folk & Bluegrass | 35 | 7.3% | -12.9pp | 1.9h | 19 | The Country Gentlemen, Bob Dylan, The Tony Rice Unit |
+| Hip-Hop | 34 | 7.1% | +5.7pp | 1.9h | 5 | ProleteR, DJ Frane, tomcbumpz |
+| Jam Band | 31 | 6.5% | -1.3pp | 4.7h | 4 | Grateful Dead, The Disco Biscuits, Phish |
+| Country & Americana | 26 | 5.4% | -7.8pp | 1.5h | 14 | John R. Miller, Waylon Jennings, Dolly Parton |
+| Soul & R&B | 25 | 5.2% | +0.1pp | 1.5h | 11 | RAYE, Surprise Chef, Nathaniel Rateliff & The Night Sweats |
 | Rock | 21 | 4.4% | -13.5pp | 1.7h | 11 | Ivan the Tolerable, Gorillaz, Simian |
 | Funk | 21 | 4.4% | +1.8pp | 1.3h | 5 | L'Eclair, Ghost Funk Orchestra, Vulfpeck |
 
@@ -261,38 +261,38 @@ xychart-beta horizontal
 ```mermaid
 xychart-beta horizontal
     title "Top Subgenres — Past Month"
-    x-axis ["Downtempo", "Psychedelic Electronic", "Tech House", "Ambient", "New Age", "Trip Hop", "Instrumental Hip-Hop", "Krautrock", "Lounge", "Psychedelic Rock"]
+    x-axis ["Downtempo", "Psychedelic Electronic", "Tech House", "Ambient", "New Age", "Bluegrass", "Trip Hop", "Instrumental Hip-Hop", "Krautrock", "Lounge"]
     y-axis "Plays" 0 --> 149
-    bar [129, 44, 44, 42, 36, 34, 34, 32, 32, 31]
+    bar [129, 44, 44, 42, 36, 35, 34, 34, 32, 32]
 ```
 
 <details>
-<summary>Subgenres Breakdown (top 25 of 42 qualifying · 188 below 2% / 3 plays hidden)</summary>
+<summary>Subgenres Breakdown (top 25 of 42 qualifying · 192 below 2% / 3 plays hidden)</summary>
 
 | Subgenre | Plays | Share | Δ vs. 6m | Hours | Artists | Top Artists |
 | :--- | ---: | ---: | ---: | ---: | ---: | :--- |
-| Downtempo | 129 | 27.3% | +19.3pp | 9.3h | 22 | Acid Pauli, The Sweet Enoughs, Bonobo |
-| Psychedelic Electronic | 44 | 9.3% | +9.1pp | 3.3h | 1 | Acid Pauli |
-| Tech House | 44 | 9.3% | +8.9pp | 3.3h | 1 | Acid Pauli |
-| Ambient | 42 | 8.9% | +6.2pp | 2.6h | 10 | Green-House, Mecánica Clásica, Brian Eno |
-| New Age | 36 | 7.6% | +6.9pp | 2.2h | 3 | Green-House, Omni Gardens, Hiroshi Yoshimura |
-| Trip Hop | 34 | 7.2% | +4.7pp | 5.0h | 9 | Bonobo, Gorillaz, Thievery Corporation |
-| Instrumental Hip-Hop | 34 | 7.2% | +6.1pp | 1.9h | 4 | ProleteR, DJ Frane, Ours Samplus |
-| Krautrock | 32 | 6.8% | +4.8pp | 2.4h | 3 | L'Eclair, Mecánica Clásica, Ivan the Tolerable |
-| Lounge | 32 | 6.8% | +5.9pp | 2.0h | 5 | The Sweet Enoughs, Thievery Corporation, Eric Hilton |
-| Psychedelic Rock | 31 | 6.6% | -4.4pp | 3.5h | 4 | Grateful Dead, Phish, Ivan the Tolerable |
-| Nu Jazz | 31 | 6.6% | +5.6pp | 2.0h | 5 | Bonobo, Floating Points, Ezra Collective |
-| Bluegrass | 30 | 6.4% | -6.3pp | 1.8h | 9 | The Country Gentlemen, Jerry Garcia, Dolly Parton |
-| Exotica | 25 | 5.3% | +5.2pp | 1.6h | 1 | The Sweet Enoughs |
-| Jazz-Funk | 23 | 4.9% | +3.3pp | 2.4h | 4 | Octave Cat, Surprise Chef, Sven Wunder |
-| Americana | 23 | 4.9% | -9.2pp | 1.7h | 7 | Grateful Dead, John R. Miller, Nathaniel Rateliff & The Night Sweats |
-| Electro Swing | 22 | 4.7% | +4.3pp | 1.2h | 3 | ProleteR, Parov Stelar, Gramatik |
-| Traditional Country | 22 | 4.7% | +2.6pp | 1.2h | 3 | The Country Gentlemen, The Carter Family, Hank Williams |
+| Downtempo | 129 | 27.0% | +19.0pp | 9.3h | 22 | Acid Pauli, The Sweet Enoughs, Bonobo |
+| Psychedelic Electronic | 44 | 9.2% | +9.0pp | 3.3h | 1 | Acid Pauli |
+| Tech House | 44 | 9.2% | +8.8pp | 3.3h | 1 | Acid Pauli |
+| Ambient | 42 | 8.8% | +6.1pp | 2.6h | 10 | Green-House, Mecánica Clásica, Brian Eno |
+| New Age | 36 | 7.5% | +6.8pp | 2.2h | 3 | Green-House, Omni Gardens, Hiroshi Yoshimura |
+| Bluegrass | 35 | 7.3% | -5.4pp | 2.0h | 17 | The Country Gentlemen, Jerry Garcia, Dolly Parton |
+| Trip Hop | 34 | 7.1% | +4.6pp | 5.0h | 9 | Bonobo, Gorillaz, Thievery Corporation |
+| Instrumental Hip-Hop | 34 | 7.1% | +6.0pp | 1.9h | 4 | ProleteR, DJ Frane, Ours Samplus |
+| Krautrock | 32 | 6.7% | +4.7pp | 2.4h | 3 | L'Eclair, Mecánica Clásica, Ivan the Tolerable |
+| Lounge | 32 | 6.7% | +5.8pp | 2.0h | 5 | The Sweet Enoughs, Thievery Corporation, Eric Hilton |
+| Psychedelic Rock | 31 | 6.5% | -4.5pp | 3.5h | 4 | Grateful Dead, Phish, Ivan the Tolerable |
+| Nu Jazz | 31 | 6.5% | +5.5pp | 2.0h | 5 | Bonobo, Floating Points, Ezra Collective |
+| Exotica | 25 | 5.2% | +5.1pp | 1.6h | 1 | The Sweet Enoughs |
+| Americana | 24 | 5.0% | -9.1pp | 1.8h | 8 | Grateful Dead, John R. Miller, Nathaniel Rateliff & The Night Sweats |
+| Jazz-Funk | 23 | 4.8% | +3.2pp | 2.4h | 4 | Octave Cat, Surprise Chef, Sven Wunder |
+| Traditional Country | 23 | 4.8% | +2.7pp | 1.2h | 4 | The Country Gentlemen, The Carter Family, Hank Williams |
+| Electro Swing | 22 | 4.6% | +4.2pp | 1.2h | 3 | ProleteR, Parov Stelar, Gramatik |
+| Progressive Bluegrass | 22 | 4.6% | -1.5pp | 1.2h | 5 | The Country Gentlemen, The Tony Rice Unit, Nickel Creek |
 | Boom Bap | 20 | 4.2% | +3.9pp | 1.1h | 1 | ProleteR |
 | Drone | 20 | 4.2% | +0.2pp | 1.1h | 5 | Omni Gardens, 36, Tim Hecker |
 | Dance-Punk | 19 | 4.0% | +3.0pp | 1.3h | 2 | Justice, LCD Soundsystem |
 | French House | 19 | 4.0% | +2.9pp | 1.3h | 2 | Justice, Daft Punk |
-| Progressive Bluegrass | 19 | 4.0% | -2.1pp | 1.0h | 3 | The Country Gentlemen, The Tony Rice Unit, Nickel Creek |
 | Jam Rock | 18 | 3.8% | -0.1pp | 3.5h | 2 | The Disco Biscuits, Phish |
 | Folktronica | 18 | 3.8% | +2.6pp | 1.3h | 6 | El Búho, Nicola Cruz, Rodrigo Gallardo |
 | Bio-Ambient | 18 | 3.8% | +3.5pp | 1.2h | 1 | Green-House |
@@ -306,39 +306,39 @@ xychart-beta horizontal
     title "Top Moods — Past Month"
     x-axis ["hypnotic", "trippy", "lush", "groovy", "quirky", "energetic", "atmospheric", "peaceful", "upbeat", "soulful"]
     y-axis "Plays" 0 --> 168
-    bar [146, 77, 68, 55, 49, 41, 37, 36, 30, 28]
+    bar [146, 77, 68, 55, 49, 41, 37, 36, 30, 29]
 ```
 
 <details>
-<summary>Moods Breakdown (top 25 of 45 qualifying · 99 below 2% / 3 plays hidden)</summary>
+<summary>Moods Breakdown (top 25 of 47 qualifying · 102 below 2% / 3 plays hidden)</summary>
 
 | Mood | Plays | Share | Δ vs. 6m | Hours | Artists | Top Artists |
 | :--- | ---: | ---: | ---: | ---: | ---: | :--- |
-| hypnotic | 146 | 30.9% | +21.0pp | 12.3h | 30 | Acid Pauli, Bonobo, L'Eclair |
-| trippy | 77 | 16.3% | +10.9pp | 6.2h | 7 | Acid Pauli, Grateful Dead, DJ Frane |
-| lush | 68 | 14.4% | +11.8pp | 4.2h | 9 | The Sweet Enoughs, Green-House, Omni Gardens |
-| groovy | 55 | 11.7% | +5.8pp | 7.2h | 20 | Octave Cat, L'Eclair, Surprise Chef |
-| quirky | 49 | 10.4% | +8.2pp | 3.7h | 4 | Acid Pauli, Gorillaz, Simian |
-| energetic | 41 | 8.7% | -2.9pp | 3.5h | 10 | Justice, Phish, Ezra Collective |
-| atmospheric | 37 | 7.8% | +1.5pp | 2.5h | 12 | Bonobo, Rodrigo Gallardo, William Tyler |
-| peaceful | 36 | 7.6% | +5.6pp | 2.2h | 3 | Green-House, Omni Gardens, Hiroshi Yoshimura |
-| upbeat | 30 | 6.4% | +3.8pp | 1.6h | 9 | ProleteR, Les Paul, Prince Buster |
-| soulful | 28 | 5.9% | -1.6pp | 4.7h | 13 | Okonski, Jerry Garcia, Nathaniel Rateliff & The Night Sweats |
-| breezy | 28 | 5.9% | +3.8pp | 1.8h | 4 | The Sweet Enoughs, Walter Wanderley, Tom Misch |
-| relaxing | 25 | 5.3% | +4.4pp | 1.6h | 1 | The Sweet Enoughs |
-| laid-back | 24 | 5.1% | -0.9pp | 1.5h | 8 | DJ Frane, Surprise Chef, Chet Atkins |
-| acoustic | 23 | 4.9% | -5.2pp | 1.2h | 5 | The Country Gentlemen, The Carter Family, The Tony Rice Unit |
-| warm | 22 | 4.7% | -2.5pp | 1.6h | 7 | Okonski, El Búho, Jerry Garcia |
-| meditative | 22 | 4.7% | +2.8pp | 1.4h | 7 | Mecánica Clásica, Brian Eno, 36 |
-| chilled | 22 | 4.7% | +4.3pp | 1.3h | 1 | Bonobo |
-| cinematic | 22 | 4.7% | +1.0pp | 1.2h | 12 | Surprise Chef, 36, Ghost Funk Orchestra |
+| hypnotic | 146 | 30.5% | +20.6pp | 12.3h | 30 | Acid Pauli, Bonobo, L'Eclair |
+| trippy | 77 | 16.1% | +10.7pp | 6.2h | 7 | Acid Pauli, Grateful Dead, DJ Frane |
+| lush | 68 | 14.2% | +11.6pp | 4.2h | 9 | The Sweet Enoughs, Green-House, Omni Gardens |
+| groovy | 55 | 11.5% | +5.6pp | 7.2h | 20 | Octave Cat, L'Eclair, Surprise Chef |
+| quirky | 49 | 10.3% | +8.1pp | 3.7h | 4 | Acid Pauli, Gorillaz, Simian |
+| energetic | 41 | 8.6% | -3.0pp | 3.5h | 10 | Justice, Phish, Ezra Collective |
+| atmospheric | 37 | 7.7% | +1.4pp | 2.5h | 12 | Bonobo, Rodrigo Gallardo, William Tyler |
+| peaceful | 36 | 7.5% | +5.5pp | 2.2h | 3 | Green-House, Omni Gardens, Hiroshi Yoshimura |
+| upbeat | 30 | 6.3% | +3.7pp | 1.6h | 9 | ProleteR, Les Paul, Prince Buster |
+| soulful | 29 | 6.1% | -1.4pp | 4.7h | 14 | Okonski, Jerry Garcia, Nathaniel Rateliff & The Night Sweats |
+| breezy | 29 | 6.1% | +4.0pp | 1.9h | 5 | The Sweet Enoughs, Walter Wanderley, Tom Misch |
+| relaxing | 25 | 5.2% | +4.3pp | 1.6h | 1 | The Sweet Enoughs |
+| acoustic | 25 | 5.2% | -4.9pp | 1.3h | 6 | The Country Gentlemen, The Carter Family, The Tony Rice Unit |
+| laid-back | 24 | 5.0% | -1.0pp | 1.5h | 8 | DJ Frane, Surprise Chef, Chet Atkins |
+| warm | 22 | 4.6% | -2.6pp | 1.6h | 7 | Okonski, El Búho, Jerry Garcia |
+| meditative | 22 | 4.6% | +2.7pp | 1.4h | 7 | Mecánica Clásica, Brian Eno, 36 |
+| chilled | 22 | 4.6% | +4.2pp | 1.3h | 1 | Bonobo |
+| cinematic | 22 | 4.6% | +0.9pp | 1.2h | 12 | Surprise Chef, 36, Ghost Funk Orchestra |
 | funky | 21 | 4.4% | -0.4pp | 4.1h | 6 | Octave Cat, Pretty Lights The Hot Shit, Vulfpeck |
+| spirited | 21 | 4.4% | +1.0pp | 1.2h | 3 | The Country Gentlemen, Dolly Parton, Doyle Lawson |
 | vintage | 21 | 4.4% | +1.5pp | 1.1h | 2 | ProleteR, Daniele Luppi |
 | groove | 20 | 4.2% | -0.9pp | 1.6h | 13 | Ezra Collective, Ghost Funk Orchestra, Merl Saunders |
 | bouncy | 20 | 4.2% | +3.8pp | 1.1h | 1 | ProleteR |
-| spirited | 20 | 4.2% | +0.8pp | 1.1h | 2 | The Country Gentlemen, Dolly Parton |
+| harmonious | 20 | 4.2% | +1.6pp | 1.1h | 4 | The Country Gentlemen, Blue Highway, The Hollies |
 | improvisational | 19 | 4.0% | -1.8pp | 2.2h | 2 | Grateful Dead, Phish |
-| soothing | 19 | 4.0% | +2.7pp | 1.3h | 2 | Green-House, Hammock |
 
 </details>
 
@@ -346,7 +346,7 @@ xychart-beta horizontal
 
 ## Past 3 Months
 
-`2026-09-03 → 2026-12-01` · **1,705** artists · **4,214/5,388** plays tagged (78%) · threshold: ≥ 85 plays
+`2026-09-03 → 2026-12-01` · **1,706** artists · **4,220/5,394** plays tagged (78%) · threshold: ≥ 85 plays
 
 ### Artists
 
@@ -359,7 +359,7 @@ xychart-beta horizontal
 ```
 
 <details>
-<summary>Artists Breakdown (top 25 of 461 qualifying · 1,244 below 3 plays hidden)</summary>
+<summary>Artists Breakdown (top 25 of 461 qualifying · 1,245 below 3 plays hidden)</summary>
 
 | Artist | Plays | Share | Hours | Tracks | Genre |
 | :--- | ---: | ---: | ---: | ---: | :--- |
@@ -379,7 +379,7 @@ xychart-beta horizontal
 | Flore Laurentienne | 46 | 0.9% | 3.3h | 31 | Classical |
 | Floating Points | 44 | 0.8% | 3.7h | 29 | Electronic & Downtempo |
 | Acid Pauli | 44 | 0.8% | 3.3h | 35 | Electronic & Downtempo |
-| David Grisman | 39 | 0.7% | 2.8h | 21 | Folk & Bluegrass |
+| David Grisman | 40 | 0.7% | 2.9h | 21 | Folk & Bluegrass |
 | The Who | 38 | 0.7% | 2.1h | 32 | Rock |
 | Piero Piccioni | 37 | 0.7% | 1.6h | 34 | Soundtrack |
 | Foxy Shazam | 35 | 0.7% | 2.3h | 22 | Rock |
@@ -397,8 +397,8 @@ xychart-beta horizontal
 xychart-beta horizontal
     title "Top Genres — Past 3 Months"
     x-axis ["Folk & Bluegrass", "Electronic & Downtempo", "Rock", "Jazz", "Jam Band", "Country & Americana", "Ambient", "Classical", "Soul & R&B", "Pop"]
-    y-axis "Plays" 0 --> 1109
-    bar [964, 619, 503, 413, 411, 338, 266, 165, 141, 118]
+    y-axis "Plays" 0 --> 1116
+    bar [970, 619, 503, 413, 411, 338, 266, 165, 141, 118]
 ```
 
 <details>
@@ -406,11 +406,11 @@ xychart-beta horizontal
 
 | Genre | Plays | Share | Hours | Artists | Top Artists |
 | :--- | ---: | ---: | ---: | ---: | :--- |
-| Folk & Bluegrass | 964 | 22.9% | 55.9h | 119 | Bill Staines, John Hartford, The Stanley Brothers |
+| Folk & Bluegrass | 970 | 23.0% | 56.2h | 120 | Bill Staines, John Hartford, The Stanley Brothers |
 | Electronic & Downtempo | 619 | 14.7% | 63.3h | 101 | Justice, Bonobo, Shpongle |
 | Rock | 503 | 11.9% | 40.4h | 64 | Ivan the Tolerable, Ween, The Who |
 | Jazz | 413 | 9.8% | 29.4h | 76 | John Zorn, Bill Frisell, Alfa Mist |
-| Jam Band | 411 | 9.8% | 69.0h | 13 | Phish, Grateful Dead, Jerry Garcia |
+| Jam Band | 411 | 9.7% | 69.0h | 13 | Phish, Grateful Dead, Jerry Garcia |
 | Country & Americana | 338 | 8.0% | 19.0h | 77 | John Prine, Pokey LaFarge, Sturgill Simpson |
 | Ambient | 266 | 6.3% | 26.5h | 41 | Green-House, loscil, Solar Fields |
 | Classical | 165 | 3.9% | 14.3h | 25 | Flore Laurentienne, Johann Sebastian Bach, David Fray |
@@ -425,8 +425,8 @@ xychart-beta horizontal
 xychart-beta horizontal
     title "Top Subgenres — Past 3 Months"
     x-axis ["Bluegrass", "Americana", "Psychedelic Rock", "Downtempo", "Progressive Bluegrass", "Folk Rock", "Old-Time", "Ambient", "Jam Rock", "Funk Rock"]
-    y-axis "Plays" 0 --> 703
-    bar [611, 506, 499, 368, 256, 247, 246, 209, 172, 165]
+    y-axis "Plays" 0 --> 709
+    bar [616, 507, 499, 368, 259, 247, 247, 209, 172, 165]
 ```
 
 <details>
@@ -434,25 +434,25 @@ xychart-beta horizontal
 
 | Subgenre | Plays | Share | Hours | Artists | Top Artists |
 | :--- | ---: | ---: | ---: | ---: | :--- |
-| Bluegrass | 611 | 14.5% | 36.2h | 68 | John Hartford, The Stanley Brothers, David Grisman |
-| Americana | 506 | 12.0% | 35.8h | 77 | Grateful Dead, Bill Frisell, Railroad Earth |
+| Bluegrass | 616 | 14.6% | 36.5h | 69 | John Hartford, The Stanley Brothers, David Grisman |
+| Americana | 507 | 12.0% | 35.8h | 77 | Grateful Dead, Bill Frisell, Railroad Earth |
 | Psychedelic Rock | 499 | 11.8% | 64.5h | 17 | Phish, Grateful Dead, Ivan the Tolerable |
 | Downtempo | 368 | 8.7% | 32.5h | 63 | Bonobo, Acid Pauli, The Sweet Enoughs |
-| Progressive Bluegrass | 256 | 6.1% | 17.7h | 30 | Billy Strings, Old & In The Way, Railroad Earth |
+| Progressive Bluegrass | 259 | 6.1% | 17.8h | 31 | Billy Strings, Old & In The Way, Railroad Earth |
 | Folk Rock | 247 | 5.9% | 20.0h | 19 | Grateful Dead, Cat Stevens, Bob Dylan |
-| Old-Time | 246 | 5.8% | 13.2h | 20 | John Hartford, Foghorn Stringband, Hazel Dickens |
+| Old-Time | 247 | 5.9% | 13.3h | 20 | John Hartford, Foghorn Stringband, Hazel Dickens |
 | Ambient | 209 | 5.0% | 18.7h | 24 | Green-House, Flore Laurentienne, Frankie Reyes |
 | Jam Rock | 172 | 4.1% | 37.6h | 2 | Phish, The Disco Biscuits |
 | Funk Rock | 165 | 3.9% | 41.0h | 7 | Phish, The Motet, Jon Fishman |
 | Singer-Songwriter | 159 | 3.8% | 9.1h | 14 | Bill Staines, Cat Stevens, Bob Dylan |
-| Folk | 145 | 3.4% | 8.1h | 20 | Alice Gerrard, John Prine, Bob Dylan |
+| Folk | 146 | 3.5% | 8.2h | 20 | Alice Gerrard, John Prine, Bob Dylan |
 | Drone | 143 | 3.4% | 16.5h | 21 | loscil, Omni Gardens, Bvdub |
 | Contemporary Folk | 136 | 3.2% | 7.8h | 12 | Bill Staines, Andy Reiner, Joan Baez |
 | Experimental | 131 | 3.1% | 13.3h | 3 | Ivan the Tolerable, John Zorn, John Cage |
 | Traditional Folk | 122 | 2.9% | 6.8h | 12 | Hazel Dickens, Bryan Sutton, Jerry Bryant and Starboard Mess |
 | Modern Classical | 118 | 2.8% | 12.7h | 21 | Flore Laurentienne, zakè, Aurelia Anne Cohen |
-| Nu Jazz | 116 | 2.8% | 8.6h | 7 | Bonobo, Floating Points, Blurry The Explorer |
-| Traditional Country | 108 | 2.6% | 5.3h | 20 | The Stanley Brothers, The Country Gentlemen, Hank Williams |
+| Nu Jazz | 116 | 2.7% | 8.6h | 7 | Bonobo, Floating Points, Blurry The Explorer |
+| Traditional Country | 109 | 2.6% | 5.3h | 20 | The Stanley Brothers, The Country Gentlemen, Hank Williams |
 | Krautrock | 104 | 2.5% | 10.5h | 3 | Ivan the Tolerable, L'Eclair, Mecánica Clásica |
 | Funk | 103 | 2.4% | 6.9h | 26 | Skinshape, Dr. John, Delvon Lamarr Organ Trio |
 | Country Folk | 101 | 2.4% | 5.7h | 6 | John Hartford, John Prine, Dillard/Hartford/Dillard |
@@ -469,7 +469,7 @@ xychart-beta horizontal
     title "Top Moods — Past 3 Months"
     x-axis ["energetic", "hypnotic", "acoustic", "trippy", "improvisational", "playful", "virtuosic", "groovy", "atmospheric", "soulful"]
     y-axis "Plays" 0 --> 621
-    bar [540, 517, 509, 387, 337, 336, 287, 259, 258, 256]
+    bar [540, 517, 511, 387, 337, 336, 290, 259, 258, 257]
 ```
 
 <details>
@@ -479,28 +479,28 @@ xychart-beta horizontal
 | :--- | ---: | ---: | ---: | ---: | :--- |
 | energetic | 540 | 12.8% | 61.0h | 55 | Phish, Justice, The Who |
 | hypnotic | 517 | 12.3% | 51.1h | 67 | Ivan the Tolerable, Bonobo, Shpongle |
-| acoustic | 509 | 12.1% | 29.3h | 71 | Foghorn Stringband, Alice Gerrard, Bryan Sutton |
+| acoustic | 511 | 12.1% | 29.4h | 71 | Foghorn Stringband, Alice Gerrard, Bryan Sutton |
 | trippy | 387 | 9.2% | 39.5h | 18 | Grateful Dead, Ivan the Tolerable, Acid Pauli |
 | improvisational | 337 | 8.0% | 58.7h | 9 | Phish, Grateful Dead, The Allman Brothers Band |
 | playful | 336 | 8.0% | 51.1h | 25 | Phish, John Hartford, Sabrina Carpenter |
-| virtuosic | 287 | 6.8% | 18.7h | 41 | David Grisman, Billy Strings, Bryan Sutton |
+| virtuosic | 290 | 6.9% | 18.9h | 41 | David Grisman, Billy Strings, Bryan Sutton |
 | groovy | 259 | 6.1% | 27.6h | 50 | Piero Piccioni, Skinshape, Dorothy Ashby |
 | atmospheric | 258 | 6.1% | 22.4h | 35 | loscil, Bonobo, Bill Frisell |
-| soulful | 256 | 6.1% | 27.1h | 53 | Jerry Garcia, Leon Russell, Jerry Garcia Band |
+| soulful | 257 | 6.1% | 27.1h | 54 | Jerry Garcia, Leon Russell, Jerry Garcia Band |
 | warm | 254 | 6.0% | 17.7h | 48 | Jerry Garcia, Cat Stevens, Tony Rice |
 | lush | 250 | 5.9% | 17.7h | 19 | Green-House, Flore Laurentienne, Floating Points |
-| lively | 239 | 5.7% | 14.3h | 26 | David Grisman, Old & In The Way, Corn Potato String Band |
+| lively | 241 | 5.7% | 14.4h | 26 | David Grisman, Old & In The Way, Corn Potato String Band |
 | raw | 220 | 5.2% | 12.2h | 39 | The Stanley Brothers, Billy Strings, Hazel Dickens |
 | cinematic | 164 | 3.9% | 9.7h | 25 | Flore Laurentienne, Piero Piccioni, Hermanos Gutiérrez |
 | mystical | 162 | 3.8% | 15.2h | 23 | Shpongle, Turu Anasi, Dr. John |
 | nostalgic | 160 | 3.8% | 8.3h | 27 | The Avalanches, Skinshape, Pokey LaFarge |
 | peaceful | 152 | 3.6% | 10.1h | 19 | Green-House, Flore Laurentienne, Omni Gardens |
+| spirited | 150 | 3.6% | 7.9h | 17 | Foghorn Stringband, Jerry Bryant and Starboard Mess, The Seldom Scene |
 | reflective | 149 | 3.5% | 9.7h | 12 | Cat Stevens, Alfa Mist, Bob Dylan |
-| spirited | 149 | 3.5% | 7.9h | 17 | Foghorn Stringband, Jerry Bryant and Starboard Mess, The Seldom Scene |
 | communal | 146 | 3.5% | 13.9h | 1 | Grateful Dead |
 | earthy | 144 | 3.4% | 10.1h | 26 | John Hartford, Jorma Kaukonen, The Devil Makes Three |
 | gentle | 143 | 3.4% | 7.7h | 13 | Bill Staines, Cat Stevens, Aurelia Anne Cohen |
-| intricate | 141 | 3.3% | 10.1h | 17 | Floating Points, Punch Brothers, Qajar Jazz |
+| intricate | 142 | 3.4% | 10.1h | 17 | Floating Points, Punch Brothers, Qajar Jazz |
 | heartfelt | 139 | 3.3% | 7.6h | 12 | Bill Staines, John Prine, Dolly Parton |
 
 </details>
@@ -509,7 +509,7 @@ xychart-beta horizontal
 
 ## Past 6 Months
 
-`2026-06-05 → 2026-12-01` · **4,632** artists · **21,257/24,908** plays tagged (85%) · threshold: ≥ 426 plays
+`2026-06-05 → 2026-12-01` · **4,632** artists · **21,263/24,914** plays tagged (85%) · threshold: ≥ 426 plays
 
 ### Artists
 
@@ -538,12 +538,12 @@ xychart-beta horizontal
 | Tony Rice | 177 | 0.7% | 10.4h | 101 | Folk & Bluegrass |
 | Skinshape | 173 | 0.7% | 10.7h | 63 | Soul & R&B |
 | Billy Strings | 170 | 0.7% | 13.5h | 101 | Folk & Bluegrass |
-| David Grisman | 168 | 0.7% | 11.8h | 81 | Folk & Bluegrass |
+| David Grisman | 169 | 0.7% | 11.9h | 81 | Folk & Bluegrass |
 | Shpongle | 167 | 0.7% | 15.1h | 47 | Electronic & Downtempo |
 | Sturgill Simpson | 152 | 0.6% | 12.4h | 59 | Country & Americana |
 | Hermanos Gutiérrez | 150 | 0.6% | 8.9h | 65 | World & Latin |
 | Jerry Garcia | 145 | 0.6% | 10.6h | 69 | Jam Band |
-| Norman Blake | 142 | 0.6% | 8.0h | 66 | Folk & Bluegrass |
+| Norman Blake | 143 | 0.6% | 8.1h | 66 | Folk & Bluegrass |
 | Charley Crockett | 135 | 0.5% | 7.4h | 46 | Country & Americana |
 | John Prine | 129 | 0.5% | 7.2h | 54 | Country & Americana |
 | Fleetwood Mac | 127 | 0.5% | 9.8h | 46 | Rock |
@@ -560,8 +560,8 @@ xychart-beta horizontal
 xychart-beta horizontal
     title "Top Genres — Past 6 Months"
     x-axis ["Folk & Bluegrass", "Rock", "Country & Americana", "Electronic & Downtempo", "Jam Band", "Jazz", "Ambient", "Soul & R&B", "Pop", "Funk"]
-    y-axis "Plays" 0 --> 4928
-    bar [4285, 3812, 2805, 2625, 1656, 1238, 1208, 1088, 821, 557]
+    y-axis "Plays" 0 --> 4935
+    bar [4291, 3812, 2805, 2625, 1656, 1238, 1208, 1088, 821, 557]
 ```
 
 <details>
@@ -569,7 +569,7 @@ xychart-beta horizontal
 
 | Genre | Plays | Share | Hours | Artists | Top Artists |
 | :--- | ---: | ---: | ---: | ---: | :--- |
-| Folk & Bluegrass | 4,285 | 20.2% | 260.6h | 261 | John Hartford, Tony Rice, Billy Strings |
+| Folk & Bluegrass | 4,291 | 20.2% | 260.9h | 261 | John Hartford, Tony Rice, Billy Strings |
 | Rock | 3,812 | 17.9% | 311.6h | 201 | Ivan the Tolerable, Mac DeMarco, Ween |
 | Country & Americana | 2,805 | 13.2% | 173.6h | 154 | Sierra Ferrell, Sturgill Simpson, Charley Crockett |
 | Electronic & Downtempo | 2,625 | 12.3% | 371.7h | 277 | Justice, Shpongle, Simon Posford |
@@ -589,8 +589,8 @@ xychart-beta horizontal
 xychart-beta horizontal
     title "Top Subgenres — Past 6 Months"
     x-axis ["Americana", "Bluegrass", "Psychedelic Rock", "Downtempo", "Progressive Bluegrass", "Folk Rock", "Funk", "Funk Rock", "Old-Time", "Drone"]
-    y-axis "Plays" 0 --> 3449
-    bar [2999, 2692, 2338, 1697, 1289, 1062, 928, 883, 865, 841]
+    y-axis "Plays" 0 --> 3450
+    bar [3000, 2697, 2338, 1697, 1292, 1062, 928, 883, 866, 841]
 ```
 
 <details>
@@ -598,20 +598,20 @@ xychart-beta horizontal
 
 | Subgenre | Plays | Share | Hours | Artists | Top Artists |
 | :--- | ---: | ---: | ---: | ---: | :--- |
-| Americana | 2,999 | 14.1% | 212.2h | 163 | Grateful Dead, Sierra Ferrell, Sturgill Simpson |
-| Bluegrass | 2,692 | 12.7% | 165.9h | 126 | Sierra Ferrell, John Hartford, Tony Rice |
+| Americana | 3,000 | 14.1% | 212.3h | 163 | Grateful Dead, Sierra Ferrell, Sturgill Simpson |
+| Bluegrass | 2,697 | 12.7% | 166.2h | 126 | Sierra Ferrell, John Hartford, Tony Rice |
 | Psychedelic Rock | 2,338 | 11.0% | 322.8h | 45 | Phish, Ivan the Tolerable, Grateful Dead |
 | Downtempo | 1,697 | 8.0% | 180.7h | 126 | Skinshape, Simon Posford, Bonobo |
-| Progressive Bluegrass | 1,289 | 6.1% | 87.2h | 48 | Billy Strings, The Infamous Stringdusters, The Bluegrass Album Band |
+| Progressive Bluegrass | 1,292 | 6.1% | 87.4h | 48 | Billy Strings, The Infamous Stringdusters, The Bluegrass Album Band |
 | Folk Rock | 1,062 | 5.0% | 80.2h | 54 | Grateful Dead, Paul Simon, Bob Dylan |
 | Funk | 928 | 4.4% | 63.1h | 48 | Skinshape, Dr. John, Delvon Lamarr Organ Trio |
 | Funk Rock | 883 | 4.2% | 178.6h | 12 | Phish, Talking Heads, Keller Williams |
-| Old-Time | 865 | 4.1% | 47.4h | 47 | John Hartford, Norman Blake, Foghorn Stringband |
+| Old-Time | 866 | 4.1% | 47.5h | 47 | John Hartford, Norman Blake, Foghorn Stringband |
 | Drone | 841 | 4.0% | 116.5h | 36 | loscil, Stars of the Lid, Chihei Hatakeyama |
 | Jam Rock | 822 | 3.9% | 172.3h | 2 | Phish, The Disco Biscuits |
 | Indie Rock | 822 | 3.9% | 54.1h | 48 | Mac DeMarco, Modest Mouse, DeVotchKa |
 | Pop Rock | 819 | 3.9% | 55.1h | 51 | Fleetwood Mac, The Beatles, Elton John |
-| Folk | 731 | 3.4% | 43.3h | 31 | Norman Blake, John Prine, Bob Dylan |
+| Folk | 732 | 3.4% | 43.4h | 31 | Norman Blake, John Prine, Bob Dylan |
 | Singer-Songwriter | 614 | 2.9% | 37.7h | 45 | Paul Simon, Bob Dylan, Bill Staines |
 | Ambient | 574 | 2.7% | 77.2h | 39 | okuma, Green-House, Brian Eno |
 | Roots Rock | 568 | 2.7% | 49.8h | 31 | Jerry Garcia, Jerry Garcia Band, John R. Miller |
@@ -633,7 +633,7 @@ xychart-beta horizontal
     title "Top Moods — Past 6 Months"
     x-axis ["energetic", "acoustic", "hypnotic", "playful", "soulful", "warm", "virtuosic", "atmospheric", "laid-back", "groovy"]
     y-axis "Plays" 0 --> 2825
-    bar [2456, 2150, 2106, 1611, 1598, 1540, 1469, 1331, 1272, 1263]
+    bar [2456, 2152, 2106, 1611, 1599, 1540, 1472, 1331, 1272, 1263]
 ```
 
 <details>
@@ -642,12 +642,12 @@ xychart-beta horizontal
 | Mood | Plays | Share | Hours | Artists | Top Artists |
 | :--- | ---: | ---: | ---: | ---: | :--- |
 | energetic | 2,456 | 11.6% | 323.5h | 144 | Phish, Justice, Billy Strings |
-| acoustic | 2,150 | 10.1% | 126.7h | 154 | Norman Blake, Pokey LaFarge, Doc Watson |
+| acoustic | 2,152 | 10.1% | 126.8h | 154 | Norman Blake, Pokey LaFarge, Doc Watson |
 | hypnotic | 2,106 | 9.9% | 258.0h | 146 | Ivan the Tolerable, Shpongle, The Disco Biscuits |
 | playful | 1,611 | 7.6% | 228.8h | 69 | Phish, John Hartford, Dillard/Hartford/Dillard |
-| soulful | 1,598 | 7.5% | 174.9h | 128 | Sierra Ferrell, Jerry Garcia, Charley Crockett |
+| soulful | 1,599 | 7.5% | 175.0h | 128 | Sierra Ferrell, Jerry Garcia, Charley Crockett |
 | warm | 1,540 | 7.2% | 108.2h | 121 | Tony Rice, Jerry Garcia, Doc Watson |
-| virtuosic | 1,469 | 6.9% | 98.3h | 69 | Tony Rice, Billy Strings, David Grisman |
+| virtuosic | 1,472 | 6.9% | 98.5h | 69 | Tony Rice, Billy Strings, David Grisman |
 | atmospheric | 1,331 | 6.3% | 132.7h | 74 | loscil, Hermanos Gutiérrez, Bonobo |
 | laid-back | 1,272 | 6.0% | 75.5h | 67 | Mac DeMarco, Skinshape, Tommy Guerrero |
 | groovy | 1,263 | 5.9% | 156.1h | 86 | Skinshape, Tommy Guerrero, Jerry Garcia Band |
@@ -658,13 +658,13 @@ xychart-beta horizontal
 | groove | 1,081 | 5.1% | 81.8h | 69 | Little Feat, Delvon Lamarr Organ Trio, Ikebe Shakedown |
 | funky | 1,011 | 4.8% | 115.8h | 53 | Little Feat, Dr. John, Delvon Lamarr Organ Trio |
 | chill | 991 | 4.7% | 85.7h | 71 | Mac DeMarco, Tommy Guerrero, Orions Belte |
-| lively | 982 | 4.6% | 58.7h | 70 | David Grisman, Pokey LaFarge, The Delmore Brothers |
+| lively | 984 | 4.6% | 58.8h | 70 | David Grisman, Pokey LaFarge, The Delmore Brothers |
 | nostalgic | 951 | 4.5% | 173.5h | 98 | Skinshape, Pokey LaFarge, The Kinks |
 | smooth | 906 | 4.3% | 63.5h | 95 | Tony Rice, Glen Campbell, Wes Montgomery |
 | gritty | 842 | 4.0% | 54.7h | 61 | Sturgill Simpson, Waylon Jennings, John R. Miller |
 | uplifting | 796 | 3.7% | 48.2h | 76 | Paul Simon, Dolly Parton, The California Honeydrops |
 | catchy | 792 | 3.7% | 57.5h | 65 | Fleetwood Mac, The Beatles, ABBA |
 | cinematic | 789 | 3.7% | 49.3h | 38 | Hermanos Gutiérrez, Ikebe Shakedown, The Olympians |
-| intimate | 763 | 3.6% | 47.2h | 63 | Norman Blake, Gillian Welch, Vandaveer |
+| intimate | 764 | 3.6% | 47.2h | 63 | Norman Blake, Gillian Welch, Vandaveer |
 
 </details>
