@@ -21,6 +21,7 @@ from src.reports.telemetry import (
     clean_artist_display,
     load_parsed_history,
     parse_date,
+    read_csv_rows,
     safe_duration,
     ytm_watch_url,
 )
@@ -33,6 +34,7 @@ _TIERS: dict[str, tuple[tuple[int, ...], int, int]] = {
     "catalog_plays": ((), 1000, 1000),
     "catalog_hours": ((), 100, 100),
     "catalog_artists": ((), 100, 100),
+    "liked_hours": ((), 25, 25),
     "artist_plays": ((25,), 50, 50),
     "artist_hours": ((), 10, 10),
     "artist_tracks": ((), 25, 25),
@@ -48,6 +50,7 @@ _CATEGORY_CODE: dict[str, str] = {
     "catalog_plays": "CATALOG",
     "catalog_hours": "CATALOG",
     "catalog_artists": "CATALOG",
+    "liked_hours": "LIKED",
     "artist_plays": "ARTIST",
     "artist_hours": "ARTIST",
     "artist_tracks": "DEPTH",
@@ -317,6 +320,7 @@ def _build_almost_there(
     radar_plays_count: int = 0,
     radar_likes_count: int = 0,
     shelf_discoveries_count: int = 0,
+    liked_hours: int = 0,
 ) -> list[dict[str, Any]]:
     hot_cands: list[dict[str, Any]] = []
     small_cands: list[dict[str, Any]] = []
@@ -384,6 +388,22 @@ def _build_almost_there(
             curr=curr,
             nxt=nxt,
             noun=noun,
+            days_since=0,
+        )
+        if cand and cand["ratio"] >= 0.85:
+            hot_cands.append(cand)
+
+    if liked_hours > 0:
+        nxt_lh = _next_tier("liked_hours", liked_hours)
+        cand = _make_cand(
+            key="liked:hours",
+            entity_key="liked:hours",
+            category="liked",
+            tier="liked_hours",
+            label=f"**Liked Songs** — {nxt_lh:,}h",
+            curr=liked_hours,
+            nxt=nxt_lh,
+            noun="h",
             days_since=0,
         )
         if cand and cand["ratio"] >= 0.85:
@@ -567,6 +587,38 @@ def _build_almost_there(
     return hot_selected + wildcard_selected
 
 
+def _load_deduped_liked_songs(
+    output_dir: str,
+    liked_rows: list[dict[str, str]] | None = None,
+    reference_date: date | None = None,
+) -> list[tuple[date, int]]:
+    """Loads `liked_songs.csv` chronologically (oldest-first), deduplicated by `videoId`."""
+    rows = (
+        read_csv_rows(os.path.join(output_dir, "liked_songs.csv"))
+        if liked_rows is None
+        else liked_rows
+    )
+    entries: list[tuple[date, str, int]] = []
+    for row in reversed(rows):
+        vid = (row.get("videoId") or "").strip()
+        liked_d = parse_date(row.get("liked_at"))
+        if not vid or liked_d is None:
+            continue
+        if reference_date is not None and liked_d > reference_date:
+            continue
+        entries.append((liked_d, vid, safe_duration(row.get("duration_seconds"))))
+
+    entries.sort(key=lambda item: item[0])
+    seen_vids: set[str] = set()
+    deduped: list[tuple[date, int]] = []
+    for liked_d, vid, dur in entries:
+        if vid in seen_vids:
+            continue
+        seen_vids.add(vid)
+        deduped.append((liked_d, dur))
+    return deduped
+
+
 def evaluate_milestones(
     output_dir: str,
     reference_date: date | None = None,
@@ -575,6 +627,7 @@ def evaluate_milestones(
     parsed_rows: list[tuple[date, dict[str, str]]] | None = None,
     tags_map: dict[str, Any] | None = None,
     discovery_store: dict[str, Any] | None = None,
+    liked_rows: list[dict[str, str]] | None = None,
 ) -> tuple[dict[str, Any], list[dict[str, Any]], dict[str, Any], list[dict[str, Any]]]:
     """
     Replays `history.csv` chronologically to record listening milestones, peak records,
@@ -876,6 +929,28 @@ def evaluate_milestones(
                 backfill=backfill,
             )
 
+    deduped_likes = _load_deduped_liked_songs(
+        output_dir, liked_rows=liked_rows, reference_date=reference_date
+    )
+    liked_seconds = 0
+    for liked_d, dur in deduped_likes:
+        prev_lh = liked_seconds // 3600
+        liked_seconds += dur
+        curr_lh = liked_seconds // 3600
+        for t in _crossed("liked_hours", prev_lh, curr_lh):
+            _record_unlock(
+                unlocked,
+                newly_unlocked,
+                key=f"liked:hours:{t}",
+                category="liked_hours",
+                entity="Liked Songs",
+                threshold=t,
+                unlock_date=liked_d,
+                backfill=backfill,
+            )
+    first_liked_date = deduped_likes[0][0].isoformat() if deduped_likes else ""
+    liked_hours = liked_seconds // 3600
+
     total_hours = total_seconds // 3600
     almost_there = _build_almost_there(
         ref_date=ref_date,
@@ -897,6 +972,7 @@ def evaluate_milestones(
         radar_plays_count=radar_plays_count,
         radar_likes_count=radar_likes_count,
         shelf_discoveries_count=shelf_discoveries_count,
+        liked_hours=liked_hours,
     )
 
     summary_stats = {
@@ -905,6 +981,8 @@ def evaluate_milestones(
         "unique_artists": len(unique_artists),
         "current_streak_days": current_streak,
         "first_history_date": first_date,
+        "liked_hours": round(liked_seconds / 3600, 1),
+        "first_liked_date": first_liked_date,
     }
     return store, newly_unlocked, summary_stats, almost_there
 
@@ -1176,6 +1254,7 @@ def _format_milestone_text(entry: dict[str, Any]) -> str:
         "catalog_plays": f"**{threshold:,}** total plays",
         "catalog_hours": f"**{threshold:,}** listening hours",
         "catalog_artists": f"**{threshold:,}** unique artists",
+        "liked_hours": f"**Liked Songs** — {threshold:,} hours",
         "artist_plays": f"**{entity}** — {threshold:,} plays",
         "artist_hours": f"**{entity}** — {threshold:,} hours",
         "artist_tracks": f"**{entity}** — {threshold:,} unique tracks",
@@ -1248,6 +1327,8 @@ def render_milestones_markdown(
     """Renders `output/MILESTONES.md` in minimal/brutalist GitHub Flavored Markdown."""
     unlocked = store.get("unlocked") or {}
     records = store.get("records") or {}
+    liked_hours = float(summary_stats.get("liked_hours") or 0.0)
+    first_liked = str(summary_stats.get("first_liked_date") or "").strip()
 
     lines: list[str] = [
         "# Milestones & Obsessions",
@@ -1259,6 +1340,7 @@ def render_milestones_markdown(
             f"`Plays: {summary_stats['total_plays']:,}` | "
             f"`Hours: {summary_stats['total_hours']:,.1f}h` | "
             f"`Artists: {summary_stats['unique_artists']:,}` | "
+            f"`Liked: {liked_hours:,.1f}h` | "
             f"`Unlocked: {len(unlocked):,}`"
         ),
         "",
@@ -1439,6 +1521,7 @@ def render_milestones_markdown(
     streak_note = f"Ended {streak_end}" if records.get("longest_streak_days") else "-"
     first_date = str(summary_stats.get("first_history_date") or "").strip()
     period_note = f"Since {first_date[:7]}" if len(first_date) >= 7 else "Recorded"
+    liked_period_note = f"Since {first_liked[:7]}" if len(first_liked) >= 7 else "Recorded"
     lines.extend(
         [
             "---",
@@ -1450,6 +1533,7 @@ def render_milestones_markdown(
             f"| Total Plays | {summary_stats['total_plays']:,} | {period_note} |",
             f"| Total Hours | {summary_stats['total_hours']:,.1f}h | {period_note} |",
             f"| Unique Artists | {summary_stats['unique_artists']:,} | {period_note} |",
+            f"| Liked Songs | {liked_hours:,.1f}h | {liked_period_note} |",
             f"| Longest Streak | {records.get('longest_streak_days', 0):,} days | {streak_note} |",
             (
                 f"| Peak Day | {records.get('peak_day_plays', 0):,} plays | "
@@ -1473,6 +1557,8 @@ def _period_milestone_priority(entry: dict[str, Any]) -> int:
     if cat == "catalog_plays":
         return 3
     if cat == "catalog_artists":
+        return 2
+    if cat == "liked_hours":
         return 2
     if cat == "streak_days":
         return 2 if int(entry.get("threshold") or 0) >= 30 else 1

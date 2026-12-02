@@ -60,6 +60,13 @@ def test_linear_threshold_helpers():
     assert _next_tier("streak_days", 20) == 30
     assert _next_tier("streak_days", 45) == 60
 
+    assert _crossed("liked_hours", 0, 50) == [25, 50]
+    assert _crossed("liked_hours", 24, 25) == [25]
+    assert _crossed("liked_hours", 50, 75) == [75]
+    assert _next_tier("liked_hours", 0) == 25
+    assert _next_tier("liked_hours", 25) == 50
+    assert _next_tier("liked_hours", 47) == 50
+
 
 def test_atomic_store_corrupt_yaml_and_safe_duration(tmp_path, monkeypatch):
     meta_path = os.path.join(str(tmp_path), "meta", "milestones.yaml")
@@ -830,3 +837,100 @@ def test_discovery_linear_milestones_almost_there_and_scoreboard(tmp_path):
         discovery_store=disc_store,
     )
     assert not any("Discover Shelves" in item["label"] for item in almost_early)
+
+
+def test_liked_songs_duration_dedup_milestones_and_rendering(tmp_path):
+    output_dir = str(tmp_path)
+    _write_history(
+        output_dir,
+        [("Base", "Artist", "", "180", "v_base", "2026-12-01T12:00:00Z")],
+    )
+
+    # Write liked_songs.csv newest-first, including:
+    # - duplicate videoIds (vid_dup appears on 2026-01-10 and again on 2026-11-20)
+    # - empty videoId, invalid liked_at, bad duration, and future liked_at
+    # Unique valid tracks:
+    #   2026-01-10: vid_dup (36,000s = 10h)
+    #   2026-02-15: vid_2   (54,000s = 15h -> crosses 25h on 2026-02-15)
+    #   2026-11-10: vid_3   (79,200s = 22h -> total 47h = 47/50h, 88% of 25->50 step)
+    liked_csv_lines = [
+        "title,artists,album,duration,duration_seconds,videoId,liked_at,run_id",
+        '"Future Song","Artist","",5:00,36000,vid_future,2026-12-20T00:00:00Z,gh-5',
+        '"Dup New","Artist","",10:00:00,36000,vid_dup,2026-11-20T00:00:00Z,gh-4',
+        '"Bad Dur","Artist","",0:00,not_an_int,vid_bad_dur,2026-11-15T00:00:00Z,gh-4',
+        '"Third Song","Artist","",22:00:00,79200,vid_3,2026-11-10T00:00:00Z,gh-3',
+        '"No ID","Artist","",10:00:00,36000,,2026-11-05T00:00:00Z,gh-3',
+        '"Bad Date","Artist","",10:00:00,36000,vid_bad_date,bad-date,gh-2',
+        '"Second Song","Artist","",15:00:00,54000,vid_2,2026-02-15T00:00:00Z,gh-2',
+        '"Dup Early","Artist","",10:00:00,36000,vid_dup,2026-01-10T00:00:00Z,gh-1',
+    ]
+    with open(os.path.join(output_dir, "liked_songs.csv"), "w", encoding="utf-8") as f:
+        f.write("\n".join(liked_csv_lines) + "\n")
+
+    store, newly, stats, almost = evaluate_milestones(
+        output_dir,
+        reference_date=date(2026, 12, 1),
+        backfill=False,
+    )
+    assert stats["liked_hours"] == 47.0
+    assert stats["first_liked_date"] == "2026-01-10"
+    assert "liked:hours:25" in store["unlocked"]
+    assert "liked:hours:50" not in store["unlocked"]
+    assert store["unlocked"]["liked:hours:25"]["date"] == "2026-02-15"
+    assert any(u["key"] == "liked:hours:25" for u in newly)
+
+    # Confirm format_milestone_summary, priority, and subject-tag exclusion
+    assert format_milestone_summary(store["unlocked"]["liked:hours:25"]) == (
+        "LIKED",
+        "**Liked Songs** — 25 hours",
+    )
+    assert format_major_milestone_subject_tag([store["unlocked"]["liked:hours:25"]]) == ""
+
+    liked_almost = [item for item in almost if item["key"] == "liked:hours"]
+    assert len(liked_almost) == 1
+    assert liked_almost[0]["tag"] == "HOT"
+    assert liked_almost[0]["label"] == "**Liked Songs** — 50h"
+    assert liked_almost[0]["progress"] == "47/50h"
+    assert liked_almost[0]["remaining_display"] == "3h"
+
+    # Period ranking places liked_hours ahead of routine artist_plays
+    write_milestones(
+        os.path.join(output_dir, "meta", "milestones.yaml"),
+        {
+            "meta": {},
+            "records": {},
+            "unlocked": {
+                "a1": {
+                    "category": "artist_plays",
+                    "entity": "Artist 1",
+                    "threshold": 25,
+                    "date": "2026-02-20",
+                    "backfilled": False,
+                },
+                "lh25": {
+                    **store["unlocked"]["liked:hours:25"],
+                    "backfilled": False,
+                },
+            },
+        },
+    )
+    ranked = get_period_milestones(output_dir, date(2026, 2, 1), date(2026, 2, 28))
+    assert ranked[0]["category"] == "liked_hours"
+
+    # MILESTONES.md includes liked duration in header and Recorded Totals & Peaks
+    sync_milestones(output_dir=output_dir, reference_date=date(2026, 12, 1))
+    md_text = (tmp_path / "MILESTONES.md").read_text(encoding="utf-8")
+    assert "`Liked: 47.0h`" in md_text
+    assert "| Liked Songs | 47.0h | Since 2026-01 |" in md_text
+
+    # Out-of-order liked_rows via kwarg still picks earliest liked_at and deduplicates
+    _, _, kw_stats, _ = evaluate_milestones(
+        output_dir,
+        reference_date=date(2026, 12, 1),
+        liked_rows=[
+            {"videoId": "x1", "duration_seconds": "90000", "liked_at": "2026-03-01T00:00:00Z"},
+            {"videoId": "x1", "duration_seconds": "90000", "liked_at": "2026-01-05T00:00:00Z"},
+        ],
+    )
+    assert kw_stats["liked_hours"] == 25.0
+    assert kw_stats["first_liked_date"] == "2026-01-05"
