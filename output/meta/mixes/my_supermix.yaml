@@ -2,12 +2,12 @@ title: My Supermix
 mood_chip: Home
 playlist_id: RDTMAK5uy_kset8DisdE7LSD4TNjEVvrKRTmG7a56sY
 description: A mix of songs that span all your tastes. Always updating.
-featured_artists: "Surprise Chef, The Sweet Enoughs, OMA, Noah F\xFCrbringer"
+featured_artists: Jerry Reed, Norman Blake, Jesse Winchester, Colter Wall
 author: YouTube Music
 year: '2026'
-total_unique_tracks: 13037
-new_tracks_latest_run: 76
+total_unique_tracks: 13080
+new_tracks_latest_run: 43
 latest_batch_size: 500
 first_captured: '2026-11-29T08:35:13Z'
-last_updated: '2026-12-02T10:47:01Z'
-run_id: gh-7176
+last_updated: '2026-12-02T10:51:05Z'
+run_id: gh-7178

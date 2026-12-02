@@ -3,12 +3,12 @@ mood_chip: Focus
 playlist_id: RDTMAK5uy_l3TXw3uC_sIHl4m6RMGqCyKKd2D2_pv28
 description: Get in the zone with this mix of songs that span all your tastes. Always
   updating.
-featured_artists: Okonski, Green-House, Dan Fontaine, Dylan John Sparkes
+featured_artists: Okonski, Green-House, L'Eclair, Laurindo Almeida
 author: YouTube Music
 year: '2026'
-total_unique_tracks: 6233
-new_tracks_latest_run: 20
+total_unique_tracks: 6236
+new_tracks_latest_run: 3
 latest_batch_size: 500
 first_captured: '2026-11-29T08:35:13Z'
-last_updated: '2026-12-02T10:47:01Z'
-run_id: gh-7176
+last_updated: '2026-12-02T10:51:05Z'
+run_id: gh-7178
