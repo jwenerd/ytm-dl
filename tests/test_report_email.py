@@ -305,3 +305,25 @@ def test_format_inline_tokenization_and_url_allowlist():
 
     # Disallowed playlist URL in OBI ledger does not render CTA button
     assert _render_obi_ledger({}, EMAIL_THEMES[0], playlist_url="https://evil.example/pl") == ""
+
+
+def test_markdown_to_email_html_encodes_non_bmp_emojis_as_numeric_entities():
+    md = (
+        "# Daily Listening Log: 2026-12-01\n"
+        "- **Stats**: 10 plays · 40m · 8 artists · 2 new artists\n\n"
+        "**The Spin:** Hiroshi Yoshimura’s *Green* — pure calm.\n\n"
+        "> **🔗 Lineage & Personnel:** Yoshimura’s 1986 blueprint.\n"
+        ">\n"
+        "> **🎯 Radar Hit / Discovery:** **🎯 Same-Day Spin** and **🕰️ Time Capsule**.\n"
+        ">\n"
+        "> **🏅 Milestones & Obsessions:** Crossed 25 plays.\n"
+    )
+    rendered = markdown_to_email_html(md, context={"cadence": "daily"})
+
+    assert all(ord(ch) <= 0xFFFF for ch in rendered)
+    assert "&#128279;" in rendered  # 🔗
+    assert "&#127919;" in rendered  # 🎯
+    assert "&#128368;" in rendered  # 🕰
+    assert "&#127941;" in rendered  # 🏅
+    assert "Yoshimura’s" in rendered
+    assert "—" in rendered
