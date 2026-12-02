@@ -3,8 +3,6 @@ import threading
 from glob import glob
 from typing import ClassVar
 
-import yaml
-
 from .markdown import md_lines, md_table
 from .reports.charts import build_readme_charts_markdown
 from .util import (
@@ -14,6 +12,7 @@ from .util import (
     output_path,
     write_file,
     write_output_file,
+    yaml_safe_dump,
 )
 
 GITHUB_META_KEYS = [
@@ -64,7 +63,7 @@ class MetaOutput:
     def write_files(self):
         self.update_file_meta()
         self.clean_up_meta()
-        write_output_file(f"meta/{self.file}", yaml.dump(self.meta_dict))
+        write_output_file(f"meta/{self.file}", yaml_safe_dump(self.meta_dict))
 
 
 def _format_human_size(num_bytes: int) -> str:

@@ -108,7 +108,7 @@ def write_file(file, content):
 
 
 def write_output_yaml(file, records):
-    write_output_file(f"{file}", yaml.dump(records))
+    write_output_file(f"{file}", yaml_safe_dump(records))
 
 
 def read_output_yaml(file):
