@@ -2,8 +2,8 @@ meta:
   first_history_date: '2024-01-13'
   last_history_date: '2026-12-01'
   schema_version: 1
-  total_unlocked: 4773
-  updated_at: '2026-12-02T09:10:00.435308+00:00'
+  total_unlocked: 4787
+  updated_at: '2026-12-02T09:44:50.095980+00:00'
 records:
   longest_streak_days: 153
   longest_streak_end: '2026-09-22'
@@ -18369,6 +18369,90 @@ unlocked:
     date: '2026-11-29'
     entity: Discover Shelves
     threshold: 5
+  liked:hours:100:
+    backfilled: true
+    category: liked_hours
+    date: '2024-01-14'
+    entity: Liked Songs
+    threshold: 100
+  liked:hours:125:
+    backfilled: true
+    category: liked_hours
+    date: '2024-01-14'
+    entity: Liked Songs
+    threshold: 125
+  liked:hours:150:
+    backfilled: true
+    category: liked_hours
+    date: '2024-01-14'
+    entity: Liked Songs
+    threshold: 150
+  liked:hours:175:
+    backfilled: true
+    category: liked_hours
+    date: '2024-01-14'
+    entity: Liked Songs
+    threshold: 175
+  liked:hours:200:
+    backfilled: true
+    category: liked_hours
+    date: '2024-01-28'
+    entity: Liked Songs
+    threshold: 200
+  liked:hours:225:
+    backfilled: true
+    category: liked_hours
+    date: '2024-02-16'
+    entity: Liked Songs
+    threshold: 225
+  liked:hours:25:
+    backfilled: true
+    category: liked_hours
+    date: '2024-01-14'
+    entity: Liked Songs
+    threshold: 25
+  liked:hours:250:
+    backfilled: true
+    category: liked_hours
+    date: '2024-04-17'
+    entity: Liked Songs
+    threshold: 250
+  liked:hours:275:
+    backfilled: true
+    category: liked_hours
+    date: '2024-08-29'
+    entity: Liked Songs
+    threshold: 275
+  liked:hours:300:
+    backfilled: true
+    category: liked_hours
+    date: '2025-01-02'
+    entity: Liked Songs
+    threshold: 300
+  liked:hours:325:
+    backfilled: true
+    category: liked_hours
+    date: '2026-09-12'
+    entity: Liked Songs
+    threshold: 325
+  liked:hours:350:
+    backfilled: true
+    category: liked_hours
+    date: '2026-09-12'
+    entity: Liked Songs
+    threshold: 350
+  liked:hours:50:
+    backfilled: true
+    category: liked_hours
+    date: '2024-01-14'
+    entity: Liked Songs
+    threshold: 50
+  liked:hours:75:
+    backfilled: true
+    category: liked_hours
+    date: '2024-01-14'
+    entity: Liked Songs
+    threshold: 75
   streak:days:120:
     backfilled: true
     category: streak_days
