@@ -496,7 +496,7 @@ hits:
 meta:
   schema_version: 1
   tracking_started_at: '2026-11-29'
-  updated_at: '2026-12-02T09:10:01.083345+00:00'
+  updated_at: '2026-12-02T09:27:15.429853+00:00'
 radar_picks:
   -6kWvdgbkoM:
     artist: The Allman Brothers Band
@@ -514,7 +514,6 @@ radar_picks:
     kind: radar_song
     period_keys:
     - '2026-11-29'
-    - '2026-12-01'
     pitched_date: '2026-11-29'
     shelf: your_daily_discover
     title: Fallen King
