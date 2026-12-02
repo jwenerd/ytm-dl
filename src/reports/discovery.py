@@ -9,6 +9,7 @@ from typing import Any
 
 import yaml
 
+from src.reports.context import PostSyncContext
 from src.reports.playlist import ALBUM_ID_RE, WATCH_ID_RE
 from src.reports.telemetry import (
     clean_and_split_artists,
@@ -320,7 +321,7 @@ def _load_liked_dates(
 def _load_discover_shelf_index(
     output_dir: str,
     *,
-    shared_context: Any | None = None,
+    shared_context: PostSyncContext | None = None,
 ) -> tuple[dict[str, dict[str, Any]], dict[tuple[str, str], dict[str, Any]]]:
     tz = get_user_timezone()
     song_index: dict[str, dict[str, Any]] = {}
@@ -420,7 +421,7 @@ def evaluate_discovery(
     parsed_rows: list[tuple[date, dict[str, str]]] | None = None,
     all_likes: list[dict[str, str]] | None = None,
     existing_store: dict[str, Any] | None = None,
-    shared_context: Any | None = None,
+    shared_context: PostSyncContext | None = None,
 ) -> tuple[dict[str, Any], list[dict[str, Any]], list[dict[str, Any]]]:
     """
     Evaluates listening history and liked songs against `radar_picks` (Tier 2) and
@@ -830,7 +831,7 @@ def sync_discovery(
     *,
     parsed_rows: list[tuple[date, dict[str, str]]] | None = None,
     all_likes: list[dict[str, str]] | None = None,
-    shared_context: Any | None = None,
+    shared_context: PostSyncContext | None = None,
 ) -> dict[str, Any]:
     """Evaluates discovery hits & badges and persists `output/meta/discovery.yaml` when changed."""
     meta_path = os.path.join(output_dir, "meta", "discovery.yaml")

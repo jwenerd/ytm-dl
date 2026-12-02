@@ -417,3 +417,35 @@ def test_run_milestones_cli_shares_post_sync_context(tmp_path, monkeypatch):
     assert len(seen_contexts) == 2
     assert isinstance(seen_contexts[0], PostSyncContext)
     assert seen_contexts[0] is seen_contexts[1]
+
+
+def test_aggregate_taste_windows_handles_date_inversions(tmp_path):
+    tags_map = {
+        "miles davis": {
+            "name": "Miles Davis",
+            "primary_genre": "Jazz",
+            "subgenres": ["Modal Jazz"],
+            "moods": ["cool"],
+            "is_uploader": False,
+            "source": "gemini",
+        }
+    }
+    row = {"videoId": "v1", "title": "So What", "artists": "Miles Davis", "duration_seconds": "300"}
+    # Deliberate date inversions (e.g., 2026-11-21 before 2026-11-20 and 2026-06-10 before 2026-06-05)
+    parsed_rows = [
+        (date(2025, 1, 1), row),
+        (date(2026, 6, 10), row),
+        (date(2026, 6, 5), row),
+        (date(2026, 11, 21), row),
+        (date(2026, 11, 20), row),
+        (date(2026, 11, 29), row),
+    ]
+    summary = taste.aggregate_taste_windows(
+        str(tmp_path),
+        reference_date=date(2026, 11, 29),
+        parsed_rows=parsed_rows,
+        tags_map=tags_map,
+    )
+    counts_by_window = {w["key"]: w["total_plays"] for w in summary["windows"]}
+    assert counts_by_window["14d"] == 3
+    assert counts_by_window["180d"] == 5

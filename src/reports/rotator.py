@@ -4,7 +4,6 @@ import glob
 import logging
 import os
 from datetime import UTC, date, datetime, timedelta
-from typing import Any
 
 import yaml
 
@@ -254,7 +253,7 @@ def run_reports(
     refresh_nocturnal: bool = False,
     sync_playlist: bool = True,
     *,
-    shared_context: Any | None = None,
+    shared_context: PostSyncContext | None = None,
 ) -> list[str]:
     """
     Evaluates cadences and generates due reports.

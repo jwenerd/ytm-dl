@@ -2,7 +2,6 @@
 
 import os
 from datetime import UTC, date, datetime, timedelta
-from typing import Any
 
 from src.reports.candidates import (
     CANDIDATE_SHELVES,
@@ -11,6 +10,7 @@ from src.reports.candidates import (
     extract_long_form_picks,
     extract_radar_candidates,
 )
+from src.reports.context import PostSyncContext
 from src.reports.discovery import get_period_discovery
 from src.reports.milestones import detect_obsessions, get_period_milestones
 from src.reports.telemetry import (
@@ -64,7 +64,7 @@ def assemble_report_context(
     all_likes: list[dict] | None = None,
     parsed_rows: list[tuple[date, dict[str, str]]] | None = None,
     tags_map: dict | None = None,
-    shared_context: Any | None = None,
+    shared_context: PostSyncContext | None = None,
 ) -> dict:
     """
     Assembles the full context dictionary needed by the prompt builder and report generator.

@@ -11,6 +11,7 @@ import yaml
 
 from src.markdown import ascii_bar, escape_cell
 from src.reports.artist_tags import load_artist_tags_map
+from src.reports.context import PostSyncContext
 from src.reports.discovery import (
     get_discovery_summary,
     read_discovery,
@@ -1669,7 +1670,7 @@ def sync_milestones(
     parsed_rows: list[tuple[date, dict[str, str]]] | None = None,
     liked_rows: list[dict[str, str]] | None = None,
     tags_map: dict[str, Any] | None = None,
-    shared_context: Any | None = None,
+    shared_context: PostSyncContext | None = None,
 ) -> dict[str, Any]:
     """Evaluates milestones + obsessions and updates `milestones.yaml` and `MILESTONES.md` when changed."""
     meta_path = os.path.join(output_dir, "meta", "milestones.yaml")
@@ -1770,8 +1771,6 @@ def sync_milestones(
 
 def run_milestones_cli(argv: list[str] | None = None) -> dict[str, Any]:
     """CLI entrypoint for `python ytm-dl.py milestones`."""
-    from src.reports.context import PostSyncContext
-
     parser = argparse.ArgumentParser(prog="ytm-dl.py milestones")
     parser.add_argument("--output-dir", default="output")
     parser.add_argument("--backfill", action="store_true")

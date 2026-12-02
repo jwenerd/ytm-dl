@@ -2,8 +2,8 @@
 
 import os
 from datetime import date, datetime, timedelta
-from typing import Any
 
+from src.reports.context import PostSyncContext
 from src.reports.telemetry import (
     clean_and_split_artists,
     clean_artist_display,
@@ -36,7 +36,7 @@ def extract_radar_candidates(
     excluded_ids: set[str] | None = None,
     max_candidates: int = 8,
     *,
-    shared_context: Any | None = None,
+    shared_context: PostSyncContext | None = None,
 ) -> list[dict]:
     """
     Extracts, ranks, and prioritizes song recommendation candidates from the 5 target shelves.
@@ -134,7 +134,7 @@ def extract_forgotten_favorites(
     max_candidates: int = 3,
     *,
     parsed_history: list[tuple[date, dict[str, str]]] | None = None,
-    shared_context: Any | None = None,
+    shared_context: PostSyncContext | None = None,
 ) -> list[dict]:
     """
     Finds 'Liked & Forgotten' or buried archival gems unplayed in the last 60 days.
@@ -255,7 +255,7 @@ def extract_long_form_picks(
     max_albums: int = 3,
     max_sets: int = 3,
     *,
-    shared_context: Any | None = None,
+    shared_context: PostSyncContext | None = None,
 ) -> dict[str, list[dict]]:
     """
     Extracts candidate front-to-back Full Albums (home/albums_for_you.csv) and

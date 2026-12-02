@@ -1,5 +1,7 @@
 """Incremental Artist Genre, Era & Country enricher (`output/meta/artist_tags.yaml`)."""
 
+from __future__ import annotations
+
 import argparse
 import json
 import logging
@@ -9,7 +11,7 @@ import time
 import unicodedata
 from collections import Counter, defaultdict
 from datetime import UTC, datetime
-from typing import Any
+from typing import TYPE_CHECKING, Any
 
 import requests
 import yaml
@@ -17,6 +19,9 @@ import yaml
 from src.reports.generator import get_google_ai_api_key
 from src.reports.telemetry import clean_and_split_artists, read_csv_rows
 from src.util import get_user_timezone, yaml_safe_dump, yaml_safe_load
+
+if TYPE_CHECKING:  # pragma: no cover
+    from src.reports.context import PostSyncContext
 
 logger = logging.getLogger(__name__)
 
@@ -333,7 +338,7 @@ def enrich_artist_tags(
     now_dt: datetime | None = None,
     max_consecutive_failures: int = MAX_CONSECUTIVE_FAILURES,
     *,
-    shared_context: Any | None = None,
+    shared_context: PostSyncContext | None = None,
 ) -> dict[str, Any]:
     """
     Incrementally tags qualifying uncached artists into `output/meta/artist_tags.yaml`.
@@ -429,6 +434,8 @@ def enrich_artist_tags(
 
         if batch_added > 0 or (results and unmatched):
             write_artist_tags(meta_path, store, now_dt=now_dt)
+            if shared_context is not None:
+                shared_context.invalidate_tags()
 
         print(
             f"  [artist_tags] Batch {batch_idx}/{total_batches}: "
@@ -448,9 +455,6 @@ def enrich_artist_tags(
 
         if delay_seconds > 0 and batch_idx < total_batches:
             time.sleep(delay_seconds)
-
-    if shared_context is not None and (newly_tagged > 0 or newly_unmatched > 0):
-        shared_context.invalidate_tags()
 
     return {
         "tagged": newly_tagged,
