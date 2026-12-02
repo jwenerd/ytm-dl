@@ -25,7 +25,7 @@ from src.reports.telemetry import (
     safe_duration,
     ytm_watch_url,
 )
-from src.util import get_user_timezone, write_file
+from src.util import get_user_timezone, write_file, yaml_safe_dump, yaml_safe_load
 
 SCHEMA_VERSION = 1
 
@@ -164,7 +164,7 @@ def read_milestones(meta_path: str) -> dict[str, Any]:
         return _default_store()
     try:
         with open(meta_path, encoding="utf-8") as f:
-            data = yaml.safe_load(f)
+            data = yaml_safe_load(f)
         if not isinstance(data, dict):
             return _default_store()
         default = _default_store()
@@ -201,7 +201,7 @@ def write_milestones(
         "records": dict(store.get("records") or _default_store()["records"]),
         "unlocked": unlocked,
     }
-    dumped = yaml.safe_dump(payload, sort_keys=True, indent=2, allow_unicode=True)
+    dumped = yaml_safe_dump(payload, sort_keys=True, indent=2, allow_unicode=True)
     write_file(meta_path, dumped)
 
 
@@ -684,13 +684,14 @@ def evaluate_milestones(
     tags_map: dict[str, Any] | None = None,
     discovery_store: dict[str, Any] | None = None,
     liked_rows: list[dict[str, str]] | None = None,
+    existing_store: dict[str, Any] | None = None,
 ) -> tuple[dict[str, Any], list[dict[str, Any]], dict[str, Any], list[dict[str, Any]]]:
     """
     Replays `history.csv` chronologically to record listening milestones, peak records,
     and active progress toward upcoming linear targets.
     """
     meta_path = os.path.join(output_dir, "meta", "milestones.yaml")
-    store = read_milestones(meta_path)
+    store = read_milestones(meta_path) if existing_store is None else existing_store
     unlocked = store["unlocked"]
     newly_unlocked: list[dict[str, Any]] = []
 
@@ -1687,6 +1688,7 @@ def sync_milestones(
         parsed_rows=effective_rows,
         tags_map=tags_map,
         discovery_store=discovery_store,
+        existing_store=prev_store,
     )
     obs_ref = reference_date
     if obs_ref is None and store["meta"].get("last_history_date"):

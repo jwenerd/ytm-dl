@@ -1154,3 +1154,48 @@ def test_artist_hours_ramp_formatting_priority_and_almost_there(tmp_path):
     assert wild_tags["DUSTY"]["remaining_display"] == "10m (120d idle)"
     assert wild_tags["RARE"]["key"] == "artist_hours:rare hours act"
     assert wild_tags["RARE"]["remaining_display"] == "10m (Jazz)"
+
+
+def test_yaml_csafe_helpers_and_single_read_in_sync(tmp_path, monkeypatch):
+    import yaml
+
+    import src.reports.milestones as ms_mod
+    from src.util import (
+        YAML_SAFE_DUMPER,
+        YAML_SAFE_LOADER,
+        read_output_yaml,
+        write_output_yaml,
+        yaml_safe_dump,
+        yaml_safe_load,
+    )
+
+    assert YAML_SAFE_LOADER is getattr(yaml, "CSafeLoader", yaml.SafeLoader)
+    assert YAML_SAFE_DUMPER is getattr(yaml, "CSafeDumper", yaml.SafeDumper)
+
+    sample = {"artist": "zakè — Björk", "count": 42, "nested": {"ok": True}}
+    dumped = yaml_safe_dump(sample, sort_keys=True, indent=2, allow_unicode=True)
+    assert "zakè — Björk" in dumped
+    assert yaml_safe_load(dumped) == sample
+
+    monkeypatch.chdir(tmp_path)
+    write_output_yaml("meta/sample.yaml", sample)
+    assert read_output_yaml("meta/sample.yaml") == sample
+
+    output_dir = str(tmp_path / "out")
+    _write_history(
+        output_dir,
+        [("Song", "Artist", "", "180", "v_1", "2026-12-01T12:00:00Z")],
+    )
+    sync_milestones(output_dir=output_dir, reference_date=date(2026, 12, 1))
+
+    read_calls = 0
+    orig_read = ms_mod.read_milestones
+
+    def _counting_read(path: str):
+        nonlocal read_calls
+        read_calls += 1
+        return orig_read(path)
+
+    monkeypatch.setattr(ms_mod, "read_milestones", _counting_read)
+    sync_milestones(output_dir=output_dir, reference_date=date(2026, 12, 1))
+    assert read_calls == 1
