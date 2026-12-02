@@ -2,7 +2,7 @@
 
 [<- README](README.md)
 
-`Updated: 2026-12-02` | `Plays: 69,387` | `Hours: 6,997.3h` | `Artists: 4,725` | `Liked: 363.4h` | `Unlocked: 4,787`
+`Updated: 2026-12-02` | `Plays: 69,387` | `Hours: 6,997.3h` | `Artists: 4,725` | `Liked: 363.4h` | `Unlocked: 6,626`
 
 ---
 
@@ -74,7 +74,7 @@
 | **Foxy Shazam** — 25 tracks | `HOT` | `[#########-] 22/25` | 3 tracks |
 | **Tidal Wave — Butcher Brown** — 10 plays | `DUSTY` | `[########--] 8/10` | 2 plays (91d idle) |
 | **One Toke Over the Line — Brewer & Shipley** — 20 plays | `TRACK` | `[########--] 18/20` | 2 plays |
-| **Hank Mobley** — 25 plays | `SMALL` | `[#########-] 22/25` | 3 plays |
+| **Lemurian** — 1h | `SMALL` | `[#########-] 52m/1h` | 8m |
 
 ---
 
@@ -85,6 +85,7 @@
 | 2026-12-01 | `DISCOVERY` | **Discover Shelves** — 35 hits |
 | 2026-12-01 | `DISCOVERY` | **Discover Shelves** — 30 hits |
 | 2026-12-01 | `ARTIST` | **Hiroshi Yoshimura** — 25 plays |
+| 2026-12-01 | `ARTIST` | **Omni Gardens** — 1 hour |
 | 2026-11-30 | `ARTIST` | **The Hollies** — 25 plays |
 | 2026-11-30 | `ALBUM` | **The Album — ABBA** — 25 plays |
 | 2026-11-29 | `CATALOG` | **4,700** unique artists |
@@ -98,20 +99,19 @@
 | 2026-11-29 | `DISCOVERY` | **Discover Shelves** — 15 hits |
 | 2026-11-29 | `DISCOVERY` | **Discover Shelves** — 10 hits |
 | 2026-11-29 | `DISCOVERY` | **Discover Shelves** — 5 hits |
+| 2026-11-29 | `ARTIST` | **The Sweet Enoughs** — 1 hour |
+| 2026-11-29 | `ARTIST` | **ProleteR** — 1 hour |
 | 2026-11-27 | `ALBUM` | **Selected Ambient Works Volume II — Aphex Twin** — 25 plays |
+| 2026-11-27 | `ARTIST` | **The Country Gentlemen** — 1 hour |
+| 2026-11-27 | `ARTIST` | **Hiroshi Suzuki** — 1 hour |
 | 2026-11-26 | `ARTIST` | **Justice** — 400 plays |
 | 2026-11-25 | `ALBUM` | **For Educational Purposes Only — Chuck Darwin & the Knuckle Draggers** — 75 plays |
 | 2026-11-25 | `ARTIST` | **Harold Budd** — 50 plays |
 | 2026-11-25 | `ARTIST` | **Green-House** — 50 plays |
 | 2026-11-25 | `DEPTH` | **Brian Eno** — 25 unique tracks |
 | 2026-11-24 | `ALBUM` | **Memorial Album (Expanded Edition) — Hank Williams** — 25 plays |
-| 2026-11-23 | `CATALOG` | **69,000** total plays |
-| 2026-11-23 | `DEPTH` | **Acid Pauli** — 25 unique tracks |
-| 2026-11-20 | `ARTIST` | **Acid Pauli** — 25 plays |
-| 2026-11-19 | `CATALOG` | **4,600** unique artists |
-| 2026-11-16 | `DEPTH` | **Bonobo** — 50 unique tracks |
-| 2026-11-05 | `ARTIST` | **Grateful Dead** — 850 plays |
-| 2026-11-05 | `TRACK` | **Loose Lucy — Grateful Dead** — 10 plays |
+| 2026-11-24 | `ARTIST` | **Octave Cat** — 2 hours |
+| 2026-11-24 | `ARTIST` | **Octave Cat** — 1 hour |
 
 ---
 
