@@ -243,8 +243,12 @@ def test_do_updates_frequent_and_all_flows(monkeypatch, capsys):
     )
     monkeypatch.setattr("src.reports.milestones.sync_milestones", ms_mock)
     monkeypatch.setattr("src.reports.rotator.run_reports", lambda **_kw: [])
+    from src.reports.context import PostSyncContext
+
     cli.do_updates("frequent", [])
-    ms_mock.assert_called_once_with(output_dir="output")
+    ms_mock.assert_called_once()
+    assert ms_mock.call_args.kwargs["output_dir"] == "output"
+    assert isinstance(ms_mock.call_args.kwargs["shared_context"], PostSyncContext)
 
 
 def test_load_shared_home_feed(monkeypatch):

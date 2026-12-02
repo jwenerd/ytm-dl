@@ -1,5 +1,6 @@
 """Forward-only recommendation discovery ledger, hit attribution, and counted badges."""
 
+import copy
 import os
 import re
 from collections import defaultdict
@@ -318,12 +319,19 @@ def _load_liked_dates(
 
 def _load_discover_shelf_index(
     output_dir: str,
+    *,
+    shared_context: Any | None = None,
 ) -> tuple[dict[str, dict[str, Any]], dict[tuple[str, str], dict[str, Any]]]:
     tz = get_user_timezone()
     song_index: dict[str, dict[str, Any]] = {}
     album_index: dict[tuple[str, str], dict[str, Any]] = {}
     for rel_path, shelf_name in DISCOVER_SHELVES:
-        for row in read_csv_rows(os.path.join(output_dir, rel_path)):
+        rows = (
+            shared_context.get_shelf_rows(rel_path)
+            if shared_context is not None
+            else read_csv_rows(os.path.join(output_dir, rel_path))
+        )
+        for row in rows:
             item_type = (row.get("type") or "").strip().lower()
             if item_type == "playlist":
                 continue
@@ -411,22 +419,39 @@ def evaluate_discovery(
     *,
     parsed_rows: list[tuple[date, dict[str, str]]] | None = None,
     all_likes: list[dict[str, str]] | None = None,
+    existing_store: dict[str, Any] | None = None,
+    shared_context: Any | None = None,
 ) -> tuple[dict[str, Any], list[dict[str, Any]], list[dict[str, Any]]]:
     """
     Evaluates listening history and liked songs against `radar_picks` (Tier 2) and
     `DISCOVER_SHELVES` (Tier 1) strictly from `tracking_started_at` forward (no backfill).
     """
     meta_path = os.path.join(output_dir, "meta", "discovery.yaml")
-    store = read_discovery(meta_path)
+    store = read_discovery(meta_path) if existing_store is None else existing_store
 
     default_start = reference_date or _local_today(now_dt)
     if not store["meta"].get("tracking_started_at"):
         store["meta"]["tracking_started_at"] = default_start.isoformat()
     tracking_start = parse_date(store["meta"]["tracking_started_at"]) or default_start
 
-    effective_rows = load_parsed_history(output_dir) if parsed_rows is None else parsed_rows
-    liked_by_vid = _load_liked_dates(output_dir, all_likes=all_likes)
-    shelf_index, shelf_album_index = _load_discover_shelf_index(output_dir)
+    effective_rows = (
+        parsed_rows
+        if parsed_rows is not None
+        else (
+            shared_context.parsed_history
+            if shared_context is not None
+            else load_parsed_history(output_dir)
+        )
+    )
+    effective_likes = (
+        all_likes
+        if all_likes is not None
+        else (shared_context.liked_rows if shared_context is not None else None)
+    )
+    liked_by_vid = _load_liked_dates(output_dir, all_likes=effective_likes)
+    shelf_index, shelf_album_index = _load_discover_shelf_index(
+        output_dir, shared_context=shared_context
+    )
 
     radar_picks: dict[str, dict[str, Any]] = store["radar_picks"]
     hits: dict[str, dict[str, Any]] = store["hits"]
@@ -805,11 +830,15 @@ def sync_discovery(
     *,
     parsed_rows: list[tuple[date, dict[str, str]]] | None = None,
     all_likes: list[dict[str, str]] | None = None,
+    shared_context: Any | None = None,
 ) -> dict[str, Any]:
     """Evaluates discovery hits & badges and persists `output/meta/discovery.yaml` when changed."""
     meta_path = os.path.join(output_dir, "meta", "discovery.yaml")
     prev_exists = os.path.isfile(meta_path)
     prev_store = read_discovery(meta_path)
+    prev_hits = copy.deepcopy(prev_store["hits"])
+    prev_badges = copy.deepcopy(prev_store["badges"])
+    prev_started = prev_store["meta"].get("tracking_started_at")
 
     store, new_hits, new_badge_events = evaluate_discovery(
         output_dir=output_dir,
@@ -817,13 +846,15 @@ def sync_discovery(
         now_dt=now_dt,
         parsed_rows=parsed_rows,
         all_likes=all_likes,
+        existing_store=prev_store,
+        shared_context=shared_context,
     )
 
     changed = (
         not prev_exists
-        or store["hits"] != prev_store["hits"]
-        or store["badges"] != prev_store["badges"]
-        or store["meta"].get("tracking_started_at") != prev_store["meta"].get("tracking_started_at")
+        or store["hits"] != prev_hits
+        or store["badges"] != prev_badges
+        or store["meta"].get("tracking_started_at") != prev_started
     )
     if changed:
         write_discovery(meta_path, store, now_dt=now_dt)

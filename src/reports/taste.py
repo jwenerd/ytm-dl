@@ -1,6 +1,7 @@
 """Deterministic Taste Profile report (`output/TASTE.md`) built from listening history and artist tags (artists, genres, subgenres, moods)."""
 
 import argparse
+import bisect
 import math
 import os
 import re
@@ -410,7 +411,9 @@ def aggregate_taste_windows(
 
     for key, title, days in TASTE_WINDOWS:
         start_date = ref_date - timedelta(days=days - 1)
-        win_rows = [item for item in effective_rows if start_date <= item[0] <= ref_date]
+        lo = bisect.bisect_left(effective_rows, start_date, key=lambda item: item[0])
+        hi = bisect.bisect_right(effective_rows, ref_date, lo=lo, key=lambda item: item[0])
+        win_rows = effective_rows[lo:hi]
         win_out, win_buckets = _aggregate_single_window(
             win_rows,
             effective_tags,
@@ -767,6 +770,8 @@ def render_taste_markdown(
 def sync_taste(
     output_dir: str = "output",
     reference_date: date | None = None,
+    *,
+    shared_context: Any | None = None,
 ) -> dict[str, Any]:
     """
     Computes taste windows and updates `output/TASTE.md` atomically when content changes.
@@ -774,7 +779,12 @@ def sync_taste(
     The `Updated:` stamp is anchored to the latest history date (not wall-clock time), so
     re-running on unchanged data is byte-identical and never dirties `main-output`.
     """
-    summary = aggregate_taste_windows(output_dir=output_dir, reference_date=reference_date)
+    summary = aggregate_taste_windows(
+        output_dir=output_dir,
+        reference_date=reference_date,
+        parsed_rows=shared_context.parsed_history if shared_context is not None else None,
+        tags_map=shared_context.tags_map if shared_context is not None else None,
+    )
     if not summary["windows"]:
         return {
             "updated": False,

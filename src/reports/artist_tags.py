@@ -145,13 +145,19 @@ def write_artist_tags(
 def collect_catalog_artists(
     output_dir: str,
     min_plays: int = DEFAULT_MIN_PLAYS,
+    *,
+    history_rows: list[dict[str, str]] | None = None,
 ) -> list[tuple[str, str, int]]:
     """
     Scans `history.csv`, splits & cleans artist names, and returns
     `(lower_key, canonical_name, play_count)` for artists with `play_count >= min_plays`,
     sorted highest play-count first.
     """
-    rows = read_csv_rows(os.path.join(output_dir, "history.csv"))
+    rows = (
+        read_csv_rows(os.path.join(output_dir, "history.csv"))
+        if history_rows is None
+        else history_rows
+    )
     counts: Counter[str] = Counter()
     casing_counts: dict[str, Counter[str]] = defaultdict(Counter)
 
@@ -326,6 +332,8 @@ def enrich_artist_tags(
     delay_seconds: float = 0.5,
     now_dt: datetime | None = None,
     max_consecutive_failures: int = MAX_CONSECUTIVE_FAILURES,
+    *,
+    shared_context: Any | None = None,
 ) -> dict[str, Any]:
     """
     Incrementally tags qualifying uncached artists into `output/meta/artist_tags.yaml`.
@@ -344,7 +352,8 @@ def enrich_artist_tags(
     artists_map = store["artists"]
     cached_norm_keys = {normalize_artist_key(k) for k in artists_map}
 
-    qualifying = collect_catalog_artists(output_dir, min_plays=min_plays)
+    history_rows = shared_context.history_rows if shared_context is not None else None
+    qualifying = collect_catalog_artists(output_dir, min_plays=min_plays, history_rows=history_rows)
     uncached = [
         (norm_key, name, count)
         for (norm_key, name, count) in qualifying
@@ -439,6 +448,9 @@ def enrich_artist_tags(
 
         if delay_seconds > 0 and batch_idx < total_batches:
             time.sleep(delay_seconds)
+
+    if shared_context is not None and (newly_tagged > 0 or newly_unmatched > 0):
+        shared_context.invalidate_tags()
 
     return {
         "tagged": newly_tagged,
