@@ -67,6 +67,27 @@ def test_linear_threshold_helpers():
     assert _next_tier("liked_hours", 25) == 50
     assert _next_tier("liked_hours", 47) == 50
 
+    assert _crossed("artist_hours", 0, 1) == [1]
+    assert _crossed("artist_hours", 1, 2) == [2]
+    assert _crossed("artist_hours", 2, 5) == [5]
+    assert _crossed("artist_hours", 5, 10) == [10]
+    assert _crossed("artist_hours", 10, 15) == [15]
+    assert _crossed("artist_hours", 15, 20) == [20]
+    assert _crossed("artist_hours", 0, 12) == [1, 2, 5, 10]
+    assert _crossed("artist_hours", 10, 22) == [15, 20]
+    assert _next_tier("artist_hours", 0) == 1
+    assert _next_tier("artist_hours", 1) == 2
+    assert _next_tier("artist_hours", 2) == 5
+    assert _next_tier("artist_hours", 5) == 10
+    assert _next_tier("artist_hours", 10) == 15
+    assert _next_tier("artist_hours", 17) == 20
+    assert _prev_tier("artist_hours", 0) == 0
+    assert _prev_tier("artist_hours", 1) == 1
+    assert _prev_tier("artist_hours", 3) == 2
+    assert _prev_tier("artist_hours", 8) == 5
+    assert _prev_tier("artist_hours", 14) == 10
+    assert _prev_tier("artist_hours", 17) == 15
+
 
 def test_atomic_store_corrupt_yaml_and_safe_duration(tmp_path, monkeypatch):
     meta_path = os.path.join(str(tmp_path), "meta", "milestones.yaml")
@@ -217,7 +238,8 @@ def test_evaluate_milestones_backfill_tiers_depth_and_almost_there(tmp_path):
     assert "catalog:hours:100" in unlocked
     assert "catalog:artists:100" in unlocked
     assert unlocked["artist:phish:plays:50"]["entity"] == "Phish"
-    assert "artist:phish:hours:10" in unlocked
+    for h in (1, 2, 5, 10, 15, 20, 25):
+        assert f"artist:phish:hours:{h}" in unlocked
     assert "artist:phish:tracks:25" in unlocked
     assert "track:v_ott_rep:10" in unlocked
     assert "album:junta:phish:25" in unlocked
@@ -934,3 +956,201 @@ def test_liked_songs_duration_dedup_milestones_and_rendering(tmp_path):
     )
     assert kw_stats["liked_hours"] == 25.0
     assert kw_stats["first_liked_date"] == "2026-01-05"
+
+
+def test_artist_hours_ramp_formatting_priority_and_almost_there(tmp_path):
+    from collections import Counter
+
+    from src.reports.milestones import _build_almost_there
+
+    # 1. Singular vs plural formatting
+    assert format_milestone_summary(
+        {"category": "artist_hours", "entity": "Sade", "threshold": 1}
+    ) == ("ARTIST", "**Sade** — 1 hour")
+    assert format_milestone_summary(
+        {"category": "artist_hours", "entity": "The Tony Rice Unit", "threshold": 15}
+    ) == ("ARTIST", "**The Tony Rice Unit** — 15 hours")
+
+    # 2. Priority ranking: artist_hours >= 10 outranks routine artist_plays, while < 10 does not
+    output_dir = str(tmp_path)
+    meta_path = os.path.join(output_dir, "meta", "milestones.yaml")
+    write_milestones(
+        meta_path,
+        {
+            "meta": {},
+            "records": {},
+            "unlocked": {
+                "ap50": {
+                    "category": "artist_plays",
+                    "entity": "Plays 50",
+                    "threshold": 50,
+                    "date": "2026-11-28",
+                    "backfilled": False,
+                },
+                "ah10": {
+                    "category": "artist_hours",
+                    "entity": "Hours 10",
+                    "threshold": 10,
+                    "date": "2026-11-20",
+                    "backfilled": False,
+                },
+                "ah5": {
+                    "category": "artist_hours",
+                    "entity": "Hours 5",
+                    "threshold": 5,
+                    "date": "2026-11-29",
+                    "backfilled": False,
+                },
+            },
+        },
+    )
+    ranked = get_period_milestones(output_dir, date(2026, 11, 1), date(2026, 11, 30))
+    assert [(m["category"], m["threshold"]) for m in ranked] == [
+        ("artist_hours", 10),
+        ("artist_plays", 50),
+        ("artist_hours", 5),
+    ]
+
+    # 3. Minute-precision Almost There formatting, pools (HOT, SMALL, RARE, DUSTY), and zero-sec skip
+    ref = date(2026, 12, 1)
+    tags_map = {
+        "dominant act": {"primary_genre": "Rock", "era": "2000s", "is_uploader": False},
+        "rare hours act": {"primary_genre": "Jazz", "era": "1970s", "is_uploader": False},
+    }
+    genre_plays = Counter({"Rock": 200, "Jazz": 2})
+    era_plays = Counter({"2000s": 200, "1970s": 2})
+
+    # Verify HOT candidates across sub-hour, multi-hour (pair 1) and exact/mixed hours (pair 2),
+    # respecting the per-category cap of 2 HOT items.
+    hot_pair_1 = _build_almost_there(
+        ref_date=ref,
+        total_plays=250,
+        total_hours=50,
+        unique_artists_count=10,
+        current_streak=0,
+        artist_plays=Counter({"subhour hot": 5, "multihour hot": 5, "zero dur act": 3}),
+        artist_tracks={"subhour hot": {"t1"}, "multihour hot": {"t4"}, "zero dur act": {"t5"}},
+        artist_last_date={
+            "subhour hot": ref,  # 56m -> 1h (4m left)
+            "multihour hot": ref,  # 14h 45m -> 15h (15m left, ratio 0.95)
+            "zero dur act": ref,  # 0s -> skipped
+        },
+        artist_display_by_low={
+            "subhour hot": "Subhour Hot",
+            "multihour hot": "Multihour Hot",
+            "zero dur act": "Zero Dur Act",
+        },
+        track_plays=Counter(),
+        track_last_date={},
+        track_display_by_vid={},
+        track_artist_low_by_vid={},
+        tags_map=tags_map,
+        genre_plays=genre_plays,
+        era_plays=era_plays,
+        artist_seconds=Counter(
+            {
+                "subhour hot": 56 * 60,
+                "multihour hot": 14 * 3600 + 45 * 60,
+                "zero dur act": 0,
+            }
+        ),
+    )
+    by_key_1 = {item["key"]: item for item in hot_pair_1}
+    assert "artist_hours:zero dur act" not in by_key_1
+    assert by_key_1["artist_hours:subhour hot"]["progress"] == "56m/1h"
+    assert by_key_1["artist_hours:subhour hot"]["remaining_display"] == "4m"
+    assert by_key_1["artist_hours:multihour hot"]["progress"] == "14.8/15h"
+    assert by_key_1["artist_hours:multihour hot"]["remaining_display"] == "15m"
+
+    hot_pair_2 = _build_almost_there(
+        ref_date=ref,
+        total_plays=250,
+        total_hours=50,
+        unique_artists_count=10,
+        current_streak=0,
+        artist_plays=Counter({"exact hour hot": 5, "mixed hour hot": 5}),
+        artist_tracks={"exact hour hot": {"t2"}, "mixed hour hot": {"t3"}},
+        artist_last_date={
+            "exact hour hot": ref,  # 9h -> 10h (1h left, ratio 0.80)
+            "mixed hour hot": ref,  # 8h 54m -> 10h (1h 6m left, ratio 0.78)
+        },
+        artist_display_by_low={
+            "exact hour hot": "Exact Hour Hot",
+            "mixed hour hot": "Mixed Hour Hot",
+        },
+        track_plays=Counter(),
+        track_last_date={},
+        track_display_by_vid={},
+        track_artist_low_by_vid={},
+        tags_map=tags_map,
+        genre_plays=genre_plays,
+        era_plays=era_plays,
+        artist_seconds=Counter(
+            {
+                "exact hour hot": 9 * 3600,
+                "mixed hour hot": 8 * 3600 + 54 * 60,
+            }
+        ),
+    )
+    by_key_2 = {item["key"]: item for item in hot_pair_2}
+    assert by_key_2["artist_hours:exact hour hot"]["progress"] == "9.0/10h"
+    assert by_key_2["artist_hours:exact hour hot"]["remaining_display"] == "1h"
+    assert by_key_2["artist_hours:mixed hour hot"]["progress"] == "8.9/10h"
+    assert by_key_2["artist_hours:mixed hour hot"]["remaining_display"] == "1h 6m"
+
+    # Verify wildcard pools (SMALL, DUSTY, RARE) for artist_hours when not blocked by HOT
+    # Place each artist >45d idle (60d for SMALL/RARE, 120d for DUSTY) and use non-near play/track counts.
+    wild_almost = _build_almost_there(
+        ref_date=ref,
+        total_plays=202,
+        total_hours=20,
+        unique_artists_count=4,
+        current_streak=0,
+        artist_plays=Counter(
+            {
+                "small hours act": 4,
+                "dusty hours act": 4,
+                "rare hours act": 4,
+                "dominant act": 200,
+            }
+        ),
+        artist_tracks={
+            "small hours act": {"s1"},
+            "dusty hours act": {"d1"},
+            "rare hours act": {"r1"},
+            "dominant act": {"dom1"},
+        },
+        artist_last_date={
+            "small hours act": ref - timedelta(days=60),
+            "dusty hours act": ref - timedelta(days=120),
+            "rare hours act": ref - timedelta(days=60),
+            "dominant act": ref - timedelta(days=60),
+        },
+        artist_display_by_low={
+            "small hours act": "Small Hours Act",
+            "dusty hours act": "Dusty Hours Act",
+            "rare hours act": "Rare Hours Act",
+            "dominant act": "Dominant Act",
+        },
+        track_plays=Counter(),
+        track_last_date={},
+        track_display_by_vid={},
+        track_artist_low_by_vid={},
+        tags_map=tags_map,
+        genre_plays=genre_plays,
+        era_plays=era_plays,
+        artist_seconds=Counter(
+            {
+                "small hours act": 1 * 3600 + 50 * 60,  # 1h 50m -> 2h (10m left, SMALL)
+                "dusty hours act": 4 * 3600 + 50 * 60,  # 4h 50m -> 5h (10m left, 120d idle, DUSTY)
+                "rare hours act": 9 * 3600 + 50 * 60,  # 9h 50m -> 10h (10m left, Jazz, RARE)
+            }
+        ),
+    )
+    wild_tags = {item["tag"]: item for item in wild_almost}
+    assert wild_tags["SMALL"]["key"] == "artist_hours:small hours act"
+    assert wild_tags["SMALL"]["remaining_display"] == "10m"
+    assert wild_tags["DUSTY"]["key"] == "artist_hours:dusty hours act"
+    assert wild_tags["DUSTY"]["remaining_display"] == "10m (120d idle)"
+    assert wild_tags["RARE"]["key"] == "artist_hours:rare hours act"
+    assert wild_tags["RARE"]["remaining_display"] == "10m (Jazz)"
