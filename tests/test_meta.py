@@ -91,3 +91,27 @@ def test_markdown_escape_cell_and_ascii_bar():
     assert ascii_bar(1.0) == "[##########]"
     assert ascii_bar(0.5, width=0) == "[]"
     assert ascii_bar(float("nan")) == "[]"
+
+
+def test_meta_output_write_files_uses_yaml_safe_dump(tmp_path, monkeypatch):
+    from src.meta import MetaOutput
+    from src.util import yaml_safe_load
+
+    csv_file = tmp_path / "history.csv"
+    csv_file.write_text("title,videoId\nSong A,vid1\n", encoding="utf-8")
+    written = {}
+
+    monkeypatch.setattr("src.meta.output_path", lambda name="": str(tmp_path / name))
+    monkeypatch.setattr(
+        "src.meta.write_output_file", lambda name, content: written.__setitem__(name, content)
+    )
+
+    meta = MetaOutput("history", {"Sync": {"last_sync_at": "2026-12-02T00:00:00Z"}})
+    meta.add_meta("EmptySection", {})
+    meta.write_files()
+
+    assert "meta/history" in written
+    parsed = yaml_safe_load(written["meta/history"])
+    assert parsed["Sync"] == {"last_sync_at": "2026-12-02T00:00:00Z"}
+    assert parsed["CSV File"] == {"lines": 2, "size": "26B"}
+    assert "EmptySection" not in parsed

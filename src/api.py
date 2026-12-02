@@ -6,11 +6,10 @@ from datetime import UTC, datetime, timedelta
 from time import strftime, time
 from types import MappingProxyType
 
-import yaml
 from ytmusicapi import OAuthCredentials, YTMusic
 
 from .meta import MetaStore
-from .util import get_user_timezone, make_dict_readonly, write_file
+from .util import get_user_timezone, make_dict_readonly, write_file, yaml_safe_dump
 
 OAUTH_CLIENT_ID = os.environ.get("OAUTH_CLIENT_ID")
 OAUTH_CLIENT_SECRET = os.environ.get("OAUTH_CLIENT_SECRET")
@@ -217,7 +216,7 @@ class ApiMethod:
         if len(data) == 0:
             return
         time_str = strftime("%Y_%m_%d_%H_%M")
-        write_file(f"artifacts/api_results_{time_str}.yaml", yaml.dump(data))
+        write_file(f"artifacts/api_results_{time_str}.yaml", yaml_safe_dump(data))
 
     def __init__(self, method):
         self.client = get_thread_client()

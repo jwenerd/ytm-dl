@@ -1,9 +1,14 @@
 import csv
 import os
 
-import yaml
-
-from .util import create_directory, file_exists, resolve_meta_dir, write_file
+from .util import (
+    create_directory,
+    file_exists,
+    resolve_meta_dir,
+    write_file,
+    yaml_safe_dump,
+    yaml_safe_load,
+)
 
 
 def read_catalog(csv_path: str, key_field: str = "id") -> tuple[list[dict], dict[str, dict]]:
@@ -97,13 +102,13 @@ def write_catalog_yaml(yaml_path: str, meta: dict):
     if file_exists(yaml_path):
         try:
             with open(yaml_path, encoding="utf-8") as f:
-                existing_meta = yaml.safe_load(f)
+                existing_meta = yaml_safe_load(f)
                 if isinstance(existing_meta, dict) and "first_captured" in existing_meta:
                     meta["first_captured"] = existing_meta["first_captured"]
         except Exception:
             pass
 
-    write_file(yaml_path, yaml.dump(meta, sort_keys=False))
+    write_file(yaml_path, yaml_safe_dump(meta, sort_keys=False))
 
 
 def get_catalog_paths(

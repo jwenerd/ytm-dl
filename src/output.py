@@ -17,6 +17,7 @@ from .util import (
     output_path,
     read_output_yaml,
     write_output_yaml,
+    yaml_safe_load,
 )
 
 
@@ -26,7 +27,7 @@ def read_last_history_sync_at(meta_file_path: str) -> datetime | None:
         return None
     try:
         with open(meta_file_path, encoding="utf-8") as f:
-            data = yaml.safe_load(f)
+            data = yaml_safe_load(f)
         raw_ts = (data.get("Sync") or {}).get("last_sync_at") if isinstance(data, dict) else None
         if isinstance(raw_ts, datetime):
             dt = raw_ts
