@@ -2,7 +2,7 @@
 
 [<- README](README.md)
 
-`Updated: 2026-12-02` | `Plays: 69,387` | `Hours: 6,997.3h` | `Artists: 4,725` | `Liked: 363.4h` | `Unlocked: 6,626`
+`Updated: 2026-12-02` | `Plays: 69,393` | `Hours: 6,997.6h` | `Artists: 4,725` | `Liked: 363.4h` | `Unlocked: 6,627`
 
 ---
 
@@ -27,7 +27,7 @@
 - `ALBUM` **Live In Japan** — The Country Gentlemen (16 plays, 16 tracks / 7d)
 - `ALBUM` **Marshmallow** — The Sweet Enoughs (15 plays, 10 tracks / 7d)
 - `ALBUM` **Cross** — Justice (15 plays, 9 tracks / 7d)
-- `PHASE` **Instrumental Hip-Hop** (9.1x baseline, 24 plays) · **Electro Swing** (8.4x baseline, 22 plays) · **New Age** (6.8x baseline, 31 plays) · **Hip-Hop** (6.2x baseline, 24 plays)
+- `PHASE` **Instrumental Hip-Hop** (9.0x baseline, 24 plays) · **Electro Swing** (8.3x baseline, 22 plays) · **New Age** (6.7x baseline, 31 plays) · **Hip-Hop** (6.1x baseline, 24 plays)
 
 ---
 
@@ -67,11 +67,11 @@
 | Target | Tag | Progress | Remaining |
 |---|---|---|---:|
 | **Library** — 7,000h | `HOT` | `[#########-] 6,997/7,000h` | 3h |
+| **The Tony Rice Unit** — 15h | `HOT` | `[#########-] 14.8/15h` | 12m |
+| **Jerry Douglas** — 25 tracks | `HOT` | `[#########-] 23/25` | 2 tracks |
 | **Omni Gardens** — 25 plays | `HOT` | `[#########-] 23/25` | 2 plays |
 | **ProleteR** — 25 tracks | `HOT` | `[#########-] 23/25` | 2 tracks |
 | **Changes — Tony Rice** — 10 plays | `HOT` | `[#########-] 9/10` | 1 play |
-| **Social Disease — Elton John** — 10 plays | `HOT` | `[#########-] 9/10` | 1 play |
-| **Foxy Shazam** — 25 tracks | `HOT` | `[#########-] 22/25` | 3 tracks |
 | **Tidal Wave — Butcher Brown** — 10 plays | `DUSTY` | `[########--] 8/10` | 2 plays (91d idle) |
 | **One Toke Over the Line — Brewer & Shipley** — 20 plays | `TRACK` | `[########--] 18/20` | 2 plays |
 | **Lemurian** — 1h | `SMALL` | `[#########-] 52m/1h` | 8m |
@@ -82,6 +82,7 @@
 
 | Date | Type | Milestone |
 |---|---|---|
+| 2026-12-01 | `ALBUM` | **Manzanita — The Tony Rice Unit** — 50 plays |
 | 2026-12-01 | `DISCOVERY` | **Discover Shelves** — 35 hits |
 | 2026-12-01 | `DISCOVERY` | **Discover Shelves** — 30 hits |
 | 2026-12-01 | `ARTIST` | **Hiroshi Yoshimura** — 25 plays |
@@ -111,7 +112,6 @@
 | 2026-11-25 | `DEPTH` | **Brian Eno** — 25 unique tracks |
 | 2026-11-24 | `ALBUM` | **Memorial Album (Expanded Edition) — Hank Williams** — 25 plays |
 | 2026-11-24 | `ARTIST` | **Octave Cat** — 2 hours |
-| 2026-11-24 | `ARTIST` | **Octave Cat** — 1 hour |
 
 ---
 
@@ -119,8 +119,8 @@
 
 | Metric | Value | Date / Period |
 |---|---:|---|
-| Total Plays | 69,387 | Since 2024-01 |
-| Total Hours | 6,997.3h | Since 2024-01 |
+| Total Plays | 69,393 | Since 2024-01 |
+| Total Hours | 6,997.6h | Since 2024-01 |
 | Unique Artists | 4,725 | Since 2024-01 |
 | Liked Songs | 363.4h | Since 2024-01 |
 | Longest Streak | 153 days | Ended 2026-09-22 |

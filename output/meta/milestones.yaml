@@ -2,8 +2,8 @@ meta:
   first_history_date: '2024-01-13'
   last_history_date: '2026-12-01'
   schema_version: 1
-  total_unlocked: 6626
-  updated_at: '2026-12-02T09:54:07.694557+00:00'
+  total_unlocked: 6627
+  updated_at: '2026-12-02T10:19:28.694721+00:00'
 records:
   longest_streak_days: 153
   longest_streak_end: '2026-09-22'
@@ -3322,6 +3322,12 @@ unlocked:
     date: '2026-05-20'
     entity: Manzanita — The Tony Rice Unit
     threshold: 25
+  album:manzanita:the tony rice unit:50:
+    backfilled: false
+    category: album_plays
+    date: '2026-12-01'
+    entity: Manzanita — The Tony Rice Unit
+    threshold: 50
   album:me oh my, how the time does fly -- a john hartford anthology:john hartford:25:
     backfilled: true
     category: album_plays
