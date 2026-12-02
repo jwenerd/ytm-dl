@@ -7,6 +7,19 @@ from zoneinfo import ZoneInfo
 
 import yaml
 
+YAML_SAFE_LOADER = getattr(yaml, "CSafeLoader", yaml.SafeLoader)
+YAML_SAFE_DUMPER = getattr(yaml, "CSafeDumper", yaml.SafeDumper)
+
+
+def yaml_safe_load(stream):
+    """Loads YAML using libyaml CSafeLoader when available, falling back to SafeLoader."""
+    return yaml.load(stream, Loader=YAML_SAFE_LOADER)
+
+
+def yaml_safe_dump(data, stream=None, **kwargs):
+    """Dumps YAML using libyaml CSafeDumper when available, falling back to SafeDumper."""
+    return yaml.dump(data, stream=stream, Dumper=YAML_SAFE_DUMPER, **kwargs)
+
 
 def get_user_timezone() -> ZoneInfo:
     """Returns the user configured timezone (default 'America/Denver')."""
@@ -101,7 +114,7 @@ def write_output_yaml(file, records):
 def read_output_yaml(file):
     try:
         with open(output_path(file), encoding="utf-8") as f:
-            return yaml.safe_load(f)
+            return yaml_safe_load(f)
     except OSError:
         return None
 

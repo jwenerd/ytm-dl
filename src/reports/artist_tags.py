@@ -16,7 +16,7 @@ import yaml
 
 from src.reports.generator import get_google_ai_api_key
 from src.reports.telemetry import clean_and_split_artists, read_csv_rows
-from src.util import get_user_timezone
+from src.util import get_user_timezone, yaml_safe_dump, yaml_safe_load
 
 logger = logging.getLogger(__name__)
 
@@ -93,7 +93,7 @@ def read_artist_tags(meta_path: str) -> dict[str, Any]:
         return _default_store()
     try:
         with open(meta_path, encoding="utf-8") as f:
-            data = yaml.safe_load(f)
+            data = yaml_safe_load(f)
         if not isinstance(data, dict):
             return _default_store()
         artists = data.get("artists")
@@ -138,7 +138,7 @@ def write_artist_tags(
     }
     tmp_path = f"{meta_path}.tmp"
     with open(tmp_path, "w", encoding="utf-8") as f:
-        yaml.safe_dump(payload, f, sort_keys=True, indent=2, allow_unicode=True)
+        yaml_safe_dump(payload, f, sort_keys=True, indent=2, allow_unicode=True)
     os.replace(tmp_path, meta_path)
 
 

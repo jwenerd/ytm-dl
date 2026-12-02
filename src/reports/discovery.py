@@ -19,7 +19,13 @@ from src.reports.telemetry import (
     ytm_entity_url,
     ytm_watch_url,
 )
-from src.util import get_effective_listening_date, get_user_timezone, write_file
+from src.util import (
+    get_effective_listening_date,
+    get_user_timezone,
+    write_file,
+    yaml_safe_dump,
+    yaml_safe_load,
+)
 
 SCHEMA_VERSION = 1
 
@@ -72,7 +78,7 @@ def read_discovery(meta_path: str) -> dict[str, Any]:
         return _default_store()
     try:
         with open(meta_path, encoding="utf-8") as f:
-            data = yaml.safe_load(f)
+            data = yaml_safe_load(f)
         if not isinstance(data, dict):
             return _default_store()
         default = _default_store()
@@ -109,7 +115,7 @@ def write_discovery(
         "hits": dict(store.get("hits") or {}),
         "badges": dict(store.get("badges") or {}),
     }
-    dumped = yaml.safe_dump(payload, sort_keys=True, indent=2, allow_unicode=True)
+    dumped = yaml_safe_dump(payload, sort_keys=True, indent=2, allow_unicode=True)
     write_file(meta_path, dumped)
 
 

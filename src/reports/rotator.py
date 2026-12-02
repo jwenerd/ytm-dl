@@ -19,7 +19,7 @@ from src.reports.playlist import (
     sync_daily_radar_playlist,
 )
 from src.reports.telemetry import load_parsed_history, read_csv_rows
-from src.util import get_effective_listening_date, get_user_timezone
+from src.util import get_effective_listening_date, get_user_timezone, yaml_safe_dump, yaml_safe_load
 
 logger = logging.getLogger(__name__)
 
@@ -30,7 +30,7 @@ def read_reports_meta(meta_path: str) -> dict:
         return {}
     try:
         with open(meta_path, encoding="utf-8") as f:
-            data = yaml.safe_load(f)
+            data = yaml_safe_load(f)
             return data if isinstance(data, dict) else {}
     except (OSError, yaml.YAMLError) as e:
         logger.warning("Could not read reports meta from %s: %s", meta_path, e)
@@ -41,7 +41,7 @@ def write_reports_meta(meta_path: str, meta: dict) -> None:
     """Writes metadata to output/meta/reports.yaml."""
     os.makedirs(os.path.dirname(meta_path), exist_ok=True)
     with open(meta_path, "w", encoding="utf-8") as f:
-        yaml.safe_dump(meta, f, sort_keys=True, indent=2)
+        yaml_safe_dump(meta, f, sort_keys=True, indent=2)
 
 
 def get_target_period_info(
