@@ -7922,6 +7922,22 @@ artists:
     - Brostep
     - Bass Music
     tagged_at: '2026-11-26'
+  ghost funk orchestra:
+    country: US
+    era: 2010s
+    is_uploader: false
+    moods:
+    - psychedelic
+    - groove
+    - cinematic
+    name: Ghost Funk Orchestra
+    primary_genre: Funk
+    source: gemini
+    subgenres:
+    - Psychedelic Soul
+    - Afrobeat
+    - Cinematic Soul
+    tagged_at: '2026-12-02'
   ghost-note:
     country: US
     era: 2010s
@@ -8032,6 +8048,22 @@ artists:
     - Alt-Country
     - Appalachian Folk
     tagged_at: '2026-11-26'
+  giorgio moroder:
+    country: IT
+    era: 1970s
+    is_uploader: false
+    moods:
+    - driving
+    - futuristic
+    - euphoric
+    name: Giorgio Moroder
+    primary_genre: Electronic & Downtempo
+    source: gemini
+    subgenres:
+    - Italo-Disco
+    - Synth-Pop
+    - Euro Disco
+    tagged_at: '2026-12-02'
   glass beams:
     country: AU
     era: 2020s
@@ -26170,5 +26202,5 @@ artists:
     tagged_at: '2026-11-26'
 meta:
   schema_version: 1
-  total_tagged: 1664
-  updated_at: '2026-11-30T02:13:05.188273+00:00'
+  total_tagged: 1666
+  updated_at: '2026-12-02T09:09:53.915198+00:00'

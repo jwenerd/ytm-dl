@@ -2,7 +2,7 @@
 
 [<- README](README.md)
 
-`Updated: 2026-12-02` | `Plays: 69,379` | `Hours: 6,996.8h` | `Artists: 4,724` | `Unlocked: 4,772`
+`Updated: 2026-12-02` | `Plays: 69,382` | `Hours: 6,997.1h` | `Artists: 4,724` | `Unlocked: 4,773`
 
 ---
 
@@ -27,17 +27,18 @@
 - `ALBUM` **Live In Japan** — The Country Gentlemen (16 plays, 16 tracks / 7d)
 - `ALBUM` **Marshmallow** — The Sweet Enoughs (15 plays, 10 tracks / 7d)
 - `ALBUM` **Cross** — Justice (15 plays, 9 tracks / 7d)
-- `PHASE` **Instrumental Hip-Hop** (9.3x baseline, 24 plays) · **Electro Swing** (8.5x baseline, 22 plays) · **Hip-Hop** (6.3x baseline, 24 plays) · **New Age** (6.2x baseline, 28 plays)
+- `PHASE` **Instrumental Hip-Hop** (9.2x baseline, 24 plays) · **Electro Swing** (8.5x baseline, 22 plays) · **New Age** (6.8x baseline, 31 plays) · **Hip-Hop** (6.2x baseline, 24 plays)
 
 ---
 
 ## Discovery & Radar Scoreboard
 
-`Tracking Since: 2026-11-29` | `Radar Hits: 3` | `Radar Likes: 0` | `Shelf Hits: 38` | `Hit Rate: 16.7%`
+`Tracking Since: 2026-11-29` | `Radar Hits: 4` | `Radar Likes: 0` | `Shelf Hits: 39` | `Hit Rate: 21.1%`
 
 ### Discovery Badges
 | Badge | Count | Latest | Trigger |
 |---|---:|---|---|
+| `🎯 Same-Day Spin` | ×1 | 2026-12-01 | Green (SFX Version) — Hiroshi Yoshimura |
 | `🕰️ Time Capsule` | ×1 | 2026-12-01 | Chase — Giorgio Moroder |
 
 ### Recent Recommendation Hits
@@ -52,12 +53,12 @@
 | 2026-12-01 | `discover_mix` | [Our Backyard Fern](https://music.youtube.com/watch?v=lenPspFYMGk) — Omni Gardens | - |
 | 2026-12-01 | `quick_picks` | [Lucky Rosemary](https://music.youtube.com/watch?v=Pu1GqxWRtZY) — Omni Gardens | - |
 | 2026-12-01 | `discover_mix` | [Honeywisp](https://music.youtube.com/watch?v=qyzr_m81u74) — Omni Gardens | - |
+| 2026-12-01 | `DAILY RADAR` | [Green (SFX Version)](https://music.youtube.com/browse/MPREb_3ChfSGMsDfw) — Hiroshi Yoshimura | Same-Day |
 | 2026-12-01 | `quick_picks` | [Grassland](https://music.youtube.com/watch?v=0zZgdznH7zI) — Omni Gardens | - |
 | 2026-12-01 | `DAILY RADAR` | [Fallen King](https://music.youtube.com/watch?v=-gaGJWuExjo) — ProleteR | - |
+| 2026-12-01 | `discover_mix` | [CREEK](https://music.youtube.com/watch?v=aFIu8nSU-c4) — Hiroshi Yoshimura | - |
 | 2026-12-01 | `DAILY RADAR` | [Chase](https://music.youtube.com/watch?v=mpW3C_k0WMY) — Giorgio Moroder | - |
 | 2026-12-01 | `discover_mix` | [Autumn Haze](https://music.youtube.com/watch?v=j8LaZkvgR0c) — Omni Gardens | - |
-| 2026-12-01 | `DAILY RADAR` | [As a Reminder](https://music.youtube.com/watch?v=iE8QKeonQcM) — Nils Frahm | - |
-| 2026-11-30 | `discover_mix` | [Quiero Despertar](https://music.youtube.com/watch?v=6NeRnJMgAPI) — Rodrigo Gallardo | - |
 
 ---
 
@@ -65,7 +66,7 @@
 
 | Target | Tag | Progress | Remaining |
 |---|---|---|---:|
-| **Library** — 7,000h | `HOT` | `[#########-] 6,996/7,000h` | 4h |
+| **Library** — 7,000h | `HOT` | `[#########-] 6,997/7,000h` | 3h |
 | **Omni Gardens** — 25 plays | `HOT` | `[#########-] 23/25` | 2 plays |
 | **ProleteR** — 25 tracks | `HOT` | `[#########-] 23/25` | 2 tracks |
 | **Social Disease — Elton John** — 10 plays | `HOT` | `[#########-] 9/10` | 1 play |
@@ -83,6 +84,7 @@
 |---|---|---|
 | 2026-12-01 | `DISCOVERY` | **Discover Shelves** — 35 hits |
 | 2026-12-01 | `DISCOVERY` | **Discover Shelves** — 30 hits |
+| 2026-12-01 | `ARTIST` | **Hiroshi Yoshimura** — 25 plays |
 | 2026-11-30 | `ARTIST` | **The Hollies** — 25 plays |
 | 2026-11-30 | `ALBUM` | **The Album — ABBA** — 25 plays |
 | 2026-11-29 | `CATALOG` | **4,700** unique artists |
@@ -110,7 +112,6 @@
 | 2026-11-16 | `DEPTH` | **Bonobo** — 50 unique tracks |
 | 2026-11-05 | `ARTIST` | **Grateful Dead** — 850 plays |
 | 2026-11-05 | `TRACK` | **Loose Lucy — Grateful Dead** — 10 plays |
-| 2026-11-02 | `DEPTH` | **The Disco Biscuits** — 75 unique tracks |
 
 ---
 
@@ -118,8 +119,8 @@
 
 | Metric | Value | Date / Period |
 |---|---:|---|
-| Total Plays | 69,379 | Since 2024-01 |
-| Total Hours | 6,996.8h | Since 2024-01 |
+| Total Plays | 69,382 | Since 2024-01 |
+| Total Hours | 6,997.1h | Since 2024-01 |
 | Unique Artists | 4,724 | Since 2024-01 |
 | Longest Streak | 153 days | Ended 2026-09-22 |
 | Peak Day | 502 plays | 2024-08-20 |

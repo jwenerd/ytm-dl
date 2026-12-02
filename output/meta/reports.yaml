@@ -1,6 +1,6 @@
 daily:
   archive_file: reports/archive/daily/2026/2026-12-01.md
-  last_generated_at: '2026-12-02T07:19:48.352645+00:00'
+  last_generated_at: '2026-12-02T09:10:01.083345+00:00'
   last_period: '2026-12-01'
   live_file: reports/daily.md
 monthly:
@@ -10,48 +10,49 @@ monthly:
   live_file: reports/monthly.md
 playlist:
   daily_radar_id: PLd8VL-RVFUnw
-  description: "Why not spin \"Forevertime Journeys\" by naran ratan? Hazy downtempo\
-    \ guitar loops and warm tape hiss drift with bedroom-psych charm. It bridges Omni\
-    \ Gardens\u2019 glow and ProleteR\u2019s nostalgia. (3 Radar hits \xB7 2026-12-01)"
+  description: "Why not spin \"Circus\" by Proleter? Crisp electro-swing horn chops\
+    \ and boom-bap drums from Toulouse. A natural next pull after spinning Fallen\
+    \ King. (4 Radar hits \xB7 2026-12-01)"
   last_period_ids:
+  - 4wjtS0ObJcI
+  - -gaGJWuExjo
+  - RNih0gEKoMw
   - 47S3ih06g9c
-  - UG6O8ZINjfc
-  - tnPIZMyC_VY
   - T-cmm5yZ2fg
   track_count: 33
   updated_period: '2026-12-01'
   url: https://music.youtube.com/playlist?list=PLd8VL-RVFUnw
   video_ids:
+  - 4wjtS0ObJcI
+  - -gaGJWuExjo
+  - RNih0gEKoMw
   - 47S3ih06g9c
-  - UG6O8ZINjfc
-  - tnPIZMyC_VY
   - T-cmm5yZ2fg
   - LuzL8AL9t_g
   - J30bzqM4kCg
-  - DewBbbmghag
-  - -gaGJWuExjo
-  - iE8QKeonQcM
-  - mpW3C_k0WMY
-  - Mnf1yfYOwUE
-  - 9Zyr0IDaRXQ
-  - E6EtluMrdU4
-  - i2JxwZT3FG0
-  - P3TjJby083g
-  - 4NclXNcCTqM
-  - -UGbOqadHb0
-  - OiKuW3xXwmA
-  - AGFeW3HOjZE
-  - 35ZI2pR5spw
-  - 2iO3Md4hrWU
-  - dpPLIx2PhHI
-  - shOfu810phM
-  - cHm_zL4azWU
-  - XuuL0rvMxOM
-  - 6NeRnJMgAPI
   - 3RROa0Qmcfc
-  - 0JbGyw9dlhc
-  - OeucVztLMh0
   - vtj419ogV2k
+  - OeucVztLMh0
+  - 0JbGyw9dlhc
+  - 6NeRnJMgAPI
+  - XuuL0rvMxOM
+  - cHm_zL4azWU
+  - shOfu810phM
+  - dpPLIx2PhHI
+  - 2iO3Md4hrWU
+  - 35ZI2pR5spw
+  - AGFeW3HOjZE
+  - OiKuW3xXwmA
+  - -UGbOqadHb0
+  - 4NclXNcCTqM
+  - P3TjJby083g
+  - i2JxwZT3FG0
+  - E6EtluMrdU4
+  - 9Zyr0IDaRXQ
+  - Mnf1yfYOwUE
+  - mpW3C_k0WMY
+  - iE8QKeonQcM
+  - DewBbbmghag
   - IpE6OcvAsVk
   - 3mtQG05jwWY
   - 3mtVnACg53Y
@@ -99,18 +100,20 @@ recent_radar_by_period:
   - MPREb_Rl9FQqAwMbw
   - -6kWvdgbkoM
   '2026-12-01':
+  - 4wjtS0ObJcI
+  - -gaGJWuExjo
+  - RNih0gEKoMw
   - 47S3ih06g9c
-  - UG6O8ZINjfc
-  - tnPIZMyC_VY
   - T-cmm5yZ2fg
-  - MPREb_3ChfSGMsDfw
+  - MPREb_lTojEybqi1h
   - IuDDRK-rLXU
 recent_radar_ids:
+- 4wjtS0ObJcI
+- -gaGJWuExjo
+- RNih0gEKoMw
 - 47S3ih06g9c
-- UG6O8ZINjfc
-- tnPIZMyC_VY
 - T-cmm5yZ2fg
-- MPREb_3ChfSGMsDfw
+- MPREb_lTojEybqi1h
 - IuDDRK-rLXU
 - vtj419ogV2k
 - OeucVztLMh0
@@ -119,7 +122,6 @@ recent_radar_ids:
 - MPREb_Rl9FQqAwMbw
 - -6kWvdgbkoM
 - DewBbbmghag
-- -gaGJWuExjo
 - iE8QKeonQcM
 - mpW3C_k0WMY
 - MPREb_OSP29L5YezQ

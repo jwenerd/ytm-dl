@@ -3,12 +3,12 @@ mood_chip: Workout
 playlist_id: RDTMAK5uy_lYASLyO2RK1XMAg1Och0EWW1biH_JFTNk
 description: Push yourself with this mix of upbeat songs that span all your tastes.
   Always updating.
-featured_artists: Moderat, Bonobo, Max Cooper, Kiasmos
+featured_artists: Daft Punk, Justice, Val Xalino, Bonobo
 author: YouTube Music
 year: '2026'
-total_unique_tracks: 4318
-new_tracks_latest_run: 75
+total_unique_tracks: 4332
+new_tracks_latest_run: 14
 latest_batch_size: 500
 first_captured: '2026-11-29T08:35:13Z'
-last_updated: '2026-12-01T10:19:46Z'
-run_id: gh-7165
+last_updated: '2026-12-02T09:09:18Z'
+run_id: gh-7173

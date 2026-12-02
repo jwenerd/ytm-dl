@@ -1,4 +1,14 @@
 badges:
+  same_day_spin:
+    count: 1
+    events:
+    - date: '2026-12-01'
+      detail: Green (SFX Version) — Hiroshi Yoshimura
+      key: same_day:MPREb_3ChfSGMsDfw
+    first_date: '2026-12-01'
+    latest_date: '2026-12-01'
+    latest_detail: Green (SFX Version) — Hiroshi Yoshimura
+    title: 🎯 Same-Day Spin
   time_capsule:
     count: 1
     events:
@@ -197,6 +207,17 @@ hits:
     tier: shelf
     title: À bout de souffle (Breathless)
     url: https://music.youtube.com/browse/MPREb_2Tthi7mXhr8
+  MPREb_3ChfSGMsDfw:
+    artist: Hiroshi Yoshimura
+    first_played_date: '2026-12-01'
+    kind: full_album
+    liked_date: ''
+    pitched_date: '2026-12-01'
+    same_day: true
+    source: daily_radar
+    tier: radar
+    title: Green (SFX Version)
+    url: https://music.youtube.com/browse/MPREb_3ChfSGMsDfw
   Mk5gfhXTlHA:
     artist: The Sweet Enoughs
     first_played_date: '2026-11-29'
@@ -318,6 +339,17 @@ hits:
     tier: shelf
     title: Setting Off
     url: https://music.youtube.com/watch?v=ZOhZ0eGiIq4
+  aFIu8nSU-c4:
+    artist: Hiroshi Yoshimura
+    first_played_date: '2026-12-01'
+    kind: shelf_song
+    liked_date: ''
+    pitched_date: '2026-10-24'
+    same_day: false
+    source: discover_mix
+    tier: shelf
+    title: CREEK
+    url: https://music.youtube.com/watch?v=aFIu8nSU-c4
   bDj3_B51f-U:
     artist: Yehezkel Raz
     first_played_date: '2026-11-29'
@@ -464,7 +496,7 @@ hits:
 meta:
   schema_version: 1
   tracking_started_at: '2026-11-29'
-  updated_at: '2026-12-02T07:19:48.352645+00:00'
+  updated_at: '2026-12-02T09:10:01.083345+00:00'
 radar_picks:
   -6kWvdgbkoM:
     artist: The Allman Brothers Band
@@ -482,6 +514,7 @@ radar_picks:
     kind: radar_song
     period_keys:
     - '2026-11-29'
+    - '2026-12-01'
     pitched_date: '2026-11-29'
     shelf: your_daily_discover
     title: Fallen King
@@ -503,6 +536,15 @@ radar_picks:
     pitched_date: '2026-12-01'
     shelf: discover_mix
     title: Forevertime Journeys
+  4wjtS0ObJcI:
+    artist: Proleter
+    in_playlist: true
+    kind: radar_song
+    period_keys:
+    - '2026-12-01'
+    pitched_date: '2026-12-01'
+    shelf: your_daily_discover
+    title: Circus
   DewBbbmghag:
     artist: Misha Panfilov, Tomo Katsurada
     in_playlist: true
@@ -534,8 +576,7 @@ radar_picks:
     artist: Hiroshi Yoshimura
     in_playlist: false
     kind: full_album
-    period_keys:
-    - '2026-12-01'
+    period_keys: []
     pitched_date: '2026-12-01'
     shelf: albums_for_you
     title: Green (SFX Version)
@@ -557,6 +598,15 @@ radar_picks:
     pitched_date: '2026-11-30'
     shelf: albums_for_you
     title: Automatic
+  MPREb_lTojEybqi1h:
+    artist: El Michels Affair
+    in_playlist: false
+    kind: full_album
+    period_keys:
+    - '2026-12-01'
+    pitched_date: '2026-12-01'
+    shelf: albums_for_you
+    title: 24 Hr Sports
   OeucVztLMh0:
     artist: Ramblin' Jack Elliott
     in_playlist: true
@@ -566,6 +616,15 @@ radar_picks:
     pitched_date: '2026-11-30'
     shelf: your_daily_discover
     title: Don't Think Twice, It's All Right (Album Verison)
+  RNih0gEKoMw:
+    artist: Metronomy
+    in_playlist: true
+    kind: radar_song
+    period_keys:
+    - '2026-12-01'
+    pitched_date: '2026-12-01'
+    shelf: your_daily_discover
+    title: The Bay
   SHhnx58nEms:
     artist: Chinese Man
     in_playlist: false
@@ -584,15 +643,6 @@ radar_picks:
     pitched_date: '2026-12-01'
     shelf: liked_songs
     title: Colorful Revolution
-  UG6O8ZINjfc:
-    artist: Ott
-    in_playlist: true
-    kind: radar_song
-    period_keys:
-    - '2026-12-01'
-    pitched_date: '2026-12-01'
-    shelf: your_daily_discover
-    title: Brookside Hybrid 23
   iE8QKeonQcM:
     artist: Nils Frahm
     in_playlist: true
@@ -611,15 +661,6 @@ radar_picks:
     pitched_date: '2026-11-29'
     shelf: liked_songs
     title: Chase
-  tnPIZMyC_VY:
-    artist: OMA
-    in_playlist: true
-    kind: radar_song
-    period_keys:
-    - '2026-12-01'
-    pitched_date: '2026-12-01'
-    shelf: discover_mix
-    title: Affirmation
   vtj419ogV2k:
     artist: Brian Bennett
     in_playlist: true

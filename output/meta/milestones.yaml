@@ -2,8 +2,8 @@ meta:
   first_history_date: '2024-01-13'
   last_history_date: '2026-12-01'
   schema_version: 1
-  total_unlocked: 4772
-  updated_at: '2026-12-01T19:19:39.416775+00:00'
+  total_unlocked: 4773
+  updated_at: '2026-12-02T09:10:00.435308+00:00'
 records:
   longest_streak_days: 153
   longest_streak_end: '2026-09-22'
@@ -9789,6 +9789,12 @@ unlocked:
     date: '2024-06-17'
     entity: Hermanos Gutiérrez
     threshold: 50
+  artist:hiroshi yoshimura:plays:25:
+    backfilled: false
+    category: artist_plays
+    date: '2026-12-01'
+    entity: Hiroshi Yoshimura
+    threshold: 25
   artist:hot day at the zoo:hours:10:
     backfilled: true
     category: artist_hours
