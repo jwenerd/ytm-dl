@@ -464,7 +464,7 @@ hits:
 meta:
   schema_version: 1
   tracking_started_at: '2026-11-29'
-  updated_at: '2026-12-02T01:19:24.590994+00:00'
+  updated_at: '2026-12-02T07:19:48.352645+00:00'
 radar_picks:
   -6kWvdgbkoM:
     artist: The Allman Brothers Band
@@ -494,6 +494,15 @@ radar_picks:
     pitched_date: '2026-11-30'
     shelf: your_daily_discover
     title: One Day I Wish To Have This Kind Of Time
+  47S3ih06g9c:
+    artist: naran ratan
+    in_playlist: true
+    kind: radar_song
+    period_keys:
+    - '2026-12-01'
+    pitched_date: '2026-12-01'
+    shelf: discover_mix
+    title: Forevertime Journeys
   DewBbbmghag:
     artist: Misha Panfilov, Tomo Katsurada
     in_playlist: true
@@ -512,6 +521,24 @@ radar_picks:
     pitched_date: '2026-11-30'
     shelf: liked_songs
     title: Scooter Blues
+  IuDDRK-rLXU:
+    artist: Big Crown Records
+    in_playlist: false
+    kind: long_spin
+    period_keys:
+    - '2026-12-01'
+    pitched_date: '2026-12-01'
+    shelf: long_listens
+    title: Surprise Chef - Superb - Full Album Stream
+  MPREb_3ChfSGMsDfw:
+    artist: Hiroshi Yoshimura
+    in_playlist: false
+    kind: full_album
+    period_keys:
+    - '2026-12-01'
+    pitched_date: '2026-12-01'
+    shelf: albums_for_you
+    title: Green (SFX Version)
   MPREb_OSP29L5YezQ:
     artist: L'Eclair
     in_playlist: false
@@ -548,6 +575,24 @@ radar_picks:
     pitched_date: '2026-11-29'
     shelf: long_listens
     title: Chinese Man - We've Been Here Before (Full Album) (feat. Stylo G)
+  T-cmm5yZ2fg:
+    artist: The Redwalls
+    in_playlist: true
+    kind: forgotten_song
+    period_keys:
+    - '2026-12-01'
+    pitched_date: '2026-12-01'
+    shelf: liked_songs
+    title: Colorful Revolution
+  UG6O8ZINjfc:
+    artist: Ott
+    in_playlist: true
+    kind: radar_song
+    period_keys:
+    - '2026-12-01'
+    pitched_date: '2026-12-01'
+    shelf: your_daily_discover
+    title: Brookside Hybrid 23
   iE8QKeonQcM:
     artist: Nils Frahm
     in_playlist: true
@@ -566,6 +611,15 @@ radar_picks:
     pitched_date: '2026-11-29'
     shelf: liked_songs
     title: Chase
+  tnPIZMyC_VY:
+    artist: OMA
+    in_playlist: true
+    kind: radar_song
+    period_keys:
+    - '2026-12-01'
+    pitched_date: '2026-12-01'
+    shelf: discover_mix
+    title: Affirmation
   vtj419ogV2k:
     artist: Brian Bennett
     in_playlist: true
