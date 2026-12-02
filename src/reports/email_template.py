@@ -42,6 +42,17 @@ def _escape(text: str) -> str:
     return html.escape(text, quote=True)
 
 
+def _encode_non_bmp_entities(html_doc: str) -> str:
+    """Encodes supplementary-plane Unicode (> U+FFFF) as ASCII numeric HTML entities.
+
+    Google Apps Script's GmailApp bridge can corrupt UTF-16 surrogate pairs via
+    CESU-8 / Modified UTF-8, turning each emoji into six U+FFFD replacement chars.
+    Numeric character references keep the payload ASCII-safe for those codepoints
+    while preserving BMP typography (such as em-dashes and curly apostrophes).
+    """
+    return "".join(f"&#{ord(ch)};" if ord(ch) > 0xFFFF else ch for ch in html_doc)
+
+
 def _sanitize_url(raw_url: str | None) -> str | None:
     """Validates an HTTPS URL against the allowed host set and strips unsafe characters."""
     cleaned = (raw_url or "").strip()
@@ -683,7 +694,7 @@ def markdown_to_email_html(
     )
     body_content = "".join(html_parts)
 
-    return f"""<!DOCTYPE html>
+    rendered = f"""<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
@@ -753,6 +764,7 @@ def markdown_to_email_html(
 </body>
 </html>
 """
+    return _encode_non_bmp_entities(rendered)
 
 
 def _extract_telemetry_from_lines(lines: list[str]) -> dict[str, Any]:
