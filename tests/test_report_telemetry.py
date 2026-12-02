@@ -9,6 +9,7 @@ from src.reports.telemetry import (
     aggregate_listening_telemetry,
     clean_and_split_artists,
     clean_artist_display,
+    filter_history_for_cadence,
     filter_rows_by_timestamp,
     format_duration,
     format_period_label,
@@ -204,3 +205,13 @@ def test_parse_date_and_safe_duration():
     assert safe_duration(-10) == 0
     assert safe_duration("bad") == 0
     assert safe_duration(None) == 0
+
+
+def test_filter_history_for_cadence():
+    rows = [
+        {"title": "A", "played_at": "2026-10-18T10:00:00Z"},
+        {"title": "B", "played_at": "2026-10-17T10:00:00Z"},
+        {"title": "Bad", "played_at": ""},
+    ]
+    daily = filter_history_for_cadence(rows, "daily", date(2026, 10, 18))
+    assert [r["title"] for r in daily] == ["A"]

@@ -3,6 +3,7 @@
 import os
 from datetime import date, datetime, timedelta
 
+from src.reports.context import PostSyncContext
 from src.reports.telemetry import (
     clean_and_split_artists,
     clean_artist_display,
@@ -34,6 +35,8 @@ def extract_radar_candidates(
     played_video_ids: set[str],
     excluded_ids: set[str] | None = None,
     max_candidates: int = 8,
+    *,
+    shared_context: PostSyncContext | None = None,
 ) -> list[dict]:
     """
     Extracts, ranks, and prioritizes song recommendation candidates from the 5 target shelves.
@@ -44,7 +47,11 @@ def extract_radar_candidates(
 
     for rel_path, shelf_name in CANDIDATE_SHELVES:
         filepath = os.path.join(output_dir, rel_path)
-        rows = read_csv_rows(filepath)
+        rows = (
+            shared_context.get_shelf_rows(rel_path)
+            if shared_context is not None
+            else read_csv_rows(filepath)
+        )
         for row in rows:
             item_type = (row.get("type") or "").strip().lower()
             if item_type and item_type != "song":
@@ -125,6 +132,9 @@ def extract_forgotten_favorites(
     target_date: date,
     excluded_ids: set[str] | None = None,
     max_candidates: int = 3,
+    *,
+    parsed_history: list[tuple[date, dict[str, str]]] | None = None,
+    shared_context: PostSyncContext | None = None,
 ) -> list[dict]:
     """
     Finds 'Liked & Forgotten' or buried archival gems unplayed in the last 60 days.
@@ -135,15 +145,26 @@ def extract_forgotten_favorites(
     liked_age_cutoff = target_date - timedelta(days=90)
     skip_ids = set(excluded_ids or set())
 
+    effective_parsed = (
+        parsed_history
+        if parsed_history is not None
+        else (shared_context.parsed_history if shared_context is not None else None)
+    )
+    history_entries = (
+        effective_parsed
+        if effective_parsed is not None
+        else (
+            (ts.date(), row)
+            for row in all_history
+            if (ts := parse_iso_timestamp(row.get("played_at"))) is not None
+        )
+    )
+
     recent_vids: set[str] = set()
     last_played_by_vid: dict[str, str] = {}
-    for row in all_history:
+    for play_date, row in history_entries:
         vid = (row.get("videoId") or "").strip()
-        ts = parse_iso_timestamp(row.get("played_at"))
-        if not vid or not ts:
-            continue
-        play_date = ts.date()
-        if play_date > target_date:
+        if not vid or play_date > target_date:
             continue
         date_str = play_date.strftime("%Y-%m-%d")
         if vid not in last_played_by_vid or date_str > last_played_by_vid[vid]:
@@ -186,7 +207,11 @@ def extract_forgotten_favorites(
         ("home/forgotten_favorites.csv", "forgotten_favorites"),
         ("mixes/archive_mix.csv", "archive_mix"),
     ]:
-        rows = read_csv_rows(os.path.join(output_dir, rel_path))
+        rows = (
+            shared_context.get_shelf_rows(rel_path)
+            if shared_context is not None
+            else read_csv_rows(os.path.join(output_dir, rel_path))
+        )
         for row in rows:
             item_type = (row.get("type") or "").strip().lower()
             if item_type and item_type != "song":
@@ -229,6 +254,8 @@ def extract_long_form_picks(
     excluded_ids: set[str] | None = None,
     max_albums: int = 3,
     max_sets: int = 3,
+    *,
+    shared_context: PostSyncContext | None = None,
 ) -> dict[str, list[dict]]:
     """
     Extracts candidate front-to-back Full Albums (home/albums_for_you.csv) and
@@ -238,7 +265,12 @@ def extract_long_form_picks(
 
     albums: list[dict] = []
     seen_albums: set[str] = set()
-    for row in read_csv_rows(os.path.join(output_dir, "home/albums_for_you.csv")):
+    album_rows = (
+        shared_context.get_shelf_rows("home/albums_for_you.csv")
+        if shared_context is not None
+        else read_csv_rows(os.path.join(output_dir, "home/albums_for_you.csv"))
+    )
+    for row in album_rows:
         item_type = (row.get("type") or "").strip().lower()
         if item_type and item_type != "album":
             continue
@@ -261,7 +293,12 @@ def extract_long_form_picks(
     long_sets: list[dict] = []
     seen_sets: set[str] = set()
     for rel_path, shelf_name in LONG_LISTEN_SHELVES:
-        for row in read_csv_rows(os.path.join(output_dir, rel_path)):
+        shelf_rows = (
+            shared_context.get_shelf_rows(rel_path)
+            if shared_context is not None
+            else read_csv_rows(os.path.join(output_dir, rel_path))
+        )
+        for row in shelf_rows:
             item_type = (row.get("type") or "").strip().lower()
             if item_type and item_type not in ("video", "song"):
                 continue

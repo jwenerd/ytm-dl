@@ -1,5 +1,7 @@
 """Incremental Artist Genre, Era & Country enricher (`output/meta/artist_tags.yaml`)."""
 
+from __future__ import annotations
+
 import argparse
 import json
 import logging
@@ -9,7 +11,7 @@ import time
 import unicodedata
 from collections import Counter, defaultdict
 from datetime import UTC, datetime
-from typing import Any
+from typing import TYPE_CHECKING, Any
 
 import requests
 import yaml
@@ -17,6 +19,9 @@ import yaml
 from src.reports.generator import get_google_ai_api_key
 from src.reports.telemetry import clean_and_split_artists, read_csv_rows
 from src.util import get_user_timezone, yaml_safe_dump, yaml_safe_load
+
+if TYPE_CHECKING:  # pragma: no cover
+    from src.reports.context import PostSyncContext
 
 logger = logging.getLogger(__name__)
 
@@ -145,13 +150,19 @@ def write_artist_tags(
 def collect_catalog_artists(
     output_dir: str,
     min_plays: int = DEFAULT_MIN_PLAYS,
+    *,
+    history_rows: list[dict[str, str]] | None = None,
 ) -> list[tuple[str, str, int]]:
     """
     Scans `history.csv`, splits & cleans artist names, and returns
     `(lower_key, canonical_name, play_count)` for artists with `play_count >= min_plays`,
     sorted highest play-count first.
     """
-    rows = read_csv_rows(os.path.join(output_dir, "history.csv"))
+    rows = (
+        read_csv_rows(os.path.join(output_dir, "history.csv"))
+        if history_rows is None
+        else history_rows
+    )
     counts: Counter[str] = Counter()
     casing_counts: dict[str, Counter[str]] = defaultdict(Counter)
 
@@ -326,6 +337,8 @@ def enrich_artist_tags(
     delay_seconds: float = 0.5,
     now_dt: datetime | None = None,
     max_consecutive_failures: int = MAX_CONSECUTIVE_FAILURES,
+    *,
+    shared_context: PostSyncContext | None = None,
 ) -> dict[str, Any]:
     """
     Incrementally tags qualifying uncached artists into `output/meta/artist_tags.yaml`.
@@ -344,7 +357,8 @@ def enrich_artist_tags(
     artists_map = store["artists"]
     cached_norm_keys = {normalize_artist_key(k) for k in artists_map}
 
-    qualifying = collect_catalog_artists(output_dir, min_plays=min_plays)
+    history_rows = shared_context.history_rows if shared_context is not None else None
+    qualifying = collect_catalog_artists(output_dir, min_plays=min_plays, history_rows=history_rows)
     uncached = [
         (norm_key, name, count)
         for (norm_key, name, count) in qualifying
@@ -420,6 +434,8 @@ def enrich_artist_tags(
 
         if batch_added > 0 or (results and unmatched):
             write_artist_tags(meta_path, store, now_dt=now_dt)
+            if shared_context is not None:
+                shared_context.invalidate_tags()
 
         print(
             f"  [artist_tags] Batch {batch_idx}/{total_batches}: "
