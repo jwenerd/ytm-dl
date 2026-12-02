@@ -198,8 +198,13 @@ def do_updates(option: str, extra_args: list[str] | None = None) -> None:
         except Exception as e:
             print(f"Warning: Failed to sync discovery: {e}")
 
-    # Sync deterministic milestones & obsessions when history/discovery changed or output is missing
-    if history_updated or discovery_changed or not os.path.isfile("output/MILESTONES.md"):
+    # Sync deterministic milestones & obsessions when history/likes/discovery changed or output is missing
+    if (
+        history_updated
+        or likes_updated
+        or discovery_changed
+        or not os.path.isfile("output/MILESTONES.md")
+    ):
         try:
             from src.reports.milestones import sync_milestones
 

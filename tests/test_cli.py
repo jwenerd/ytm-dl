@@ -231,6 +231,21 @@ def test_do_updates_frequent_and_all_flows(monkeypatch, capsys):
     assert "Warning: Failed to sync taste profile: taste boom" in out2
     assert "Warning: Failed to evaluate listening reports: reports boom" in out2
 
+    # 4. Frequent run updating only liked_songs still triggers sync_milestones
+    ms_mock = MagicMock(
+        return_value={"newly_unlocked": 1, "total_unlocked": 1, "obsessions_count": 0}
+    )
+    monkeypatch.setattr("src.cli.ytmusic_to_file", lambda f: f if f == "liked_songs" else None)
+    monkeypatch.setattr("os.path.isfile", lambda _p: True)
+    monkeypatch.setattr(
+        "src.reports.discovery.sync_discovery",
+        lambda **_kw: {"changed": False, "new_hits": 0, "new_badges": 0},
+    )
+    monkeypatch.setattr("src.reports.milestones.sync_milestones", ms_mock)
+    monkeypatch.setattr("src.reports.rotator.run_reports", lambda **_kw: [])
+    cli.do_updates("frequent", [])
+    ms_mock.assert_called_once_with(output_dir="output")
+
 
 def test_load_shared_home_feed(monkeypatch):
     fake_client = object()
