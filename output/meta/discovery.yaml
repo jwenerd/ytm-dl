@@ -8,7 +8,7 @@ badges:
     first_date: '2026-12-01'
     latest_date: '2026-12-01'
     latest_detail: Green (SFX Version) — Hiroshi Yoshimura
-    title: 🎯 Same-Day Spin
+    title: "\U0001F3AF Same-Day Spin"
   time_capsule:
     count: 1
     events:
@@ -18,7 +18,7 @@ badges:
     first_date: '2026-12-01'
     latest_date: '2026-12-01'
     latest_detail: Chase — Giorgio Moroder
-    title: 🕰️ Time Capsule
+    title: "\U0001F570️ Time Capsule"
 hits:
   -gaGJWuExjo:
     artist: ProleteR
@@ -218,6 +218,17 @@ hits:
     tier: radar
     title: Green (SFX Version)
     url: https://music.youtube.com/browse/MPREb_3ChfSGMsDfw
+  MPREb_v7KHrr64zBL:
+    artist: The Avalanches
+    first_played_date: '2026-12-02'
+    kind: shelf_album
+    liked_date: ''
+    pitched_date: '2026-10-15'
+    same_day: false
+    source: new_releases
+    tier: shelf
+    title: No Bad Memories
+    url: https://music.youtube.com/browse/MPREb_v7KHrr64zBL
   Mk5gfhXTlHA:
     artist: The Sweet Enoughs
     first_played_date: '2026-11-29'
@@ -262,6 +273,17 @@ hits:
     tier: shelf
     title: Patchouli
     url: https://music.youtube.com/watch?v=PDtDPEM4MrU
+  POD9Hq0EqXA:
+    artist: Elton John
+    first_played_date: '2026-12-02'
+    kind: shelf_song
+    liked_date: ''
+    pitched_date: '2026-10-19'
+    same_day: false
+    source: quick_picks
+    tier: shelf
+    title: I Think I'm Going To Kill Myself
+    url: https://music.youtube.com/watch?v=POD9Hq0EqXA
   PZy15EY2uzI:
     artist: Okonski
     first_played_date: '2026-11-29'
@@ -361,6 +383,17 @@ hits:
     tier: shelf
     title: Ballerina
     url: https://music.youtube.com/watch?v=bDj3_B51f-U
+  ghojG484bDE:
+    artist: Jerry Garcia
+    first_played_date: '2026-12-02'
+    kind: shelf_song
+    liked_date: ''
+    pitched_date: '2026-09-14'
+    same_day: false
+    source: quick_picks
+    tier: shelf
+    title: Dear Prudence (Bonus Track)
+    url: https://music.youtube.com/watch?v=ghojG484bDE
   iE8QKeonQcM:
     artist: Nils Frahm
     first_played_date: '2026-12-01'
@@ -496,7 +529,7 @@ hits:
 meta:
   schema_version: 1
   tracking_started_at: '2026-11-29'
-  updated_at: '2026-12-02T09:27:15.429853+00:00'
+  updated_at: '2026-12-02T19:19:32.433611+00:00'
 radar_picks:
   -6kWvdgbkoM:
     artist: The Allman Brothers Band

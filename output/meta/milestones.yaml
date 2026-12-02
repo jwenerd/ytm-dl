@@ -1,9 +1,9 @@
 meta:
   first_history_date: '2024-01-13'
-  last_history_date: '2026-12-01'
+  last_history_date: '2026-12-02'
   schema_version: 1
-  total_unlocked: 6627
-  updated_at: '2026-12-02T10:19:28.694721+00:00'
+  total_unlocked: 6632
+  updated_at: '2026-12-02T19:19:35.160391+00:00'
 records:
   longest_streak_days: 153
   longest_streak_end: '2026-09-22'
@@ -22083,17 +22083,17 @@ unlocked:
     date: '2026-07-23'
     entity: Seldom Scene
     threshold: 50
-  artist:sensationmusic 🌐:hours:1:
+  "artist:sensationmusic \U0001F310:hours:1":
     backfilled: true
     category: artist_hours
     date: '2024-09-06'
-    entity: Sensationmusic 🌐
+    entity: "Sensationmusic \U0001F310"
     threshold: 1
-  artist:sensationmusic 🌐:hours:2:
+  "artist:sensationmusic \U0001F310:hours:2":
     backfilled: true
     category: artist_hours
     date: '2026-05-10'
-    entity: Sensationmusic 🌐
+    entity: "Sensationmusic \U0001F310"
     threshold: 2
   artist:sep 1:hours:1:
     backfilled: true
@@ -23979,6 +23979,18 @@ unlocked:
     date: '2024-10-31'
     entity: The Allman Brothers Band
     threshold: 50
+  artist:the avalanches:plays:25:
+    backfilled: false
+    category: artist_plays
+    date: '2026-12-02'
+    entity: The Avalanches
+    threshold: 25
+  artist:the avalanches:tracks:25:
+    backfilled: false
+    category: artist_tracks
+    date: '2026-12-02'
+    entity: The Avalanches
+    threshold: 25
   artist:the avett brothers:hours:1:
     backfilled: true
     category: artist_hours
@@ -25809,6 +25821,12 @@ unlocked:
     date: '2024-10-03'
     entity: The Stanley Brothers
     threshold: 25
+  artist:the staple singers:hours:1:
+    backfilled: false
+    category: artist_hours
+    date: '2026-12-02'
+    entity: The Staple Singers
+    threshold: 1
   artist:the steeldrivers:hours:1:
     backfilled: true
     category: artist_hours
@@ -29403,6 +29421,12 @@ unlocked:
     date: '2026-12-01'
     entity: Discover Shelves
     threshold: 35
+  discovery:shelf_discoveries:40:
+    backfilled: false
+    category: shelf_discoveries
+    date: '2026-12-02'
+    entity: Discover Shelves
+    threshold: 40
   discovery:shelf_discoveries:5:
     backfilled: false
     category: shelf_discoveries
@@ -36945,6 +36969,12 @@ unlocked:
     date: '2026-06-18'
     entity: Fire on the Mountain — Grateful Dead
     threshold: 10
+  track:iQsE47QCKDc:10:
+    backfilled: false
+    category: track_plays
+    date: '2026-12-02'
+    entity: Social Disease — Elton John
+    threshold: 10
   track:iV93hXBZinw:10:
     backfilled: true
     category: track_plays
@@ -37453,8 +37483,8 @@ unlocked:
     backfilled: true
     category: track_plays
     date: '2026-08-09'
-    entity: Chau Sara - Down Hill 🗻 [lofi hip hop/relaxing beats] — Lofi Girl - Chill
-      Beats
+    entity: "Chau Sara - Down Hill \U0001F5FB [lofi hip hop/relaxing beats] — Lofi
+      Girl - Chill Beats"
     threshold: 10
   track:lPgNbFni0oI:10:
     backfilled: true

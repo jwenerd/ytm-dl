@@ -2,7 +2,7 @@
 
 [<- README](README.md)
 
-`Updated: 2026-12-02` | `Plays: 69,393` | `Hours: 6,997.6h` | `Artists: 4,725` | `Liked: 363.4h` | `Unlocked: 6,627`
+`Updated: 2026-12-02` | `Plays: 69,403` | `Hours: 6,998.3h` | `Artists: 4,726` | `Liked: 363.4h` | `Unlocked: 6,632`
 
 ---
 
@@ -16,24 +16,24 @@
 ### Artist Signals (14d)
 | Artist | Type | 14d Plays | Tracks | Context |
 |---|---|---:|---:|---|
-| Acid Pauli | `BREAKOUT` | 29 | 25 | First 30d |
+| Acid Pauli | `BREAKOUT` | 27 | 23 | First 30d |
 | The Sweet Enoughs | `SURGE` | 25 | 20 | 12.1x vs 90d |
 | ProleteR | `SURGE` | 20 | 20 | 10.5x vs 90d |
+| Bonobo | `SURGE` | 17 | 17 | 2.5x vs 90d |
 | The Country Gentlemen | `SURGE` | 17 | 17 | 8.4x vs 90d |
 | Omni Gardens | `SURGE` | 15 | 14 | 4.9x vs 90d |
-| L'Eclair | `BREAKOUT` | 14 | 14 | First 30d |
 
 ### Album Binges & Taste Phases
 - `ALBUM` **Live In Japan** — The Country Gentlemen (16 plays, 16 tracks / 7d)
-- `ALBUM` **Marshmallow** — The Sweet Enoughs (15 plays, 10 tracks / 7d)
 - `ALBUM` **Cross** — Justice (15 plays, 9 tracks / 7d)
-- `PHASE` **Instrumental Hip-Hop** (9.0x baseline, 24 plays) · **Electro Swing** (8.3x baseline, 22 plays) · **New Age** (6.7x baseline, 31 plays) · **Hip-Hop** (6.1x baseline, 24 plays)
+- `ALBUM` **Confusions** — L'Eclair (14 plays, 14 tracks / 7d)
+- `PHASE` **Instrumental Hip-Hop** (9.0x baseline, 24 plays) · **Electro Swing** (8.2x baseline, 22 plays) · **New Age** (6.6x baseline, 31 plays) · **Hip-Hop** (6.0x baseline, 24 plays)
 
 ---
 
 ## Discovery & Radar Scoreboard
 
-`Tracking Since: 2026-11-29` | `Radar Hits: 4` | `Radar Likes: 0` | `Shelf Hits: 39` | `Hit Rate: 21.1%`
+`Tracking Since: 2026-11-29` | `Radar Hits: 4` | `Radar Likes: 0` | `Shelf Hits: 42` | `Hit Rate: 21.1%`
 
 ### Discovery Badges
 | Badge | Count | Latest | Trigger |
@@ -44,6 +44,9 @@
 ### Recent Recommendation Hits
 | Date | Source | Track | Notes |
 |---|---|---|---|
+| 2026-12-02 | `new_releases` | [No Bad Memories](https://music.youtube.com/browse/MPREb_v7KHrr64zBL) — The Avalanches | - |
+| 2026-12-02 | `quick_picks` | [I Think I'm Going To Kill Myself](https://music.youtube.com/watch?v=POD9Hq0EqXA) — Elton John | - |
+| 2026-12-02 | `quick_picks` | [Dear Prudence (Bonus Track)](https://music.youtube.com/watch?v=ghojG484bDE) — Jerry Garcia | - |
 | 2026-12-01 | `discover_mix` | [Walk Like a Motherfucker](https://music.youtube.com/watch?v=vAinn3PSo88) — Ghost Funk Orchestra | - |
 | 2026-12-01 | `discover_mix` | [Sunday Robe](https://music.youtube.com/watch?v=RDvBfoF5tIM) — Omni Gardens | - |
 | 2026-12-01 | `quick_picks` | [Social Disease](https://music.youtube.com/watch?v=iQsE47QCKDc) — Elton John | - |
@@ -56,9 +59,6 @@
 | 2026-12-01 | `DAILY RADAR` | [Green (SFX Version)](https://music.youtube.com/browse/MPREb_3ChfSGMsDfw) — Hiroshi Yoshimura | Same-Day |
 | 2026-12-01 | `quick_picks` | [Grassland](https://music.youtube.com/watch?v=0zZgdznH7zI) — Omni Gardens | - |
 | 2026-12-01 | `DAILY RADAR` | [Fallen King](https://music.youtube.com/watch?v=-gaGJWuExjo) — ProleteR | - |
-| 2026-12-01 | `discover_mix` | [CREEK](https://music.youtube.com/watch?v=aFIu8nSU-c4) — Hiroshi Yoshimura | - |
-| 2026-12-01 | `DAILY RADAR` | [Chase](https://music.youtube.com/watch?v=mpW3C_k0WMY) — Giorgio Moroder | - |
-| 2026-12-01 | `discover_mix` | [Autumn Haze](https://music.youtube.com/watch?v=j8LaZkvgR0c) — Omni Gardens | - |
 
 ---
 
@@ -66,13 +66,13 @@
 
 | Target | Tag | Progress | Remaining |
 |---|---|---|---:|
-| **Library** — 7,000h | `HOT` | `[#########-] 6,997/7,000h` | 3h |
+| **Library** — 7,000h | `HOT` | `[#########-] 6,998/7,000h` | 2h |
 | **The Tony Rice Unit** — 15h | `HOT` | `[#########-] 14.8/15h` | 12m |
 | **Jerry Douglas** — 25 tracks | `HOT` | `[#########-] 23/25` | 2 tracks |
 | **Omni Gardens** — 25 plays | `HOT` | `[#########-] 23/25` | 2 plays |
 | **ProleteR** — 25 tracks | `HOT` | `[#########-] 23/25` | 2 tracks |
 | **Changes — Tony Rice** — 10 plays | `HOT` | `[#########-] 9/10` | 1 play |
-| **Tidal Wave — Butcher Brown** — 10 plays | `DUSTY` | `[########--] 8/10` | 2 plays (91d idle) |
+| **Tidal Wave — Butcher Brown** — 10 plays | `DUSTY` | `[########--] 8/10` | 2 plays (92d idle) |
 | **One Toke Over the Line — Brewer & Shipley** — 20 plays | `TRACK` | `[########--] 18/20` | 2 plays |
 | **Lemurian** — 1h | `SMALL` | `[#########-] 52m/1h` | 8m |
 
@@ -82,6 +82,11 @@
 
 | Date | Type | Milestone |
 |---|---|---|
+| 2026-12-02 | `DISCOVERY` | **Discover Shelves** — 40 hits |
+| 2026-12-02 | `ARTIST` | **The Avalanches** — 25 plays |
+| 2026-12-02 | `DEPTH` | **The Avalanches** — 25 unique tracks |
+| 2026-12-02 | `TRACK` | **Social Disease — Elton John** — 10 plays |
+| 2026-12-02 | `ARTIST` | **The Staple Singers** — 1 hour |
 | 2026-12-01 | `ALBUM` | **Manzanita — The Tony Rice Unit** — 50 plays |
 | 2026-12-01 | `DISCOVERY` | **Discover Shelves** — 35 hits |
 | 2026-12-01 | `DISCOVERY` | **Discover Shelves** — 30 hits |
@@ -107,11 +112,6 @@
 | 2026-11-27 | `ARTIST` | **Hiroshi Suzuki** — 1 hour |
 | 2026-11-26 | `ARTIST` | **Justice** — 400 plays |
 | 2026-11-25 | `ALBUM` | **For Educational Purposes Only — Chuck Darwin & the Knuckle Draggers** — 75 plays |
-| 2026-11-25 | `ARTIST` | **Harold Budd** — 50 plays |
-| 2026-11-25 | `ARTIST` | **Green-House** — 50 plays |
-| 2026-11-25 | `DEPTH` | **Brian Eno** — 25 unique tracks |
-| 2026-11-24 | `ALBUM` | **Memorial Album (Expanded Edition) — Hank Williams** — 25 plays |
-| 2026-11-24 | `ARTIST` | **Octave Cat** — 2 hours |
 
 ---
 
@@ -119,9 +119,9 @@
 
 | Metric | Value | Date / Period |
 |---|---:|---|
-| Total Plays | 69,393 | Since 2024-01 |
-| Total Hours | 6,997.6h | Since 2024-01 |
-| Unique Artists | 4,725 | Since 2024-01 |
+| Total Plays | 69,403 | Since 2024-01 |
+| Total Hours | 6,998.3h | Since 2024-01 |
+| Unique Artists | 4,726 | Since 2024-01 |
 | Liked Songs | 363.4h | Since 2024-01 |
 | Longest Streak | 153 days | Ended 2026-09-22 |
 | Peak Day | 502 plays | 2024-08-20 |
