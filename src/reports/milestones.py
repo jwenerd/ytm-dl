@@ -36,7 +36,7 @@ _TIERS: dict[str, tuple[tuple[int, ...], int, int]] = {
     "catalog_artists": ((), 100, 100),
     "liked_hours": ((), 25, 25),
     "artist_plays": ((25,), 50, 50),
-    "artist_hours": ((), 10, 10),
+    "artist_hours": ((1, 2, 5), 10, 5),
     "artist_tracks": ((), 25, 25),
     "track_plays": ((), 10, 10),
     "album_plays": ((), 25, 25),
@@ -299,6 +299,13 @@ def _find_rare_tag(
     return ""
 
 
+def _format_remaining_minutes(rem_mins: int) -> str:
+    if rem_mins < 60:
+        return f"{rem_mins}m"
+    hours, mins = divmod(rem_mins, 60)
+    return f"{hours}h" if mins == 0 else f"{hours}h {mins}m"
+
+
 def _build_almost_there(
     *,
     ref_date: date,
@@ -321,6 +328,7 @@ def _build_almost_there(
     radar_likes_count: int = 0,
     shelf_discoveries_count: int = 0,
     liked_hours: int = 0,
+    artist_seconds: Counter[str] | None = None,
 ) -> list[dict[str, Any]]:
     hot_cands: list[dict[str, Any]] = []
     small_cands: list[dict[str, Any]] = []
@@ -515,6 +523,54 @@ def _build_almost_there(
                     {
                         **cand_at,
                         "remaining_display": f"{cand_at['remaining_display']} ({days_since}d idle)",
+                    }
+                )
+
+        sec = (artist_seconds or {}).get(low, 0)
+        if sec > 0:
+            curr_h = sec // 3600
+            nxt_ah = _next_tier("artist_hours", curr_h)
+            prev_ah = _prev_tier("artist_hours", curr_h)
+            step_secs = max(1, (nxt_ah - prev_ah) * 3600)
+            ratio = (sec - prev_ah * 3600) / step_secs
+            rem_secs = max(1, nxt_ah * 3600 - sec)
+            rem_mins = max(1, (rem_secs + 59) // 60)
+            progress = (
+                f"{sec // 60}m/{nxt_ah:,}h" if sec < 3600 else f"{sec / 3600:.1f}/{nxt_ah:,}h"
+            )
+            cand_ah = {
+                "key": f"artist_hours:{low}",
+                "entity_key": f"artist:{low}",
+                "category": "artist_hours",
+                "label": f"**{display}** — {nxt_ah:,}h",
+                "current": sec,
+                "target": nxt_ah * 3600,
+                "remaining": rem_secs,
+                "ratio": ratio,
+                "score": ratio / (1.0 + days_since / 14.0),
+                "progress": progress,
+                "remaining_display": _format_remaining_minutes(rem_mins),
+                "url": "",
+            }
+            if days_since <= 45 and (ratio >= 0.75 or rem_mins <= 15):
+                hot_cands.append(cand_ah)
+            if days_since <= 180:
+                if nxt_ah <= 5 and rem_mins <= 15:
+                    small_cands.append(cand_ah)
+                if ratio >= 0.70 or rem_mins <= 15:
+                    rare_tag = _find_rare_tag(low, tags_map, genre_plays, era_plays, total_plays)
+                    if rare_tag:
+                        rare_cands.append(
+                            {
+                                **cand_ah,
+                                "remaining_display": f"{cand_ah['remaining_display']} ({rare_tag})",
+                            }
+                        )
+            if days_since >= 90 and rem_mins <= 15:
+                dusty_cands.append(
+                    {
+                        **cand_ah,
+                        "remaining_display": f"{cand_ah['remaining_display']} ({days_since}d idle)",
                     }
                 )
 
@@ -973,6 +1029,7 @@ def evaluate_milestones(
         radar_likes_count=radar_likes_count,
         shelf_discoveries_count=shelf_discoveries_count,
         liked_hours=liked_hours,
+        artist_seconds=artist_seconds,
     )
 
     summary_stats = {
@@ -1256,7 +1313,7 @@ def _format_milestone_text(entry: dict[str, Any]) -> str:
         "catalog_artists": f"**{threshold:,}** unique artists",
         "liked_hours": f"**Liked Songs** — {threshold:,} hours",
         "artist_plays": f"**{entity}** — {threshold:,} plays",
-        "artist_hours": f"**{entity}** — {threshold:,} hours",
+        "artist_hours": f"**{entity}** — {threshold:,} {'hour' if threshold == 1 else 'hours'}",
         "artist_tracks": f"**{entity}** — {threshold:,} unique tracks",
         "track_plays": f"**{entity}** — {threshold:,} plays",
         "album_plays": f"**{entity}** — {threshold:,} plays",
@@ -1562,6 +1619,8 @@ def _period_milestone_priority(entry: dict[str, Any]) -> int:
         return 2
     if cat == "streak_days":
         return 2 if int(entry.get("threshold") or 0) >= 30 else 1
+    if cat == "artist_hours" and int(entry.get("threshold") or 0) >= 10:
+        return 1
     if cat in ("radar_plays", "radar_likes"):
         return 1
     return 0
