@@ -2,7 +2,7 @@
 
 [<- README](README.md)
 
-`Updated: 2026-12-01` | `Plays: 69,368` | `Hours: 6,996.1h` | `Artists: 4,724` | `Unlocked: 4,772`
+`Updated: 2026-12-01` | `Plays: 69,379` | `Hours: 6,996.8h` | `Artists: 4,724` | `Unlocked: 4,772`
 
 ---
 
@@ -18,7 +18,7 @@
 |---|---|---:|---:|---|
 | Acid Pauli | `BREAKOUT` | 29 | 25 | First 30d |
 | The Sweet Enoughs | `SURGE` | 25 | 20 | 12.1x vs 90d |
-| ProleteR | `SURGE` | 19 | 19 | 10.0x vs 90d |
+| ProleteR | `SURGE` | 20 | 20 | 10.5x vs 90d |
 | The Country Gentlemen | `SURGE` | 17 | 17 | 8.4x vs 90d |
 | Omni Gardens | `SURGE` | 15 | 14 | 4.9x vs 90d |
 | L'Eclair | `BREAKOUT` | 14 | 14 | First 30d |
@@ -27,19 +27,25 @@
 - `ALBUM` **Live In Japan** — The Country Gentlemen (16 plays, 16 tracks / 7d)
 - `ALBUM` **Marshmallow** — The Sweet Enoughs (15 plays, 10 tracks / 7d)
 - `ALBUM` **Cross** — Justice (15 plays, 9 tracks / 7d)
-- `PHASE` **Instrumental Hip-Hop** (9.1x baseline, 23 plays) · **Electro Swing** (8.3x baseline, 21 plays) · **Hip-Hop** (6.2x baseline, 23 plays) · **New Age** (5.9x baseline, 26 plays)
+- `PHASE` **Instrumental Hip-Hop** (9.3x baseline, 24 plays) · **Electro Swing** (8.5x baseline, 22 plays) · **Hip-Hop** (6.3x baseline, 24 plays) · **New Age** (6.2x baseline, 28 plays)
 
 ---
 
 ## Discovery & Radar Scoreboard
 
-`Tracking Since: 2026-11-29` | `Radar Hits: 0` | `Radar Likes: 0` | `Shelf Hits: 37` | `Hit Rate: 0.0%`
+`Tracking Since: 2026-11-29` | `Radar Hits: 3` | `Radar Likes: 0` | `Shelf Hits: 38` | `Hit Rate: 25.0%`
+
+### Discovery Badges
+| Badge | Count | Latest | Trigger |
+|---|---:|---|---|
+| `🕰️ Time Capsule` | ×1 | 2026-12-01 | Chase — Giorgio Moroder |
 
 ### Recent Recommendation Hits
 | Date | Source | Track | Notes |
 |---|---|---|---|
 | 2026-12-01 | `discover_mix` | [Walk Like a Motherfucker](https://music.youtube.com/watch?v=vAinn3PSo88) — Ghost Funk Orchestra | - |
 | 2026-12-01 | `discover_mix` | [Sunday Robe](https://music.youtube.com/watch?v=RDvBfoF5tIM) — Omni Gardens | - |
+| 2026-12-01 | `quick_picks` | [Social Disease](https://music.youtube.com/watch?v=iQsE47QCKDc) — Elton John | - |
 | 2026-12-01 | `discover_mix` | [Salt Lamp](https://music.youtube.com/watch?v=4tO9-Xpipww) — Omni Gardens | - |
 | 2026-12-01 | `discover_mix` | [Patchouli](https://music.youtube.com/watch?v=PDtDPEM4MrU) — Omni Gardens | - |
 | 2026-12-01 | `discover_mix` | [Paperback Book](https://music.youtube.com/watch?v=r8JqiKIha7Q) — Omni Gardens | - |
@@ -47,12 +53,11 @@
 | 2026-12-01 | `quick_picks` | [Lucky Rosemary](https://music.youtube.com/watch?v=Pu1GqxWRtZY) — Omni Gardens | - |
 | 2026-12-01 | `discover_mix` | [Honeywisp](https://music.youtube.com/watch?v=qyzr_m81u74) — Omni Gardens | - |
 | 2026-12-01 | `quick_picks` | [Grassland](https://music.youtube.com/watch?v=0zZgdznH7zI) — Omni Gardens | - |
+| 2026-12-01 | `DAILY RADAR` | [Fallen King](https://music.youtube.com/watch?v=-gaGJWuExjo) — ProleteR | - |
+| 2026-12-01 | `DAILY RADAR` | [Chase](https://music.youtube.com/watch?v=mpW3C_k0WMY) — Giorgio Moroder | - |
 | 2026-12-01 | `discover_mix` | [Autumn Haze](https://music.youtube.com/watch?v=j8LaZkvgR0c) — Omni Gardens | - |
+| 2026-12-01 | `DAILY RADAR` | [As a Reminder](https://music.youtube.com/watch?v=iE8QKeonQcM) — Nils Frahm | - |
 | 2026-11-30 | `discover_mix` | [Quiero Despertar](https://music.youtube.com/watch?v=6NeRnJMgAPI) — Rodrigo Gallardo | - |
-| 2026-11-30 | `discover_mix` | [Ojos Bonitos](https://music.youtube.com/watch?v=I8EFQgRsOcA) — Mahumen | - |
-| 2026-11-29 | `albums_for_you` | [À bout de souffle (Breathless)](https://music.youtube.com/browse/MPREb_2Tthi7mXhr8) — Martial Solal | - |
-| 2026-11-29 | `discover_mix` | [Wind Or Vertigo](https://music.youtube.com/watch?v=JGySHufn_FE) — Okonski | - |
-| 2026-11-29 | `discover_mix` | [Vista](https://music.youtube.com/watch?v=2U-bqgCp5HU) — Okonski | - |
 
 ---
 
@@ -62,10 +67,10 @@
 |---|---|---|---:|
 | **Library** — 7,000h | `HOT` | `[#########-] 6,996/7,000h` | 4h |
 | **Omni Gardens** — 25 plays | `HOT` | `[#########-] 23/25` | 2 plays |
+| **ProleteR** — 25 tracks | `HOT` | `[#########-] 23/25` | 2 tracks |
+| **Social Disease — Elton John** — 10 plays | `HOT` | `[#########-] 9/10` | 1 play |
+| **Foxy Shazam** — 25 tracks | `HOT` | `[#########-] 22/25` | 3 tracks |
 | **Lagartijeando** — 25 plays | `HOT` | `[#########-] 23/25` | 2 plays |
-| **Long Cool Woman (In a Black Dress) (1999 Remaster) — The Hollies** — 10 plays | `HOT` | `[#########-] 9/10` | 1 play |
-| **The Avalanches** — 25 tracks | `HOT` | `[#########-] 24/25` | 1 track |
-| **El Búho** — 25 tracks | `HOT` | `[#########-] 22/25` | 3 tracks |
 | **Changes — Tony Rice** — 10 plays | `DUSTY` | `[########--] 8/10` | 2 plays (125d idle) |
 | **One Toke Over the Line — Brewer & Shipley** — 20 plays | `TRACK` | `[########--] 18/20` | 2 plays |
 | **Hank Mobley** — 25 plays | `SMALL` | `[#########-] 22/25` | 3 plays |
@@ -113,8 +118,8 @@
 
 | Metric | Value | Date / Period |
 |---|---:|---|
-| Total Plays | 69,368 | Since 2024-01 |
-| Total Hours | 6,996.1h | Since 2024-01 |
+| Total Plays | 69,379 | Since 2024-01 |
+| Total Hours | 6,996.8h | Since 2024-01 |
 | Unique Artists | 4,724 | Since 2024-01 |
 | Longest Streak | 153 days | Ended 2026-09-22 |
 | Peak Day | 502 plays | 2024-08-20 |
