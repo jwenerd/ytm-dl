@@ -1,13 +1,16 @@
 badges:
   same_day_spin:
-    count: 1
+    count: 2
     events:
     - date: '2026-12-01'
       detail: Green (SFX Version) — Hiroshi Yoshimura
       key: same_day:MPREb_3ChfSGMsDfw
+    - date: '2026-12-03'
+      detail: Tobiume — Susumu Yokota
+      key: same_day:eu6rBUu5-SA
     first_date: '2026-12-01'
-    latest_date: '2026-12-01'
-    latest_detail: Green (SFX Version) — Hiroshi Yoshimura
+    latest_date: '2026-12-03'
+    latest_detail: Tobiume — Susumu Yokota
     title: "\U0001F3AF Same-Day Spin"
   time_capsule:
     count: 1
@@ -317,6 +320,17 @@ hits:
     tier: shelf
     title: Sunday Robe
     url: https://music.youtube.com/watch?v=RDvBfoF5tIM
+  RNih0gEKoMw:
+    artist: Metronomy
+    first_played_date: '2026-12-03'
+    kind: radar_song
+    liked_date: ''
+    pitched_date: '2026-12-01'
+    same_day: false
+    source: daily_radar
+    tier: radar
+    title: The Bay
+    url: https://music.youtube.com/watch?v=RNih0gEKoMw
   RuawDdIuaPw:
     artist: Okonski
     first_played_date: '2026-11-29'
@@ -383,6 +397,17 @@ hits:
     tier: shelf
     title: Ballerina
     url: https://music.youtube.com/watch?v=bDj3_B51f-U
+  eu6rBUu5-SA:
+    artist: Susumu Yokota
+    first_played_date: '2026-12-03'
+    kind: radar_song
+    liked_date: ''
+    pitched_date: '2026-12-02'
+    same_day: true
+    source: daily_radar
+    tier: radar
+    title: Tobiume
+    url: https://music.youtube.com/watch?v=eu6rBUu5-SA
   ghojG484bDE:
     artist: Jerry Garcia
     first_played_date: '2026-12-02'
@@ -529,7 +554,7 @@ hits:
 meta:
   schema_version: 1
   tracking_started_at: '2026-11-29'
-  updated_at: '2026-12-03T10:19:33.938163+00:00'
+  updated_at: '2026-12-03T19:19:26.570005+00:00'
 radar_picks:
   -6kWvdgbkoM:
     artist: The Allman Brothers Band

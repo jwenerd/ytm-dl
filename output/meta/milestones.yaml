@@ -1,9 +1,9 @@
 meta:
   first_history_date: '2024-01-13'
-  last_history_date: '2026-12-02'
+  last_history_date: '2026-12-03'
   schema_version: 1
-  total_unlocked: 6633
-  updated_at: '2026-12-03T10:19:33.520664+00:00'
+  total_unlocked: 6634
+  updated_at: '2026-12-03T19:19:28.906735+00:00'
 records:
   longest_streak_days: 153
   longest_streak_end: '2026-09-22'
@@ -29391,6 +29391,12 @@ unlocked:
     date: '2024-06-29'
     entity: Library
     threshold: 9000
+  discovery:radar_plays:5:
+    backfilled: false
+    category: radar_plays
+    date: '2026-12-03'
+    entity: Daily Radar
+    threshold: 5
   discovery:shelf_discoveries:10:
     backfilled: false
     category: shelf_discoveries
