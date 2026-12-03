@@ -3,26 +3,28 @@
 
 **[▶ Play Rolling Daily Radar Playlist](https://music.youtube.com/playlist?list=PLd8VL-RVFUnw)**
 
-- **Stats**: 10 plays · 39m · 8 artists · 1 new artists
+- **Stats**: 15 plays · 56m · 11 artists · 2 new artists
 
-**The Spin:** Seventies soul-funk and piano-man swagger collide with Melbourne crate-digging and synthesized boleros in a tight, 39-minute afternoon sprint.
+**The Spin:** French electro-swing beats anchor a crate-digger’s afternoon spanning Tokyo ambient, Stax soul, and ’70s pocket grooves.
 
-Elton John's 1972 *Honky Château* cuts and Sly & The Family Stone's *Fresh* era anchor the turntable, while The Staple Singers, Bob Dylan, and Jerry Garcia keep the roots warm before Frankie Reyes and Karate Boogaloo tilt things sideways.
+ProleteR held down the turntable with four dusty, sample-laced spins before the needle wandered across continents and decades. From Susumu Yokota’s delicate electronics and Frankie Reyes’s synth-bolero to Jerry Garcia and Bob Dylan, this 56-minute session felt like flipping through the shop’s best unsorted bin.
 
 ## On the Turntable
-- **Heavy Rotation:** Elton John (2) · Sly & The Family Stone (2) · The Staple Singers (1) · Jerry Garcia (1) · The Avalanches (1) · Bob Dylan (1)
-- **First-Time Spins:** Karate Boogaloo
+- **Heavy Rotation:** ProleteR (4) · Elton John (2) · Sly & The Family Stone (2) · Lyre Le Temps (1) · Susumu Yokota (1) · Karate Boogaloo (1).
+- **First-Time Spins:** Susumu Yokota · Karate Boogaloo.
 
-> **🌱 First-Timer Spotlight:** Melbourne's Karate Boogaloo—the tight instrumental rhythm crew tied to Surprise Chef and College of Knowledge Records—stepped onto the deck with "Butterfly." Dry, snapping drums and cinematic library-funk basslines bridge Sly Stone's Stax-adjacent pocket and The Avalanches' sample-heavy bounce.
+> **🌱 First-Timer Spotlight:** Two sharp debuts today: Japanese ambient-house pioneer Susumu Yokota’s shimmering "Saku" (from 1999’s *Sakura* on Leaf) and Melbourne’s Karate Boogaloo. Part of the HopeStreet Recordings collective alongside Surprise Chef, Karate Boogaloo deals in crisp, tape-warmed instrumental funk built for dusty breakbeat heads.
 
-> **🏅 Milestones & Discovery:** Today's session pushed Elton's "Social Disease" to 10 plays, The Staple Singers past 1 hour, and The Avalanches to 25 plays and tracks. You also hit 40 Discover Shelf discoveries (21.1% rate), pulling Garcia's "Dear Prudence" and The Avalanches' *No Bad Memories* off your shelves.
+> **🔗 Lineage & Personnel:** Early-’70s rhythm sections quietly ruled the middle of the set. The Staple Singers’ 1971 Stax anthem "Respect Yourself" rides the Muscle Shoals Rhythm Section’s gospel pocket, sitting right beside Sly & The Family Stone’s rubbery 1973 *Fresh* standout "If You Want Me to Stay" and Elton John’s 1972 *Honky Château* cut "Social Disease."
+
+> **🏅 Milestones & Obsessions:** ProleteR crossed 2 listening hours and The Staple Singers hit 1 hour, while "Social Disease" logged its 10th play. Shelf discoveries also pushed past 40 hits, led by The Avalanches’ [No Bad Memories](https://music.youtube.com/browse/MPREb_v7KHrr64zBL) (hitting 25 plays/tracks) and Jerry Garcia’s [Dear Prudence (Bonus Track)](https://music.youtube.com/watch?v=ghojG484bDE).
 
 ## Today's Radar
-- **[Alvarado](https://music.youtube.com/watch?v=_aXxqdO3XfQ)** — LA LOM — *Sun-baked Los Angeles instrumental cumbia-surf laced with reverb-drenched guitar and warm organ. A natural next spin after Frankie Reyes's synth-bolero "Alma, Corazón y Vida."*
-- **[It's Easier](https://music.youtube.com/watch?v=8Mxfk7YAPvk)** — Stevie Wonder — *Clavinet-driven soul-pop precision with Stevie's unmistakable harmonic bounce. Rides the exact same 1970s funk-keyboard wavelength as Sly Stone's "If You Want Me to Stay."*
-- **[Tobiume](https://music.youtube.com/watch?v=eu6rBUu5-SA)** — Susumu Yokota — *Delicate Japanese ambient house built on plucked koto-like textures and soft beats. Mirrors The Avalanches' crate-digging collage sensibility in a quieter, nocturnal register.*
+- **[Tobiume](https://music.youtube.com/watch?v=eu6rBUu5-SA)** — Susumu Yokota — *Warm, bell-like synth arpeggios and gentle Tokyo ambient textures from the late producer’s *Sakura* era. It’s the natural next step after spinning "Saku" for the first time today.*
+- **[Alvarado](https://music.youtube.com/watch?v=_aXxqdO3XfQ)** — LA LOM — *Sun-baked cumbia surf guitar and tight, reverb-drenched Los Angeles soul grooves. Bridges Frankie Reyes’s Latin synth-bolero "Alma, Corazón y Vida" with Karate Boogaloo’s instrumental funk.*
+- **[It's Easier](https://music.youtube.com/watch?v=8Mxfk7YAPvk)** — Stevie Wonder — *Clavinet bounce, supple horn charts, and classic Motown-era vocal phrasing. Locks right into the pocket carved out by Sly & The Family Stone and The Staple Singers.*
 
 ## Deep Cuts & Long Spins
-- **Liked & Forgotten:** **[Do Right Woman](https://music.youtube.com/watch?v=ADSYbRZM38k)** — Chuck Darwin & the Knuckle Draggers — *Liked in May 2025 and unspun since October 2, this gritty bar-band take on the soul standard belongs right beside The Staple Singers and Jerry Garcia.*
-- **Full Album:** **[Marshmallow](https://music.youtube.com/browse/MPREb_8WwuNvHSzxW)** — The Sweet Enoughs — *Hiatus Kaiyote bassist Paul Bender's lush, library-music-inspired LP glides from bossa nova to velvet jazz-funk, rewarding a front-to-back listen after Karate Boogaloo.*
-- **Long Spin:** **[Flight Facilities - 37,000 ft Mixtape](https://music.youtube.com/watch?v=-HhJ1H6jdII)** — FlaneurMusic — *An hour-plus, globe-trotting DJ journey stitching disco edits, Balearic grooves, and classic soul into one seamless flight for fans of The Avalanches' mixes.*
+- **Liked & Forgotten:** **[Do Right Woman](https://music.youtube.com/watch?v=ADSYbRZM38k)** — Chuck Darwin & the Knuckle Draggers — *Liked back on 2025-05-02 and untouched since 2026-10-02, this gritty roots-soul take deserves another turn. It’ll slot effortlessly next to Jerry Garcia and The Staple Singers.*
+- **Full Album:** **[Sound Vagabond](https://music.youtube.com/browse/MPREb_oofjZf1jnPQ)** — Eric Hilton — *The Thievery Corporation co-founder’s solo LP drifts through smoky dub, lounge-hop, and global downtempo. It’s a seamless full-length bridge between ProleteR’s sample craft and Yokota’s atmosphere.*
+- **Long Spin:** **[Phish - 7/26/2025 (4K HDR) - Saratoga Springs, NY](https://music.youtube.com/watch?v=aIBp6JJMnsg)** — Phish — *A full summer SPAC tape capturing elastic group improvisation under the sheds. If Jerry Garcia’s "Dear Prudence" whet your appetite for stretched-out guitar interplay, cue this up.*

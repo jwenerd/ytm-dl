@@ -2,8 +2,8 @@ meta:
   first_history_date: '2024-01-13'
   last_history_date: '2026-12-02'
   schema_version: 1
-  total_unlocked: 6632
-  updated_at: '2026-12-02T19:19:35.160391+00:00'
+  total_unlocked: 6633
+  updated_at: '2026-12-03T10:19:33.520664+00:00'
 records:
   longest_streak_days: 153
   longest_streak_end: '2026-09-22'
@@ -21051,6 +21051,12 @@ unlocked:
     date: '2026-11-29'
     entity: ProleteR
     threshold: 1
+  artist:proleter:hours:2:
+    backfilled: false
+    category: artist_hours
+    date: '2026-12-02'
+    entity: ProleteR
+    threshold: 2
   artist:proleter:plays:25:
     backfilled: false
     category: artist_plays
