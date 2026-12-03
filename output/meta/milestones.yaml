@@ -2,8 +2,8 @@ meta:
   first_history_date: '2024-01-13'
   last_history_date: '2026-12-03'
   schema_version: 1
-  total_unlocked: 6634
-  updated_at: '2026-12-03T19:19:28.906735+00:00'
+  total_unlocked: 6638
+  updated_at: '2026-12-03T22:19:29.322139+00:00'
 records:
   longest_streak_days: 153
   longest_streak_end: '2026-09-22'
@@ -16317,6 +16317,12 @@ unlocked:
     date: '2026-08-31'
     entity: L'Indécis
     threshold: 25
+  artist:la lom:hours:1:
+    backfilled: false
+    category: artist_hours
+    date: '2026-12-03'
+    entity: LA LOM
+    threshold: 1
   artist:lady gaga:hours:1:
     backfilled: true
     category: artist_hours
@@ -28965,6 +28971,12 @@ unlocked:
     date: '2024-05-31'
     entity: Library
     threshold: 700
+  catalog:hours:7000:
+    backfilled: false
+    category: catalog_hours
+    date: '2026-12-03'
+    entity: Library
+    threshold: 7000
   catalog:hours:800:
     backfilled: true
     category: catalog_hours
@@ -29439,12 +29451,24 @@ unlocked:
     date: '2026-12-02'
     entity: Discover Shelves
     threshold: 40
+  discovery:shelf_discoveries:45:
+    backfilled: false
+    category: shelf_discoveries
+    date: '2026-12-03'
+    entity: Discover Shelves
+    threshold: 45
   discovery:shelf_discoveries:5:
     backfilled: false
     category: shelf_discoveries
     date: '2026-11-29'
     entity: Discover Shelves
     threshold: 5
+  discovery:shelf_discoveries:50:
+    backfilled: false
+    category: shelf_discoveries
+    date: '2026-12-03'
+    entity: Discover Shelves
+    threshold: 50
   liked:hours:100:
     backfilled: true
     category: liked_hours
