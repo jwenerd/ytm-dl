@@ -115,3 +115,29 @@ def test_meta_output_write_files_uses_yaml_safe_dump(tmp_path, monkeypatch):
     assert parsed["Sync"] == {"last_sync_at": "2026-12-02T00:00:00Z"}
     assert parsed["CSV File"] == {"lines": 2, "size": "26B"}
     assert "EmptySection" not in parsed
+
+
+def test_write_meta_toggles_has_updates_sentinel(tmp_path, monkeypatch):
+    from src.changes import ChangeTracker
+    from src.meta import write_meta
+
+    monkeypatch.chdir(tmp_path)
+    monkeypatch.setattr("src.meta.write_readme", lambda: None)
+    monkeypatch.setattr("src.meta.write_auth_meta", lambda: None)
+    monkeypatch.setattr("src.meta.write_api_meta", lambda: None)
+    monkeypatch.setattr(ChangeTracker, "write_commit_message", classmethod(lambda cls, **_kw: ""))
+    monkeypatch.setattr(ChangeTracker, "format_commit_message", classmethod(lambda cls, **_kw: ""))
+
+    sentinel = tmp_path / "tmp" / "has_updates"
+    assert not sentinel.exists()
+
+    write_meta(updated=True, run_option="frequent")
+    assert sentinel.read_text(encoding="utf-8") == "1\n"
+
+    # Non-update run removes stale sentinel
+    write_meta(updated=False, run_option="frequent")
+    assert not sentinel.exists()
+
+    # Calling again with updated=False stays clean when sentinel is already absent
+    write_meta(updated=False, run_option="frequent")
+    assert not sentinel.exists()
