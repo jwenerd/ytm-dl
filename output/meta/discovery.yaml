@@ -529,7 +529,7 @@ hits:
 meta:
   schema_version: 1
   tracking_started_at: '2026-11-29'
-  updated_at: '2026-12-02T19:19:32.433611+00:00'
+  updated_at: '2026-12-03T07:19:49.768522+00:00'
 radar_picks:
   -6kWvdgbkoM:
     artist: The Allman Brothers Band
@@ -541,6 +541,15 @@ radar_picks:
     shelf: long_listens
     title: Mountain Jam (Theme From “First There Is A Mountain”) (Live At The Fillmore
       East, March 12 & 13, 1971)
+  -HhJ1H6jdII:
+    artist: FlaneurMusic
+    in_playlist: false
+    kind: long_spin
+    period_keys:
+    - '2026-12-02'
+    pitched_date: '2026-12-02'
+    shelf: long_listens
+    title: Flight Facilities - 37,000 ft Mixtape
   -gaGJWuExjo:
     artist: ProleteR
     in_playlist: true
@@ -577,6 +586,24 @@ radar_picks:
     pitched_date: '2026-12-01'
     shelf: your_daily_discover
     title: Circus
+  8Mxfk7YAPvk:
+    artist: Stevie Wonder
+    in_playlist: true
+    kind: radar_song
+    period_keys:
+    - '2026-12-02'
+    pitched_date: '2026-12-02'
+    shelf: your_daily_discover
+    title: It's Easier
+  ADSYbRZM38k:
+    artist: Chuck Darwin & the Knuckle Draggers
+    in_playlist: true
+    kind: forgotten_song
+    period_keys:
+    - '2026-12-02'
+    pitched_date: '2026-12-02'
+    shelf: liked_songs
+    title: Do Right Woman
   DewBbbmghag:
     artist: Misha Panfilov, Tomo Katsurada
     in_playlist: true
@@ -612,6 +639,15 @@ radar_picks:
     pitched_date: '2026-12-01'
     shelf: albums_for_you
     title: Green (SFX Version)
+  MPREb_8WwuNvHSzxW:
+    artist: The Sweet Enoughs
+    in_playlist: false
+    kind: full_album
+    period_keys:
+    - '2026-12-02'
+    pitched_date: '2026-12-02'
+    shelf: albums_for_you
+    title: Marshmallow
   MPREb_OSP29L5YezQ:
     artist: L'Eclair
     in_playlist: false
@@ -675,6 +711,24 @@ radar_picks:
     pitched_date: '2026-12-01'
     shelf: liked_songs
     title: Colorful Revolution
+  _aXxqdO3XfQ:
+    artist: LA LOM
+    in_playlist: true
+    kind: radar_song
+    period_keys:
+    - '2026-12-02'
+    pitched_date: '2026-12-02'
+    shelf: your_daily_discover
+    title: Alvarado
+  eu6rBUu5-SA:
+    artist: Susumu Yokota
+    in_playlist: true
+    kind: radar_song
+    period_keys:
+    - '2026-12-02'
+    pitched_date: '2026-12-02'
+    shelf: your_daily_discover
+    title: Tobiume
   iE8QKeonQcM:
     artist: Nils Frahm
     in_playlist: true

@@ -1,31 +1,28 @@
-# Daily Listening Log: 2026-12-01
+# Daily Listening Log: 2026-12-02
 *Recorded via ytm-dl | Crate-Digger Daily*
 
 **[▶ Play Rolling Daily Radar Playlist](https://music.youtube.com/playlist?list=PLd8VL-RVFUnw)**
 
-- **Stats**: 45 plays · 2h 57m · 26 artists · 1 new artists
+- **Stats**: 10 plays · 39m · 8 artists · 1 new artists
 
-**The Spin:** Botanical ambient drifts meet flatpicking bluegrass royalty, jam-band heat, and a sudden Giorgio Moroder synth sprint.
+**The Spin:** Seventies soul-funk and piano-man swagger collide with Melbourne crate-digging and synthesized boleros in a tight, 39-minute afternoon sprint.
 
-Omni Gardens anchored the day with twelve hushed plays, turning your turntable into a sunlit conservatory alongside Hiroshi Yoshimura and Green-House. From there, you pivoted hard into Rounder-era acoustic pickers, five Phish tracks, and a quirky Kyle Gordon left turn.
+Elton John's 1972 *Honky Château* cuts and Sly & The Family Stone's *Fresh* era anchor the turntable, while The Staple Singers, Bob Dylan, and Jerry Garcia keep the roots warm before Frankie Reyes and Karate Boogaloo tilt things sideways.
 
 ## On the Turntable
-- **Heavy Rotation:** Omni Gardens (12) · Phish (5) · Hiroshi Yoshimura (3) · Ghost Funk Orchestra (3) · Tony Rice (2) · Green-House (2)
-- **First-Time Spins:** Kyle Gordon
-- **Fresh Likes:** **[CREEK](https://music.youtube.com/watch?v=aFIu8nSU-c4)** — Hiroshi Yoshimura · **[The Disco Biscuits - Mirrors Live Pro Shot at Red Rocks 5/30/09](https://music.youtube.com/watch?v=lGTvOXvsENM)** — johnplex706 · **[Mr. Jambo (feat. Barry Bergen)](https://music.youtube.com/watch?v=qJBm1n8JUZ8)** — Kyle Gordon · **[Natalia Doco - RESPIRA](https://music.youtube.com/watch?v=Qllt27_Golg)** — Natalia Doco
+- **Heavy Rotation:** Elton John (2) · Sly & The Family Stone (2) · The Staple Singers (1) · Jerry Garcia (1) · The Avalanches (1) · Bob Dylan (1)
+- **First-Time Spins:** Karate Boogaloo
 
-> **🔗 Lineage & Personnel:** That acoustic run is a pure family tree: Tony Rice cut his teeth with J.D. Crowe and Jerry Douglas before joining David Grisman's quintet. Hearing Bill Monroe, Norman Blake, and Doc Watson back-to-back traces bluegrass straight into *Manzanita*-era newgrass.
+> **🌱 First-Timer Spotlight:** Melbourne's Karate Boogaloo—the tight instrumental rhythm crew tied to Surprise Chef and College of Knowledge Records—stepped onto the deck with "Butterfly." Dry, snapping drums and cinematic library-funk basslines bridge Sly Stone's Stax-adjacent pocket and The Avalanches' sample-heavy bounce.
 
-> **🎯 Radar Hit / Discovery:** You notched 4 Radar hits (21.1% rate) and 12 shelf discoveries today, led by a **🎯 Same-Day Spin** on Hiroshi Yoshimura's *Green (SFX Version)*. Spinning Giorgio Moroder's "Chase" also unlocked **🕰️ Time Capsule ×1**.
-
-> **🏅 Milestones & Obsessions:** The Tony Rice Unit's *Manzanita* crossed 50 plays today, while Hiroshi Yoshimura hit 25 total spins. Discover Shelves also cleared the 30- and 35-discovery marks.
+> **🏅 Milestones & Discovery:** Today's session pushed Elton's "Social Disease" to 10 plays, The Staple Singers past 1 hour, and The Avalanches to 25 plays and tracks. You also hit 40 Discover Shelf discoveries (21.1% rate), pulling Garcia's "Dear Prudence" and The Avalanches' *No Bad Memories* off your shelves.
 
 ## Today's Radar
-- **[The Bay](https://music.youtube.com/watch?v=RNih0gEKoMw)** — Metronomy — *Sun-bleached 2011 British synth-pop built on rubbery basslines and crisp hooks. A bright, danceable counterpoint to today's drowsy ambient stretches.*
-- **[Circus](https://music.youtube.com/watch?v=4wjtS0ObJcI)** — Proleter — *Dusty jazz-sample hip-hop with punchy brass chops and Parisian beatmaker swing. Picks up right where your "Fallen King" spin left off.*
-- **[Forevertime Journeys](https://music.youtube.com/watch?v=47S3ih06g9c)** — naran ratan — *Hazy, meditative pedal-steel and synth loops that drift without rushing. Sits effortlessly next to Omni Gardens and Green-House.*
+- **[Alvarado](https://music.youtube.com/watch?v=_aXxqdO3XfQ)** — LA LOM — *Sun-baked Los Angeles instrumental cumbia-surf laced with reverb-drenched guitar and warm organ. A natural next spin after Frankie Reyes's synth-bolero "Alma, Corazón y Vida."*
+- **[It's Easier](https://music.youtube.com/watch?v=8Mxfk7YAPvk)** — Stevie Wonder — *Clavinet-driven soul-pop precision with Stevie's unmistakable harmonic bounce. Rides the exact same 1970s funk-keyboard wavelength as Sly Stone's "If You Want Me to Stay."*
+- **[Tobiume](https://music.youtube.com/watch?v=eu6rBUu5-SA)** — Susumu Yokota — *Delicate Japanese ambient house built on plucked koto-like textures and soft beats. Mirrors The Avalanches' crate-digging collage sensibility in a quieter, nocturnal register.*
 
 ## Deep Cuts & Long Spins
-- **Liked & Forgotten:** **[Colorful Revolution](https://music.youtube.com/watch?v=T-cmm5yZ2fg)** — The Redwalls — *Liked on 2025-04-22 and unplayed since. Its scrappy, British-Invasion garage-rock jangle brings welcome grit after all that pastoral ambient.*
-- **Full Album:** **[24 Hr Sports](https://music.youtube.com/browse/MPREb_lTojEybqi1h)** — El Michels Affair — *Leon Michels's Big Crown ensemble serves up warm, tape-saturated cinematic soul front to back. Ideal for Ghost Funk Orchestra fans.*
-- **Long Spin:** **[Surprise Chef - Superb - Full Album Stream](https://music.youtube.com/watch?v=IuDDRK-rLXU)** — Big Crown Records — *Melbourne's finest instrumental funk outfit stretches out in one uninterrupted, analog-soaked Big Crown session. Pure late-night crate-digging fuel.*
+- **Liked & Forgotten:** **[Do Right Woman](https://music.youtube.com/watch?v=ADSYbRZM38k)** — Chuck Darwin & the Knuckle Draggers — *Liked in May 2025 and unspun since October 2, this gritty bar-band take on the soul standard belongs right beside The Staple Singers and Jerry Garcia.*
+- **Full Album:** **[Marshmallow](https://music.youtube.com/browse/MPREb_8WwuNvHSzxW)** — The Sweet Enoughs — *Hiatus Kaiyote bassist Paul Bender's lush, library-music-inspired LP glides from bossa nova to velvet jazz-funk, rewarding a front-to-back listen after Karate Boogaloo.*
+- **Long Spin:** **[Flight Facilities - 37,000 ft Mixtape](https://music.youtube.com/watch?v=-HhJ1H6jdII)** — FlaneurMusic — *An hour-plus, globe-trotting DJ journey stitching disco edits, Balearic grooves, and classic soul into one seamless flight for fans of The Avalanches' mixes.*
