@@ -13,7 +13,6 @@ from .util import (
     create_directory,
     file_exists,
     file_hash,
-    get_effective_listening_date,
     output_path,
     read_output_yaml,
     write_output_yaml,
@@ -184,12 +183,6 @@ class Output:
 
         emoji, label = get_file_display(self.file)
         if self.hash_before == file_hash(self.csv_file):
-            if is_history and (
-                prev_sync_at is None
-                or get_effective_listening_date(run_time)
-                > get_effective_listening_date(prev_sync_at)
-            ):
-                self.meta.write_files()
             print(f"{emoji} {label}: ☕ Up to date")
             return None
 

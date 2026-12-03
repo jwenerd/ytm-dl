@@ -118,11 +118,11 @@ jobs:
           echo "::endgroup::"
 
           echo "::group::determine if need to commit to output"
-          if [ -n "$(git -C ../output-worktree status --porcelain output/)" ]; then
+          if [ -f "tmp/has_updates" ] && [ -n "$(git -C ../output-worktree status --porcelain output/)" ]; then
             echo "DOCOMMIT=1" >> "$GITHUB_OUTPUT"
             echo "Changes detected in output/ - will commit."
           else
-            echo "No changes detected in output/."
+            echo "No archive updates detected in output/."
           fi
           echo "::endgroup::"
       - uses: actions/upload-artifact@v7

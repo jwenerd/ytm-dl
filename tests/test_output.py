@@ -195,17 +195,33 @@ def test_history_sync_window_bracketing_e2e(tmp_path, monkeypatch):
     meta_1 = yaml.safe_load((tmp_path / "meta" / "history").read_text(encoding="utf-8"))
     assert meta_1["Sync"]["last_sync_at"] == "2026-11-26T02:00:00Z"
 
-    # 2. Idle run on Nov 26 morning (09:54 AM MST = 16:54Z) refreshes Sync.last_sync_at on new listening day
+    # 2. Idle run on Nov 26 morning (09:54 AM MST = 16:54Z) does NOT rewrite meta/history
+    meta_raw_before_idle = (tmp_path / "meta" / "history").read_text(encoding="utf-8")
     res_idle = Output(
         "history",
         [make_rec("v1", "Track 1", "Yesterday")],
         run_time=datetime(2026, 11, 26, 16, 54, 51, tzinfo=UTC),
     ).write_files()
     assert res_idle is None
+    assert (tmp_path / "meta" / "history").read_text(encoding="utf-8") == meta_raw_before_idle
+
+    # 3. Data-changing sync on Nov 26 morning updates Sync.last_sync_at
+    r2 = [
+        make_rec("v2", "Track 2", "Today"),
+        make_rec("v1", "Track 1", "Yesterday"),
+    ]
+    assert (
+        Output(
+            "history",
+            r2,
+            run_time=datetime(2026, 11, 26, 16, 54, 51, tzinfo=UTC),
+        ).write_files()
+        == "history"
+    )
     meta_2 = yaml.safe_load((tmp_path / "meta" / "history").read_text(encoding="utf-8"))
     assert meta_2["Sync"]["last_sync_at"] == "2026-11-26T16:54:51Z"
 
-    # 3. Same listening day after 00:00 UTC (#7118 at 6:44 PM MST = 2026-11-27T01:44:29Z):
+    # 4. Same listening day after 00:00 UTC (#7118 at 6:44 PM MST = 2026-11-27T01:44:29Z):
     # YTM reports 'Yesterday', which would naively stamp 2026-11-25, but sync-window brackets to 2026-11-26!
     r3 = [
         make_rec("v3", "Track 3", "Yesterday"),

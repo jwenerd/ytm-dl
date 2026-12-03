@@ -174,8 +174,12 @@ def write_api_meta():
 
 
 def write_meta(updated=False, run_option=""):
+    has_updates_path = "tmp/has_updates"
     if updated:
         write_readme()
+        write_file(has_updates_path, "1\n")
+    elif os.path.exists(has_updates_path):
+        os.remove(has_updates_path)
 
     from .changes import ChangeTracker
 
