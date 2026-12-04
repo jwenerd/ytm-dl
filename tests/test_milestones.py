@@ -725,10 +725,15 @@ def test_get_period_milestones_priority_ranking(tmp_path):
         "catalog_plays",
         "catalog_artists",
         "streak_days",
-        "streak_days",
+        "artist_plays",
     ]
     assert ranked[3]["threshold"] == 30
-    assert ranked[4]["threshold"] == 14
+    assert ranked[4]["threshold"] == 50
+
+    # Sub-window without s30 confirms <30d streak (priority 1) still outranks routine artist_plays (0)
+    late_ranked = get_period_milestones(output_dir, date(2026, 11, 15), date(2026, 11, 30), limit=5)
+    assert [m["category"] for m in late_ranked] == ["streak_days", "artist_plays", "artist_plays"]
+    assert late_ranked[0]["threshold"] == 14
 
 
 def test_case_sensitive_videoid_keys_and_local_timezone_updated_date(monkeypatch, tmp_path):
@@ -1199,3 +1204,170 @@ def test_yaml_csafe_helpers_and_single_read_in_sync(tmp_path, monkeypatch):
     monkeypatch.setattr(ms_mod, "read_milestones", _counting_read)
     sync_milestones(output_dir=output_dir, reference_date=date(2026, 12, 1))
     assert read_calls == 1
+
+
+def test_milestone_series_collapsing_in_markdown_and_period_emails(tmp_path):
+    from src.reports.email_template import markdown_to_email_html
+
+    output_dir = str(tmp_path)
+    meta_path = os.path.join(output_dir, "meta", "milestones.yaml")
+
+    # Intentionally mix ascending and descending threshold insertion order to verify max selection
+    unlocked: dict[str, dict[str, object]] = {
+        "discovery:shelf_discoveries:55": {
+            "category": "shelf_discoveries",
+            "entity": "Discover Shelves",
+            "threshold": 55,
+            "date": "2026-12-03",
+            "backfilled": False,
+        },
+        "discovery:shelf_discoveries:45": {
+            "category": "shelf_discoveries",
+            "entity": "Discover Shelves",
+            "threshold": 45,
+            "date": "2026-12-03",
+            "backfilled": False,
+        },
+        "discovery:shelf_discoveries:50": {
+            "category": "shelf_discoveries",
+            "entity": "Discover Shelves",
+            "threshold": 50,
+            "date": "2026-12-03",
+            "backfilled": False,
+        },
+        "discovery:shelf_discoveries:40": {
+            "category": "shelf_discoveries",
+            "entity": "Discover Shelves",
+            "threshold": 40,
+            "date": "2026-12-02",
+            "backfilled": False,
+        },
+        "discovery:shelf_discoveries:30": {
+            "category": "shelf_discoveries",
+            "entity": "Discover Shelves",
+            "threshold": 30,
+            "date": "2026-12-01",
+            "backfilled": False,
+        },
+        "discovery:shelf_discoveries:35": {
+            "category": "shelf_discoveries",
+            "entity": "Discover Shelves",
+            "threshold": 35,
+            "date": "2026-12-01",
+            "backfilled": False,
+        },
+        # Same artist, same day, multiple thresholds in same category (case-insensitive entity)
+        "artist:octave cat:hours:1": {
+            "category": "artist_hours",
+            "entity": "octave cat",
+            "threshold": 1,
+            "date": "2026-12-03",
+            "backfilled": False,
+        },
+        "artist:octave cat:hours:2": {
+            "category": "artist_hours",
+            "entity": "Octave Cat",
+            "threshold": 2,
+            "date": "2026-12-03",
+            "backfilled": False,
+        },
+        # Same artist, same day, distinct categories -> must all remain separate
+        "artist:la lom:plays:25": {
+            "category": "artist_plays",
+            "entity": "LA LOM",
+            "threshold": 25,
+            "date": "2026-12-03",
+            "backfilled": False,
+        },
+        "artist:la lom:tracks:25": {
+            "category": "artist_tracks",
+            "entity": "LA LOM",
+            "threshold": 25,
+            "date": "2026-12-03",
+            "backfilled": False,
+        },
+        "artist:la lom:hours:1": {
+            "category": "artist_hours",
+            "entity": "LA LOM",
+            "threshold": 1,
+            "date": "2026-12-03",
+            "backfilled": False,
+        },
+    }
+    # Add 25 older distinct milestones so we also verify deduplication happens before the 30-row cap
+    for i in range(1, 26):
+        unlocked[f"artist:filler{i}:plays:25"] = {
+            "category": "artist_plays",
+            "entity": f"Filler {i:02d}",
+            "threshold": 25,
+            "date": f"2026-11-{i:02d}",
+            "backfilled": False,
+        }
+
+    store = {"meta": {}, "records": {}, "unlocked": unlocked}
+    write_milestones(meta_path, store)
+
+    # Ledger preserves all individual unlocked entries
+    persisted = read_milestones(meta_path)
+    assert len(persisted["unlocked"]) == len(unlocked)
+
+    # 1. MILESTONES.md collapses same-day duplicates across all categories, keeps cross-day & cross-category
+    md = render_milestones_markdown(
+        store=persisted,
+        summary_stats={
+            "total_plays": 1000,
+            "total_hours": 100.0,
+            "unique_artists": 100,
+            "liked_hours": 10.0,
+            "first_history_date": "2026-01-01",
+            "first_liked_date": "2026-01-01",
+        },
+        almost_there=[],
+        obsessions={"window_14d_plays": 0},
+        updated_date="2026-12-03",
+    )
+    recent_section = md.split("## Recent Milestones", 1)[1].split("## Recorded Totals", 1)[0]
+    table_rows = [line for line in recent_section.splitlines() if line.startswith("| 2026-")]
+    assert len(table_rows) == 30
+    assert "| 2026-12-03 | `DISCOVERY` | **Discover Shelves** — 55 hits |" in recent_section
+    assert "**Discover Shelves** — 50 hits" not in recent_section
+    assert "**Discover Shelves** — 45 hits" not in recent_section
+    assert "| 2026-12-02 | `DISCOVERY` | **Discover Shelves** — 40 hits |" in recent_section
+    assert "| 2026-12-01 | `DISCOVERY` | **Discover Shelves** — 35 hits |" in recent_section
+    assert "**Discover Shelves** — 30 hits" not in recent_section
+    assert "| 2026-12-03 | `ARTIST` | **Octave Cat** — 2 hours |" in recent_section
+    assert "**octave cat** — 1 hour" not in recent_section
+    assert "| 2026-12-03 | `ARTIST` | **LA LOM** — 25 plays |" in recent_section
+    assert "| 2026-12-03 | `DEPTH` | **LA LOM** — 25 unique tracks |" in recent_section
+    assert "| 2026-12-03 | `ARTIST` | **LA LOM** — 1 hour |" in recent_section
+
+    # 2. Daily get_period_milestones collapses same-day duplicates (used by daily email & AI prompt)
+    daily_ms = get_period_milestones(output_dir, date(2026, 12, 3), date(2026, 12, 3), limit=6)
+    daily_pairs = [(m["category"], m["entity"], m["threshold"]) for m in daily_ms]
+    assert ("shelf_discoveries", "Discover Shelves", 55) in daily_pairs
+    assert ("shelf_discoveries", "Discover Shelves", 50) not in daily_pairs
+    assert ("shelf_discoveries", "Discover Shelves", 45) not in daily_pairs
+    assert ("artist_hours", "Octave Cat", 2) in daily_pairs
+    assert ("artist_hours", "octave cat", 1) not in daily_pairs
+    assert ("artist_plays", "LA LOM", 25) in daily_pairs
+    assert ("artist_tracks", "LA LOM", 25) in daily_pairs
+    assert ("artist_hours", "LA LOM", 1) in daily_pairs
+    assert len(daily_ms) == 5
+
+    # 3. Weekly get_period_milestones collapses same (category, entity) across the full period
+    weekly_ms = get_period_milestones(output_dir, date(2026, 11, 29), date(2026, 12, 5), limit=8)
+    shelf_entries = [m for m in weekly_ms if m["category"] == "shelf_discoveries"]
+    assert len(shelf_entries) == 1
+    assert shelf_entries[0]["threshold"] == 55
+    assert shelf_entries[0]["date"] == "2026-12-03"
+
+    # 4. Email Liner Notes renders only the collapsed highest threshold and accurate +extra count
+    email_html = markdown_to_email_html(
+        "# Weekly Listening Log: 2026-W49\n\n- **Stats**: 100 plays\n",
+        context={"cadence": "weekly", "milestones": weekly_ms},
+    )
+    assert "Discover Shelves" in email_html
+    assert "55 hits" in email_html
+    assert "50 hits" not in email_html
+    assert "40 hits" not in email_html
+    assert "35 hits" not in email_html

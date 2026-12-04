@@ -260,3 +260,7 @@ source venv/bin/activate
 6. **Git Commit & Push Authorization**:
    - **NEVER** run `git commit` or `git push` to `main` (or any remote branch) without the user explicitly requesting a commit/push in their prompt.
    - Always propose changes, run validations via `scripts/dev.py check`, and await explicit confirmation.
+
+7. **Always Start from Latest `origin/main`**:
+   - Before starting new work (investigating bugs, branching, or making edits), always run `git fetch origin` and work from or branch off the latest `origin/main` (e.g. `git checkout main && git pull --ff-only origin main`).
+   - When inspecting live synced datasets or reports, inspect `origin/main-output` after fetching rather than stale local refs.
