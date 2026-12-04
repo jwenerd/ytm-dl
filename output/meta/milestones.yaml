@@ -2,8 +2,8 @@ meta:
   first_history_date: '2024-01-13'
   last_history_date: '2026-12-03'
   schema_version: 1
-  total_unlocked: 6638
-  updated_at: '2026-12-03T22:19:29.322139+00:00'
+  total_unlocked: 6642
+  updated_at: '2026-12-04T01:19:38.481418+00:00'
 records:
   longest_streak_days: 153
   longest_streak_end: '2026-09-22'
@@ -16305,6 +16305,12 @@ unlocked:
     date: '2026-09-01'
     entity: Kusht
     threshold: 1
+  artist:l'eclair:hours:1:
+    backfilled: false
+    category: artist_hours
+    date: '2026-12-03'
+    entity: L'Eclair
+    threshold: 1
   artist:l'indécis:hours:1:
     backfilled: true
     category: artist_hours
@@ -16323,6 +16329,18 @@ unlocked:
     date: '2026-12-03'
     entity: LA LOM
     threshold: 1
+  artist:la lom:plays:25:
+    backfilled: false
+    category: artist_plays
+    date: '2026-12-03'
+    entity: LA LOM
+    threshold: 25
+  artist:la lom:tracks:25:
+    backfilled: false
+    category: artist_tracks
+    date: '2026-12-03'
+    entity: LA LOM
+    threshold: 25
   artist:lady gaga:hours:1:
     backfilled: true
     category: artist_hours
@@ -29469,6 +29487,12 @@ unlocked:
     date: '2026-12-03'
     entity: Discover Shelves
     threshold: 50
+  discovery:shelf_discoveries:55:
+    backfilled: false
+    category: shelf_discoveries
+    date: '2026-12-03'
+    entity: Discover Shelves
+    threshold: 55
   liked:hours:100:
     backfilled: true
     category: liked_hours
