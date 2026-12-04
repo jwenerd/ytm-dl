@@ -4,8 +4,8 @@ API:
     order: recently_added
   method: get_library_subscriptions
   records_length: 25
-  time: 0.16
+  time: 0.22
 CSV File:
-  lines: 194
+  lines: 195
   lines_added: 1
-  size: 7.5K
+  size: 7.6K

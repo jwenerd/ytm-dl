@@ -1,30 +1,31 @@
-# Daily Listening Log: 2026-12-02
+# Daily Listening Log: 2026-12-03
 *Recorded via ytm-dl | Crate-Digger Daily*
 
 **[▶ Play Rolling Daily Radar Playlist](https://music.youtube.com/playlist?list=PLd8VL-RVFUnw)**
 
-- **Stats**: 15 plays · 56m · 11 artists · 2 new artists
+- **Stats**: 63 plays · 3h 45m · 29 artists · 16 new artists
 
-**The Spin:** French electro-swing beats anchor a crate-digger’s afternoon spanning Tokyo ambient, Stax soul, and ’70s pocket grooves.
+**The Spin:** LA LOM’s reverb-soaked cumbia anchored a deep dive into Buenos Aires digital folklore and Japanese ambient.
 
-ProleteR held down the turntable with four dusty, sample-laced spins before the needle wandered across continents and decades. From Susumu Yokota’s delicate electronics and Frankie Reyes’s synth-bolero to Jerry Garcia and Bob Dylan, this 56-minute session felt like flipping through the shop’s best unsorted bin.
+LA LOM’s Bakersfield-meets-East-L.A. surf-cumbia owned nearly half the turntable today, setting a dusty, cinematic groove. From there, the crate opened wide into Buenos Aires electro-folklore, Melbourne library-funk via Surprise Chef, and delicate electronic textures from Susumu Yokota.
 
 ## On the Turntable
-- **Heavy Rotation:** ProleteR (4) · Elton John (2) · Sly & The Family Stone (2) · Lyre Le Temps (1) · Susumu Yokota (1) · Karate Boogaloo (1).
-- **First-Time Spins:** Susumu Yokota · Karate Boogaloo.
+- **Heavy Rotation:** LA LOM (30) · Beats Antique (6) · Surprise Chef (3) · Filastine (2) · Susumu Yokota (2)
+- **First-Time Spins:** La Yegros, Frikstailers, Tremor, Yasuaki Shimizu, Agrupacion Ilegal los Imparciales
+- **Fresh Likes:** **['72 Monte Carlo](https://music.youtube.com/watch?v=-lBuSqH8VrU)** — LA LOM · **[Juana La Cubana](https://music.youtube.com/watch?v=C--s8HrpJtw)** — LA LOM
 
-> **🌱 First-Timer Spotlight:** Two sharp debuts today: Japanese ambient-house pioneer Susumu Yokota’s shimmering "Saku" (from 1999’s *Sakura* on Leaf) and Melbourne’s Karate Boogaloo. Part of the HopeStreet Recordings collective alongside Surprise Chef, Karate Boogaloo deals in crisp, tape-warmed instrumental funk built for dusty breakbeat heads.
+> **🌱 First-Timer Spotlight:** Today’s 16 newcomers leaned heavily into Buenos Aires’ ZZK Records lineage—La Yegros, Fauna, Tremor, Frikstailers, and Mati Zundel—where Andean charangos and accordion cumbia collide with dubstep-era sub-bass. Paired with Yasuaki Shimizu’s sax-and-synth minimalism, it’s a thrillingly borderless crate.
 
-> **🔗 Lineage & Personnel:** Early-’70s rhythm sections quietly ruled the middle of the set. The Staple Singers’ 1971 Stax anthem "Respect Yourself" rides the Muscle Shoals Rhythm Section’s gospel pocket, sitting right beside Sly & The Family Stone’s rubbery 1973 *Fresh* standout "If You Want Me to Stay" and Elton John’s 1972 *Honky Château* cut "Social Disease."
+> **🎯 Radar Hit / Discovery:** You nailed two **🎯 Same-Day Spin** badges (3 total) by jumping straight on Daily Radar picks—LA LOM’s *Alvarado* and Susumu Yokota’s *Tobiume*—pushing your Radar hit rate to 32%.
 
-> **🏅 Milestones & Obsessions:** ProleteR crossed 2 listening hours and The Staple Singers hit 1 hour, while "Social Disease" logged its 10th play. Shelf discoveries also pushed past 40 hits, led by The Avalanches’ [No Bad Memories](https://music.youtube.com/browse/MPREb_v7KHrr64zBL) (hitting 25 plays/tracks) and Jerry Garcia’s [Dear Prudence (Bonus Track)](https://music.youtube.com/watch?v=ghojG484bDE).
+> **🏅 Milestones & Obsessions:** Your library officially crossed **7,000 catalog hours** today while LA LOM blew past 25 plays and Discover Shelves cleared 55 hits.
 
 ## Today's Radar
-- **[Tobiume](https://music.youtube.com/watch?v=eu6rBUu5-SA)** — Susumu Yokota — *Warm, bell-like synth arpeggios and gentle Tokyo ambient textures from the late producer’s *Sakura* era. It’s the natural next step after spinning "Saku" for the first time today.*
-- **[Alvarado](https://music.youtube.com/watch?v=_aXxqdO3XfQ)** — LA LOM — *Sun-baked cumbia surf guitar and tight, reverb-drenched Los Angeles soul grooves. Bridges Frankie Reyes’s Latin synth-bolero "Alma, Corazón y Vida" with Karate Boogaloo’s instrumental funk.*
-- **[It's Easier](https://music.youtube.com/watch?v=8Mxfk7YAPvk)** — Stevie Wonder — *Clavinet bounce, supple horn charts, and classic Motown-era vocal phrasing. Locks right into the pocket carved out by Sly & The Family Stone and The Staple Singers.*
+- **[Palace of Illusions](https://music.youtube.com/watch?v=OYLzeNue1D8)** — Arthur Verocai, Menahan Street Band — *Brazilian orchestral legend Verocai wraps Daptone’s house rhythm section in sweeping strings and warm horns. A natural bridge from today’s Menahan Street Band and Surprise Chef spins.*
+- **[Seventeen Years](https://music.youtube.com/watch?v=3NFqqUoh3BI)** — Ratatat — *Harmonized, fuzzed-out electric guitars ride crisp hip-hop drums on this 2004 Brooklyn instrumental classic. It matches LA LOM’s melodic guitar hooks with Beats Antique’s electronic punch.*
+- **[Fingerbib](https://music.youtube.com/watch?v=Sz0FxOZk_L4)** — Aphex Twin — *Glistening, music-box synth melodies float over gentle, shuffling breakbeats from 1996’s *Richard D. James Album*. Pure late-night warmth to follow Susumu Yokota’s *Tobiume*.*
 
 ## Deep Cuts & Long Spins
-- **Liked & Forgotten:** **[Do Right Woman](https://music.youtube.com/watch?v=ADSYbRZM38k)** — Chuck Darwin & the Knuckle Draggers — *Liked back on 2025-05-02 and untouched since 2026-10-02, this gritty roots-soul take deserves another turn. It’ll slot effortlessly next to Jerry Garcia and The Staple Singers.*
-- **Full Album:** **[Sound Vagabond](https://music.youtube.com/browse/MPREb_oofjZf1jnPQ)** — Eric Hilton — *The Thievery Corporation co-founder’s solo LP drifts through smoky dub, lounge-hop, and global downtempo. It’s a seamless full-length bridge between ProleteR’s sample craft and Yokota’s atmosphere.*
-- **Long Spin:** **[Phish - 7/26/2025 (4K HDR) - Saratoga Springs, NY](https://music.youtube.com/watch?v=aIBp6JJMnsg)** — Phish — *A full summer SPAC tape capturing elastic group improvisation under the sheds. If Jerry Garcia’s "Dear Prudence" whet your appetite for stretched-out guitar interplay, cue this up.*
+- **Liked & Forgotten:** **[The Carter Family No Depression In Heaven](https://music.youtube.com/watch?v=3mtVnACg53Y)** — The Carter Family — *Liked back on 2025-05-02 and untouched since 2026-09-11. Its stark, 1936 Appalachian harmonies cut cleanly through today’s bass-heavy cumbia and synth haze.*
+- **Full Album:** **[Step Down](https://music.youtube.com/browse/MPREb_fCDN8g4nrMU)** — The Sure Fire Soul Ensemble — *San Diego heavy-funk outfit delivering analog-warm horn stabs and moody, cinematic breaks. If Surprise Chef and Menahan Street Band hit the spot, this front-to-back LP belongs next.*
+- **Long Spin:** **[El Leopardo Psicodelico - Cumbia Psicodélica Mixtape](https://music.youtube.com/watch?v=58eHETiYXNo)** — ELP I El Leopardo Psicodelico — *An extended, fuzz-guitar and echo-chamber trip through Peruvian chicha and psychedelic cumbia. Built to keep that LA LOM and Agrupacion Ilegal los Imparciales momentum rolling.*

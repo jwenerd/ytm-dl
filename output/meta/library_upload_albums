@@ -4,8 +4,8 @@ API:
     order: recently_added
   method: get_library_upload_albums
   records_length: 75
-  time: 0.99
+  time: 0.93
 CSV File:
-  lines: 1444
-  lines_added: 1
+  lines: 1446
+  lines_added: 2
   size: 215K

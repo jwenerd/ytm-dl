@@ -12328,6 +12328,22 @@ artists:
     - Chillhop
     - Lo-Fi Hip-Hop
     tagged_at: '2026-11-26'
+  la lom:
+    country: US
+    era: 2020s
+    is_uploader: false
+    moods:
+    - romantic
+    - groove
+    - vintage
+    name: LA LOM
+    primary_genre: World & Latin
+    source: gemini
+    subgenres:
+    - Cumbia
+    - Bolero
+    - Chicha
+    tagged_at: '2026-12-04'
   labi siffre:
     country: GB
     era: 1970s
@@ -22697,6 +22713,21 @@ artists:
     - Old-Time
     - Contemporary Folk
     tagged_at: '2026-11-26'
+  the horus all stars:
+    country: GB
+    era: 2010s
+    is_uploader: false
+    moods:
+    - dubby
+    - meditative
+    - heavy
+    name: The Horus All Stars
+    primary_genre: Reggae & Dub
+    source: gemini
+    subgenres:
+    - Roots Reggae
+    - Dub
+    tagged_at: '2026-12-04'
   the hot club of san francisco:
     country: US
     era: 1990s
@@ -26202,5 +26233,5 @@ artists:
     tagged_at: '2026-11-26'
 meta:
   schema_version: 1
-  total_tagged: 1666
-  updated_at: '2026-12-02T09:09:53.915198+00:00'
+  total_tagged: 1668
+  updated_at: '2026-12-04T07:20:06.743972+00:00'
