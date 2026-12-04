@@ -2,7 +2,7 @@
 
 [<- README](README.md)
 
-`Updated: 2026-12-03` | `Plays: 69,454` | `Hours: 7,001.3h` | `Artists: 4,735` | `Liked: 363.5h` | `Unlocked: 6,642`
+`Updated: 2026-12-03` | `Plays: 69,471` | `Hours: 7,002.3h` | `Artists: 4,743` | `Liked: 363.5h` | `Unlocked: 6,643`
 
 ---
 
@@ -16,7 +16,7 @@
 ### Artist Signals (14d)
 | Artist | Type | 14d Plays | Tracks | Context |
 |---|---|---:|---:|---|
-| LA LOM | `SURGE` | 25 | 25 | 12.1x vs 90d |
+| LA LOM | `SURGE` | 30 | 26 | 14.4x vs 90d |
 | The Sweet Enoughs | `SURGE` | 25 | 20 | 12.1x vs 90d |
 | ProleteR | `SURGE` | 24 | 20 | 12.5x vs 90d |
 | Acid Pauli | `BREAKOUT` | 22 | 20 | First 30d |
@@ -27,7 +27,7 @@
 - `ALBUM` **Live In Japan** — The Country Gentlemen (16 plays, 16 tracks / 7d)
 - `ALBUM` **Confusions** — L'Eclair (14 plays, 14 tracks / 7d)
 - `ALBUM` **Marshmallow** — The Sweet Enoughs (14 plays, 10 tracks / 7d)
-- `PHASE` **Instrumental Hip-Hop** (9.6x baseline, 27 plays) · **Electro Swing** (9.3x baseline, 26 plays) · **Hip-Hop** (6.8x baseline, 28 plays) · **New Age** (6.2x baseline, 31 plays)
+- `PHASE` **Instrumental Hip-Hop** (9.3x baseline, 27 plays) · **Electro Swing** (9.0x baseline, 26 plays) · **Hip-Hop** (6.6x baseline, 28 plays) · **New Age** (6.0x baseline, 31 plays)
 
 ---
 
@@ -66,9 +66,9 @@
 
 | Target | Tag | Progress | Remaining |
 |---|---|---|---:|
-| **Beats Antique** — 1h | `HOT` | `[#########-] 52m/1h` | 8m |
 | **ProleteR** — 25 tracks | `HOT` | `[#########-] 23/25` | 2 tracks |
 | **The Tony Rice Unit** — 15h | `HOT` | `[#########-] 14.8/15h` | 12m |
+| **Surprise Chef** — 10h | `HOT` | `[########--] 9.1/10h` | 53m |
 | **Jerry Douglas** — 25 tracks | `HOT` | `[#########-] 23/25` | 2 tracks |
 | **Omni Gardens** — 25 plays | `HOT` | `[#########-] 23/25` | 2 plays |
 | **Discover Shelves** — 60 hits | `HOT` | `[########--] 59/60` | 1 hit |
@@ -91,6 +91,7 @@
 | 2026-12-03 | `RADAR` | **Daily Radar** — 5 picks spun |
 | 2026-12-03 | `ARTIST` | **LA LOM** — 1 hour |
 | 2026-12-03 | `ARTIST` | **L'Eclair** — 1 hour |
+| 2026-12-03 | `ARTIST` | **Beats Antique** — 1 hour |
 | 2026-12-02 | `DISCOVERY` | **Discover Shelves** — 40 hits |
 | 2026-12-02 | `ARTIST` | **The Avalanches** — 25 plays |
 | 2026-12-02 | `DEPTH` | **The Avalanches** — 25 unique tracks |
@@ -111,7 +112,6 @@
 | 2026-11-29 | `ARTIST` | **ProleteR** — 25 plays |
 | 2026-11-29 | `ALBUM` | **Discovery — Daft Punk** — 25 plays |
 | 2026-11-29 | `DISCOVERY` | **Discover Shelves** — 25 hits |
-| 2026-11-29 | `DISCOVERY` | **Discover Shelves** — 20 hits |
 
 ---
 
@@ -119,9 +119,9 @@
 
 | Metric | Value | Date / Period |
 |---|---:|---|
-| Total Plays | 69,454 | Since 2024-01 |
-| Total Hours | 7,001.3h | Since 2024-01 |
-| Unique Artists | 4,735 | Since 2024-01 |
+| Total Plays | 69,471 | Since 2024-01 |
+| Total Hours | 7,002.3h | Since 2024-01 |
+| Unique Artists | 4,743 | Since 2024-01 |
 | Liked Songs | 363.5h | Since 2024-01 |
 | Longest Streak | 153 days | Ended 2026-09-22 |
 | Peak Day | 502 plays | 2024-08-20 |

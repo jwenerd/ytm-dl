@@ -2,8 +2,8 @@ meta:
   first_history_date: '2024-01-13'
   last_history_date: '2026-12-03'
   schema_version: 1
-  total_unlocked: 6642
-  updated_at: '2026-12-04T01:19:38.481418+00:00'
+  total_unlocked: 6643
+  updated_at: '2026-12-04T06:19:30.251146+00:00'
 records:
   longest_streak_days: 153
   longest_streak_end: '2026-09-22'
@@ -7766,6 +7766,12 @@ unlocked:
     category: artist_hours
     date: '2026-06-01'
     entity: Beastie Boys
+    threshold: 1
+  artist:beats antique:hours:1:
+    backfilled: false
+    category: artist_hours
+    date: '2026-12-03'
+    entity: Beats Antique
     threshold: 1
   artist:beck:hours:1:
     backfilled: true

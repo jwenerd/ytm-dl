@@ -2,10 +2,10 @@ API:
   args: {}
   method: get_history
   records_length: 200
-  time: 0.94
+  time: 1.08
 CSV File:
-  lines: 69459
-  lines_added: 19
+  lines: 69476
+  lines_added: 17
   size: 8.7M
 Sync:
-  last_sync_at: '2026-12-04T01:19:33Z'
+  last_sync_at: '2026-12-04T06:19:25Z'
