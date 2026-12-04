@@ -4,6 +4,7 @@ import argparse
 import hashlib
 import os
 from collections import Counter, defaultdict
+from collections.abc import Iterable
 from datetime import UTC, date, datetime, timedelta
 from typing import Any
 
@@ -1374,6 +1375,33 @@ def format_major_milestone_subject_tag(milestones: list[dict[str, Any]]) -> str:
     return ""
 
 
+def _collapse_milestone_entries(
+    entries: Iterable[dict[str, Any]],
+    *,
+    by_date: bool,
+) -> list[dict[str, Any]]:
+    """Keeps only the highest-threshold milestone per series (per day or across a period)."""
+    best: dict[tuple[str, ...], dict[str, Any]] = {}
+    for entry in entries:
+        category = str(entry.get("category") or "")
+        entity_key = str(entry.get("entity") or "").strip().lower()
+        group_key: tuple[str, ...] = (
+            (str(entry.get("date") or ""), category, entity_key)
+            if by_date
+            else (category, entity_key)
+        )
+        prev = best.get(group_key)
+        if prev is None or (
+            int(entry.get("threshold") or 0),
+            str(entry.get("date") or ""),
+        ) > (
+            int(prev.get("threshold") or 0),
+            str(prev.get("date") or ""),
+        ):
+            best[group_key] = entry
+    return list(best.values())
+
+
 def render_milestones_markdown(
     store: dict[str, Any],
     summary_stats: dict[str, Any],
@@ -1558,8 +1586,9 @@ def render_milestones_markdown(
 
     lines.extend(["---", "", "## Recent Milestones", ""])
     if unlocked:
+        collapsed_ms = _collapse_milestone_entries(unlocked.values(), by_date=True)
         sorted_ms = sorted(
-            unlocked.values(),
+            collapsed_ms,
             key=lambda x: (
                 x.get("date", ""),
                 int(x.get("threshold") or 0),
@@ -1643,11 +1672,14 @@ def get_period_milestones(
     )
     start_iso = start_date.isoformat()
     end_iso = end_date.isoformat()
-    matched = [
-        entry
-        for entry in (effective_store.get("unlocked") or {}).values()
-        if not entry.get("backfilled") and start_iso <= str(entry.get("date", "")) <= end_iso
-    ]
+    matched = _collapse_milestone_entries(
+        (
+            entry
+            for entry in (effective_store.get("unlocked") or {}).values()
+            if not entry.get("backfilled") and start_iso <= str(entry.get("date", "")) <= end_iso
+        ),
+        by_date=False,
+    )
     matched.sort(
         key=lambda x: (
             _period_milestone_priority(x),
