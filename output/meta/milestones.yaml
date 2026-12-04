@@ -1,9 +1,9 @@
 meta:
   first_history_date: '2024-01-13'
-  last_history_date: '2026-12-03'
+  last_history_date: '2026-12-04'
   schema_version: 1
-  total_unlocked: 6643
-  updated_at: '2026-12-04T06:19:30.251146+00:00'
+  total_unlocked: 6646
+  updated_at: '2026-12-04T19:19:33.061555+00:00'
 records:
   longest_streak_days: 153
   longest_streak_end: '2026-09-22'
@@ -2395,6 +2395,12 @@ unlocked:
     date: '2026-06-29'
     entity: High Tide, Storm Rising — Skinshape
     threshold: 50
+  album:high top mountain:sturgill simpson:25:
+    backfilled: false
+    category: album_plays
+    date: '2026-12-04'
+    entity: High Top Mountain — Sturgill Simpson
+    threshold: 25
   album:high, low and in between:townes van zandt:25:
     backfilled: true
     category: album_plays
@@ -29499,6 +29505,18 @@ unlocked:
     date: '2026-12-03'
     entity: Discover Shelves
     threshold: 55
+  discovery:shelf_discoveries:60:
+    backfilled: false
+    category: shelf_discoveries
+    date: '2026-12-04'
+    entity: Discover Shelves
+    threshold: 60
+  discovery:shelf_discoveries:65:
+    backfilled: false
+    category: shelf_discoveries
+    date: '2026-12-04'
+    entity: Discover Shelves
+    threshold: 65
   liked:hours:100:
     backfilled: true
     category: liked_hours
