@@ -2,7 +2,7 @@
 
 [<- README](README.md)
 
-`Updated: 2026-12-04` | `Plays: 69,492` | `Hours: 7,003.4h` | `Artists: 4,747` | `Liked: 363.5h` | `Unlocked: 6,646`
+`Updated: 2026-12-04` | `Plays: 69,498` | `Hours: 7,004.2h` | `Artists: 4,747` | `Liked: 363.5h` | `Unlocked: 6,647`
 
 ---
 
@@ -27,7 +27,7 @@
 - `ALBUM` **Confusions** — L'Eclair (14 plays, 14 tracks / 7d)
 - `ALBUM` **Marshmallow** — The Sweet Enoughs (14 plays, 10 tracks / 7d)
 - `ALBUM` **The Los Angeles League Of Musicians** — LA LOM (13 plays, 13 tracks / 7d)
-- `PHASE` **Instrumental Hip-Hop** (9.3x baseline, 27 plays) · **Electro Swing** (8.9x baseline, 26 plays) · **Hip-Hop** (6.4x baseline, 28 plays) · **New Age** (5.8x baseline, 31 plays)
+- `PHASE` **Instrumental Hip-Hop** (9.2x baseline, 27 plays) · **Electro Swing** (8.8x baseline, 26 plays) · **Hip-Hop** (6.3x baseline, 28 plays) · **New Age** (5.8x baseline, 31 plays)
 
 ---
 
@@ -66,11 +66,11 @@
 
 | Target | Tag | Progress | Remaining |
 |---|---|---|---:|
-| **Railroad Earth** — 5h | `HOT` | `[#########-] 4.8/5h` | 13m |
 | **Foxy Shazam** — 25 tracks | `HOT` | `[#########-] 23/25` | 2 tracks |
+| **Railroad Earth** — 25 tracks | `HOT` | `[#########-] 22/25` | 3 tracks |
 | **Frankie Reyes** — 25 plays | `HOT` | `[########--] 21/25` | 4 plays |
-| **ProleteR** — 25 tracks | `HOT` | `[#########-] 23/25` | 2 tracks |
 | **The Tony Rice Unit** — 15h | `HOT` | `[#########-] 14.8/15h` | 12m |
+| **Surprise Chef** — 10h | `HOT` | `[########--] 9.1/10h` | 53m |
 | **Omni Gardens** — 25 plays | `HOT` | `[#########-] 23/25` | 2 plays |
 | **Spiritual Antiseptic (Minty Fresh Confidence Mix) — Hallucinogen** — 10 plays | `DUSTY` | `[########--] 8/10` | 2 plays (90d idle) |
 | **One Toke Over the Line — Brewer & Shipley** — 20 plays | `TRACK` | `[########--] 18/20` | 2 plays |
@@ -84,6 +84,7 @@
 |---|---|---|
 | 2026-12-04 | `DISCOVERY` | **Discover Shelves** — 65 hits |
 | 2026-12-04 | `ALBUM` | **High Top Mountain — Sturgill Simpson** — 25 plays |
+| 2026-12-04 | `ARTIST` | **Railroad Earth** — 5 hours |
 | 2026-12-03 | `CATALOG` | **7,000** listening hours |
 | 2026-12-03 | `DISCOVERY` | **Discover Shelves** — 55 hits |
 | 2026-12-03 | `ARTIST` | **LA LOM** — 25 plays |
@@ -111,7 +112,6 @@
 | 2026-11-29 | `ARTIST` | **ProleteR** — 25 plays |
 | 2026-11-29 | `ALBUM` | **Discovery — Daft Punk** — 25 plays |
 | 2026-11-29 | `DISCOVERY` | **Discover Shelves** — 25 hits |
-| 2026-11-29 | `ARTIST` | **The Sweet Enoughs** — 1 hour |
 
 ---
 
@@ -119,8 +119,8 @@
 
 | Metric | Value | Date / Period |
 |---|---:|---|
-| Total Plays | 69,492 | Since 2024-01 |
-| Total Hours | 7,003.4h | Since 2024-01 |
+| Total Plays | 69,498 | Since 2024-01 |
+| Total Hours | 7,004.2h | Since 2024-01 |
 | Unique Artists | 4,747 | Since 2024-01 |
 | Liked Songs | 363.5h | Since 2024-01 |
 | Longest Streak | 153 days | Ended 2026-09-22 |
