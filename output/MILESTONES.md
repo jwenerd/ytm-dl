@@ -2,7 +2,7 @@
 
 [<- README](README.md)
 
-`Updated: 2026-12-05` | `Plays: 69,498` | `Hours: 7,004.2h` | `Artists: 4,747` | `Liked: 363.5h` | `Unlocked: 6,647`
+`Updated: 2026-12-05` | `Plays: 69,508` | `Hours: 7,004.6h` | `Artists: 4,747` | `Liked: 363.5h` | `Unlocked: 6,648`
 
 ---
 
@@ -27,18 +27,18 @@
 - `ALBUM` **Confusions** — L'Eclair (14 plays, 14 tracks / 7d)
 - `ALBUM` **Marshmallow** — The Sweet Enoughs (14 plays, 10 tracks / 7d)
 - `ALBUM` **The Los Angeles League Of Musicians** — LA LOM (13 plays, 13 tracks / 7d)
-- `PHASE` **Instrumental Hip-Hop** (9.2x baseline, 27 plays) · **Electro Swing** (8.8x baseline, 26 plays) · **New Age** (7.8x baseline, 43 plays) · **Hip-Hop** (6.3x baseline, 28 plays)
+- `PHASE` **Instrumental Hip-Hop** (9.0x baseline, 27 plays) · **Electro Swing** (8.7x baseline, 26 plays) · **New Age** (7.6x baseline, 43 plays) · **Hip-Hop** (6.2x baseline, 28 plays)
 
 ---
 
 ## Discovery & Radar Scoreboard
 
-`Tracking Since: 2026-11-29` | `Radar Hits: 8` | `Radar Likes: 0` | `Shelf Hits: 68` | `Hit Rate: 21.6%`
+`Tracking Since: 2026-11-29` | `Radar Hits: 9` | `Radar Likes: 0` | `Shelf Hits: 71` | `Hit Rate: 23.7%`
 
 ### Discovery Badges
 | Badge | Count | Latest | Trigger |
 |---|---:|---|---|
-| `🎯 Same-Day Spin` | ×3 | 2026-12-03 | Tobiume — Susumu Yokota |
+| `🎯 Same-Day Spin` | ×4 | 2026-12-04 | Baby's Tears Blues — Mort Garson |
 | `🕰️ Time Capsule` | ×1 | 2026-12-01 | Chase — Giorgio Moroder |
 
 ### Recent Recommendation Hits
@@ -46,19 +46,19 @@
 |---|---|---|---|
 | 2026-12-04 | `discover_mix` | [Vegetable Eater](https://music.youtube.com/watch?v=j4WqcqMhyeE) — naran ratan | - |
 | 2026-12-04 | `discover_mix` | [Trees etc.](https://music.youtube.com/watch?v=CmCHbdM2i6o) — naran ratan | - |
+| 2026-12-04 | `discover_mix` | [Rhapsody in Green](https://music.youtube.com/watch?v=VndbXaMdGYc) — Mort Garson | - |
 | 2026-12-04 | `discover_mix` | [Ouverture; Prologue](https://music.youtube.com/watch?v=027lboVg5DU) — naran ratan | - |
+| 2026-12-04 | `discover_mix` | [Music to Soothe the Savage Snake Plant](https://music.youtube.com/watch?v=omyDZ5-Lbxo) — Mort Garson | - |
 | 2026-12-04 | `discover_mix` | [Jam for Bwengo](https://music.youtube.com/watch?v=3uM-uq5qBBA) — naran ratan | - |
 | 2026-12-04 | `discover_mix` | [Good Idea](https://music.youtube.com/watch?v=kbkz88u_G4Q) — naran ratan | - |
 | 2026-12-04 | `discover_mix` | [Geodesic Dome I](https://music.youtube.com/watch?v=bZUJXZGPGcw) — naran ratan | - |
 | 2026-12-04 | `discover_mix` | [Forevertime Journeys II](https://music.youtube.com/watch?v=GKTzKWjuhhI) — naran ratan | - |
 | 2026-12-04 | `discover_mix` | [East of Somewhere Else](https://music.youtube.com/watch?v=Cw5d_VTa6wA) — naran ratan | - |
 | 2026-12-04 | `albums_for_you` | [Didn't You Hear?](https://music.youtube.com/browse/MPREb_Ev48TJ5dvgS) — Mort Garson | - |
+| 2026-12-04 | `discover_mix` | [Concerto for Philodendron & Pothos](https://music.youtube.com/watch?v=-x7JLXsZk-w) — Mort Garson | - |
+| 2026-12-04 | `DAILY RADAR` | [Baby's Tears Blues](https://music.youtube.com/watch?v=KAdd1GIr88g) — Mort Garson | Same-Day |
 | 2026-12-03 | `DAILY RADAR` | [Tobiume](https://music.youtube.com/watch?v=eu6rBUu5-SA) — Susumu Yokota | Same-Day |
 | 2026-12-03 | `discover_mix` | [There Before the Sun](https://music.youtube.com/watch?v=5qmih88vl9k) — Menahan Street Band | - |
-| 2026-12-03 | `DAILY RADAR` | [The Bay](https://music.youtube.com/watch?v=RNih0gEKoMw) — Metronomy | - |
-| 2026-12-03 | `discover_mix` | [Te He Prometido](https://music.youtube.com/watch?v=ZvqUmsuxKls) — LA LOM | - |
-| 2026-12-03 | `discover_mix` | [Soul Arch](https://music.youtube.com/watch?v=ekflECSLCMg) — Mike Sanders | - |
-| 2026-12-03 | `discover_mix` | [Si o No](https://music.youtube.com/watch?v=ahG6dJEUN6A) — L'Eclair | - |
 
 ---
 
@@ -69,9 +69,9 @@
 | **Foxy Shazam** — 25 tracks | `HOT` | `[#########-] 23/25` | 2 tracks |
 | **Railroad Earth** — 25 tracks | `HOT` | `[#########-] 22/25` | 3 tracks |
 | **Frankie Reyes** — 25 plays | `HOT` | `[########--] 21/25` | 4 plays |
+| **Daily Radar** — 10 plays | `HOT` | `[########--] 9/10` | 1 play |
 | **The Tony Rice Unit** — 15h | `HOT` | `[#########-] 14.8/15h` | 12m |
 | **Surprise Chef** — 10h | `HOT` | `[########--] 9.1/10h` | 53m |
-| **Omni Gardens** — 25 plays | `HOT` | `[#########-] 23/25` | 2 plays |
 | **Spiritual Antiseptic (Minty Fresh Confidence Mix) — Hallucinogen** — 10 plays | `DUSTY` | `[########--] 8/10` | 2 plays (90d idle) |
 | **One Toke Over the Line — Brewer & Shipley** — 20 plays | `TRACK` | `[########--] 18/20` | 2 plays |
 | **Lemurian** — 1h | `SMALL` | `[#########-] 52m/1h` | 8m |
@@ -82,7 +82,7 @@
 
 | Date | Type | Milestone |
 |---|---|---|
-| 2026-12-04 | `DISCOVERY` | **Discover Shelves** — 65 hits |
+| 2026-12-04 | `DISCOVERY` | **Discover Shelves** — 70 hits |
 | 2026-12-04 | `ALBUM` | **High Top Mountain — Sturgill Simpson** — 25 plays |
 | 2026-12-04 | `ARTIST` | **Railroad Earth** — 5 hours |
 | 2026-12-03 | `CATALOG` | **7,000** listening hours |
@@ -119,8 +119,8 @@
 
 | Metric | Value | Date / Period |
 |---|---:|---|
-| Total Plays | 69,498 | Since 2024-01 |
-| Total Hours | 7,004.2h | Since 2024-01 |
+| Total Plays | 69,508 | Since 2024-01 |
+| Total Hours | 7,004.6h | Since 2024-01 |
 | Unique Artists | 4,747 | Since 2024-01 |
 | Liked Songs | 363.5h | Since 2024-01 |
 | Longest Streak | 153 days | Ended 2026-09-22 |

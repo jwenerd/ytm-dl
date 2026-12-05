@@ -1,6 +1,6 @@
 badges:
   same_day_spin:
-    count: 3
+    count: 4
     events:
     - date: '2026-12-01'
       detail: Green (SFX Version) — Hiroshi Yoshimura
@@ -11,9 +11,12 @@ badges:
     - date: '2026-12-03'
       detail: Tobiume — Susumu Yokota
       key: same_day:eu6rBUu5-SA
+    - date: '2026-12-04'
+      detail: Baby's Tears Blues — Mort Garson
+      key: same_day:KAdd1GIr88g
     first_date: '2026-12-01'
-    latest_date: '2026-12-03'
-    latest_detail: Tobiume — Susumu Yokota
+    latest_date: '2026-12-04'
+    latest_detail: Baby's Tears Blues — Mort Garson
     title: "\U0001F3AF Same-Day Spin"
   time_capsule:
     count: 1
@@ -48,6 +51,17 @@ hits:
     tier: shelf
     title: '''72 Monte Carlo'
     url: https://music.youtube.com/watch?v=-lBuSqH8VrU
+  -x7JLXsZk-w:
+    artist: Mort Garson
+    first_played_date: '2026-12-04'
+    kind: shelf_song
+    liked_date: ''
+    pitched_date: '2026-09-17'
+    same_day: false
+    source: discover_mix
+    tier: shelf
+    title: Concerto for Philodendron & Pothos
+    url: https://music.youtube.com/watch?v=-x7JLXsZk-w
   027lboVg5DU:
     artist: naran ratan
     first_played_date: '2026-12-04'
@@ -301,6 +315,17 @@ hits:
     tier: shelf
     title: Leg Day
     url: https://music.youtube.com/watch?v=Jd8CI6XLNEk
+  KAdd1GIr88g:
+    artist: Mort Garson
+    first_played_date: '2026-12-04'
+    kind: radar_song
+    liked_date: ''
+    pitched_date: '2026-12-04'
+    same_day: true
+    source: daily_radar
+    tier: radar
+    title: Baby's Tears Blues
+    url: https://music.youtube.com/watch?v=KAdd1GIr88g
   MPREb_2Tthi7mXhr8:
     artist: Martial Solal
     first_played_date: '2026-11-29'
@@ -510,6 +535,17 @@ hits:
     tier: shelf
     title: Outside Voice
     url: https://music.youtube.com/watch?v=SFAMLxWL1Ts
+  VndbXaMdGYc:
+    artist: Mort Garson
+    first_played_date: '2026-12-04'
+    kind: shelf_song
+    liked_date: ''
+    pitched_date: '2026-09-12'
+    same_day: false
+    source: discover_mix
+    tier: shelf
+    title: Rhapsody in Green
+    url: https://music.youtube.com/watch?v=VndbXaMdGYc
   VzF5prqfYuA:
     artist: LA LOM
     first_played_date: '2026-12-03'
@@ -796,6 +832,17 @@ hits:
     tier: shelf
     title: Rugged Walk
     url: https://music.youtube.com/watch?v=oj8glZ0IrIY
+  omyDZ5-Lbxo:
+    artist: Mort Garson
+    first_played_date: '2026-12-04'
+    kind: shelf_song
+    liked_date: ''
+    pitched_date: '2026-09-17'
+    same_day: false
+    source: discover_mix
+    tier: shelf
+    title: Music to Soothe the Savage Snake Plant
+    url: https://music.youtube.com/watch?v=omyDZ5-Lbxo
   pMBl1sfqPVo:
     artist: Nathaniel Rateliff & The Night Sweats
     first_played_date: '2026-11-29'
@@ -865,7 +912,7 @@ hits:
 meta:
   schema_version: 1
   tracking_started_at: '2026-11-29'
-  updated_at: '2026-12-05T07:19:54.384486+00:00'
+  updated_at: '2026-12-05T10:19:46.855207+00:00'
 radar_picks:
   -6kWvdgbkoM:
     artist: The Allman Brothers Band
@@ -985,6 +1032,15 @@ radar_picks:
     pitched_date: '2026-12-02'
     shelf: liked_songs
     title: Do Right Woman
+  AGFeW3HOjZE:
+    artist: Hiroshi Suzuki
+    in_playlist: true
+    kind: radar_song
+    period_keys:
+    - '2026-12-04'
+    pitched_date: '2026-12-04'
+    shelf: discover_mix
+    title: Shrimp Dance
   DewBbbmghag:
     artist: Misha Panfilov, Tomo Katsurada
     in_playlist: true
@@ -1025,8 +1081,7 @@ radar_picks:
     artist: Mort Garson
     in_playlist: true
     kind: radar_song
-    period_keys:
-    - '2026-12-04'
+    period_keys: []
     pitched_date: '2026-12-04'
     shelf: your_daily_discover
     title: Baby's Tears Blues
@@ -1038,15 +1093,15 @@ radar_picks:
     pitched_date: '2026-12-01'
     shelf: albums_for_you
     title: Green (SFX Version)
-  MPREb_EuK31ZOoanq:
-    artist: Misha Panfilov
+  MPREb_IpCuRTtclfT:
+    artist: Phi-Psonics
     in_playlist: false
     kind: full_album
     period_keys:
     - '2026-12-04'
     pitched_date: '2026-12-04'
     shelf: albums_for_you
-    title: Days As Echoes
+    title: Expanding To One
   MPREb_OSP29L5YezQ:
     artist: L'Eclair
     in_playlist: false
