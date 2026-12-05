@@ -2,6 +2,7 @@
 
 from src.reports.email_template import (
     EMAIL_THEMES,
+    _artist_monogram,
     _format_inline,
     _format_liner_target,
     _parse_table,
@@ -9,7 +10,10 @@ from src.reports.email_template import (
     _render_liner_notes,
     _render_obi_ledger,
     _render_obsessions_block,
+    _render_turntable_artwork,
+    _sanitize_image_url,
     _sanitize_url,
+    _truncate_label,
     markdown_to_email_html,
 )
 
@@ -327,3 +331,92 @@ def test_markdown_to_email_html_encodes_non_bmp_emojis_as_numeric_entities():
     assert "&#127941;" in rendered  # 🏅
     assert "Yoshimura’s" in rendered
     assert "—" in rendered
+
+
+def test_turntable_artwork_strip_rendering_and_placeholders():
+    theme = EMAIL_THEMES[0]
+
+    # Image URL sanitizer allows Google artwork hosts over HTTPS only
+    assert (
+        _sanitize_image_url("https://yt3.googleusercontent.com/abc=w226-h226-l90-rj")
+        == "https://yt3.googleusercontent.com/abc=w226-h226-l90-rj"
+    )
+    assert (
+        _sanitize_image_url("https://lh3.googleusercontent.com/xyz=w226-h226")
+        == "https://lh3.googleusercontent.com/xyz=w226-h226"
+    )
+    assert _sanitize_image_url("") is None
+    assert _sanitize_image_url("http://yt3.googleusercontent.com/insecure") is None
+    assert _sanitize_image_url("https://evil.example/art.jpg") is None
+    assert _sanitize_image_url("https://yt3.googleusercontent.com/a\nb") is None
+
+    # Monogram and truncation helpers
+    assert _artist_monogram("") == "LP"
+    assert _artist_monogram("KREAM") == "KR"
+    assert _artist_monogram("Railroad Earth") == "RE"
+    assert _truncate_label("Short", 20) == "Short"
+    assert _truncate_label("A Very Long Concert Bootleg Album Title", 15).endswith("…")
+
+    # Fewer than 2 items omits the strip cleanly
+    assert _render_turntable_artwork([], theme) == ""
+    assert _render_turntable_artwork([{"artist": "Solo", "album": "LP"}], theme) == ""
+
+    items = [
+        {
+            "artist": "naran ratan",
+            "album": "Untitled",
+            "plays": 11,
+            "url": "https://music.youtube.com/watch?v=027lboVg5DU",
+            "thumbnail_url": "https://yt3.googleusercontent.com/naran=w226-h226-l90-rj",
+        },
+        {
+            "artist": "Railroad Earth",
+            "album": "2012.12.31 Portland, OR",
+            "plays": 8,
+            "url": "https://music.youtube.com/watch?v=8hNUWl_MQE8",
+            "thumbnail_url": None,
+        },
+        {
+            "artist": "Sturgill Simpson",
+            "album": "High Top Mountain",
+            "plays": 1,
+            "url": "",
+            "thumbnail_url": "https://lh3.googleusercontent.com/sturgill=w226-h226",
+        },
+        {
+            "artist": "",
+            "album": "Mystery Tape",
+            "plays": 2,
+            "url": "",
+            "thumbnail_url": "https://evil.example/blocked.jpg",
+        },
+    ]
+
+    md = (
+        "# Daily Listening Log: 2026-12-04\n"
+        "- **Stats**: 22 plays · 1h 30m · 4 artists · 1 new artists\n\n"
+        "**The Spin:** Analog synth meets live strings.\n\n"
+        "## On the Turntable\n"
+        "- **Heavy Rotation:** naran ratan (11) · Railroad Earth (8)\n\n"
+        "## Today's Radar\n"
+        "- Pick 1\n"
+    )
+    rendered = markdown_to_email_html(md, context={"cadence": "daily", "turntable_artwork": items})
+
+    # Real album art renders as 132x132 <img>
+    assert 'src="https://yt3.googleusercontent.com/naran=w226-h226-l90-rj"' in rendered
+    assert 'src="https://lh3.googleusercontent.com/sturgill=w226-h226"' in rendered
+    assert "evil.example" not in rendered
+
+    # Top play without an image STILL appears as a styled vinyl-sleeve placeholder
+    assert "SLEEVE // LP" in rendered
+    assert ">RE<" in rendered
+    assert "2012.12.31 Portland" in rendered
+    assert "Railroad Earth &middot; 8&times;" in rendered
+    assert "Mystery Tape" in rendered
+
+    # Injected inside On the Turntable (after its H2, before Today's Radar)
+    h2_pos = rendered.index("On the Turntable")
+    art_pos = rendered.index("yt3.googleusercontent.com/naran")
+    radar_pos = rendered.index("Today&#x27;s Radar")
+    assert h2_pos < art_pos < radar_pos

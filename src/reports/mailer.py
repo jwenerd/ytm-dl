@@ -18,6 +18,7 @@ from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 import requests
 
 from src.reports.artist_tags import load_artist_tags_map
+from src.reports.artwork import resolve_turntable_artwork
 from src.reports.email_template import markdown_to_email_html
 from src.reports.milestones import (
     detect_obsessions,
@@ -180,6 +181,7 @@ class ReportMailer:
             target_date = date.fromisoformat(eval_store["meta"]["last_history_date"])
 
         period_ms: list[dict[str, Any]] = []
+        turntable_artwork: list[dict[str, Any]] = []
         end_date: date | None = None
         if target_date is not None and self.cadence in VALID_CADENCES:
             start_date, end_date = get_cadence_dates(self.cadence, target_date)
@@ -191,18 +193,28 @@ class ReportMailer:
                 limit=limit,
                 store=eval_store,
             )
+            turntable_artwork = resolve_turntable_artwork(
+                effective_rows,
+                start_date,
+                end_date,
+            )
 
         if self.cadence == "daily":
-            return {
+            daily_ctx: dict[str, Any] = {
                 "cadence": self.cadence,
                 "milestones": period_ms,
                 "almost_there": select_email_almost_there(almost_there),
             }
+            if turntable_artwork:
+                daily_ctx["turntable_artwork"] = turntable_artwork
+            return daily_ctx
 
         ctx: dict[str, Any] = {
             "cadence": self.cadence,
             "milestones": period_ms,
         }
+        if turntable_artwork:
+            ctx["turntable_artwork"] = turntable_artwork
         if end_date is not None:
             obs = detect_obsessions(
                 self.output_dir,
