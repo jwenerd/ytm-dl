@@ -456,3 +456,47 @@ def test_mailer_single_read_and_shared_history_preloading(tmp_path):
     assert errors == []
     mock_hist.assert_called_once_with(str(out_dir))
     mock_tags.assert_called_once_with(str(out_dir))
+
+
+@patch("src.reports.artwork.fetch_square_thumbnail")
+def test_mailer_attaches_turntable_artwork_for_daily_and_weekly(mock_fetch, tmp_path):
+    mock_fetch.side_effect = lambda vid: (
+        "https://yt3.googleusercontent.com/naran=w226-h226-l90-rj" if vid == "027lboVg5DU" else None
+    )
+
+    out_dir = tmp_path / "out"
+    (out_dir / "reports").mkdir(parents=True)
+    (out_dir / "history.csv").write_text(
+        "title,artists,album,duration_seconds,videoId,played_at\n"
+        "Cold Water,Railroad Earth,2012.12.31 Portland,280,8hNUWl_MQE8,2026-12-04T00:00:00Z\n"
+        "Potter's Field,Railroad Earth,2012.12.31 Portland,375,YFH210jlSE4,2026-12-04T00:00:00Z\n"
+        "Ouverture,naran ratan,Untitled,81,027lboVg5DU,2026-12-04T00:00:00Z\n",
+        encoding="utf-8",
+    )
+    daily_md = (
+        "# Daily Listening Log: 2026-12-04\n"
+        "- **Stats**: 3 plays · 12m · 2 artists · 1 new artists\n\n"
+        "## On the Turntable\n"
+        "- **Heavy Rotation:** Railroad Earth (2) · naran ratan (1)\n"
+    )
+    weekly_md = (
+        "# Weekly Crate Digest: 2026-W49 (Nov 30 - Dec 06)\n"
+        "## On the Turntable\n"
+        "- **Heavy Rotation:** Railroad Earth (2) · naran ratan (1)\n"
+    )
+    (out_dir / "reports" / "daily.md").write_text(daily_md, encoding="utf-8")
+    (out_dir / "reports" / "weekly.md").write_text(weekly_md, encoding="utf-8")
+
+    daily_mailer = ReportMailer(cadence="daily", output_dir=str(out_dir))
+    d_ctx = daily_mailer.build_milestone_context(daily_md)
+    assert len(d_ctx["turntable_artwork"]) == 2
+    assert d_ctx["turntable_artwork"][0]["artist"] == "Railroad Earth"
+    assert d_ctx["turntable_artwork"][0]["thumbnail_url"] is None
+    assert (
+        d_ctx["turntable_artwork"][1]["thumbnail_url"]
+        == "https://yt3.googleusercontent.com/naran=w226-h226-l90-rj"
+    )
+
+    weekly_mailer = ReportMailer(cadence="weekly", output_dir=str(out_dir))
+    w_ctx = weekly_mailer.build_milestone_context(weekly_md)
+    assert len(w_ctx["turntable_artwork"]) == 2

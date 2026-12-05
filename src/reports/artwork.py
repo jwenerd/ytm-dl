@@ -1,0 +1,254 @@
+"""Album artwork selection and thumbnail resolution for On the Turntable email digests."""
+
+import logging
+import re
+from collections import Counter, defaultdict
+from datetime import date
+from typing import Any
+from urllib.parse import urlparse
+
+import requests
+
+from src.reports.telemetry import clean_and_split_artists, clean_artist_display, ytm_watch_url
+
+logger = logging.getLogger(__name__)
+
+_VIDEO_ID_RE = re.compile(r"^[A-Za-z0-9_-]{11}$")
+_PLAYER_ENDPOINT = "https://music.youtube.com/youtubei/v1/player?prettyPrint=false"
+_ALLOWED_ARTWORK_HOSTS = frozenset({"yt3.googleusercontent.com", "lh3.googleusercontent.com"})
+_YTM_CLIENT_CONTEXT = {
+    "client": {
+        "clientName": "WEB_REMIX",
+        "clientVersion": "1.20261201.01.00",
+    }
+}
+
+
+def extract_square_thumbnail_url(
+    thumbnails: list[dict[str, Any]] | None,
+    target_size: int = 226,
+) -> str | None:
+    """Returns the best square Google artwork URL (>= target_size when available)."""
+    if not thumbnails:
+        return None
+
+    square_candidates: list[tuple[int, str]] = []
+    for thumb in thumbnails:
+        if not isinstance(thumb, dict):
+            continue
+        url = str(thumb.get("url") or "").strip()
+        try:
+            width = int(thumb.get("width") or 0)
+            height = int(thumb.get("height") or 0)
+        except (ValueError, TypeError):
+            continue
+        if width <= 0 or width != height:
+            continue
+        parsed = urlparse(url)
+        if (
+            parsed.scheme != "https"
+            or (parsed.hostname or "").lower() not in _ALLOWED_ARTWORK_HOSTS
+        ):
+            continue
+        square_candidates.append((width, url))
+
+    if not square_candidates:
+        return None
+
+    square_candidates.sort(key=lambda pair: pair[0])
+    for width, url in square_candidates:
+        if width >= target_size:
+            return url
+    return square_candidates[-1][1]
+
+
+def fetch_square_thumbnail(video_id: str, *, timeout: float = 5.0) -> str | None:
+    """Fetches a native square album-art URL for a public YouTube Music videoId."""
+    vid = (video_id or "").strip()
+    if not _VIDEO_ID_RE.match(vid):
+        return None
+
+    try:
+        response = requests.post(
+            _PLAYER_ENDPOINT,
+            json={"videoId": vid, "context": _YTM_CLIENT_CONTEXT},
+            headers={
+                "Content-Type": "application/json",
+                "Origin": "https://music.youtube.com",
+                "User-Agent": "Mozilla/5.0",
+            },
+            timeout=timeout,
+        )
+        if not response.ok:
+            return None
+        payload = response.json()
+    except (requests.RequestException, ValueError, TypeError) as exc:
+        logger.debug("Artwork lookup failed for %s: %s", vid, exc)
+        return None
+
+    if not isinstance(payload, dict):
+        return None
+    video_details = payload.get("videoDetails")
+    if not isinstance(video_details, dict):
+        return None
+    thumb_container = video_details.get("thumbnail")
+    if not isinstance(thumb_container, dict):
+        return None
+    return extract_square_thumbnail_url(thumb_container.get("thumbnails"))
+
+
+def select_turntable_selections(
+    parsed_rows: list[tuple[date, dict[str, str]]],
+    start_date: date,
+    end_date: date,
+    *,
+    max_items: int = 4,
+    min_items: int = 2,
+) -> list[dict[str, Any]]:
+    """
+    Selects 2-4 top-played releases for the On the Turntable visual shelf.
+
+    Ranks by artist total plays first (1 top release per artist) to mirror
+    Heavy Rotation, then fills any remaining slots with additional distinct albums.
+    """
+    if max_items <= 0:
+        return []
+
+    artist_totals: Counter[str] = Counter()
+    artist_display_by_key: dict[str, str] = {}
+    release_counts: Counter[tuple[str, str]] = Counter()
+    release_meta: dict[tuple[str, str], dict[str, Any]] = {}
+    release_vids: dict[tuple[str, str], list[str]] = defaultdict(list)
+
+    for play_date, row in parsed_rows:
+        if not (start_date <= play_date <= end_date):
+            continue
+        raw_artist = row.get("artists", "")
+        split_artists = clean_and_split_artists(raw_artist)
+        primary_artist = split_artists[0] if split_artists else clean_artist_display(raw_artist)
+        if not primary_artist:
+            continue
+
+        artist_key = primary_artist.lower()
+        canonical_artist = artist_display_by_key.setdefault(artist_key, primary_artist)
+        artist_totals[artist_key] += 1
+
+        title = (row.get("title") or "").strip()
+        album = (row.get("album") or "").strip() or title
+        if not album:
+            continue
+
+        rel_key = (artist_key, album.lower())
+        release_counts[rel_key] += 1
+        if rel_key not in release_meta:
+            release_meta[rel_key] = {
+                "artist": canonical_artist,
+                "album": album,
+                "title": title or album,
+            }
+
+        vid = (row.get("videoId") or "").strip()
+        if vid and vid not in release_vids[rel_key]:
+            release_vids[rel_key].append(vid)
+
+    if not release_counts:
+        return []
+
+    releases_by_artist: dict[str, list[tuple[str, str]]] = defaultdict(list)
+    for rel_key in release_counts:
+        releases_by_artist[rel_key[0]].append(rel_key)
+    for keys in releases_by_artist.values():
+        keys.sort(key=lambda k: (-release_counts[k], release_meta[k]["album"].lower()))
+
+    ordered_artists = sorted(
+        releases_by_artist.keys(),
+        key=lambda a: (-artist_totals[a], artist_display_by_key[a].lower()),
+    )
+
+    chosen_keys: list[tuple[str, str]] = []
+    # Pass 1: top release for each top artist (mirrors Heavy Rotation)
+    for artist_key in ordered_artists:
+        if len(chosen_keys) >= max_items:
+            break
+        chosen_keys.append(releases_by_artist[artist_key][0])
+
+    # Pass 2: fill remaining slots with additional distinct albums
+    if len(chosen_keys) < max_items:
+        remaining = [k for k in release_counts if k not in chosen_keys]
+        remaining.sort(
+            key=lambda k: (
+                -release_counts[k],
+                -artist_totals[k[0]],
+                release_meta[k]["album"].lower(),
+            )
+        )
+        for rel_key in remaining:
+            if len(chosen_keys) >= max_items:
+                break
+            chosen_keys.append(rel_key)
+
+    if len(chosen_keys) < min_items:
+        return []
+
+    selections: list[dict[str, Any]] = []
+    for rel_key in chosen_keys:
+        meta = release_meta[rel_key]
+        vids = release_vids[rel_key]
+        selections.append(
+            {
+                "artist": meta["artist"],
+                "album": meta["album"],
+                "title": meta["title"],
+                "plays": release_counts[rel_key],
+                "video_ids": vids[:2],
+                "url": ytm_watch_url(vids[0]) if vids else "",
+                "thumbnail_url": None,
+            }
+        )
+    return selections
+
+
+def resolve_turntable_artwork(
+    parsed_rows: list[tuple[date, dict[str, str]]],
+    start_date: date,
+    end_date: date,
+    *,
+    max_items: int = 4,
+    min_items: int = 2,
+    fetch_fn=None,
+) -> list[dict[str, Any]]:
+    """
+    Selects 2-4 top plays on the turntable and resolves square album art when available.
+
+    Top plays without a public thumbnail are preserved in rank order with
+    `thumbnail_url=None` so the email template renders a styled vinyl placeholder.
+    """
+    selections = select_turntable_selections(
+        parsed_rows,
+        start_date,
+        end_date,
+        max_items=max_items,
+        min_items=min_items,
+    )
+    if not selections:
+        return []
+
+    resolver = fetch_square_thumbnail if fetch_fn is None else fetch_fn
+    resolved: list[dict[str, Any]] = []
+    for item in selections:
+        thumb_url: str | None = None
+        for vid in item.get("video_ids") or []:
+            thumb_url = resolver(vid)
+            if thumb_url:
+                break
+        resolved.append(
+            {
+                "artist": item["artist"],
+                "album": item["album"],
+                "title": item["title"],
+                "plays": item["plays"],
+                "url": item["url"],
+                "thumbnail_url": thumb_url,
+            }
+        )
+    return resolved

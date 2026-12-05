@@ -22,6 +22,7 @@ __all__ = [
     "EMAIL_THEMES",
     "EmailTheme",
     "_render_obsessions_block",
+    "_render_turntable_artwork",
     "markdown_to_email_html",
     "select_email_theme",
 ]
@@ -36,6 +37,7 @@ _SPIN_LINE_RE = re.compile(r"^\*\*The Spin:?\*\*:?\s*(.+)$", re.IGNORECASE)
 _ALLOWED_LINK_HOSTS = frozenset(
     {"music.youtube.com", "www.youtube.com", "youtube.com", "github.com"}
 )
+_ALLOWED_IMAGE_HOSTS = frozenset({"yt3.googleusercontent.com", "lh3.googleusercontent.com"})
 
 
 def _escape(text: str) -> str:
@@ -62,6 +64,145 @@ def _sanitize_url(raw_url: str | None) -> str | None:
     if parsed.scheme != "https" or (parsed.hostname or "").lower() not in _ALLOWED_LINK_HOSTS:
         return None
     return cleaned
+
+
+def _sanitize_image_url(raw_url: str | None) -> str | None:
+    """Validates an HTTPS album artwork URL against the allowed Google image hosts."""
+    cleaned = (raw_url or "").strip()
+    if not cleaned or any(ord(c) < 32 or ord(c) == 127 or c in " \t\r\n\"'<>" for c in cleaned):
+        return None
+    parsed = urlparse(cleaned)
+    if parsed.scheme != "https" or (parsed.hostname or "").lower() not in _ALLOWED_IMAGE_HOSTS:
+        return None
+    return cleaned
+
+
+def _truncate_label(text: str, max_len: int = 24) -> str:
+    """Truncates a card caption label cleanly with an ellipsis."""
+    cleaned = " ".join(text.split())
+    if len(cleaned) <= max_len:
+        return cleaned
+    return cleaned[: max_len - 1].rstrip() + "…"
+
+
+def _artist_monogram(artist: str) -> str:
+    """Builds a 1-2 character uppercase monogram for placeholder vinyl sleeves."""
+    words = [w for w in re.split(r"[^A-Za-z0-9]+", artist or "") if w]
+    if not words:
+        return "LP"
+    if len(words) == 1:
+        return words[0][:2].upper()
+    return (words[0][0] + words[1][0]).upper()
+
+
+def _render_turntable_artwork(
+    items: list[dict[str, Any]],
+    theme: EmailTheme,
+) -> str:
+    """
+    Renders a 2-4 sleeve visual shelf for the 'On the Turntable' section.
+
+    Top plays with resolved square album art render crisp 132x132 <img> sleeves;
+    top plays without an image still appear in rank order as styled vinyl-sleeve
+    placeholders matching the active theme palette.
+    """
+    valid_items = [item for item in (items or []) if isinstance(item, dict)][:4]
+    if len(valid_items) < 2:
+        return ""
+
+    tile_size = 132
+    accents = theme["callout_accents"]
+    cells: list[str] = []
+
+    for idx, item in enumerate(valid_items):
+        album = str(item.get("album") or item.get("title") or "").strip()
+        artist = str(item.get("artist") or "").strip()
+        plays = int(item.get("plays") or 0)
+        safe_link = _sanitize_url(str(item.get("url") or ""))
+        safe_img = _sanitize_image_url(str(item.get("thumbnail_url") or ""))
+
+        alt_text = f"{album} — {artist}" if album and artist else (album or artist or "Album art")
+        if safe_img:
+            art_inner = (
+                f'<img src="{_escape(safe_img)}" alt="{_escape(alt_text)}" '
+                f'width="{tile_size}" height="{tile_size}" '
+                f'style="display: block; width: {tile_size}px; height: {tile_size}px; '
+                f"border-radius: 4px; border: 1px solid {theme['border']}; "
+                f'background-color: {theme["obi_bg"]};" />'
+            )
+            if safe_link:
+                sleeve_html = (
+                    f'<a href="{_escape(safe_link)}" style="text-decoration: none; display: block;">'
+                    f"{art_inner}</a>"
+                )
+            else:
+                sleeve_html = art_inner
+        else:
+            accent = accents[idx % len(accents)]
+            monogram = _escape(_artist_monogram(artist or album))
+            placeholder_box = (
+                f'<table role="presentation" width="{tile_size}" height="{tile_size}" '
+                f'cellpadding="0" cellspacing="0" '
+                f'style="width: {tile_size}px; height: {tile_size}px; '
+                f"background-color: {theme['obi_bg']}; border: 1px solid {theme['border']}; "
+                f'border-top: 2px solid {accent}; border-radius: 4px;">'
+                f'<tr><td align="center" valign="middle" style="padding: 8px;">'
+                f'<div style="font-family: Georgia, serif; font-size: 26px; font-weight: 700; '
+                f'letter-spacing: 0.06em; color: {accent}; line-height: 1.1;">{monogram}</div>'
+                f'<div style="margin-top: 6px; font-family: ui-monospace, SFMono-Regular, Menlo, '
+                f"Monaco, Consolas, monospace; font-size: 9px; letter-spacing: 0.1em; "
+                f'color: {theme["text_muted"]}; text-transform: uppercase;">SLEEVE // LP</div>'
+                f"</td></tr></table>"
+            )
+            if safe_link:
+                sleeve_html = (
+                    f'<a href="{_escape(safe_link)}" style="text-decoration: none; display: block;">'
+                    f"{placeholder_box}</a>"
+                )
+            else:
+                sleeve_html = placeholder_box
+
+        title_display = _escape(_truncate_label(album or artist, 22))
+        if safe_link:
+            title_html = (
+                f'<a href="{_escape(safe_link)}" style="color: {theme["text_primary"]}; '
+                f'text-decoration: none; font-weight: 600;">{title_display}</a>'
+            )
+        else:
+            title_html = (
+                f'<span style="color: {theme["text_primary"]}; font-weight: 600;">'
+                f"{title_display}</span>"
+            )
+
+        artist_short = _escape(_truncate_label(artist, 18))
+        meta_parts: list[str] = []
+        if artist_short:
+            meta_parts.append(artist_short)
+        if plays > 0:
+            meta_parts.append(f"{plays}&times;")
+        meta_line = " &middot; ".join(meta_parts)
+
+        cells.append(
+            f'<td width="{tile_size}" valign="top" style="width: {tile_size}px; vertical-align: top;">'
+            f"{sleeve_html}"
+            f'<div style="margin-top: 7px; font-size: 11.5px; line-height: 1.3; '
+            f"font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;\">"
+            f"{title_html}</div>"
+            f'<div style="margin-top: 2px; font-size: 10.5px; line-height: 1.3; '
+            f"color: {theme['text_muted']}; "
+            f'font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;">'
+            f"{meta_line}</div>"
+            f"</td>"
+        )
+
+    spacer = '<td width="10" style="width: 10px; font-size: 1px; line-height: 1px;">&nbsp;</td>'
+    row_html = spacer.join(cells)
+    return (
+        '<table role="presentation" cellpadding="0" cellspacing="0" '
+        'style="margin: 12px 0 16px 0;">'
+        f"<tr>{row_html}</tr>"
+        "</table>"
+    )
 
 
 def _format_emphasis(escaped_text: str, theme: EmailTheme) -> str:
@@ -536,6 +677,8 @@ def markdown_to_email_html(
     quote_buffer: list[str] = []
     callout_idx = 0
     html_parts: list[str] = []
+    turntable_artwork = (context or {}).get("turntable_artwork") or []
+    turntable_artwork_injected = False
 
     def flush_list():
         nonlocal list_buffer
@@ -631,6 +774,15 @@ def markdown_to_email_html(
             html_parts.append(
                 f'<h2 style="margin: 26px 0 12px 0; font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: {theme["secondary"]}; border-bottom: 1px solid {theme["border"]}; padding-bottom: 7px; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;">{_format_inline(h2_text, theme)}</h2>'
             )
+            if (
+                not turntable_artwork_injected
+                and turntable_artwork
+                and h2_text.lower() == "on the turntable"
+            ):
+                art_html = _render_turntable_artwork(turntable_artwork, theme)
+                if art_html:
+                    html_parts.append(art_html)
+                    turntable_artwork_injected = True
             continue
 
         if stripped.startswith("### "):
