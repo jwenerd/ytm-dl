@@ -2,7 +2,7 @@
 
 [<- README](README.md)
 
-`Updated: 2026-12-04` | `Plays: 69,498` | `Hours: 7,004.2h` | `Artists: 4,747` | `Liked: 363.5h` | `Unlocked: 6,647`
+`Updated: 2026-12-05` | `Plays: 69,498` | `Hours: 7,004.2h` | `Artists: 4,747` | `Liked: 363.5h` | `Unlocked: 6,647`
 
 ---
 
@@ -27,13 +27,13 @@
 - `ALBUM` **Confusions** — L'Eclair (14 plays, 14 tracks / 7d)
 - `ALBUM` **Marshmallow** — The Sweet Enoughs (14 plays, 10 tracks / 7d)
 - `ALBUM` **The Los Angeles League Of Musicians** — LA LOM (13 plays, 13 tracks / 7d)
-- `PHASE` **Instrumental Hip-Hop** (9.2x baseline, 27 plays) · **Electro Swing** (8.8x baseline, 26 plays) · **Hip-Hop** (6.3x baseline, 28 plays) · **New Age** (5.8x baseline, 31 plays)
+- `PHASE` **Instrumental Hip-Hop** (9.2x baseline, 27 plays) · **Electro Swing** (8.8x baseline, 26 plays) · **New Age** (7.8x baseline, 43 plays) · **Hip-Hop** (6.3x baseline, 28 plays)
 
 ---
 
 ## Discovery & Radar Scoreboard
 
-`Tracking Since: 2026-11-29` | `Radar Hits: 8` | `Radar Likes: 0` | `Shelf Hits: 68` | `Hit Rate: 25.8%`
+`Tracking Since: 2026-11-29` | `Radar Hits: 8` | `Radar Likes: 0` | `Shelf Hits: 68` | `Hit Rate: 21.6%`
 
 ### Discovery Badges
 | Badge | Count | Latest | Trigger |

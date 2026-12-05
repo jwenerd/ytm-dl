@@ -15501,6 +15501,22 @@ artists:
     - Deep Soul
     - Funk
     tagged_at: '2026-11-26'
+  naran ratan:
+    country: US
+    era: 2020s
+    is_uploader: false
+    moods:
+    - peaceful
+    - meditative
+    - lush
+    name: naran ratan
+    primary_genre: Ambient
+    source: gemini
+    subgenres:
+    - New Age
+    - Fourth World
+    - Minimalism
+    tagged_at: '2026-12-05'
   narcisse (mex):
     country: MX
     era: 2010s
@@ -26233,5 +26249,5 @@ artists:
     tagged_at: '2026-11-26'
 meta:
   schema_version: 1
-  total_tagged: 1668
-  updated_at: '2026-12-04T07:20:06.743972+00:00'
+  total_tagged: 1669
+  updated_at: '2026-12-05T07:19:53.547048+00:00'

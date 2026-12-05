@@ -1,31 +1,28 @@
-# Daily Listening Log: 2026-12-03
+# Daily Listening Log: 2026-12-04
 *Recorded via ytm-dl | Crate-Digger Daily*
 
 **[▶ Play Rolling Daily Radar Playlist](https://music.youtube.com/playlist?list=PLd8VL-RVFUnw)**
 
-- **Stats**: 63 plays · 3h 45m · 29 artists · 16 new artists
+- **Stats**: 27 plays · 1h 51m · 10 artists · 4 new artists
 
-**The Spin:** LA LOM’s reverb-soaked cumbia anchored a deep dive into Buenos Aires digital folklore and Japanese ambient.
+**The Spin:** Newgrass strings and dusty Moog circuits collide as naran ratan and Railroad Earth anchor a wide-ranging crate-dig.
 
-LA LOM’s Bakersfield-meets-East-L.A. surf-cumbia owned nearly half the turntable today, setting a dusty, cinematic groove. From there, the crate opened wide into Buenos Aires electro-folklore, Melbourne library-funk via Surprise Chef, and delicate electronic textures from Susumu Yokota.
+Today's session split neatly between warm acoustic storytelling and vintage-leaning synth oddities. You opened the floor with naran ratan's kaleidoscopic grooves before settling into a deep Railroad Earth run, punctuated by left-field detours into glam-rock, vaporwave, and mid-century electronics.
 
 ## On the Turntable
-- **Heavy Rotation:** LA LOM (30) · Beats Antique (6) · Surprise Chef (3) · Filastine (2) · Susumu Yokota (2)
-- **First-Time Spins:** La Yegros, Frikstailers, Tremor, Yasuaki Shimizu, Agrupacion Ilegal los Imparciales
-- **Fresh Likes:** **['72 Monte Carlo](https://music.youtube.com/watch?v=-lBuSqH8VrU)** — LA LOM · **[Juana La Cubana](https://music.youtube.com/watch?v=C--s8HrpJtw)** — LA LOM
+- **Heavy Rotation:** naran ratan (11) · Railroad Earth (8) · Sturgill Simpson (1) · Mort Garson (1) · Raymond Scott (1)
+- **First-Time Spins:** The Rare Occasions · KREAM · Raymond Scott · 18 Carat Affair
 
-> **🌱 First-Timer Spotlight:** Today’s 16 newcomers leaned heavily into Buenos Aires’ ZZK Records lineage—La Yegros, Fauna, Tremor, Frikstailers, and Mati Zundel—where Andean charangos and accordion cumbia collide with dubstep-era sub-bass. Paired with Yasuaki Shimizu’s sax-and-synth minimalism, it’s a thrillingly borderless crate.
+> **🔗 Lineage & Personnel:** Pairing Raymond Scott with Mort Garson is pure synth-history gold—Scott's mid-century tape experiments and Electronium paved the road for Garson's late-'60s Moog explorations. Toss in Frankie Reyes' analog-synth cumbias and 18 Carat Affair's VHS-haze loops, and you've got a complete family tree of eccentric home-studio electronics.
 
-> **🎯 Radar Hit / Discovery:** You nailed two **🎯 Same-Day Spin** badges (3 total) by jumping straight on Daily Radar picks—LA LOM’s *Alvarado* and Susumu Yokota’s *Tobiume*—pushing your Radar hit rate to 32%.
-
-> **🏅 Milestones & Obsessions:** Your library officially crossed **7,000 catalog hours** today while LA LOM blew past 25 plays and Discover Shelves cleared 55 hits.
+> **🏅 Milestones & Discovery:** You cleared three milestones at once: **Railroad Earth** crossed 5 total hours (powered by a double spin of **[Cold Water](https://music.youtube.com/watch?v=i66IwzjwtYo)**), Sturgill Simpson's *High Top Mountain* hit 25 plays, and Discover Shelves passed 65 finds—led by eight `discover_mix` **naran ratan** pulls and Mort Garson's *Didn't You Hear?*
 
 ## Today's Radar
-- **[Palace of Illusions](https://music.youtube.com/watch?v=OYLzeNue1D8)** — Arthur Verocai, Menahan Street Band — *Brazilian orchestral legend Verocai wraps Daptone’s house rhythm section in sweeping strings and warm horns. A natural bridge from today’s Menahan Street Band and Surprise Chef spins.*
-- **[Seventeen Years](https://music.youtube.com/watch?v=3NFqqUoh3BI)** — Ratatat — *Harmonized, fuzzed-out electric guitars ride crisp hip-hop drums on this 2004 Brooklyn instrumental classic. It matches LA LOM’s melodic guitar hooks with Beats Antique’s electronic punch.*
-- **[Fingerbib](https://music.youtube.com/watch?v=Sz0FxOZk_L4)** — Aphex Twin — *Glistening, music-box synth melodies float over gentle, shuffling breakbeats from 1996’s *Richard D. James Album*. Pure late-night warmth to follow Susumu Yokota’s *Tobiume*.*
+- **[Baby's Tears Blues](https://music.youtube.com/watch?v=KAdd1GIr88g)** — Mort Garson — *Weeping Moog melodies and baroque-pop melancholy from Garson's 1970 *Ataraxia* era. Since you just spun *Didn't You Hear?*, this deep cut keeps the warm analog voltage flowing.*
+- **[Sligo River Blues (Original Recording)](https://music.youtube.com/watch?v=2iO3Md4hrWU)** — John Fahey — *Unvarnished 1959 Takoma-style acoustic fingerpicking, raw and resonant with Maryland back-porch grit. It bridges the gap between Railroad Earth's string-band drive and naran ratan's pastoral textures.*
+- **[Umbra](https://music.youtube.com/watch?v=GkW-WpU_35Q)** — Opez — *Shadowy Italian surf-noir drenched in spring reverb, tremolo guitar, and desert-film brass. A natural next step after Frankie Reyes' nocturnal, low-lit rhythmic pulse.*
 
 ## Deep Cuts & Long Spins
-- **Liked & Forgotten:** **[The Carter Family No Depression In Heaven](https://music.youtube.com/watch?v=3mtVnACg53Y)** — The Carter Family — *Liked back on 2025-05-02 and untouched since 2026-09-11. Its stark, 1936 Appalachian harmonies cut cleanly through today’s bass-heavy cumbia and synth haze.*
-- **Full Album:** **[Step Down](https://music.youtube.com/browse/MPREb_fCDN8g4nrMU)** — The Sure Fire Soul Ensemble — *San Diego heavy-funk outfit delivering analog-warm horn stabs and moody, cinematic breaks. If Surprise Chef and Menahan Street Band hit the spot, this front-to-back LP belongs next.*
-- **Long Spin:** **[El Leopardo Psicodelico - Cumbia Psicodélica Mixtape](https://music.youtube.com/watch?v=58eHETiYXNo)** — ELP I El Leopardo Psicodelico — *An extended, fuzz-guitar and echo-chamber trip through Peruvian chicha and psychedelic cumbia. Built to keep that LA LOM and Agrupacion Ilegal los Imparciales momentum rolling.*
+- **Liked & Forgotten:** **[Gone Clear](https://music.youtube.com/watch?v=3mtQG05jwWY)** — William Tyler — *Liked back on 2025-04-26 and unplayed since, Tyler's shimmering, Lambchop-rooted acoustic kosmische fits right beside today's Railroad Earth and Sturgill Simpson Americana run.*
+- **Full Album:** **[Days As Echoes](https://music.youtube.com/browse/MPREb_EuK31ZOoanq)** — Misha Panfilov — *Tallinn's studio wizard weaves hypnotic motorik basslines, flutes, and library-record synths into a seamless suite. Put it on front-to-back if you want naran ratan's lush, wandering spirit stretched to LP length.*
+- **Long Spin:** **[Dark Star (Live in Veneta, Oregon 8/27/72)](https://music.youtube.com/watch?v=4innN_jqF38)** — Grateful Dead — *Recorded at the sun-baked Oregon Country Fairgrounds, this half-hour centerpiece is pure cosmic telepathy. Essential late-night listening for anyone spending five-plus hours in Railroad Earth's jam-grass orbit.*

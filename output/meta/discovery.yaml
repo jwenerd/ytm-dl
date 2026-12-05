@@ -865,7 +865,7 @@ hits:
 meta:
   schema_version: 1
   tracking_started_at: '2026-11-29'
-  updated_at: '2026-12-04T19:19:30.982761+00:00'
+  updated_at: '2026-12-05T07:19:54.384486+00:00'
 radar_picks:
   -6kWvdgbkoM:
     artist: The Allman Brothers Band
@@ -895,6 +895,15 @@ radar_picks:
     pitched_date: '2026-11-30'
     shelf: your_daily_discover
     title: One Day I Wish To Have This Kind Of Time
+  2iO3Md4hrWU:
+    artist: John Fahey
+    in_playlist: true
+    kind: radar_song
+    period_keys:
+    - '2026-12-04'
+    pitched_date: '2026-12-04'
+    shelf: your_daily_discover
+    title: Sligo River Blues (Original Recording)
   3NFqqUoh3BI:
     artist: Ratatat
     in_playlist: true
@@ -904,6 +913,15 @@ radar_picks:
     pitched_date: '2026-12-03'
     shelf: your_daily_discover
     title: Seventeen Years
+  3mtQG05jwWY:
+    artist: William Tyler
+    in_playlist: true
+    kind: forgotten_song
+    period_keys:
+    - '2026-12-04'
+    pitched_date: '2026-12-04'
+    shelf: liked_songs
+    title: Gone Clear
   3mtVnACg53Y:
     artist: The Carter Family
     in_playlist: true
@@ -922,6 +940,15 @@ radar_picks:
     pitched_date: '2026-12-01'
     shelf: discover_mix
     title: Forevertime Journeys
+  4innN_jqF38:
+    artist: Grateful Dead
+    in_playlist: false
+    kind: long_spin
+    period_keys:
+    - '2026-12-04'
+    pitched_date: '2026-12-04'
+    shelf: long_listens
+    title: Dark Star (Live in Veneta, Oregon 8/27/72)
   4wjtS0ObJcI:
     artist: Proleter
     in_playlist: true
@@ -967,6 +994,15 @@ radar_picks:
     pitched_date: '2026-11-29'
     shelf: your_daily_discover
     title: Mokuba
+  GkW-WpU_35Q:
+    artist: Opez
+    in_playlist: true
+    kind: radar_song
+    period_keys:
+    - '2026-12-04'
+    pitched_date: '2026-12-04'
+    shelf: your_daily_discover
+    title: Umbra
   IpE6OcvAsVk:
     artist: Johnny Blue Skies, Sturgill Simpson
     in_playlist: true
@@ -985,6 +1021,15 @@ radar_picks:
     pitched_date: '2026-12-01'
     shelf: long_listens
     title: Surprise Chef - Superb - Full Album Stream
+  KAdd1GIr88g:
+    artist: Mort Garson
+    in_playlist: true
+    kind: radar_song
+    period_keys:
+    - '2026-12-04'
+    pitched_date: '2026-12-04'
+    shelf: your_daily_discover
+    title: Baby's Tears Blues
   MPREb_3ChfSGMsDfw:
     artist: Hiroshi Yoshimura
     in_playlist: false
@@ -993,6 +1038,15 @@ radar_picks:
     pitched_date: '2026-12-01'
     shelf: albums_for_you
     title: Green (SFX Version)
+  MPREb_EuK31ZOoanq:
+    artist: Misha Panfilov
+    in_playlist: false
+    kind: full_album
+    period_keys:
+    - '2026-12-04'
+    pitched_date: '2026-12-04'
+    shelf: albums_for_you
+    title: Days As Echoes
   MPREb_OSP29L5YezQ:
     artist: L'Eclair
     in_playlist: false

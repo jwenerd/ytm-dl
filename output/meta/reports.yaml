@@ -1,7 +1,7 @@
 daily:
-  archive_file: reports/archive/daily/2026/2026-12-03.md
-  last_generated_at: '2026-12-04T07:20:08.127140+00:00'
-  last_period: '2026-12-03'
+  archive_file: reports/archive/daily/2026/2026-12-04.md
+  last_generated_at: '2026-12-05T07:19:54.384486+00:00'
+  last_period: '2026-12-04'
   live_file: reports/daily.md
 monthly:
   archive_file: reports/archive/monthly/2026/2026-11.md
@@ -10,66 +10,61 @@ monthly:
   live_file: reports/monthly.md
 playlist:
   daily_radar_id: PLd8VL-RVFUnw
-  description: "Why not spin \"Palace of Illusions\" by Arthur Verocai, Menahan Street
-    Band? Brazilian orchestral legend Verocai wraps Daptone\u2019s house rhythm section
-    in sweeping strings and warm horns. A natural bridge from\u2026 (8 Radar hits
-    \xB7 2026-12-03)"
+  description: "Why not spin \"Baby's Tears Blues\" by Mort Garson? Weeping Moog melodies
+    and baroque-pop melancholy from Garson's 1970 Ataraxia era. Since you just spun
+    Didn't You Hear?, this deep cut keeps the warm analog\u2026 (8 Radar hits \xB7
+    2026-12-04)"
   last_period_ids:
-  - OYLzeNue1D8
-  - 3NFqqUoh3BI
-  - Sz0FxOZk_L4
-  - 3mtVnACg53Y
-  track_count: 39
-  updated_period: '2026-12-03'
+  - KAdd1GIr88g
+  - 2iO3Md4hrWU
+  - GkW-WpU_35Q
+  - 3mtQG05jwWY
+  track_count: 41
+  updated_period: '2026-12-04'
   url: https://music.youtube.com/playlist?list=PLd8VL-RVFUnw
   video_ids:
-  - OYLzeNue1D8
-  - 3NFqqUoh3BI
-  - Sz0FxOZk_L4
-  - 3mtVnACg53Y
-  - LuzL8AL9t_g
+  - KAdd1GIr88g
+  - 2iO3Md4hrWU
+  - GkW-WpU_35Q
+  - 3mtQG05jwWY
   - J30bzqM4kCg
   - 3RROa0Qmcfc
-  - DewBbbmghag
-  - iE8QKeonQcM
-  - mpW3C_k0WMY
-  - Mnf1yfYOwUE
-  - 9Zyr0IDaRXQ
-  - E6EtluMrdU4
-  - i2JxwZT3FG0
-  - P3TjJby083g
-  - 4NclXNcCTqM
-  - -UGbOqadHb0
-  - OiKuW3xXwmA
-  - AGFeW3HOjZE
-  - 35ZI2pR5spw
-  - 2iO3Md4hrWU
-  - dpPLIx2PhHI
-  - shOfu810phM
-  - cHm_zL4azWU
-  - XuuL0rvMxOM
-  - 6NeRnJMgAPI
-  - 0JbGyw9dlhc
-  - OeucVztLMh0
-  - vtj419ogV2k
-  - 47S3ih06g9c
-  - 4wjtS0ObJcI
-  - RNih0gEKoMw
-  - ADSYbRZM38k
-  - 8Mxfk7YAPvk
-  - _aXxqdO3XfQ
   - eu6rBUu5-SA
+  - _aXxqdO3XfQ
+  - 8Mxfk7YAPvk
+  - ADSYbRZM38k
+  - RNih0gEKoMw
+  - 4wjtS0ObJcI
+  - 47S3ih06g9c
+  - vtj419ogV2k
+  - OeucVztLMh0
+  - 0JbGyw9dlhc
+  - 6NeRnJMgAPI
+  - XuuL0rvMxOM
+  - cHm_zL4azWU
+  - shOfu810phM
+  - dpPLIx2PhHI
+  - 35ZI2pR5spw
+  - AGFeW3HOjZE
+  - OiKuW3xXwmA
+  - -UGbOqadHb0
+  - 4NclXNcCTqM
+  - P3TjJby083g
+  - i2JxwZT3FG0
+  - E6EtluMrdU4
+  - 9Zyr0IDaRXQ
+  - Mnf1yfYOwUE
+  - mpW3C_k0WMY
+  - iE8QKeonQcM
+  - DewBbbmghag
+  - LuzL8AL9t_g
+  - Sz0FxOZk_L4
+  - 3NFqqUoh3BI
+  - OYLzeNue1D8
+  - 3mtVnACg53Y
   - T-cmm5yZ2fg
   - IpE6OcvAsVk
-  - 3mtQG05jwWY
 recent_radar_by_period:
-  '2026-11-27':
-  - P3TjJby083g
-  - 4NclXNcCTqM
-  - -UGbOqadHb0
-  - OiKuW3xXwmA
-  - MPREb_UvQC3HTMJdp
-  - Yt0kHiRsnHA
   '2026-11-28':
   - Mnf1yfYOwUE
   - 9Zyr0IDaRXQ
@@ -112,7 +107,20 @@ recent_radar_by_period:
   - 3mtVnACg53Y
   - MPREb_fCDN8g4nrMU
   - 58eHETiYXNo
+  '2026-12-04':
+  - KAdd1GIr88g
+  - 2iO3Md4hrWU
+  - GkW-WpU_35Q
+  - 3mtQG05jwWY
+  - MPREb_EuK31ZOoanq
+  - 4innN_jqF38
 recent_radar_ids:
+- KAdd1GIr88g
+- 2iO3Md4hrWU
+- GkW-WpU_35Q
+- 3mtQG05jwWY
+- MPREb_EuK31ZOoanq
+- 4innN_jqF38
 - OYLzeNue1D8
 - 3NFqqUoh3BI
 - Sz0FxOZk_L4
@@ -149,12 +157,6 @@ recent_radar_ids:
 - i2JxwZT3FG0
 - MPREb_uOmIgJatpvA
 - EbPWPRQWo6o
-- P3TjJby083g
-- 4NclXNcCTqM
-- -UGbOqadHb0
-- OiKuW3xXwmA
-- MPREb_UvQC3HTMJdp
-- Yt0kHiRsnHA
 weekly:
   archive_file: reports/archive/weekly/2026/2026-W48.md
   last_generated_at: '2026-11-30T13:19:22.143207+00:00'
