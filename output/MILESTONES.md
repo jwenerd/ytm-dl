@@ -2,7 +2,7 @@
 
 [<- README](README.md)
 
-`Updated: 2026-12-05` | `Plays: 69,563` | `Hours: 7,008.4h` | `Artists: 4,750` | `Liked: 363.5h` | `Unlocked: 6,652`
+`Updated: 2026-12-05` | `Plays: 69,573` | `Hours: 7,009.0h` | `Artists: 4,754` | `Liked: 363.5h` | `Unlocked: 6,652`
 
 ---
 
@@ -27,13 +27,13 @@
 - `ALBUM` **A Cross The Universe** — Justice (17 plays, 17 tracks / 7d)
 - `ALBUM` **Confusions** — L'Eclair (14 plays, 14 tracks / 7d)
 - `ALBUM` **Marshmallow** — The Sweet Enoughs (14 plays, 10 tracks / 7d)
-- `PHASE` **Instrumental Hip-Hop** (8.5x baseline, 27 plays) · **Electro Swing** (8.2x baseline, 26 plays) · **Dance-Punk** (8.0x baseline, 37 plays) · **Hip-Hop** (8.0x baseline, 28 plays)
+- `PHASE` **Instrumental Hip-Hop** (8.4x baseline, 27 plays) · **Electro Swing** (8.1x baseline, 26 plays) · **Dance-Punk** (7.9x baseline, 37 plays) · **Hip-Hop** (7.8x baseline, 28 plays)
 
 ---
 
 ## Discovery & Radar Scoreboard
 
-`Tracking Since: 2026-11-29` | `Radar Hits: 10` | `Radar Likes: 0` | `Shelf Hits: 76` | `Hit Rate: 26.3%`
+`Tracking Since: 2026-11-29` | `Radar Hits: 10` | `Radar Likes: 0` | `Shelf Hits: 77` | `Hit Rate: 26.3%`
 
 ### Discovery Badges
 | Badge | Count | Latest | Trigger |
@@ -50,6 +50,7 @@
 | 2026-12-05 | `quick_picks` | [Owls](https://music.youtube.com/watch?v=BOA76zGFVpI) — Leo Kottke | - |
 | 2026-12-05 | `discover_mix` | [Days Have Gone By](https://music.youtube.com/watch?v=Xb_fD_iS-58) — John Fahey | - |
 | 2026-12-05 | `discover_mix` | [Dark Moon](https://music.youtube.com/watch?v=5qeUEuWYGxA) — Okonski | - |
+| 2026-12-05 | `discover_mix` | [Betty and Dupree](https://music.youtube.com/watch?v=nj_Pa8EqyeU) — Tia Blake | - |
 | 2026-12-04 | `discover_mix` | [Vegetable Eater](https://music.youtube.com/watch?v=j4WqcqMhyeE) — naran ratan | - |
 | 2026-12-04 | `discover_mix` | [Trees etc.](https://music.youtube.com/watch?v=CmCHbdM2i6o) — naran ratan | - |
 | 2026-12-04 | `discover_mix` | [Rhapsody in Green](https://music.youtube.com/watch?v=VndbXaMdGYc) — Mort Garson | - |
@@ -58,7 +59,6 @@
 | 2026-12-04 | `discover_mix` | [Jam for Bwengo](https://music.youtube.com/watch?v=3uM-uq5qBBA) — naran ratan | - |
 | 2026-12-04 | `discover_mix` | [Good Idea](https://music.youtube.com/watch?v=kbkz88u_G4Q) — naran ratan | - |
 | 2026-12-04 | `discover_mix` | [Geodesic Dome I](https://music.youtube.com/watch?v=bZUJXZGPGcw) — naran ratan | - |
-| 2026-12-04 | `discover_mix` | [Forevertime Journeys II](https://music.youtube.com/watch?v=GKTzKWjuhhI) — naran ratan | - |
 
 ---
 
@@ -66,12 +66,12 @@
 
 | Target | Tag | Progress | Remaining |
 |---|---|---|---:|
+| **Mississippi John Hurt** — 25 plays | `HOT` | `[#########-] 24/25` | 1 play |
+| **Fleetwood Mac** — 30h | `HOT` | `[#########-] 29.8/30h` | 15m |
 | **The Disco Biscuits** — 85h | `HOT` | `[#########-] 84.6/85h` | 23m |
 | **Foxy Shazam** — 25 tracks | `HOT` | `[#########-] 23/25` | 2 tracks |
-| **LA LOM** — 2h | `HOT` | `[#########-] 1.9/2h` | 9m |
 | **Dorothy Ashby** — 25 tracks | `HOT` | `[########--] 21/25` | 4 tracks |
 | **Supertramp** — 150 plays | `HOT` | `[########--] 141/150` | 9 plays |
-| **Frankie Reyes** — 25 plays | `HOT` | `[########--] 21/25` | 4 plays |
 | **Spiritual Antiseptic (Minty Fresh Confidence Mix) — Hallucinogen** — 10 plays | `DUSTY` | `[########--] 8/10` | 2 plays (91d idle) |
 | **One Toke Over the Line — Brewer & Shipley** — 20 plays | `TRACK` | `[########--] 18/20` | 2 plays |
 | **Lemurian** — 1h | `SMALL` | `[#########-] 52m/1h` | 8m |
@@ -119,9 +119,9 @@
 
 | Metric | Value | Date / Period |
 |---|---:|---|
-| Total Plays | 69,563 | Since 2024-01 |
-| Total Hours | 7,008.4h | Since 2024-01 |
-| Unique Artists | 4,750 | Since 2024-01 |
+| Total Plays | 69,573 | Since 2024-01 |
+| Total Hours | 7,009.0h | Since 2024-01 |
+| Unique Artists | 4,754 | Since 2024-01 |
 | Liked Songs | 363.5h | Since 2024-01 |
 | Longest Streak | 153 days | Ended 2026-09-22 |
 | Peak Day | 502 plays | 2024-08-20 |
