@@ -12,6 +12,7 @@ import yaml
 
 from src.markdown import ascii_bar, escape_cell
 from src.reports.artist_tags import load_artist_tags_map
+from src.reports.context import PostSyncContext
 from src.reports.discovery import (
     get_discovery_summary,
     read_discovery,
@@ -1699,6 +1700,9 @@ def sync_milestones(
     now_dt: datetime | None = None,
     *,
     parsed_rows: list[tuple[date, dict[str, str]]] | None = None,
+    liked_rows: list[dict[str, str]] | None = None,
+    tags_map: dict[str, Any] | None = None,
+    shared_context: PostSyncContext | None = None,
 ) -> dict[str, Any]:
     """Evaluates milestones + obsessions and updates `milestones.yaml` and `MILESTONES.md` when changed."""
     meta_path = os.path.join(output_dir, "meta", "milestones.yaml")
@@ -1708,8 +1712,29 @@ def sync_milestones(
     prev_records = dict(prev_store["records"])
     prev_last_date = prev_store["meta"].get("last_history_date", "")
 
-    effective_rows = load_parsed_history(output_dir) if parsed_rows is None else parsed_rows
-    tags_map = load_artist_tags_map(output_dir)
+    effective_rows = (
+        parsed_rows
+        if parsed_rows is not None
+        else (
+            shared_context.parsed_history
+            if shared_context is not None
+            else load_parsed_history(output_dir)
+        )
+    )
+    effective_tags = (
+        tags_map
+        if tags_map is not None
+        else (
+            shared_context.tags_map
+            if shared_context is not None
+            else load_artist_tags_map(output_dir)
+        )
+    )
+    effective_likes = (
+        liked_rows
+        if liked_rows is not None
+        else (shared_context.liked_rows if shared_context is not None else None)
+    )
     discovery_store = read_discovery(os.path.join(output_dir, "meta", "discovery.yaml"))
     discovery_summary = get_discovery_summary(output_dir, store=discovery_store)
 
@@ -1718,8 +1743,9 @@ def sync_milestones(
         reference_date=reference_date,
         backfill=backfill,
         parsed_rows=effective_rows,
-        tags_map=tags_map,
+        tags_map=effective_tags,
         discovery_store=discovery_store,
+        liked_rows=effective_likes,
         existing_store=prev_store,
     )
     obs_ref = reference_date
@@ -1729,7 +1755,7 @@ def sync_milestones(
         output_dir=output_dir,
         reference_date=obs_ref,
         parsed_rows=effective_rows,
-        tags_map=tags_map,
+        tags_map=effective_tags,
     )
 
     effective_now = now_dt or datetime.now(UTC)
@@ -1782,10 +1808,13 @@ def run_milestones_cli(argv: list[str] | None = None) -> dict[str, Any]:
     parser.add_argument("--backfill", action="store_true")
     args = parser.parse_args(argv)
 
+    shared_ctx = PostSyncContext(output_dir=args.output_dir)
     if not args.backfill:
-        sync_discovery(output_dir=args.output_dir)
+        sync_discovery(output_dir=args.output_dir, shared_context=shared_ctx)
 
-    res = sync_milestones(output_dir=args.output_dir, backfill=args.backfill)
+    res = sync_milestones(
+        output_dir=args.output_dir, backfill=args.backfill, shared_context=shared_ctx
+    )
     mode = "backfill" if args.backfill else "sync"
     print(
         f"Milestones {mode} complete: +{res['newly_unlocked']} newly unlocked, "

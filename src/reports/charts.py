@@ -14,7 +14,23 @@ _MONTH_FILE_RE = re.compile(r"^(\d{4})-(\d{2})\.csv$")
 _WEEKDAY_LABELS = ("Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun")
 
 
-def load_monthly_history_stats(output_dir: str, min_year: int = 2026) -> list[dict]:
+def _read_partition_rows(
+    filepath: str,
+    partition_cache: dict[str, list[dict[str, str]]] | None = None,
+) -> list[dict[str, str]]:
+    if partition_cache is not None:
+        if filepath not in partition_cache:
+            partition_cache[filepath] = read_csv_rows(filepath)
+        return partition_cache[filepath]
+    return read_csv_rows(filepath)
+
+
+def load_monthly_history_stats(
+    output_dir: str,
+    min_year: int = 2026,
+    *,
+    partition_cache: dict[str, list[dict[str, str]]] | None = None,
+) -> list[dict]:
     """
     Aggregates plays, hours, and active days per month from `output/history/YYYY-MM.csv`
     for all months with year >= `min_year`, sorted chronologically.
@@ -35,7 +51,7 @@ def load_monthly_history_stats(output_dir: str, min_year: int = 2026) -> list[di
 
     stats: list[dict] = []
     for year, month, filepath in matched:
-        rows = read_csv_rows(filepath)
+        rows = _read_partition_rows(filepath, partition_cache)
         total_seconds = 0
         active_dates: set[date] = set()
         for row in rows:
@@ -68,6 +84,8 @@ def load_daily_play_counts(
     output_dir: str,
     weeks: int = 24,
     end_date: date | None = None,
+    *,
+    partition_cache: dict[str, list[dict[str, str]]] | None = None,
 ) -> dict[date, int]:
     """
     Reads only the monthly `history/YYYY-MM.csv` partitions overlapping the last `weeks`
@@ -81,7 +99,7 @@ def load_daily_play_counts(
     while cursor <= end_month:
         rel_name = f"{cursor.year:04d}-{cursor.month:02d}.csv"
         filepath = os.path.join(output_dir, "history", rel_name)
-        for row in read_csv_rows(filepath):
+        for row in _read_partition_rows(filepath, partition_cache):
             ts = parse_iso_timestamp(row.get("played_at"))
             if ts:
                 play_day = ts.date()
@@ -233,8 +251,13 @@ def build_readme_charts_markdown(
     end_date: date | None = None,
 ) -> str:
     """Builds the combined Markdown charts section for `output/README.md`."""
-    daily_counts = load_daily_play_counts(output_dir, weeks=weeks, end_date=end_date)
-    monthly_stats = load_monthly_history_stats(output_dir, min_year=min_year)
+    partition_cache: dict[str, list[dict[str, str]]] = {}
+    daily_counts = load_daily_play_counts(
+        output_dir, weeks=weeks, end_date=end_date, partition_cache=partition_cache
+    )
+    monthly_stats = load_monthly_history_stats(
+        output_dir, min_year=min_year, partition_cache=partition_cache
+    )
 
     if not daily_counts and not monthly_stats:
         return ""

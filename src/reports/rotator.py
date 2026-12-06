@@ -8,7 +8,7 @@ from datetime import UTC, date, datetime, timedelta
 import yaml
 
 from src.reports.aggregator import assemble_report_context
-from src.reports.artist_tags import load_artist_tags_map
+from src.reports.context import PostSyncContext
 from src.reports.discovery import get_discovery_summary, record_daily_radar_picks
 from src.reports.generator import generate_report
 from src.reports.playlist import (
@@ -18,7 +18,6 @@ from src.reports.playlist import (
     inject_playlist_banner,
     sync_daily_radar_playlist,
 )
-from src.reports.telemetry import load_parsed_history, read_csv_rows
 from src.util import get_effective_listening_date, get_user_timezone, yaml_safe_dump, yaml_safe_load
 
 logger = logging.getLogger(__name__)
@@ -253,6 +252,8 @@ def run_reports(
     now_dt: datetime | None = None,
     refresh_nocturnal: bool = False,
     sync_playlist: bool = True,
+    *,
+    shared_context: PostSyncContext | None = None,
 ) -> list[str]:
     """
     Evaluates cadences and generates due reports.
@@ -273,11 +274,7 @@ def run_reports(
     )
 
     generated_cadences = []
-    loaded_shared = False
-    shared_history: list[dict] = []
-    shared_likes: list[dict] = []
-    shared_parsed_rows: list[tuple[date, dict[str, str]]] = []
-    shared_tags_map: dict = {}
+    effective_ctx = shared_context
 
     for cad in cadences_to_check:
         is_forced = bool(force_cadence and force_cadence.lower() in (cad, "all"))
@@ -286,12 +283,8 @@ def run_reports(
         )
 
         if is_forced or should_run:
-            if not loaded_shared:
-                shared_history = read_csv_rows(os.path.join(output_dir, "history.csv"))
-                shared_likes = read_csv_rows(os.path.join(output_dir, "liked_songs.csv"))
-                shared_parsed_rows = load_parsed_history(output_dir)
-                shared_tags_map = load_artist_tags_map(output_dir)
-                loaded_shared = True
+            if effective_ctx is None:
+                effective_ctx = PostSyncContext(output_dir=output_dir)
 
             if is_forced:
                 period_key, computed_target, _ = get_target_period_info(
@@ -307,10 +300,7 @@ def run_reports(
                 cad,
                 use_date,
                 excluded_radar_ids=recent_ids,
-                all_history=shared_history,
-                all_likes=shared_likes,
-                parsed_rows=shared_parsed_rows,
-                tags_map=shared_tags_map,
+                shared_context=effective_ctx,
             )
             if ctx["telemetry"]["total_tracks"] == 0:
                 logger.info(

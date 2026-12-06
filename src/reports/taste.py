@@ -10,6 +10,7 @@ from typing import Any
 
 from src.markdown import escape_cell
 from src.reports.artist_tags import load_artist_tags_map, normalize_artist_key
+from src.reports.context import PostSyncContext
 from src.reports.telemetry import clean_and_split_artists, load_parsed_history, safe_duration
 from src.util import get_user_timezone, write_file
 
@@ -408,9 +409,17 @@ def aggregate_taste_windows(
     windows: list[dict[str, Any]] = []
     buckets_by_window: dict[str, dict[str, dict[str, dict[str, Any]]]] = {}
 
+    max_days = max(days for _, _, days in TASTE_WINDOWS)
+    min_start = ref_date - timedelta(days=max_days - 1)
+    recent_pool = [item for item in effective_rows if min_start <= item[0] <= ref_date]
+
     for key, title, days in TASTE_WINDOWS:
         start_date = ref_date - timedelta(days=days - 1)
-        win_rows = [item for item in effective_rows if start_date <= item[0] <= ref_date]
+        win_rows = (
+            recent_pool
+            if days == max_days
+            else [item for item in recent_pool if item[0] >= start_date]
+        )
         win_out, win_buckets = _aggregate_single_window(
             win_rows,
             effective_tags,
@@ -767,6 +776,8 @@ def render_taste_markdown(
 def sync_taste(
     output_dir: str = "output",
     reference_date: date | None = None,
+    *,
+    shared_context: PostSyncContext | None = None,
 ) -> dict[str, Any]:
     """
     Computes taste windows and updates `output/TASTE.md` atomically when content changes.
@@ -774,7 +785,12 @@ def sync_taste(
     The `Updated:` stamp is anchored to the latest history date (not wall-clock time), so
     re-running on unchanged data is byte-identical and never dirties `main-output`.
     """
-    summary = aggregate_taste_windows(output_dir=output_dir, reference_date=reference_date)
+    summary = aggregate_taste_windows(
+        output_dir=output_dir,
+        reference_date=reference_date,
+        parsed_rows=shared_context.parsed_history if shared_context is not None else None,
+        tags_map=shared_context.tags_map if shared_context is not None else None,
+    )
     if not summary["windows"]:
         return {
             "updated": False,

@@ -139,6 +139,10 @@ def do_updates(option: str, extra_args: list[str] | None = None) -> None:
     with concurrent.futures.ThreadPoolExecutor() as executor:
         files_written += list(executor.map(ytmusic_to_file, files))
 
+    from src.reports.context import PostSyncContext
+
+    shared_ctx = PostSyncContext(output_dir="output")
+
     if option == "all":
         search_res = do_search_suggestions()
         if search_res:
@@ -149,7 +153,7 @@ def do_updates(option: str, extra_args: list[str] | None = None) -> None:
         try:
             from src.reports.artist_tags import enrich_artist_tags
 
-            tag_res = enrich_artist_tags(output_dir="output")
+            tag_res = enrich_artist_tags(output_dir="output", shared_context=shared_ctx)
             if tag_res["tagged"] > 0:
                 ChangeTracker.record(
                     emoji="🏷️",
@@ -162,7 +166,7 @@ def do_updates(option: str, extra_args: list[str] | None = None) -> None:
         try:
             from src.reports.taste import sync_taste
 
-            taste_res = sync_taste(output_dir="output")
+            taste_res = sync_taste(output_dir="output", shared_context=shared_ctx)
             if taste_res["updated"]:
                 ChangeTracker.record(
                     emoji="🎨",
@@ -183,7 +187,7 @@ def do_updates(option: str, extra_args: list[str] | None = None) -> None:
         try:
             from src.reports.discovery import sync_discovery
 
-            disc_res = sync_discovery(output_dir="output")
+            disc_res = sync_discovery(output_dir="output", shared_context=shared_ctx)
             discovery_changed = bool(disc_res.get("changed"))
             if disc_res["new_hits"] > 0 or disc_res["new_badges"] > 0:
                 ChangeTracker.record(
@@ -208,7 +212,7 @@ def do_updates(option: str, extra_args: list[str] | None = None) -> None:
         try:
             from src.reports.milestones import sync_milestones
 
-            ms_res = sync_milestones(output_dir="output")
+            ms_res = sync_milestones(output_dir="output", shared_context=shared_ctx)
             if ms_res["newly_unlocked"] > 0:
                 ChangeTracker.record(
                     emoji="🏆",
@@ -225,7 +229,11 @@ def do_updates(option: str, extra_args: list[str] | None = None) -> None:
     try:
         from src.reports.rotator import run_reports
 
-        reports_generated = run_reports(output_dir="output", refresh_nocturnal=history_updated)
+        reports_generated = run_reports(
+            output_dir="output",
+            refresh_nocturnal=history_updated,
+            shared_context=shared_ctx,
+        )
         if reports_generated:
             print(f"✓ Generated listening report(s): {', '.join(reports_generated)}")
             try:
@@ -244,7 +252,7 @@ def do_updates(option: str, extra_args: list[str] | None = None) -> None:
                 try:
                     from src.reports.milestones import sync_milestones
 
-                    sync_milestones(output_dir="output")
+                    sync_milestones(output_dir="output", shared_context=shared_ctx)
                 except Exception as e:
                     print(f"Warning: Failed to refresh milestones after daily report: {e}")
     except Exception as e:
