@@ -992,7 +992,7 @@ hits:
 meta:
   schema_version: 1
   tracking_started_at: '2026-11-29'
-  updated_at: '2026-12-06T04:19:38.261759+00:00'
+  updated_at: '2026-12-06T07:19:50.837408+00:00'
 radar_picks:
   -6kWvdgbkoM:
     artist: The Allman Brothers Band
@@ -1031,6 +1031,15 @@ radar_picks:
     pitched_date: '2026-12-04'
     shelf: your_daily_discover
     title: Sligo River Blues (Original Recording)
+  35ZI2pR5spw:
+    artist: Martial Solal
+    in_playlist: true
+    kind: radar_song
+    period_keys:
+    - '2026-12-05'
+    pitched_date: '2026-12-05'
+    shelf: discover_mix
+    title: New York Herald Tribune (Bande originale du film "À bout de souffle")
   3NFqqUoh3BI:
     artist: Ratatat
     in_playlist: true
@@ -1173,6 +1182,15 @@ radar_picks:
     pitched_date: '2026-12-01'
     shelf: albums_for_you
     title: Green (SFX Version)
+  MPREb_9TTA29FOnOx:
+    artist: Chicha Libre
+    in_playlist: false
+    kind: full_album
+    period_keys:
+    - '2026-12-05'
+    pitched_date: '2026-12-05'
+    shelf: albums_for_you
+    title: Sonido Amazonico
   MPREb_IpCuRTtclfT:
     artist: Phi-Psonics
     in_playlist: false
@@ -1227,6 +1245,15 @@ radar_picks:
     pitched_date: '2026-12-02'
     shelf: albums_for_you
     title: Sound Vagabond
+  MRKvA3PY9RE:
+    artist: DjRUM
+    in_playlist: true
+    kind: radar_song
+    period_keys:
+    - '2026-12-05'
+    pitched_date: '2026-12-05'
+    shelf: your_daily_discover
+    title: L'Ancienne
   OYLzeNue1D8:
     artist: Arthur Verocai, Menahan Street Band
     in_playlist: true
@@ -1254,6 +1281,15 @@ radar_picks:
     pitched_date: '2026-12-01'
     shelf: your_daily_discover
     title: The Bay
+  SFab0BHgkSo:
+    artist: Johnnie Temple
+    in_playlist: true
+    kind: radar_song
+    period_keys:
+    - '2026-12-05'
+    pitched_date: '2026-12-05'
+    shelf: discover_mix
+    title: Lead Pencil Blues
   SHhnx58nEms:
     artist: Chinese Man
     in_playlist: false
@@ -1317,6 +1353,15 @@ radar_picks:
     pitched_date: '2026-11-29'
     shelf: your_daily_discover
     title: As a Reminder
+  iqjKyqO_6ig:
+    artist: Humano Studios
+    in_playlist: false
+    kind: long_spin
+    period_keys:
+    - '2026-12-05'
+    pitched_date: '2026-12-05'
+    shelf: long_listens
+    title: Dubby Electronica, Deep Bass Dubstep Mix [Vinyl Studio Session] with Succubass
   mpW3C_k0WMY:
     artist: Giorgio Moroder
     in_playlist: true
@@ -1335,3 +1380,12 @@ radar_picks:
     pitched_date: '2026-11-30'
     shelf: discover_mix
     title: Solstice
+  x81du4NMHZ0:
+    artist: The Stanley Brothers
+    in_playlist: true
+    kind: forgotten_song
+    period_keys:
+    - '2026-12-05'
+    pitched_date: '2026-12-05'
+    shelf: liked_songs
+    title: Mountain Dew

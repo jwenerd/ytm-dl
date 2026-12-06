@@ -5,8 +5,8 @@ browse_id: null
 thumbnail: null
 item_size: COLLECTION_STYLE_ITEM_SIZE_MEDIUM
 total_items: 20
-new_items_latest_run: 1
+new_items_latest_run: 0
 latest_batch_size: 10
 first_captured: '2026-11-27T12:24:37Z'
-last_captured: '2026-12-05T07:19:47Z'
-run_id: gh-7204
+last_captured: '2026-12-06T07:19:46Z'
+run_id: gh-7213

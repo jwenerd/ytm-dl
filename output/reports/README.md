@@ -17,6 +17,7 @@ Automated crate-digger listening logs, resurfaced gems, and rolling radar picks 
 
 | Period | Report Link |
 | :--- | :--- |
+| 2026-12-05 | [2026-12-05](archive/daily/2026/2026-12-05.md) |
 | 2026-12-04 | [2026-12-04](archive/daily/2026/2026-12-04.md) |
 | 2026-12-03 | [2026-12-03](archive/daily/2026/2026-12-03.md) |
 | 2026-12-02 | [2026-12-02](archive/daily/2026/2026-12-02.md) |

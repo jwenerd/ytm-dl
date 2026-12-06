@@ -15249,6 +15249,22 @@ artists:
     - Glitch Hop
     - Bass Music
     tagged_at: '2026-11-26'
+  mort garson:
+    country: CA
+    era: 1970s
+    is_uploader: false
+    moods:
+    - whimsical
+    - peaceful
+    - retro
+    name: Mort Garson
+    primary_genre: Electronic & Downtempo
+    source: gemini
+    subgenres:
+    - Early Electronic
+    - Moog
+    - Space Age Pop
+    tagged_at: '2026-12-06'
   motörhead:
     country: GB
     era: 1980s
@@ -26249,5 +26265,5 @@ artists:
     tagged_at: '2026-11-26'
 meta:
   schema_version: 1
-  total_tagged: 1669
-  updated_at: '2026-12-05T07:19:53.547048+00:00'
+  total_tagged: 1670
+  updated_at: '2026-12-06T07:19:49.821820+00:00'
