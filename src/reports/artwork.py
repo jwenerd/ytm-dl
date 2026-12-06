@@ -1,27 +1,25 @@
 """Album artwork selection and thumbnail resolution for On the Turntable email digests."""
 
+import functools
 import logging
 import re
+import threading
 from collections import Counter, defaultdict
 from datetime import date
 from typing import Any
 from urllib.parse import urlparse
 
 import requests
+from ytmusicapi import YTMusic
 
+from src.api import get_thread_client
 from src.reports.telemetry import clean_and_split_artists, clean_artist_display, ytm_watch_url
 
 logger = logging.getLogger(__name__)
 
 _VIDEO_ID_RE = re.compile(r"^[A-Za-z0-9_-]{11}$")
-_PLAYER_ENDPOINT = "https://music.youtube.com/youtubei/v1/player?prettyPrint=false"
 _ALLOWED_ARTWORK_HOSTS = frozenset({"yt3.googleusercontent.com", "lh3.googleusercontent.com"})
-_YTM_CLIENT_CONTEXT = {
-    "client": {
-        "clientName": "WEB_REMIX",
-        "clientVersion": "1.20261201.01.00",
-    }
-}
+_artwork_local = threading.local()
 
 
 def extract_square_thumbnail_url(
@@ -62,39 +60,65 @@ def extract_square_thumbnail_url(
     return square_candidates[-1][1]
 
 
+def _get_public_client(timeout: float = 5.0) -> YTMusic:
+    cached = getattr(_artwork_local, "public_client", None)
+    cached_timeout = getattr(_artwork_local, "public_timeout", None)
+    if cached is None or cached_timeout != timeout:
+        session = requests.Session()
+        session.request = functools.partial(session.request, timeout=timeout)  # type: ignore[method-assign]
+        cached = YTMusic(requests_session=session)
+        _artwork_local.public_client = cached
+        _artwork_local.public_timeout = timeout
+    return cached
+
+
+def _extract_watch_thumbnails(
+    payload: Any,
+    target_size: int = 226,
+) -> str | None:
+    if not isinstance(payload, dict):
+        return None
+    tracks = payload.get("tracks")
+    if not isinstance(tracks, list) or not tracks or not isinstance(tracks[0], dict):
+        return None
+    primary = tracks[0]
+    url = extract_square_thumbnail_url(primary.get("thumbnail"), target_size=target_size)
+    if url:
+        return url
+    counterpart = primary.get("counterpart")
+    if isinstance(counterpart, dict):
+        return extract_square_thumbnail_url(counterpart.get("thumbnail"), target_size=target_size)
+    return None
+
+
 def fetch_square_thumbnail(video_id: str, *, timeout: float = 5.0) -> str | None:
-    """Fetches a native square album-art URL for a public YouTube Music videoId."""
+    """Fetches a native square album-art URL via YTM watch-playlist metadata (`/youtubei/v1/next`)."""
     vid = (video_id or "").strip()
     if not _VIDEO_ID_RE.match(vid):
         return None
 
+    payload: Any = None
     try:
-        response = requests.post(
-            _PLAYER_ENDPOINT,
-            json={"videoId": vid, "context": _YTM_CLIENT_CONTEXT},
-            headers={
-                "Content-Type": "application/json",
-                "Origin": "https://music.youtube.com",
-                "User-Agent": "Mozilla/5.0",
-            },
-            timeout=timeout,
-        )
-        if not response.ok:
-            return None
-        payload = response.json()
-    except (requests.RequestException, ValueError, TypeError) as exc:
-        logger.debug("Artwork lookup failed for %s: %s", vid, exc)
-        return None
+        auth_client = get_thread_client()
+    except Exception:
+        auth_client = None
 
-    if not isinstance(payload, dict):
-        return None
-    video_details = payload.get("videoDetails")
-    if not isinstance(video_details, dict):
-        return None
-    thumb_container = video_details.get("thumbnail")
-    if not isinstance(thumb_container, dict):
-        return None
-    return extract_square_thumbnail_url(thumb_container.get("thumbnails"))
+    if auth_client is not None:
+        try:
+            payload = auth_client.get_watch_playlist(videoId=vid, limit=1)
+        except Exception as exc:
+            logger.debug("Authenticated artwork lookup failed for %s: %s", vid, exc)
+            if "No content returned" in str(exc):
+                return None
+
+    if payload is None:
+        try:
+            payload = _get_public_client(timeout=timeout).get_watch_playlist(videoId=vid, limit=1)
+        except Exception as exc:
+            logger.debug("Public artwork lookup failed for %s: %s", vid, exc)
+            return None
+
+    return _extract_watch_thumbnails(payload)
 
 
 def select_turntable_selections(
@@ -241,6 +265,13 @@ def resolve_turntable_artwork(
             thumb_url = resolver(vid)
             if thumb_url:
                 break
+        if not thumb_url:
+            logger.warning(
+                "Turntable artwork unresolved for %s — %s (videoIds=%s); using placeholder sleeve",
+                item["artist"],
+                item["album"],
+                item.get("video_ids") or [],
+            )
         resolved.append(
             {
                 "artist": item["artist"],

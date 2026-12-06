@@ -218,6 +218,8 @@ jobs:
         if: ${{ always() && steps.run.outputs.DOCOMMIT == '1' && steps.commit.outcome == 'success' }}
         env:
           YTM_SHEET_UPDATE_URL: ${{ secrets.YTM_SHEET_UPDATE_URL }}
+          OAUTH_CLIENT_ID: ${{ secrets.OAUTH_CLIENT_ID }}
+          OAUTH_CLIENT_SECRET: ${{ secrets.OAUTH_CLIENT_SECRET }}
         run: |
           if [ -f "tmp/reports_generated.txt" ]; then
             echo "::group::Dispatch Report Emails"

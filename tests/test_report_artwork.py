@@ -1,11 +1,13 @@
 """Unit tests for On the Turntable album artwork selection and thumbnail resolution."""
 
+import logging
 from datetime import date
 from unittest.mock import MagicMock, patch
 
-import requests
-
 from src.reports.artwork import (
+    _artwork_local,
+    _extract_watch_thumbnails,
+    _get_public_client,
     extract_square_thumbnail_url,
     fetch_square_thumbnail,
     resolve_turntable_artwork,
@@ -40,39 +42,85 @@ def test_extract_square_thumbnail_url_filters_and_selects_size():
     assert extract_square_thumbnail_url(thumbs[:5]) is None
 
 
-@patch("src.reports.artwork.requests.post")
-def test_fetch_square_thumbnail_validation_and_error_handling(mock_post):
-    # Invalid / short videoId returns None without making any HTTP call
-    assert fetch_square_thumbnail("") is None
-    assert fetch_square_thumbnail("short_id") is None
-    mock_post.assert_not_called()
+def test_get_public_client_caches_by_timeout_and_extracts_thumbnails():
+    for attr in ("public_client", "public_timeout"):
+        if hasattr(_artwork_local, attr):
+            delattr(_artwork_local, attr)
 
-    # Non-OK HTTP status
-    mock_post.return_value = MagicMock(ok=False, status_code=404)
-    assert fetch_square_thumbnail("XEEQ1pbGakM") is None
+    with patch("src.reports.artwork.YTMusic") as mock_ytm_cls:
+        c1 = MagicMock()
+        c2 = MagicMock()
+        mock_ytm_cls.side_effect = [c1, c2]
 
-    # RequestException
-    mock_post.side_effect = requests.Timeout("timed out")
-    assert fetch_square_thumbnail("XEEQ1pbGakM") is None
+        first = _get_public_client(timeout=5.0)
+        second = _get_public_client(timeout=5.0)
+        third = _get_public_client(timeout=8.0)
 
-    # Malformed payloads (non-dict, missing videoDetails, missing thumbnail)
-    mock_post.side_effect = None
-    for bad_payload in (
-        ["not", "dict"],
-        {"videoDetails": "invalid"},
-        {"videoDetails": {"thumbnail": "invalid"}},
+    assert first is c1
+    assert second is c1
+    assert third is c2
+    assert mock_ytm_cls.call_count == 2
+
+    # _extract_watch_thumbnails handles malformed payloads and counterpart fallback
+    assert _extract_watch_thumbnails(["not", "dict"]) is None
+    assert _extract_watch_thumbnails({"tracks": []}) is None
+    assert _extract_watch_thumbnails({"tracks": ["bad-track"]}) is None
+    assert (
+        _extract_watch_thumbnails(
+            {
+                "tracks": [
+                    {
+                        "thumbnail": [
+                            {"url": "https://i.ytimg.com/vi/x/hq.jpg", "width": 480, "height": 360}
+                        ],
+                        "counterpart": {
+                            "thumbnail": [
+                                {
+                                    "url": "https://yt3.googleusercontent.com/cp=w226-h226-l90-rj",
+                                    "width": 226,
+                                    "height": 226,
+                                }
+                            ]
+                        },
+                    }
+                ]
+            }
+        )
+        == "https://yt3.googleusercontent.com/cp=w226-h226-l90-rj"
+    )
+    assert (
+        _extract_watch_thumbnails(
+            {
+                "tracks": [
+                    {
+                        "thumbnail": [
+                            {"url": "https://i.ytimg.com/vi/x/hq.jpg", "width": 480, "height": 360}
+                        ],
+                        "counterpart": {"thumbnail": []},
+                    }
+                ]
+            }
+        )
+        is None
+    )
+    assert _extract_watch_thumbnails({"tracks": [{"thumbnail": []}]}) is None
+
+
+def test_fetch_square_thumbnail_validation_and_error_handling():
+    # Invalid / short videoId returns None without calling YTM clients
+    with (
+        patch("src.reports.artwork.get_thread_client") as mock_auth,
+        patch("src.reports.artwork._get_public_client") as mock_pub,
     ):
-        resp = MagicMock(ok=True)
-        resp.json.return_value = bad_payload
-        mock_post.return_value = resp
-        assert fetch_square_thumbnail("XEEQ1pbGakM") is None
+        assert fetch_square_thumbnail("") is None
+        assert fetch_square_thumbnail("short_id") is None
+        mock_auth.assert_not_called()
+        mock_pub.assert_not_called()
 
-    # Valid response returns best square thumbnail
-    ok_resp = MagicMock(ok=True)
-    ok_resp.json.return_value = {
-        "videoDetails": {
-            "thumbnail": {
-                "thumbnails": [
+    ok_payload = {
+        "tracks": [
+            {
+                "thumbnail": [
                     {
                         "url": "https://yt3.googleusercontent.com/art=w226-h226-l90-rj",
                         "width": 226,
@@ -80,13 +128,53 @@ def test_fetch_square_thumbnail_validation_and_error_handling(mock_post):
                     }
                 ]
             }
-        }
+        ]
     }
-    mock_post.return_value = ok_resp
-    assert (
-        fetch_square_thumbnail("XEEQ1pbGakM")
-        == "https://yt3.googleusercontent.com/art=w226-h226-l90-rj"
-    )
+
+    # 1. Authenticated client succeeds without touching public fallback
+    auth_client = MagicMock()
+    auth_client.get_watch_playlist.return_value = ok_payload
+    with (
+        patch("src.reports.artwork.get_thread_client", return_value=auth_client),
+        patch("src.reports.artwork._get_public_client") as mock_pub,
+    ):
+        assert (
+            fetch_square_thumbnail("XEEQ1pbGakM")
+            == "https://yt3.googleusercontent.com/art=w226-h226-l90-rj"
+        )
+        auth_client.get_watch_playlist.assert_called_once_with(videoId="XEEQ1pbGakM", limit=1)
+        mock_pub.assert_not_called()
+
+    # 2. Private upload ("No content returned") returns None without calling public fallback
+    auth_client.get_watch_playlist.side_effect = RuntimeError("No content returned by the server.")
+    with (
+        patch("src.reports.artwork.get_thread_client", return_value=auth_client),
+        patch("src.reports.artwork._get_public_client") as mock_pub,
+    ):
+        assert fetch_square_thumbnail("8hNUWl_MQE8") is None
+        mock_pub.assert_not_called()
+
+    # 3. Generic auth error falls back to public client; public success returns thumbnail
+    auth_client.get_watch_playlist.side_effect = RuntimeError("401 unauthorized")
+    pub_client = MagicMock()
+    pub_client.get_watch_playlist.return_value = ok_payload
+    with (
+        patch("src.reports.artwork.get_thread_client", return_value=auth_client),
+        patch("src.reports.artwork._get_public_client", return_value=pub_client),
+    ):
+        assert (
+            fetch_square_thumbnail("XEEQ1pbGakM")
+            == "https://yt3.googleusercontent.com/art=w226-h226-l90-rj"
+        )
+        pub_client.get_watch_playlist.assert_called_once_with(videoId="XEEQ1pbGakM", limit=1)
+
+    # 4. Missing auth + failing public client returns None
+    pub_client.get_watch_playlist.side_effect = RuntimeError("network error")
+    with (
+        patch("src.reports.artwork.get_thread_client", side_effect=RuntimeError("no auth")),
+        patch("src.reports.artwork._get_public_client", return_value=pub_client),
+    ):
+        assert fetch_square_thumbnail("XEEQ1pbGakM") is None
 
 
 def test_select_turntable_selections_ranking_and_edge_cases():
@@ -181,7 +269,7 @@ def test_select_turntable_selections_ranking_and_edge_cases():
     assert select_turntable_selections(rows[:4], d1, d1, min_items=2) == []
 
 
-def test_resolve_turntable_artwork_preserves_top_plays_without_images():
+def test_resolve_turntable_artwork_preserves_top_plays_without_images(caplog):
     d1 = date(2026, 12, 4)
     rows = [
         # #1 top play: upload with NO image
@@ -238,13 +326,16 @@ def test_resolve_turntable_artwork_preserves_top_plays_without_images():
             return "https://yt3.googleusercontent.com/naran=w226-h226-l90-rj"
         return None
 
-    resolved = resolve_turntable_artwork(rows, d1, d1, fetch_fn=fake_fetch)
+    with caplog.at_level(logging.WARNING, logger="src.reports.artwork"):
+        resolved = resolve_turntable_artwork(rows, d1, d1, fetch_fn=fake_fetch)
     assert len(resolved) == 2
     # #1 play STILL appears in position 0 even with thumbnail_url=None
     assert resolved[0]["artist"] == "Railroad Earth"
     assert resolved[0]["album"] == "2012.12.31 Portland"
     assert resolved[0]["plays"] == 3
     assert resolved[0]["thumbnail_url"] is None
+    assert "Turntable artwork unresolved for Railroad Earth — 2012.12.31 Portland" in caplog.text
+    assert "naran ratan" not in caplog.text
     # #2 play resolved via its second videoId
     assert resolved[1]["artist"] == "naran ratan"
     assert (

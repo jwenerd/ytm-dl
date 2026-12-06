@@ -90,6 +90,7 @@ def test_mailer_send_dry_run(tmp_path):
     assert res["cadence"] == "daily"
     assert res["subject"] == "Daily Listening Log: 2026-10-20"
     assert res["bytes"] > 0
+    assert res["artwork_resolved"] == "0/0"
     assert "preview_path" in res
 
 
@@ -128,6 +129,7 @@ def test_mailer_send_success(mock_post, tmp_path):
 
     assert res["status"] == "sent"
     assert res["status_code"] == 200
+    assert res["artwork_resolved"] == "0/0"
     assert res["response"]["status"] == "success"
 
     # Verify payload
@@ -496,6 +498,9 @@ def test_mailer_attaches_turntable_artwork_for_daily_and_weekly(mock_fetch, tmp_
         d_ctx["turntable_artwork"][1]["thumbnail_url"]
         == "https://yt3.googleusercontent.com/naran=w226-h226-l90-rj"
     )
+    with patch("src.reports.mailer.write_file"):
+        d_res = daily_mailer.send(dry_run=True)
+    assert d_res["artwork_resolved"] == "1/2"
 
     weekly_mailer = ReportMailer(cadence="weekly", output_dir=str(out_dir))
     w_ctx = weekly_mailer.build_milestone_context(weekly_md)

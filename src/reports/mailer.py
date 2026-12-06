@@ -118,6 +118,12 @@ def _extract_report_date(md_content: str) -> date | None:
     return None
 
 
+def _format_artwork_resolution(ctx: dict[str, Any]) -> str:
+    items = ctx.get("turntable_artwork") or []
+    resolved = sum(1 for item in items if isinstance(item, dict) and item.get("thumbnail_url"))
+    return f"{resolved}/{len(items)}"
+
+
 class ReportMailer:
     """Separate process and class responsible for HTML generation and email dispatch."""
 
@@ -297,6 +303,7 @@ class ReportMailer:
             parsed_rows=parsed_rows,
             tags_map=tags_map,
         )
+        artwork_resolved = _format_artwork_resolution(ctx)
         subject = self.extract_subject(md_content, milestones=ctx.get("milestones"))
         html_content, preview_path = self.render_html(
             save_preview=True,
@@ -311,6 +318,7 @@ class ReportMailer:
                 "cadence": self.cadence,
                 "subject": subject,
                 "bytes": len(html_content),
+                "artwork_resolved": artwork_resolved,
                 "preview_path": preview_path,
             }
 
@@ -388,6 +396,7 @@ class ReportMailer:
             "status_code": response.status_code,
             "subject": subject,
             "bytes": len(html_content),
+            "artwork_resolved": artwork_resolved,
             "response": res_json,
         }
 
