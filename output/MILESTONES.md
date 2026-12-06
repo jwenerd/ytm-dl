@@ -2,7 +2,7 @@
 
 [<- README](README.md)
 
-`Updated: 2026-12-05` | `Plays: 69,541` | `Hours: 7,007.0h` | `Artists: 4,748` | `Liked: 363.5h` | `Unlocked: 6,650`
+`Updated: 2026-12-05` | `Plays: 69,563` | `Hours: 7,008.4h` | `Artists: 4,750` | `Liked: 363.5h` | `Unlocked: 6,652`
 
 ---
 
@@ -16,7 +16,7 @@
 ### Artist Signals (14d)
 | Artist | Type | 14d Plays | Tracks | Context |
 |---|---|---:|---:|---|
-| Justice | `SURGE` | 33 | 27 | 3.5x vs 90d |
+| Justice | `SURGE` | 36 | 30 | 3.8x vs 90d |
 | LA LOM | `SURGE` | 32 | 27 | 15.3x vs 90d |
 | The Sweet Enoughs | `SURGE` | 25 | 20 | 12.1x vs 90d |
 | ProleteR | `SURGE` | 24 | 20 | 12.5x vs 90d |
@@ -24,16 +24,16 @@
 | Acid Pauli | `BREAKOUT` | 16 | 16 | First 30d |
 
 ### Album Binges & Taste Phases
-- `ALBUM` **A Cross The Universe** — Justice (15 plays, 15 tracks / 7d)
+- `ALBUM` **A Cross The Universe** — Justice (17 plays, 17 tracks / 7d)
 - `ALBUM` **Confusions** — L'Eclair (14 plays, 14 tracks / 7d)
 - `ALBUM` **Marshmallow** — The Sweet Enoughs (14 plays, 10 tracks / 7d)
-- `PHASE` **Instrumental Hip-Hop** (8.8x baseline, 27 plays) · **Electro Swing** (8.5x baseline, 26 plays) · **Hip-Hop** (8.2x baseline, 28 plays) · **New Age** (7.9x baseline, 43 plays)
+- `PHASE` **Instrumental Hip-Hop** (8.5x baseline, 27 plays) · **Electro Swing** (8.2x baseline, 26 plays) · **Dance-Punk** (8.0x baseline, 37 plays) · **Hip-Hop** (8.0x baseline, 28 plays)
 
 ---
 
 ## Discovery & Radar Scoreboard
 
-`Tracking Since: 2026-11-29` | `Radar Hits: 10` | `Radar Likes: 0` | `Shelf Hits: 75` | `Hit Rate: 26.3%`
+`Tracking Since: 2026-11-29` | `Radar Hits: 10` | `Radar Likes: 0` | `Shelf Hits: 76` | `Hit Rate: 26.3%`
 
 ### Discovery Badges
 | Badge | Count | Latest | Trigger |
@@ -49,6 +49,7 @@
 | 2026-12-05 | `discover_mix` | [Popcorn Andino](https://music.youtube.com/watch?v=mzsyCovCz0A) — Chicha Libre | - |
 | 2026-12-05 | `quick_picks` | [Owls](https://music.youtube.com/watch?v=BOA76zGFVpI) — Leo Kottke | - |
 | 2026-12-05 | `discover_mix` | [Days Have Gone By](https://music.youtube.com/watch?v=Xb_fD_iS-58) — John Fahey | - |
+| 2026-12-05 | `discover_mix` | [Dark Moon](https://music.youtube.com/watch?v=5qeUEuWYGxA) — Okonski | - |
 | 2026-12-04 | `discover_mix` | [Vegetable Eater](https://music.youtube.com/watch?v=j4WqcqMhyeE) — naran ratan | - |
 | 2026-12-04 | `discover_mix` | [Trees etc.](https://music.youtube.com/watch?v=CmCHbdM2i6o) — naran ratan | - |
 | 2026-12-04 | `discover_mix` | [Rhapsody in Green](https://music.youtube.com/watch?v=VndbXaMdGYc) — Mort Garson | - |
@@ -58,7 +59,6 @@
 | 2026-12-04 | `discover_mix` | [Good Idea](https://music.youtube.com/watch?v=kbkz88u_G4Q) — naran ratan | - |
 | 2026-12-04 | `discover_mix` | [Geodesic Dome I](https://music.youtube.com/watch?v=bZUJXZGPGcw) — naran ratan | - |
 | 2026-12-04 | `discover_mix` | [Forevertime Journeys II](https://music.youtube.com/watch?v=GKTzKWjuhhI) — naran ratan | - |
-| 2026-12-04 | `discover_mix` | [East of Somewhere Else](https://music.youtube.com/watch?v=Cw5d_VTa6wA) — naran ratan | - |
 
 ---
 
@@ -69,9 +69,9 @@
 | **The Disco Biscuits** — 85h | `HOT` | `[#########-] 84.6/85h` | 23m |
 | **Foxy Shazam** — 25 tracks | `HOT` | `[#########-] 23/25` | 2 tracks |
 | **LA LOM** — 2h | `HOT` | `[#########-] 1.9/2h` | 9m |
-| **Jerry Garcia** — 75 tracks | `HOT` | `[########--] 71/75` | 4 tracks |
+| **Dorothy Ashby** — 25 tracks | `HOT` | `[########--] 21/25` | 4 tracks |
+| **Supertramp** — 150 plays | `HOT` | `[########--] 141/150` | 9 plays |
 | **Frankie Reyes** — 25 plays | `HOT` | `[########--] 21/25` | 4 plays |
-| **Norman Blake** — 500 plays | `HOT` | `[########--] 489/500` | 11 plays |
 | **Spiritual Antiseptic (Minty Fresh Confidence Mix) — Hallucinogen** — 10 plays | `DUSTY` | `[########--] 8/10` | 2 plays (91d idle) |
 | **One Toke Over the Line — Brewer & Shipley** — 20 plays | `TRACK` | `[########--] 18/20` | 2 plays |
 | **Lemurian** — 1h | `SMALL` | `[#########-] 52m/1h` | 8m |
@@ -83,7 +83,9 @@
 | Date | Type | Milestone |
 |---|---|---|
 | 2026-12-05 | `DISCOVERY` | **Discover Shelves** — 75 hits |
+| 2026-12-05 | `ARTIST` | **Air** — 25 plays |
 | 2026-12-05 | `RADAR` | **Daily Radar** — 10 picks spun |
+| 2026-12-05 | `ARTIST` | **Air** — 2 hours |
 | 2026-12-04 | `DISCOVERY` | **Discover Shelves** — 70 hits |
 | 2026-12-04 | `ALBUM` | **High Top Mountain — Sturgill Simpson** — 25 plays |
 | 2026-12-04 | `ARTIST` | **Railroad Earth** — 5 hours |
@@ -110,8 +112,6 @@
 | 2026-11-29 | `CATALOG` | **4,700** unique artists |
 | 2026-11-29 | `ALBUM` | **Nathaniel Rateliff & The Night Sweats — Nathaniel Rateliff & The Night Sweats** — 75 plays |
 | 2026-11-29 | `ARTIST` | **Justice** — 30 hours |
-| 2026-11-29 | `ARTIST` | **The Sweet Enoughs** — 25 plays |
-| 2026-11-29 | `ARTIST` | **ProleteR** — 25 plays |
 
 ---
 
@@ -119,9 +119,9 @@
 
 | Metric | Value | Date / Period |
 |---|---:|---|
-| Total Plays | 69,541 | Since 2024-01 |
-| Total Hours | 7,007.0h | Since 2024-01 |
-| Unique Artists | 4,748 | Since 2024-01 |
+| Total Plays | 69,563 | Since 2024-01 |
+| Total Hours | 7,008.4h | Since 2024-01 |
+| Unique Artists | 4,750 | Since 2024-01 |
 | Liked Songs | 363.5h | Since 2024-01 |
 | Longest Streak | 153 days | Ended 2026-09-22 |
 | Peak Day | 502 plays | 2024-08-20 |

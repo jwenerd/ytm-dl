@@ -2,8 +2,8 @@ meta:
   first_history_date: '2024-01-13'
   last_history_date: '2026-12-05'
   schema_version: 1
-  total_unlocked: 6650
-  updated_at: '2026-12-05T22:19:43.084896+00:00'
+  total_unlocked: 6652
+  updated_at: '2026-12-06T01:19:36.082448+00:00'
 records:
   longest_streak_days: 153
   longest_streak_end: '2026-09-22'
@@ -7083,6 +7083,18 @@ unlocked:
     date: '2026-04-29'
     entity: Air
     threshold: 1
+  artist:air:hours:2:
+    backfilled: false
+    category: artist_hours
+    date: '2026-12-05'
+    entity: Air
+    threshold: 2
+  artist:air:plays:25:
+    backfilled: false
+    category: artist_plays
+    date: '2026-12-05'
+    entity: Air
+    threshold: 25
   artist:aj lee & blue summit:hours:1:
     backfilled: true
     category: artist_hours
