@@ -2,7 +2,7 @@
 
 [<- README](README.md)
 
-`Updated: 2026-12-06` | `Plays: 69,575` | `Hours: 7,009.1h` | `Artists: 4,754` | `Liked: 363.5h` | `Unlocked: 6,654`
+`Updated: 2026-12-06` | `Plays: 69,581` | `Hours: 7,009.4h` | `Artists: 4,754` | `Liked: 363.5h` | `Unlocked: 6,654`
 
 ---
 
@@ -15,20 +15,20 @@
 | LA LOM | `SURGE` | 32 | 27 | 15.3x vs 90d |
 | The Sweet Enoughs | `SURGE` | 25 | 20 | 12.1x vs 90d |
 | ProleteR | `SURGE` | 24 | 20 | 12.5x vs 90d |
+| Omni Gardens | `SURGE` | 23 | 21 | 7.4x vs 90d |
 | The Country Gentlemen | `SURGE` | 17 | 17 | 9.0x vs 90d |
-| Omni Gardens | `SURGE` | 17 | 16 | 5.5x vs 90d |
 
 ### Album Binges & Taste Phases
 - `ALBUM` **A Cross The Universe** — Justice (17 plays, 17 tracks / 7d)
 - `ALBUM` **The Los Angeles League Of Musicians** — LA LOM (13 plays, 13 tracks / 7d)
 - `ALBUM` **The Virgin Suicides (Original Motion Picture Score)** — Air (13 plays, 13 tracks / 7d)
-- `PHASE` **Instrumental Hip-Hop** (9.1x baseline, 27 plays) · **Electro Swing** (8.8x baseline, 26 plays) · **Hip-Hop** (8.7x baseline, 28 plays) · **Dance-Punk** (8.4x baseline, 37 plays)
+- `PHASE` **New Age** (9.2x baseline, 51 plays) · **Instrumental Hip-Hop** (9.0x baseline, 27 plays) · **Electro Swing** (8.7x baseline, 26 plays) · **Hip-Hop** (8.6x baseline, 28 plays)
 
 ---
 
 ## Discovery & Radar Scoreboard
 
-`Tracking Since: 2026-11-29` | `Radar Hits: 11` | `Radar Likes: 0` | `Shelf Hits: 80` | `Hit Rate: 25.0%`
+`Tracking Since: 2026-11-29` | `Radar Hits: 11` | `Radar Likes: 0` | `Shelf Hits: 81` | `Hit Rate: 25.0%`
 
 ### Discovery Badges
 | Badge | Count | Latest | Trigger |
@@ -41,6 +41,7 @@
 |---|---|---|---|
 | 2026-12-06 | `discover_mix` | [Watering Plants](https://music.youtube.com/watch?v=KEHS2BNlDUI) — Omni Gardens | - |
 | 2026-12-06 | `albums_for_you` | [Moss King](https://music.youtube.com/browse/MPREb_p1wO86uLgtw) — Omni Gardens | - |
+| 2026-12-06 | `discover_mix` | [Hallway Rug](https://music.youtube.com/watch?v=p2gmCnaZCww) — Omni Gardens | - |
 | 2026-12-06 | `quick_picks` | [Cool Off](https://music.youtube.com/watch?v=pMKckP_zDWg) — Omni Gardens | - |
 | 2026-12-05 | `quick_picks` | [Summertime](https://music.youtube.com/watch?v=eZtgXdJ5Qc4) — Rosinha De Valença | - |
 | 2026-12-05 | `DAILY RADAR` | [Sonido Amazonico](https://music.youtube.com/browse/MPREb_9TTA29FOnOx) — Chicha Libre | Same-Day |
@@ -53,7 +54,6 @@
 | 2026-12-04 | `discover_mix` | [Vegetable Eater](https://music.youtube.com/watch?v=j4WqcqMhyeE) — naran ratan | - |
 | 2026-12-04 | `discover_mix` | [Trees etc.](https://music.youtube.com/watch?v=CmCHbdM2i6o) — naran ratan | - |
 | 2026-12-04 | `discover_mix` | [Rhapsody in Green](https://music.youtube.com/watch?v=VndbXaMdGYc) — Mort Garson | - |
-| 2026-12-04 | `discover_mix` | [Ouverture; Prologue](https://music.youtube.com/watch?v=027lboVg5DU) — naran ratan | - |
 
 ---
 
@@ -64,8 +64,8 @@
 | **Mississippi John Hurt** — 25 plays | `HOT` | `[#########-] 24/25` | 1 play |
 | **Fleetwood Mac** — 30h | `HOT` | `[#########-] 29.8/30h` | 15m |
 | **The Disco Biscuits** — 85h | `HOT` | `[#########-] 84.6/85h` | 23m |
+| **Omni Gardens** — 25 tracks | `HOT` | `[########--] 21/25` | 4 tracks |
 | **Foxy Shazam** — 25 tracks | `HOT` | `[#########-] 23/25` | 2 tracks |
-| **Dorothy Ashby** — 25 tracks | `HOT` | `[########--] 21/25` | 4 tracks |
 | **Supertramp** — 150 plays | `HOT` | `[########--] 141/150` | 9 plays |
 | **Spiritual Antiseptic (Minty Fresh Confidence Mix) — Hallucinogen** — 10 plays | `DUSTY` | `[########--] 8/10` | 2 plays (92d idle) |
 | **One Toke Over the Line — Brewer & Shipley** — 20 plays | `TRACK` | `[########--] 18/20` | 2 plays |
@@ -114,8 +114,8 @@
 
 | Metric | Value | Date / Period |
 |---|---:|---|
-| Total Plays | 69,575 | Since 2024-01 |
-| Total Hours | 7,009.1h | Since 2024-01 |
+| Total Plays | 69,581 | Since 2024-01 |
+| Total Hours | 7,009.4h | Since 2024-01 |
 | Unique Artists | 4,754 | Since 2024-01 |
 | Liked Songs | 363.5h | Since 2024-01 |
 | Longest Streak | 153 days | Ended 2026-09-22 |
