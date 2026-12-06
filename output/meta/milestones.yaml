@@ -1,9 +1,9 @@
 meta:
   first_history_date: '2024-01-13'
-  last_history_date: '2026-12-05'
+  last_history_date: '2026-12-06'
   schema_version: 1
-  total_unlocked: 6652
-  updated_at: '2026-12-06T01:19:36.082448+00:00'
+  total_unlocked: 6654
+  updated_at: '2026-12-06T19:19:37.728137+00:00'
 records:
   longest_streak_days: 153
   longest_streak_end: '2026-09-22'
@@ -19275,6 +19275,12 @@ unlocked:
     date: '2026-12-01'
     entity: Omni Gardens
     threshold: 1
+  artist:omni gardens:plays:25:
+    backfilled: false
+    category: artist_plays
+    date: '2026-12-06'
+    entity: Omni Gardens
+    threshold: 25
   artist:opiuo:hours:1:
     backfilled: true
     category: artist_hours
@@ -29553,6 +29559,12 @@ unlocked:
     date: '2026-12-05'
     entity: Discover Shelves
     threshold: 75
+  discovery:shelf_discoveries:80:
+    backfilled: false
+    category: shelf_discoveries
+    date: '2026-12-06'
+    entity: Discover Shelves
+    threshold: 80
   liked:hours:100:
     backfilled: true
     category: liked_hours

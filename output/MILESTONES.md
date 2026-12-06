@@ -2,49 +2,48 @@
 
 [<- README](README.md)
 
-`Updated: 2026-12-06` | `Plays: 69,573` | `Hours: 7,009.0h` | `Artists: 4,754` | `Liked: 363.5h` | `Unlocked: 6,652`
+`Updated: 2026-12-06` | `Plays: 69,575` | `Hours: 7,009.1h` | `Artists: 4,754` | `Liked: 363.5h` | `Unlocked: 6,654`
 
 ---
 
 ## Current Obsessions (14d)
 
-### Tracks on Repeat (7d)
-| Track | Artist | 7d Plays | Peak Day |
-|---|---|---:|---:|
-| [Marshmallow](https://music.youtube.com/watch?v=Mk5gfhXTlHA) | The Sweet Enoughs | 3 | 3 |
-
 ### Artist Signals (14d)
 | Artist | Type | 14d Plays | Tracks | Context |
 |---|---|---:|---:|---|
-| Justice | `SURGE` | 36 | 30 | 3.8x vs 90d |
+| Justice | `SURGE` | 36 | 30 | 3.9x vs 90d |
 | LA LOM | `SURGE` | 32 | 27 | 15.3x vs 90d |
 | The Sweet Enoughs | `SURGE` | 25 | 20 | 12.1x vs 90d |
 | ProleteR | `SURGE` | 24 | 20 | 12.5x vs 90d |
 | The Country Gentlemen | `SURGE` | 17 | 17 | 9.0x vs 90d |
-| Acid Pauli | `BREAKOUT` | 16 | 16 | First 30d |
+| Omni Gardens | `SURGE` | 17 | 16 | 5.5x vs 90d |
 
 ### Album Binges & Taste Phases
 - `ALBUM` **A Cross The Universe** — Justice (17 plays, 17 tracks / 7d)
-- `ALBUM` **Confusions** — L'Eclair (14 plays, 14 tracks / 7d)
-- `ALBUM` **Marshmallow** — The Sweet Enoughs (14 plays, 10 tracks / 7d)
-- `PHASE` **Instrumental Hip-Hop** (8.4x baseline, 27 plays) · **Electro Swing** (8.1x baseline, 26 plays) · **Dance-Punk** (7.9x baseline, 37 plays) · **Hip-Hop** (7.8x baseline, 28 plays)
+- `ALBUM` **The Los Angeles League Of Musicians** — LA LOM (13 plays, 13 tracks / 7d)
+- `ALBUM` **The Virgin Suicides (Original Motion Picture Score)** — Air (13 plays, 13 tracks / 7d)
+- `PHASE` **Instrumental Hip-Hop** (9.1x baseline, 27 plays) · **Electro Swing** (8.8x baseline, 26 plays) · **Hip-Hop** (8.7x baseline, 28 plays) · **Dance-Punk** (8.4x baseline, 37 plays)
 
 ---
 
 ## Discovery & Radar Scoreboard
 
-`Tracking Since: 2026-11-29` | `Radar Hits: 10` | `Radar Likes: 0` | `Shelf Hits: 77` | `Hit Rate: 22.7%`
+`Tracking Since: 2026-11-29` | `Radar Hits: 11` | `Radar Likes: 0` | `Shelf Hits: 80` | `Hit Rate: 25.0%`
 
 ### Discovery Badges
 | Badge | Count | Latest | Trigger |
 |---|---:|---|---|
-| `🎯 Same-Day Spin` | ×5 | 2026-12-05 | Sligo River Blues (Original Recording) — John Fahey |
+| `🎯 Same-Day Spin` | ×6 | 2026-12-05 | Sonido Amazonico — Chicha Libre |
 | `🕰️ Time Capsule` | ×1 | 2026-12-01 | Chase — Giorgio Moroder |
 
 ### Recent Recommendation Hits
 | Date | Source | Track | Notes |
 |---|---|---|---|
+| 2026-12-06 | `discover_mix` | [Watering Plants](https://music.youtube.com/watch?v=KEHS2BNlDUI) — Omni Gardens | - |
+| 2026-12-06 | `albums_for_you` | [Moss King](https://music.youtube.com/browse/MPREb_p1wO86uLgtw) — Omni Gardens | - |
+| 2026-12-06 | `quick_picks` | [Cool Off](https://music.youtube.com/watch?v=pMKckP_zDWg) — Omni Gardens | - |
 | 2026-12-05 | `quick_picks` | [Summertime](https://music.youtube.com/watch?v=eZtgXdJ5Qc4) — Rosinha De Valença | - |
+| 2026-12-05 | `DAILY RADAR` | [Sonido Amazonico](https://music.youtube.com/browse/MPREb_9TTA29FOnOx) — Chicha Libre | Same-Day |
 | 2026-12-05 | `DAILY RADAR` | [Sligo River Blues (Original Recording)](https://music.youtube.com/watch?v=2iO3Md4hrWU) — John Fahey | Same-Day |
 | 2026-12-05 | `discover_mix` | [Popcorn Andino](https://music.youtube.com/watch?v=mzsyCovCz0A) — Chicha Libre | - |
 | 2026-12-05 | `quick_picks` | [Owls](https://music.youtube.com/watch?v=BOA76zGFVpI) — Leo Kottke | - |
@@ -55,10 +54,6 @@
 | 2026-12-04 | `discover_mix` | [Trees etc.](https://music.youtube.com/watch?v=CmCHbdM2i6o) — naran ratan | - |
 | 2026-12-04 | `discover_mix` | [Rhapsody in Green](https://music.youtube.com/watch?v=VndbXaMdGYc) — Mort Garson | - |
 | 2026-12-04 | `discover_mix` | [Ouverture; Prologue](https://music.youtube.com/watch?v=027lboVg5DU) — naran ratan | - |
-| 2026-12-04 | `discover_mix` | [Music to Soothe the Savage Snake Plant](https://music.youtube.com/watch?v=omyDZ5-Lbxo) — Mort Garson | - |
-| 2026-12-04 | `discover_mix` | [Jam for Bwengo](https://music.youtube.com/watch?v=3uM-uq5qBBA) — naran ratan | - |
-| 2026-12-04 | `discover_mix` | [Good Idea](https://music.youtube.com/watch?v=kbkz88u_G4Q) — naran ratan | - |
-| 2026-12-04 | `discover_mix` | [Geodesic Dome I](https://music.youtube.com/watch?v=bZUJXZGPGcw) — naran ratan | - |
 
 ---
 
@@ -72,7 +67,7 @@
 | **Foxy Shazam** — 25 tracks | `HOT` | `[#########-] 23/25` | 2 tracks |
 | **Dorothy Ashby** — 25 tracks | `HOT` | `[########--] 21/25` | 4 tracks |
 | **Supertramp** — 150 plays | `HOT` | `[########--] 141/150` | 9 plays |
-| **Spiritual Antiseptic (Minty Fresh Confidence Mix) — Hallucinogen** — 10 plays | `DUSTY` | `[########--] 8/10` | 2 plays (91d idle) |
+| **Spiritual Antiseptic (Minty Fresh Confidence Mix) — Hallucinogen** — 10 plays | `DUSTY` | `[########--] 8/10` | 2 plays (92d idle) |
 | **One Toke Over the Line — Brewer & Shipley** — 20 plays | `TRACK` | `[########--] 18/20` | 2 plays |
 | **Lemurian** — 1h | `SMALL` | `[#########-] 52m/1h` | 8m |
 
@@ -82,6 +77,8 @@
 
 | Date | Type | Milestone |
 |---|---|---|
+| 2026-12-06 | `DISCOVERY` | **Discover Shelves** — 80 hits |
+| 2026-12-06 | `ARTIST` | **Omni Gardens** — 25 plays |
 | 2026-12-05 | `DISCOVERY` | **Discover Shelves** — 75 hits |
 | 2026-12-05 | `ARTIST` | **Air** — 25 plays |
 | 2026-12-05 | `RADAR` | **Daily Radar** — 10 picks spun |
@@ -110,8 +107,6 @@
 | 2026-11-30 | `ARTIST` | **The Hollies** — 25 plays |
 | 2026-11-30 | `ALBUM` | **The Album — ABBA** — 25 plays |
 | 2026-11-29 | `CATALOG` | **4,700** unique artists |
-| 2026-11-29 | `ALBUM` | **Nathaniel Rateliff & The Night Sweats — Nathaniel Rateliff & The Night Sweats** — 75 plays |
-| 2026-11-29 | `ARTIST` | **Justice** — 30 hours |
 
 ---
 
@@ -119,8 +114,8 @@
 
 | Metric | Value | Date / Period |
 |---|---:|---|
-| Total Plays | 69,573 | Since 2024-01 |
-| Total Hours | 7,009.0h | Since 2024-01 |
+| Total Plays | 69,575 | Since 2024-01 |
+| Total Hours | 7,009.1h | Since 2024-01 |
 | Unique Artists | 4,754 | Since 2024-01 |
 | Liked Songs | 363.5h | Since 2024-01 |
 | Longest Streak | 153 days | Ended 2026-09-22 |
