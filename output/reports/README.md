@@ -105,6 +105,7 @@ Automated crate-digger listening logs, resurfaced gems, and rolling radar picks 
 
 | Period | Report Link |
 | :--- | :--- |
+| 2026-W49 | [2026-W49](archive/weekly/2026/2026-W49.md) |
 | 2026-W48 | [2026-W48](archive/weekly/2026/2026-W48.md) |
 | 2026-W47 | [2026-W47](archive/weekly/2026/2026-W47.md) |
 | 2026-W46 | [2026-W46](archive/weekly/2026/2026-W46.md) |

@@ -1,30 +1,30 @@
-# Weekly Crate Digest: 2026-W48 (Nov 23 - Nov 30)
+# Weekly Crate Digest: 2026-W49 (Nov 30 - Dec 07)
 *Recorded via ytm-dl | Crate-Digger Weekly*
 
-- **Stats**: 337 plays · 23h 29m · 180 artists · 69 new artists
+- **Stats**: 273 plays · 17h 34m · 127 artists · 41 new artists
 
-**The Spin:** French electro-clash, Melbourne lounge-funk, and Tokyo bluegrass collide across twenty-three hours of gloriously restless crate-digging.
+**The Spin:** East L.A. cumbia-surf grooves collided with botanical Moog synth, Japanese ambient, and cosmic-country Byrds lineage across seventeen rich hours.
 
-The Sweet Enoughs anchored the counter all week, turning the shop into a sun-drenched poolside lounge with *Marshmallow* on repeat. From there, you swerved hard—slamming into Justice's distorted *Cross* era, tripping through Acid Pauli's nocturnal electronics, and landing in 1970s bluegrass with The Country Gentlemen. Toss in 69 first-time artists and a sudden Nu Jazz and Trip Hop itch, and this was a week built for wide-open ears.
+LA LOM’s reverb-drenched guitar and percussion anchored the counter all week, while Omni Gardens, naran ratan, and Mort Garson turned the back room into a lush greenhouse of warm synthesizers. By the weekend, Justice’s French-touch crunch and a deep Laurel Canyon country-rock detour kept the needles jumping without ever losing the thread.
 
 ## On the Turntable
-- **Heavy Rotation:** The Sweet Enoughs (25) · Proleter (19) · Justice (18) · The Country Gentlemen (17) · Acid Pauli (15) · L'Eclair (14)
-- **First-Time Spins:** L'Eclair, Martial Solal, Spiritualized, Rykard, and Swing'it.
-- **Fresh Likes:** **[Lena's Song](https://music.youtube.com/watch?v=En1RmwFMKQs)** — The Sweet Enoughs · **[Lakebridge](https://music.youtube.com/watch?v=kTnNdHX3Vd4)** — Okonski · **[He Will Set Your Fields On Fire (Live)](https://music.youtube.com/watch?v=ekINmAXNyaM)** — The Country Gentlemen · **[Leaves Hang](https://music.youtube.com/watch?v=FvUwONVhif0)** — Ivan the Tolerable
+- **Heavy Rotation:** LA LOM (32) · Omni Gardens (20) · Justice (18) · Air (13) · naran ratan (11) · Mort Garson (10)
+- **First-Time Spins:** Susumu Yokota, Gene Clark, Dillard & Clark, Terry Reid, Emitt Rhodes
+- **Fresh Likes:** **['72 Monte Carlo](https://music.youtube.com/watch?v=-lBuSqH8VrU)** — LA LOM · **[Juana La Cubana](https://music.youtube.com/watch?v=C--s8HrpJtw)** — LA LOM · **[CREEK](https://music.youtube.com/watch?v=aFIu8nSU-c4)** — Hiroshi Yoshimura · **[Tube](https://music.youtube.com/watch?v=_M6kb28XNTo)** — Phish
 
-> **🔗 Lineage & Personnel:** The Sweet Enoughs' Paul Bender moonlights as the bassist for Melbourne's Hiatus Kaiyote, explaining why *Marshmallow* glides with such elastic, neo-soul pocket. Pair that with Colemine Records' Okonski—featuring Durand Jones & The Indications' Aaron Frazer on drums—and you've got a transatlantic web of modern analog soul.
+> **🔗 Lineage & Personnel:** First-time spins for Gene Clark and Dillard & Clark lock right into The Flying Burrito Brothers. After leaving The Byrds, Clark cut 1968's *The Fantastic Expedition of Dillard & Clark* with bluegrass banjoist Doug Dillard, while Gram Parsons and Chris Hillman spun off into the Burrito Brothers' country-rock milestone *The Gilded Palace of Sin* a year later.
 
-> **⚡ Double-Take / Hard Left Turn:** You pulled a classic crate-digger's A/B test on "The World Is Waiting for the Sunrise," pitting Chet Atkins and Les Paul's crisp Nashville picking against Django Reinhardt and Stéphane Grappelli's 1949 Rome swing. Meanwhile, Justice's 2007 *Cross* singles stormed back to shatter the lounge haze.
+> **🎯 Radar Hit / Discovery:** Daily Radar went 12-for-51 (23.5%) this week alongside 84 shelf hits, racking up `Same-Day Spin ×7`—including LA LOM's *Alvarado*, Hiroshi Yoshimura's *Green (SFX Version)*, and Susumu Yokota's *Tobiume*. Giorgio Moroder's *Chase* also triggered a `Time Capsule ×1` badge on December 1.
 
-> **🏅 Milestones & Obsessions:** Justice crossed 400 plays and 30 lifetime hours this week, while your library cracked 4,700 artists. You also rode an 8.4x surge on The Country Gentlemen's *Live In Japan*, an Acid Pauli breakout, and 25 discover-shelf hits like Martial Solal's *À bout de souffle*.
+> **🏅 Milestones & Obsessions:** Your library officially crossed 7,000 catalog hours on December 3, while The Tony Rice Unit's *Manzanita* hit 50 plays and both Omni Gardens and Air topped 25. LA LOM surged 14.4x over your 90-day baseline, flanked by full-album binges on L'Eclair's *Confusions* and The Sweet Enoughs' *Marshmallow*.
 
 ## Radar Picks
-- **[Footin' It](https://music.youtube.com/watch?v=P3TjJby083g)** — George Benson — *Crisp, pre-pop 1970s jazz-guitar strutting with Benson's thumb-picked lines locking right into the pocket. It bridges your Django/Les Paul showdown and Hiroshi Suzuki's "Shrimp Dance."*
-- **[Fallen King](https://music.youtube.com/watch?v=-gaGJWuExjo)** — ProleteR — *Dusty French electro-swing and boom-bap built on crackling jazz horn chops and swung snare snaps. With ProleteR at #2 in your heavy rotation, this is an instant shelf pull.*
-- **[Mokuba](https://music.youtube.com/watch?v=DewBbbmghag)** — Misha Panfilov, Tomo Katsurada — *Estonian library-funk meets Kikagaku Moyo's former frontman on a hazy, analog-drenched psych-groove collaboration. It hits the exact same sweet spot as your L'Eclair and Sweet Enoughs binges.*
-- **[Slow Down, Buddy](https://music.youtube.com/watch?v=R15j88SO_hU)** — Jerry Paper — *Wonky, synth-warped bedroom funk out of Los Angeles on Stones Throw Records. Its off-kilter Rhodes chords and wry bounce belong right next to Okonski.*
+- **[Ode to an African Violet](https://music.youtube.com/watch?v=o-KDr3a3-FU)** — Mort Garson — *Bubbling, tender 1976 Moog melodies from Garson's cult botanical LP *Mother Earth's Plantasia*. It's the direct analog ancestor to the leafy, meditative synth world of Omni Gardens and naran ratan.*
+- **[Umbra](https://music.youtube.com/watch?v=GkW-WpU_35Q)** — Opez — *Italian duo serving shadowy, spaghetti-western surf guitar over dusty downtempo percussion. Drops seamlessly between LA LOM's nocturnal cumbia instrumentals and L'Eclair's hypnotic groove.*
+- **[L'Ancienne](https://music.youtube.com/watch?v=MRKvA3PY9RE)** — DjRUM — *UK producer weaving intricate acoustic piano, cello, and crisp breakbeats into cinematic electronica. Bridges your Susumu Yokota ambient streak with Justice's heavier rhythmic pulse.*
+- **[Risin' Sun Blues](https://music.youtube.com/watch?v=x4BXmi-JjWQ)** — Doc Watson — *Crisp, unadorned flatpicking and weathered Carolina baritone from an acoustic giant. Essential roots listening right alongside your *Manzanita* milestone and Dillard & Clark discoveries.*
 
 ## Deep Cuts & Long Spins
-- **Liked & Forgotten:** **[The Carter Family No Depression In Heaven](https://music.youtube.com/watch?v=3mtVnACg53Y)** — The Carter Family — *You liked this 1936 Appalachian gospel standard in May 2025 and haven't spun it since September. With The Country Gentlemen surging, it's time to revisit the root.*
-- **Full Album:** **[Polymood](https://music.youtube.com/browse/MPREb_OSP29L5YezQ)** — L'Eclair — *Geneva's instrumental groove-merchants stretch out on this 2018 Bongo Joe LP of krautrock-inflected library funk. Spin it front-to-back and let the clavinet and motorik drums carry the room.*
-- **Long Spin:** **[Mountain Jam (Theme From “First There Is A Mountain”) (Live At The Fillmore East, March 12 & 13, 1971)](https://music.youtube.com/watch?v=-6kWvdgbkoM)** — The Allman Brothers Band — *Thirty-three minutes of Duane Allman and Dickey Betts weaving twin-guitar telepathy over a relentless Fillmore East rhythm section. It's the ultimate late-night counterweight to your Octave Cat live-tape obsession.*
+- **Liked & Forgotten:** **[The Carter Family No Depression In Heaven](https://music.youtube.com/watch?v=3mtVnACg53Y)** — The Carter Family — *Liked back on May 2, 2025 and untouched since September 11, this 1936 gospel-country standard is the bedrock beneath your cosmic-country binge. Give it a spin after The Flying Burrito Brothers.*
+- **Full Album:** **[Maze Of Sounds (feat. The Soul Surfers)](https://music.youtube.com/browse/MPREb_PotzwBKsifC)** — Janko Nilovic — *Library-music legend Nilovic teams with Russian funk outfit The Soul Surfers for brassy, cinematic grooves. Front-to-back gold if you're still riding Surprise Chef and LA LOM.*
+- **Long Spin:** **[Watermusic II](https://music.youtube.com/watch?v=iubgXSsc_jU)** — William Basinski — *An unbroken hour of shimmering, slowly decaying tape loops that feel like floating in warm currents. Ideal late-night decompression after Hiroshi Yoshimura's *Green*.*
