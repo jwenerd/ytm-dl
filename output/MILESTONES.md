@@ -2,7 +2,7 @@
 
 [<- README](README.md)
 
-`Updated: 2026-12-07` | `Plays: 69,581` | `Hours: 7,009.4h` | `Artists: 4,754` | `Liked: 363.5h` | `Unlocked: 6,654`
+`Updated: 2026-12-07` | `Plays: 69,592` | `Hours: 7,010.1h` | `Artists: 4,756` | `Liked: 363.5h` | `Unlocked: 6,654`
 
 ---
 
@@ -22,26 +22,30 @@
 - `ALBUM` **A Cross The Universe** — Justice (17 plays, 17 tracks / 7d)
 - `ALBUM` **The Los Angeles League Of Musicians** — LA LOM (13 plays, 13 tracks / 7d)
 - `ALBUM` **The Virgin Suicides (Original Motion Picture Score)** — Air (13 plays, 13 tracks / 7d)
-- `PHASE` **New Age** (9.2x baseline, 51 plays) · **Instrumental Hip-Hop** (9.0x baseline, 27 plays) · **Electro Swing** (8.7x baseline, 26 plays) · **Hip-Hop** (8.6x baseline, 28 plays)
+- `PHASE` **New Age** (9.1x baseline, 51 plays) · **Instrumental Hip-Hop** (8.9x baseline, 27 plays) · **Electro Swing** (8.5x baseline, 26 plays) · **Hip-Hop** (8.4x baseline, 28 plays)
 
 ---
 
 ## Discovery & Radar Scoreboard
 
-`Tracking Since: 2026-11-29` | `Radar Hits: 11` | `Radar Likes: 0` | `Shelf Hits: 81` | `Hit Rate: 22.0%`
+`Tracking Since: 2026-11-29` | `Radar Hits: 12` | `Radar Likes: 0` | `Shelf Hits: 84` | `Hit Rate: 23.5%`
 
 ### Discovery Badges
 | Badge | Count | Latest | Trigger |
 |---|---:|---|---|
-| `🎯 Same-Day Spin` | ×6 | 2026-12-05 | Sonido Amazonico — Chicha Libre |
+| `🎯 Same-Day Spin` | ×7 | 2026-12-06 | To Love Somebody — The Flying Burrito Brothers |
 | `🕰️ Time Capsule` | ×1 | 2026-12-01 | Chase — Giorgio Moroder |
 
 ### Recent Recommendation Hits
 | Date | Source | Track | Notes |
 |---|---|---|---|
 | 2026-12-06 | `discover_mix` | [Watering Plants](https://music.youtube.com/watch?v=KEHS2BNlDUI) — Omni Gardens | - |
+| 2026-12-06 | `DAILY RADAR` | [To Love Somebody](https://music.youtube.com/watch?v=270pzwk5QbE) — The Flying Burrito Brothers | Same-Day |
+| 2026-12-06 | `discover_mix` | [Still Feeling Blue (2002 Remaster)](https://music.youtube.com/watch?v=zmu6jygpD00) — Gram Parsons | - |
 | 2026-12-06 | `albums_for_you` | [Moss King](https://music.youtube.com/browse/MPREb_p1wO86uLgtw) — Omni Gardens | - |
+| 2026-12-06 | `discover_mix` | [Just Can't Be](https://music.youtube.com/watch?v=YiCFgBAvLWw) — The Flying Burrito Brothers | - |
 | 2026-12-06 | `discover_mix` | [Hallway Rug](https://music.youtube.com/watch?v=p2gmCnaZCww) — Omni Gardens | - |
+| 2026-12-06 | `discover_mix` | [Don't You Lie To Me](https://music.youtube.com/watch?v=KWvI_LsCKKs) — Blind Snooks Eaglin | - |
 | 2026-12-06 | `quick_picks` | [Cool Off](https://music.youtube.com/watch?v=pMKckP_zDWg) — Omni Gardens | - |
 | 2026-12-05 | `quick_picks` | [Summertime](https://music.youtube.com/watch?v=eZtgXdJ5Qc4) — Rosinha De Valença | - |
 | 2026-12-05 | `DAILY RADAR` | [Sonido Amazonico](https://music.youtube.com/browse/MPREb_9TTA29FOnOx) — Chicha Libre | Same-Day |
@@ -50,10 +54,6 @@
 | 2026-12-05 | `quick_picks` | [Owls](https://music.youtube.com/watch?v=BOA76zGFVpI) — Leo Kottke | - |
 | 2026-12-05 | `discover_mix` | [Days Have Gone By](https://music.youtube.com/watch?v=Xb_fD_iS-58) — John Fahey | - |
 | 2026-12-05 | `discover_mix` | [Dark Moon](https://music.youtube.com/watch?v=5qeUEuWYGxA) — Okonski | - |
-| 2026-12-05 | `discover_mix` | [Betty and Dupree](https://music.youtube.com/watch?v=nj_Pa8EqyeU) — Tia Blake | - |
-| 2026-12-04 | `discover_mix` | [Vegetable Eater](https://music.youtube.com/watch?v=j4WqcqMhyeE) — naran ratan | - |
-| 2026-12-04 | `discover_mix` | [Trees etc.](https://music.youtube.com/watch?v=CmCHbdM2i6o) — naran ratan | - |
-| 2026-12-04 | `discover_mix` | [Rhapsody in Green](https://music.youtube.com/watch?v=VndbXaMdGYc) — Mort Garson | - |
 
 ---
 
@@ -61,12 +61,12 @@
 
 | Target | Tag | Progress | Remaining |
 |---|---|---|---:|
+| **Fleetwood Mac** — 30h | `HOT` | `[#########-] 29.8/30h` | 12m |
+| **Jerry Garcia** — 75 tracks | `HOT` | `[#########-] 73/75` | 2 tracks |
 | **Mississippi John Hurt** — 25 plays | `HOT` | `[#########-] 24/25` | 1 play |
-| **Fleetwood Mac** — 30h | `HOT` | `[#########-] 29.8/30h` | 15m |
 | **The Disco Biscuits** — 85h | `HOT` | `[#########-] 84.6/85h` | 23m |
 | **Omni Gardens** — 25 tracks | `HOT` | `[########--] 21/25` | 4 tracks |
-| **Foxy Shazam** — 25 tracks | `HOT` | `[#########-] 23/25` | 2 tracks |
-| **Supertramp** — 150 plays | `HOT` | `[########--] 141/150` | 9 plays |
+| **Discover Shelves** — 85 hits | `HOT` | `[########--] 84/85` | 1 hit |
 | **Spiritual Antiseptic (Minty Fresh Confidence Mix) — Hallucinogen** — 10 plays | `DUSTY` | `[########--] 8/10` | 2 plays (92d idle) |
 | **One Toke Over the Line — Brewer & Shipley** — 20 plays | `TRACK` | `[########--] 18/20` | 2 plays |
 | **Lemurian** — 1h | `SMALL` | `[#########-] 52m/1h` | 8m |
@@ -114,9 +114,9 @@
 
 | Metric | Value | Date / Period |
 |---|---:|---|
-| Total Plays | 69,581 | Since 2024-01 |
-| Total Hours | 7,009.4h | Since 2024-01 |
-| Unique Artists | 4,754 | Since 2024-01 |
+| Total Plays | 69,592 | Since 2024-01 |
+| Total Hours | 7,010.1h | Since 2024-01 |
+| Unique Artists | 4,756 | Since 2024-01 |
 | Liked Songs | 363.5h | Since 2024-01 |
 | Longest Streak | 153 days | Ended 2026-09-22 |
 | Peak Day | 502 plays | 2024-08-20 |
