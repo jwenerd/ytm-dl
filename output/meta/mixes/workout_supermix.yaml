@@ -3,12 +3,12 @@ mood_chip: Workout
 playlist_id: RDTMAK5uy_lYASLyO2RK1XMAg1Och0EWW1biH_JFTNk
 description: Push yourself with this mix of upbeat songs that span all your tastes.
   Always updating.
-featured_artists: Polo & Pan, Kingdom Molongi, Daft Punk, Justice
+featured_artists: RIMON, Gesaffelstein, Peaches, KREAM
 author: YouTube Music
 year: '2026'
-total_unique_tracks: 4561
-new_tracks_latest_run: 62
+total_unique_tracks: 4591
+new_tracks_latest_run: 30
 latest_batch_size: 500
 first_captured: '2026-11-29T08:35:13Z'
-last_updated: '2026-12-06T07:19:29Z'
-run_id: gh-7213
+last_updated: '2026-12-07T07:19:31Z'
+run_id: gh-7222

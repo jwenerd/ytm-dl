@@ -1,7 +1,7 @@
 daily:
-  archive_file: reports/archive/daily/2026/2026-12-05.md
-  last_generated_at: '2026-12-06T07:19:50.837408+00:00'
-  last_period: '2026-12-05'
+  archive_file: reports/archive/daily/2026/2026-12-06.md
+  last_generated_at: '2026-12-07T07:19:47.434678+00:00'
+  last_period: '2026-12-06'
   live_file: reports/daily.md
 monthly:
   archive_file: reports/archive/monthly/2026/2026-11.md
@@ -10,69 +10,65 @@ monthly:
   live_file: reports/monthly.md
 playlist:
   daily_radar_id: PLd8VL-RVFUnw
-  description: "Why not spin \"L'Ancienne\" by DjRUM? UK bass craftsman Felix Manuel
-    weaves crisp breakbeats with cello and jazz piano on Houndstooth. Bridges today\u2019s
-    Justice synth weight and acoustic textures. (10 Radar hits \xB7 2026-12-05)"
+  description: "Why not spin \"Ode to an African Violet\" by Mort Garson? Warm 1976
+    Moog melodies written literally for houseplants, bubbling with analog charm. It's
+    the exact 1970s soil Omni Gardens grew out of. (11 Radar hits \xB7 2026-12-06)"
   last_period_ids:
-  - MRKvA3PY9RE
-  - 35ZI2pR5spw
-  - SFab0BHgkSo
-  - x81du4NMHZ0
-  track_count: 43
-  updated_period: '2026-12-05'
+  - o-KDr3a3-FU
+  - 5OfrPrZZDzg
+  - 270pzwk5QbE
+  - i2JxwZT3FG0
+  track_count: 46
+  updated_period: '2026-12-06'
   url: https://music.youtube.com/playlist?list=PLd8VL-RVFUnw
   video_ids:
-  - MRKvA3PY9RE
-  - 35ZI2pR5spw
-  - SFab0BHgkSo
-  - x81du4NMHZ0
+  - o-KDr3a3-FU
+  - 5OfrPrZZDzg
+  - 270pzwk5QbE
+  - i2JxwZT3FG0
   - 3RROa0Qmcfc
   - LuzL8AL9t_g
   - J30bzqM4kCg
-  - eu6rBUu5-SA
-  - _aXxqdO3XfQ
-  - 8Mxfk7YAPvk
-  - ADSYbRZM38k
-  - RNih0gEKoMw
-  - 4wjtS0ObJcI
-  - 47S3ih06g9c
-  - vtj419ogV2k
-  - OeucVztLMh0
-  - 0JbGyw9dlhc
-  - 6NeRnJMgAPI
-  - XuuL0rvMxOM
-  - cHm_zL4azWU
-  - shOfu810phM
-  - dpPLIx2PhHI
-  - OiKuW3xXwmA
-  - -UGbOqadHb0
-  - 4NclXNcCTqM
-  - P3TjJby083g
-  - i2JxwZT3FG0
-  - E6EtluMrdU4
-  - 9Zyr0IDaRXQ
-  - Mnf1yfYOwUE
-  - mpW3C_k0WMY
-  - iE8QKeonQcM
-  - DewBbbmghag
-  - Sz0FxOZk_L4
-  - 3NFqqUoh3BI
-  - OYLzeNue1D8
-  - 2iO3Md4hrWU
-  - AGFeW3HOjZE
   - GkW-WpU_35Q
+  - AGFeW3HOjZE
+  - 2iO3Md4hrWU
+  - OYLzeNue1D8
+  - 3NFqqUoh3BI
+  - Sz0FxOZk_L4
+  - DewBbbmghag
+  - iE8QKeonQcM
+  - mpW3C_k0WMY
+  - Mnf1yfYOwUE
+  - 9Zyr0IDaRXQ
+  - E6EtluMrdU4
+  - P3TjJby083g
+  - 4NclXNcCTqM
+  - -UGbOqadHb0
+  - OiKuW3xXwmA
+  - dpPLIx2PhHI
+  - shOfu810phM
+  - cHm_zL4azWU
+  - XuuL0rvMxOM
+  - 6NeRnJMgAPI
+  - 0JbGyw9dlhc
+  - OeucVztLMh0
+  - vtj419ogV2k
+  - 47S3ih06g9c
+  - 4wjtS0ObJcI
+  - RNih0gEKoMw
+  - ADSYbRZM38k
+  - 8Mxfk7YAPvk
+  - _aXxqdO3XfQ
+  - eu6rBUu5-SA
+  - x81du4NMHZ0
+  - SFab0BHgkSo
+  - 35ZI2pR5spw
+  - MRKvA3PY9RE
   - 3mtQG05jwWY
   - 3mtVnACg53Y
   - T-cmm5yZ2fg
   - IpE6OcvAsVk
 recent_radar_by_period:
-  '2026-11-29':
-  - DewBbbmghag
-  - -gaGJWuExjo
-  - iE8QKeonQcM
-  - mpW3C_k0WMY
-  - MPREb_OSP29L5YezQ
-  - SHhnx58nEms
   '2026-11-30':
   - vtj419ogV2k
   - OeucVztLMh0
@@ -115,7 +111,20 @@ recent_radar_by_period:
   - x81du4NMHZ0
   - MPREb_9TTA29FOnOx
   - iqjKyqO_6ig
+  '2026-12-06':
+  - o-KDr3a3-FU
+  - 5OfrPrZZDzg
+  - 270pzwk5QbE
+  - i2JxwZT3FG0
+  - MPREb_PotzwBKsifC
+  - iubgXSsc_jU
 recent_radar_ids:
+- o-KDr3a3-FU
+- 5OfrPrZZDzg
+- 270pzwk5QbE
+- i2JxwZT3FG0
+- MPREb_PotzwBKsifC
+- iubgXSsc_jU
 - MRKvA3PY9RE
 - 35ZI2pR5spw
 - SFab0BHgkSo
@@ -152,12 +161,6 @@ recent_radar_ids:
 - IpE6OcvAsVk
 - MPREb_Rl9FQqAwMbw
 - -6kWvdgbkoM
-- DewBbbmghag
-- -gaGJWuExjo
-- iE8QKeonQcM
-- mpW3C_k0WMY
-- MPREb_OSP29L5YezQ
-- SHhnx58nEms
 weekly:
   archive_file: reports/archive/weekly/2026/2026-W48.md
   last_generated_at: '2026-11-30T13:19:22.143207+00:00'

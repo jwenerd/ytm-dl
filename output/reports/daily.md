@@ -1,30 +1,29 @@
-# Daily Listening Log: 2026-12-05
+# Daily Listening Log: 2026-12-06
 *Recorded via ytm-dl | Crate-Digger Daily*
 
 **[▶ Play Rolling Daily Radar Playlist](https://music.youtube.com/playlist?list=PLd8VL-RVFUnw)**
 
-- **Stats**: 65 plays · 4h 23m · 32 artists · 7 new artists
+- **Stats**: 8 plays · 26m · 1 artists · 0 new artists
 
-**The Spin:** Parisian electro-funk and Versailles synth-pop collided head-on with Laurel Canyon country-rock and Takoma acoustic fingerpicking.
+**The Spin:** One uninterrupted 26-minute drift through Omni Gardens' botanical synth miniatures, turning Sunday into a quiet, sun-drenched greenhouse.
 
-Justice and Air owned nearly half the afternoon, locking the shop into French-touch overdrive. Then the crate swung west into dusty Bakersfield twang, Byrds-adjacent harmonies, and front-porch acoustic blues, with 19 live tracks keeping the room breathing.
+Today's turntable never needed a second sleeve. You locked into eight straight cuts from Steve Rosborough's Omni Gardens, letting gentle arpeggios, soft-focus pads, and titles like "Watering Plants" and "Golden Pothos" unspool like a single meditative side of tape.
 
 ## On the Turntable
-- **Heavy Rotation:** Justice (18) · Air (13) · John Fahey (3) · The Flying Burrito Brothers (2) · The Disco Biscuits (2) · LA LOM (2)
-- **First-Time Spins:** Dillard & Clark · Buck Owens · Emitt Rhodes · Gene Clark · Leo Kottke
+- **Heavy Rotation:** Omni Gardens (8).
 
-> **🔗 Lineage & Personnel:** Gene Clark’s post-Byrds arc anchored the country-rock detour: you hit Clark’s *No Other*, his bluegrass-cosmic duo Dillard & Clark, and Gram Parsons’s Flying Burrito Brothers. Meanwhile, Takoma Records founder John Fahey crossed paths with labelmate Leo Kottke in a fingerpicking clinic.
+> **🔗 Lineage & Personnel:** Omni Gardens is the solo project of Minneapolis/Portland synth explorer Steve Rosborough, founder of the Moon Glyph tape label. *Moss King* sits right in the lineage of Mort Garson's *Plantasia* and Hiroshi Yoshimura's *Green*—both of which you've been spinning all week.
 
-> **🎯 Radar Hit / Discovery:** You snagged **[Sligo River Blues (Original Recording)](https://music.youtube.com/watch?v=2iO3Md4hrWU)** — John Fahey straight off Daily Radar for your fifth Same-Day Spin badge. Six Discover Shelf hits—including Chicha Libre and Tia Blake—pushed your shelf tally past 75 at a 26.3% radar hit rate.
+> **🎯 Radar Hit / Discovery:** Four of today's eight plays—*Moss King*, "Watering Plants," "Hallway Rug," and "Cool Off"—were shelf discoveries finally blooming from Discover Mix, Albums for You, and Quick Picks. Meanwhile, your Daily Radar sits at a crisp 25.0% hit rate.
 
-> **🏅 Milestones & Obsessions:** Air’s 13-track run pushed them past both 25 career plays and 2 listening hours, riding shotgun with Justice’s 18-play anchor. Daily Radar also notched its 10th total play today.
+> **🏅 Milestones & Obsessions:** Double milestone day behind the counter: Omni Gardens just crossed 25 lifetime plays, and your Discover Shelves milestone ticked past 80 to hit 81 total shelf discoveries.
 
 ## Today's Radar
-- **[L'Ancienne](https://music.youtube.com/watch?v=MRKvA3PY9RE)** — DjRUM — *UK bass craftsman Felix Manuel weaves crisp breakbeats with cello and jazz piano on Houndstooth. Bridges today’s Justice synth weight and acoustic textures.*
-- **[New York Herald Tribune (Bande originale du film "À bout de souffle")](https://music.youtube.com/watch?v=35ZI2pR5spw)** — Martial Solal — *Brisk 1960 Parisian New Wave jazz-noir piano straight from Godard’s Breathless. Keeps your French-cinema mood rolling right out of Air’s orbit.*
-- **[Lead Pencil Blues](https://music.youtube.com/watch?v=SFab0BHgkSo)** — Johnnie Temple — *1930s Chicago-Mississippi hokum blues driven by snappy guitar and dry wit. Pairs naturally with Mississippi John Hurt and Fahey’s folk-blues crate.*
+- **[Ode to an African Violet](https://music.youtube.com/watch?v=o-KDr3a3-FU)** — Mort Garson — *Warm 1976 Moog melodies written literally for houseplants, bubbling with analog charm. It's the exact 1970s soil Omni Gardens grew out of.*
+- **[You'd Be Nice To Come Home To](https://music.youtube.com/watch?v=5OfrPrZZDzg)** — Paul Desmond — *Dry-martini alto sax phrasing and featherlight cool-jazz swing on a Cole Porter classic. A crisp acoustic palate cleanser after today's synth haze.*
+- **[To Love Somebody](https://music.youtube.com/watch?v=270pzwk5QbE)** — The Flying Burrito Brothers — *Weeping pedal steel and Gram Parsons-era cosmic-country ache transform the Bee Gees ballad. Pure golden-hour grit when you're ready for guitars.*
 
 ## Deep Cuts & Long Spins
-- **Liked & Forgotten:** **[Mountain Dew](https://music.youtube.com/watch?v=x81du4NMHZ0)** — The Stanley Brothers — *Liked back on 2025-04-22 and untouched since September, this high-lonesome bluegrass romp connects Dillard & Clark’s banjo roots straight back to Appalachia.*
-- **Full Album:** **[Sonido Amazonico](https://music.youtube.com/browse/MPREb_9TTA29FOnOx)** — Chicha Libre — *Brooklyn’s Franco-Peruvian psych-cumbia crew pairs surf organ with Amazonian rhythms, expanding nicely on today’s "Popcorn Andino" and LA LOM spins.*
-- **Long Spin:** **[Dubby Electronica, Deep Bass Dubstep Mix [Vinyl Studio Session] with Succubass](https://music.youtube.com/watch?v=iqjKyqO_6ig)** — Humano Studios — *An all-vinyl deep-bass studio session built for late-night headphones once Justice’s stadium electro winds down.*
+- **Liked & Forgotten:** **[Satellite Friend - "Shameful Joy" live at CAKO Studios](https://music.youtube.com/watch?v=i2JxwZT3FG0)** — Satellite Friend — *Liked back on 2025-05-01 and untouched since 2026-09-11. This raw, room-mic'd studio live cut trades synth polish for warm, intimate band chemistry.*
+- **Full Album:** **[Maze Of Sounds (feat. The Soul Surfers)](https://music.youtube.com/browse/MPREb_PotzwBKsifC)** — Janko Nilovic — *The legendary French-Montenegrin library composer teams with Russian funk outfit The Soul Surfers. Heavy cinematic drums, fuzz, and brass made for front-to-back listening.*
+- **Long Spin:** **[Watermusic II](https://music.youtube.com/watch?v=iubgXSsc_jU)** — William Basinski — *A masterclass in shimmering tape-loop drift and patient, oceanic ambience. Queue this when you want Omni Gardens' calm stretched across an entire evening.*
