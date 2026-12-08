@@ -25725,6 +25725,22 @@ artists:
     - Pop Soul
     - Southern Soul
     tagged_at: '2026-11-26'
+  will van horn:
+    country: US
+    era: 2010s
+    is_uploader: false
+    moods:
+    - atmospheric
+    - mellow
+    - cinematic
+    name: Will Van Horn
+    primary_genre: Country & Americana
+    source: gemini
+    subgenres:
+    - Ambient Americana
+    - Pedal Steel
+    - Instrumental
+    tagged_at: '2026-12-08'
   william tyler:
     country: US
     era: 2010s
@@ -26265,5 +26281,5 @@ artists:
     tagged_at: '2026-11-26'
 meta:
   schema_version: 1
-  total_tagged: 1670
-  updated_at: '2026-12-06T07:19:49.821820+00:00'
+  total_tagged: 1671
+  updated_at: '2026-12-08T07:19:48.510262+00:00'
