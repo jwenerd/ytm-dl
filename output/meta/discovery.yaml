@@ -1,6 +1,6 @@
 badges:
   same_day_spin:
-    count: 7
+    count: 10
     events:
     - date: '2026-12-01'
       detail: Green (SFX Version) — Hiroshi Yoshimura
@@ -23,19 +23,31 @@ badges:
     - date: '2026-12-06'
       detail: To Love Somebody — The Flying Burrito Brothers
       key: same_day:270pzwk5QbE
+    - date: '2026-12-08'
+      detail: Lonesome Armadillo — Jan Fabricius, Tim O'Brien
+      key: same_day:Y8-EZqbS8-4
+    - date: '2026-12-08'
+      detail: Affirmation — OMA
+      key: same_day:tnPIZMyC_VY
+    - date: '2026-12-08'
+      detail: The Night Has A Thousand Eyes — Herb Ellis, Remo Palmier
+      key: same_day:u62YpP2Tdjw
     first_date: '2026-12-01'
-    latest_date: '2026-12-06'
-    latest_detail: To Love Somebody — The Flying Burrito Brothers
+    latest_date: '2026-12-08'
+    latest_detail: The Night Has A Thousand Eyes — Herb Ellis, Remo Palmier
     title: "\U0001F3AF Same-Day Spin"
   time_capsule:
-    count: 1
+    count: 2
     events:
     - date: '2026-12-01'
       detail: Chase — Giorgio Moroder
       key: time_capsule:mpW3C_k0WMY
+    - date: '2026-12-08'
+      detail: Lonesome Armadillo — Jan Fabricius, Tim O'Brien
+      key: time_capsule:Y8-EZqbS8-4
     first_date: '2026-12-01'
-    latest_date: '2026-12-01'
-    latest_detail: Chase — Giorgio Moroder
+    latest_date: '2026-12-08'
+    latest_detail: Lonesome Armadillo — Jan Fabricius, Tim O'Brien
     title: "\U0001F570️ Time Capsule"
 hits:
   -gaGJWuExjo:
@@ -676,6 +688,17 @@ hits:
     tier: shelf
     title: Sweet Echo
     url: https://music.youtube.com/watch?v=XuuL0rvMxOM
+  Y8-EZqbS8-4:
+    artist: Jan Fabricius, Tim O'Brien
+    first_played_date: '2026-12-08'
+    kind: forgotten_song
+    liked_date: ''
+    pitched_date: '2026-12-07'
+    same_day: true
+    source: daily_radar
+    tier: radar
+    title: Lonesome Armadillo
+    url: https://music.youtube.com/watch?v=Y8-EZqbS8-4
   YiCFgBAvLWw:
     artist: The Flying Burrito Brothers
     first_played_date: '2026-12-06'
@@ -1083,6 +1106,28 @@ hits:
     tier: shelf
     title: Espejismo
     url: https://music.youtube.com/watch?v=tLzsRHO4S6o
+  tnPIZMyC_VY:
+    artist: OMA
+    first_played_date: '2026-12-08'
+    kind: radar_song
+    liked_date: ''
+    pitched_date: '2026-12-07'
+    same_day: true
+    source: daily_radar
+    tier: radar
+    title: Affirmation
+    url: https://music.youtube.com/watch?v=tnPIZMyC_VY
+  u62YpP2Tdjw:
+    artist: Herb Ellis, Remo Palmier
+    first_played_date: '2026-12-08'
+    kind: radar_song
+    liked_date: ''
+    pitched_date: '2026-12-07'
+    same_day: true
+    source: daily_radar
+    tier: radar
+    title: The Night Has A Thousand Eyes
+    url: https://music.youtube.com/watch?v=u62YpP2Tdjw
   vAinn3PSo88:
     artist: Ghost Funk Orchestra
     first_played_date: '2026-12-01'
@@ -1108,7 +1153,7 @@ hits:
 meta:
   schema_version: 1
   tracking_started_at: '2026-11-29'
-  updated_at: '2026-12-08T07:19:49.455002+00:00'
+  updated_at: '2026-12-08T19:19:28.760467+00:00'
 radar_picks:
   -6kWvdgbkoM:
     artist: The Allman Brothers Band
