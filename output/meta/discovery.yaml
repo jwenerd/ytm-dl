@@ -1,6 +1,16 @@
 badges:
+  clean_sweep:
+    count: 1
+    events:
+    - date: '2026-12-08'
+      detail: 2026-12-07 (4/4 picks)
+      key: clean_sweep:2026-12-07
+    first_date: '2026-12-08'
+    latest_date: '2026-12-08'
+    latest_detail: 2026-12-07 (4/4 picks)
+    title: "\U0001F9F9 Clean Sweep"
   same_day_spin:
-    count: 10
+    count: 11
     events:
     - date: '2026-12-01'
       detail: Green (SFX Version) — Hiroshi Yoshimura
@@ -26,6 +36,9 @@ badges:
     - date: '2026-12-08'
       detail: Lonesome Armadillo — Jan Fabricius, Tim O'Brien
       key: same_day:Y8-EZqbS8-4
+    - date: '2026-12-08'
+      detail: Silver Dollar Jim — Will Van Horn
+      key: same_day:fBW0RBSZu24
     - date: '2026-12-08'
       detail: Affirmation — OMA
       key: same_day:tnPIZMyC_VY
@@ -127,6 +140,17 @@ hits:
     tier: radar
     title: To Love Somebody
     url: https://music.youtube.com/watch?v=270pzwk5QbE
+  2RNaWOyoquQ:
+    artist: Opez
+    first_played_date: '2026-12-08'
+    kind: shelf_song
+    liked_date: ''
+    pitched_date: '2026-10-31'
+    same_day: false
+    source: discover_mix
+    tier: shelf
+    title: Oro
+    url: https://music.youtube.com/watch?v=2RNaWOyoquQ
   2U-bqgCp5HU:
     artist: Okonski
     first_played_date: '2026-11-29'
@@ -622,6 +646,17 @@ hits:
     tier: radar
     title: The Bay
     url: https://music.youtube.com/watch?v=RNih0gEKoMw
+  RWj28Rmy_CI:
+    artist: Molly Lewis
+    first_played_date: '2026-12-08'
+    kind: shelf_song
+    liked_date: ''
+    pitched_date: '2026-09-19'
+    same_day: false
+    source: discover_mix
+    tier: shelf
+    title: Oceanic Feeling
+    url: https://music.youtube.com/watch?v=RWj28Rmy_CI
   RuawDdIuaPw:
     artist: Okonski
     first_played_date: '2026-11-29'
@@ -842,6 +877,17 @@ hits:
     tier: radar
     title: Tobiume
     url: https://music.youtube.com/watch?v=eu6rBUu5-SA
+  fBW0RBSZu24:
+    artist: Will Van Horn
+    first_played_date: '2026-12-08'
+    kind: radar_song
+    liked_date: ''
+    pitched_date: '2026-12-07'
+    same_day: true
+    source: daily_radar
+    tier: radar
+    title: Silver Dollar Jim
+    url: https://music.youtube.com/watch?v=fBW0RBSZu24
   ghojG484bDE:
     artist: Jerry Garcia
     first_played_date: '2026-12-02'
@@ -1153,7 +1199,7 @@ hits:
 meta:
   schema_version: 1
   tracking_started_at: '2026-11-29'
-  updated_at: '2026-12-08T19:19:28.760467+00:00'
+  updated_at: '2026-12-08T22:19:29.393851+00:00'
 radar_picks:
   -6kWvdgbkoM:
     artist: The Allman Brothers Band
