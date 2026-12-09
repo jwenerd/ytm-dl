@@ -2,7 +2,7 @@
 
 [<- README](README.md)
 
-`Updated: 2026-12-08` | `Plays: 69,657` | `Hours: 7,014.5h` | `Artists: 4,761` | `Liked: 363.6h` | `Unlocked: 6,659`
+`Updated: 2026-12-09` | `Plays: 69,658` | `Hours: 7,014.8h` | `Artists: 4,761` | `Liked: 363.6h` | `Unlocked: 6,659`
 
 ---
 
@@ -22,13 +22,13 @@
 - `ALBUM` **A Cross The Universe** — Justice (17 plays, 17 tracks / 7d)
 - `ALBUM` **Frogs In A Pond** — Surprise Chef (15 plays, 13 tracks / 7d)
 - `ALBUM` **The Los Angeles League Of Musicians** — LA LOM (15 plays, 13 tracks / 7d)
-- `PHASE` **Cumbia** (16.3x baseline, 49 plays) · **Instrumental Hip-Hop** (9.0x baseline, 27 plays) · **Hip-Hop** (8.8x baseline, 28 plays) · **New Age** (8.7x baseline, 51 plays)
+- `PHASE` **Cumbia** (16.2x baseline, 49 plays) · **Instrumental Hip-Hop** (8.9x baseline, 27 plays) · **Hip-Hop** (8.8x baseline, 28 plays) · **New Age** (8.7x baseline, 51 plays)
 
 ---
 
 ## Discovery & Radar Scoreboard
 
-`Tracking Since: 2026-11-29` | `Radar Hits: 16` | `Radar Likes: 0` | `Shelf Hits: 89` | `Hit Rate: 28.1%`
+`Tracking Since: 2026-11-29` | `Radar Hits: 16` | `Radar Likes: 0` | `Shelf Hits: 89` | `Hit Rate: 25.8%`
 
 ### Discovery Badges
 | Badge | Count | Latest | Trigger |
@@ -115,8 +115,8 @@
 
 | Metric | Value | Date / Period |
 |---|---:|---|
-| Total Plays | 69,657 | Since 2024-01 |
-| Total Hours | 7,014.5h | Since 2024-01 |
+| Total Plays | 69,658 | Since 2024-01 |
+| Total Hours | 7,014.8h | Since 2024-01 |
 | Unique Artists | 4,761 | Since 2024-01 |
 | Liked Songs | 363.6h | Since 2024-01 |
 | Longest Streak | 153 days | Ended 2026-09-22 |

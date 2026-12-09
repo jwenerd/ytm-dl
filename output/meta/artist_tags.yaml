@@ -15060,6 +15060,22 @@ artists:
     - Lo-Fi Beats
     - Chillhop
     tagged_at: '2026-11-26'
+  molly lewis:
+    country: AU
+    era: 2020s
+    is_uploader: false
+    moods:
+    - cinematic
+    - dreamy
+    - vintage
+    name: Molly Lewis
+    primary_genre: Jazz
+    source: gemini
+    subgenres:
+    - Exotica
+    - Lounge
+    - Easy Listening
+    tagged_at: '2026-12-09'
   molly mason:
     country: US
     era: 1980s
@@ -26281,5 +26297,5 @@ artists:
     tagged_at: '2026-11-26'
 meta:
   schema_version: 1
-  total_tagged: 1671
-  updated_at: '2026-12-08T07:19:48.510262+00:00'
+  total_tagged: 1672
+  updated_at: '2026-12-09T07:19:57.447449+00:00'

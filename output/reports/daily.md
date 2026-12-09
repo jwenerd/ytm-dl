@@ -1,30 +1,30 @@
-# Daily Listening Log: 2026-12-07
+# Daily Listening Log: 2026-12-08
 *Recorded via ytm-dl | Crate-Digger Daily*
 
 **[▶ Play Rolling Daily Radar Playlist](https://music.youtube.com/playlist?list=PLd8VL-RVFUnw)**
 
-- **Stats**: 5 plays · 23m · 2 artists · 1 new artists
+- **Stats**: 61 plays · 4h 18m · 30 artists · 4 new artists
 
-**The Spin:** Balearic sunset guitars meet Austin pedal-steel ambient as Almunia and Will Van Horn steer a tight 23-minute drift.
+**The Spin:** East L.A. cumbia, Melbourne cinematic funk, and a classic live Phish Mike’s Groove anchor a four-hour crate-dig.
 
-Short, sweet, and dialed-in. You opened with two sun-bleached Balearic cuts from first-timer Almunia before handing the turntable to Austin pedal-steel ace Will Van Horn.
+LA LOM’s reverb-drenched surf-cumbia set the tone early, handing the deck to Surprise Chef’s moody tape-funk before Phish stretched things out with a sprawling live sequence. Scattered touches of Italian library scores and Colombian psych kept the transitions sharp.
 
 ## On the Turntable
-- **Heavy Rotation:** Will Van Horn (3) · Almunia (2)
-- **First-Time Spins:** Almunia
+- **Heavy Rotation:** LA LOM (16) · Surprise Chef (13) · Phish (9) · Piero Piccioni (2) · Los Mirlos (1) · Chicha Libre (1).
+- **First-Time Spins:** Gaby Moreno · Felt Atlas · Elia Y Elizabeth · Michel Colombier.
+- **Fresh Likes:** **[Outside Voice](https://music.youtube.com/watch?v=DghSIPIXYWQ)** — Surprise Chef.
 
-> **🌱 First-Timer Spotlight:** Italian duo Almunia made a dreamy debut in your crates. Their Claremont 56 cut "New Moon" and "L&G Psychedlic" wrap dusty Balearic beats in chorus-drenched guitar and dubby bass.
+> **🎯 Radar Hit / Discovery:** A full **🧹 Clean Sweep**—all four picks from yesterday’s Daily Radar spun today! Herb Ellis & Remo Palmier, Will Van Horn, OMA, and Jan Fabricius & Tim O’Brien pushed **🎯 Same-Day Spin** to ×11, unlocked **🕰️ Time Capsule ×2**, and hit 15 Daily Radar plays.
 
-> **🔗 Lineage & Personnel:** Will Van Horn (of Austin psych-rockers White Denim) flips electronic canon on its head, translating Aphex Twin’s 1995 IDM staple "Alberto Balsalm" and Björk’s "Pleasure Is All Mine" onto weeping pedal steel.
-
-> **🏅 Milestones & Obsessions:** Spinning [Alberto Balsalm](https://music.youtube.com/watch?v=bWGVDmjU000) marked your 85th Discover Shelves hit—a gem your Discover Mix first pitched in October that finally landed on the platter.
+> **🔗 Lineage & Personnel:** LA LOM’s 2-hour milestone sits right alongside Peruvian cumbia pioneers Los Mirlos and Brooklyn’s Chicha Libre. Meanwhile, Phish crossed 370 hours via a textbook *Mike’s Song > I Am Hydrogen > Weekapaug Groove*, and Surprise Chef hit 25 tracks.
 
 ## Today's Radar
-- **[Silver Dollar Jim](https://music.youtube.com/watch?v=fBW0RBSZu24)** — Will Van Horn — *Warm, unhurried pedal steel and crisp country-ambient picking straight out of Austin. Keep the Van Horn streak rolling with his own original.*
-- **[The Night Has A Thousand Eyes](https://music.youtube.com/watch?v=u62YpP2Tdjw)** — Herb Ellis, Remo Palmier — *Silky 1977 Concord Jazz dual-guitar interplay trading effortless, swinging lines. A natural jazz cousin to today's mellow string textures.*
-- **[Affirmation](https://music.youtube.com/watch?v=tnPIZMyC_VY)** — OMA — *Manchester instrumental quartet turning classic hip-hop grooves into crisp, live-band pocket. Adds a tight rhythmic snap to today's hazy drift.*
+- **[Little Joe and Mary ii](https://music.youtube.com/watch?v=yCS-unUfpCM)** — Khruangbin — *Sun-baked dub bass and hypnotic, clean-toned guitar lines straight out of Houston. Picks up the exact desert-cumbia thread spun by LA LOM and Hermanos Gutiérrez.*
+- **[Radian (2021 Remaster)](https://music.youtube.com/watch?v=llEt8CA7dBQ)** — Air — *French studio-synth melancholy from 2001’s 10 000 Hz Legend, all analog warmth and drifting strings. Bridges Piero Piccioni’s library cues with Michel Colombier’s orchestral pop.*
+- **[Rotoscope](https://music.youtube.com/watch?v=KqmVx0RwgRQ)** — Octave Cat — *Members of Dopapod and Lotus locking into rubbery, clavinet-driven jam-tronica. Hits the sweet spot between Phish’s pocket grooves and Surprise Chef’s analog grit.*
+- **[Solstice](https://music.youtube.com/watch?v=vtj419ogV2k)** — Brian Bennett — *Crisp 1970s British library jazz-funk driven by tight breakbeats and shimmering electric piano. Feels like a lost cousin to today’s Surprise Chef and Piero Piccioni spins.*
 
 ## Deep Cuts & Long Spins
-- **Liked & Forgotten:** **[Lonesome Armadillo](https://music.youtube.com/watch?v=Y8-EZqbS8-4)** — Jan Fabricius, Tim O'Brien — *Liked in April 2025 and untouched since September, this acoustic-country gem pairs O'Brien's nimble picking with effortless warmth. Time to dust it off.*
-- **Full Album:** **[And Their Refinement of the Decline](https://music.youtube.com/browse/MPREb_MuYPqTSGEVB)** — Stars of the Lid — *Kranky Records' 2007 ambient landmark swells with glacial strings and tape-looped stillness. If Van Horn's ambience hit the spot, this is the deep end.*
-- **Long Spin:** **[TIJUANA TAXI PSYCHEDELIC MEXICAN DESERT MUSIC](https://music.youtube.com/watch?v=BGbXjBTP5HM)** — Vuzak — *Sun-baked surf riffs and dusty border-town grooves stretched into a seamless set. Put this on when you want Almunia's Balearic haze to ride late.*
+- **Liked & Forgotten:** **[Scooter Blues](https://music.youtube.com/watch?v=IpE6OcvAsVk)** — Johnny Blue Skies, Sturgill Simpson — *Liked back in April 2025 and untouched since September 10. This breezy, coastal-country cruiser brings a welcome acoustic counterpoint to today’s instrumental heavyweights.*
+- **Full Album:** **[The Olympians](https://music.youtube.com/browse/MPREb_uIvIIC0SuA4)** — The Olympians — *Toby Pazner’s Daptone Records supergroup turns mythic soul into widescreen, horn-laden cinema. Essential front-to-back listening if Surprise Chef’s tape-saturated grooves hit the mark.*
+- **Long Spin:** **[Chinese Man - The Groove Sessions (Full Album)](https://music.youtube.com/watch?v=oz5pFJRecEc)** — Chinese Man, Johnny Osbourne, Taiwan Mc, Youthstar — *Marseille’s turntablist collective weaves dusty dub, reggae, and boom-bap into one seamless mix. Built for an uninterrupted late-night headphone drift.*
