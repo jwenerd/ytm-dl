@@ -2,8 +2,8 @@ meta:
   first_history_date: '2024-01-13'
   last_history_date: '2026-12-08'
   schema_version: 1
-  total_unlocked: 6657
-  updated_at: '2026-12-08T22:19:30.827174+00:00'
+  total_unlocked: 6659
+  updated_at: '2026-12-09T01:19:37.296055+00:00'
 records:
   longest_streak_days: 153
   longest_streak_end: '2026-09-22'
@@ -20121,6 +20121,12 @@ unlocked:
     date: '2026-10-13'
     entity: Phish
     threshold: 365
+  artist:phish:hours:370:
+    backfilled: false
+    category: artist_hours
+    date: '2026-12-08'
+    entity: Phish
+    threshold: 370
   artist:phish:hours:40:
     backfilled: true
     category: artist_hours
@@ -23691,6 +23697,12 @@ unlocked:
     date: '2025-01-29'
     entity: Surprise Chef
     threshold: 50
+  artist:surprise chef:tracks:25:
+    backfilled: false
+    category: artist_tracks
+    date: '2026-12-08'
+    entity: Surprise Chef
+    threshold: 25
   artist:suzanne ciani:hours:1:
     backfilled: true
     category: artist_hours

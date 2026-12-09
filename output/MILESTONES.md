@@ -2,7 +2,7 @@
 
 [<- README](README.md)
 
-`Updated: 2026-12-08` | `Plays: 69,635` | `Hours: 7,012.5h` | `Artists: 4,761` | `Liked: 363.5h` | `Unlocked: 6,657`
+`Updated: 2026-12-08` | `Plays: 69,657` | `Hours: 7,014.5h` | `Artists: 4,761` | `Liked: 363.6h` | `Unlocked: 6,659`
 
 ---
 
@@ -16,19 +16,19 @@
 | The Sweet Enoughs | `SURGE` | 25 | 20 | 12.1x vs 90d |
 | ProleteR | `SURGE` | 24 | 20 | 12.5x vs 90d |
 | Omni Gardens | `SURGE` | 23 | 21 | 7.4x vs 90d |
-| The Country Gentlemen | `SURGE` | 17 | 17 | 9.0x vs 90d |
+| Surprise Chef | `SURGE` | 20 | 17 | 3.6x vs 90d |
 
 ### Album Binges & Taste Phases
 - `ALBUM` **A Cross The Universe** — Justice (17 plays, 17 tracks / 7d)
+- `ALBUM` **Frogs In A Pond** — Surprise Chef (15 plays, 13 tracks / 7d)
 - `ALBUM` **The Los Angeles League Of Musicians** — LA LOM (15 plays, 13 tracks / 7d)
-- `ALBUM` **The Virgin Suicides (Original Motion Picture Score)** — Air (13 plays, 13 tracks / 7d)
-- `PHASE` **Cumbia** (16.9x baseline, 49 plays) · **Instrumental Hip-Hop** (9.3x baseline, 27 plays) · **New Age** (9.1x baseline, 51 plays) · **Hip-Hop** (9.1x baseline, 28 plays)
+- `PHASE` **Cumbia** (16.3x baseline, 49 plays) · **Instrumental Hip-Hop** (9.0x baseline, 27 plays) · **Hip-Hop** (8.8x baseline, 28 plays) · **New Age** (8.7x baseline, 51 plays)
 
 ---
 
 ## Discovery & Radar Scoreboard
 
-`Tracking Since: 2026-11-29` | `Radar Hits: 16` | `Radar Likes: 0` | `Shelf Hits: 87` | `Hit Rate: 28.1%`
+`Tracking Since: 2026-11-29` | `Radar Hits: 16` | `Radar Likes: 0` | `Shelf Hits: 89` | `Hit Rate: 28.1%`
 
 ### Discovery Badges
 | Badge | Count | Latest | Trigger |
@@ -40,11 +40,13 @@
 ### Recent Recommendation Hits
 | Date | Source | Track | Notes |
 |---|---|---|---|
+| 2026-12-08 | `quick_picks` | [The Reno](https://music.youtube.com/watch?v=E7eZh4qgVko) — Surprise Chef | - |
 | 2026-12-08 | `DAILY RADAR` | [The Night Has A Thousand Eyes](https://music.youtube.com/watch?v=u62YpP2Tdjw) — Herb Ellis, Remo Palmier | Same-Day |
 | 2026-12-08 | `DAILY RADAR` | [Silver Dollar Jim](https://music.youtube.com/watch?v=fBW0RBSZu24) — Will Van Horn | Same-Day |
 | 2026-12-08 | `discover_mix` | [Oro](https://music.youtube.com/watch?v=2RNaWOyoquQ) — Opez | - |
 | 2026-12-08 | `discover_mix` | [Oceanic Feeling](https://music.youtube.com/watch?v=RWj28Rmy_CI) — Molly Lewis | - |
 | 2026-12-08 | `DAILY RADAR` | [Lonesome Armadillo](https://music.youtube.com/watch?v=Y8-EZqbS8-4) — Jan Fabricius, Tim O'Brien | Same-Day |
+| 2026-12-08 | `quick_picks` | [Frogs In A Pond](https://music.youtube.com/watch?v=POe6MdLla9A) — Surprise Chef | - |
 | 2026-12-08 | `DAILY RADAR` | [Affirmation](https://music.youtube.com/watch?v=tnPIZMyC_VY) — OMA | Same-Day |
 | 2026-12-07 | `discover_mix` | [Alberto Balsalm](https://music.youtube.com/watch?v=bWGVDmjU000) — Will Van Horn | - |
 | 2026-12-06 | `discover_mix` | [Watering Plants](https://music.youtube.com/watch?v=KEHS2BNlDUI) — Omni Gardens | - |
@@ -53,8 +55,6 @@
 | 2026-12-06 | `albums_for_you` | [Moss King](https://music.youtube.com/browse/MPREb_p1wO86uLgtw) — Omni Gardens | - |
 | 2026-12-06 | `discover_mix` | [Just Can't Be](https://music.youtube.com/watch?v=YiCFgBAvLWw) — The Flying Burrito Brothers | - |
 | 2026-12-06 | `discover_mix` | [Hallway Rug](https://music.youtube.com/watch?v=p2gmCnaZCww) — Omni Gardens | - |
-| 2026-12-06 | `discover_mix` | [Don't You Lie To Me](https://music.youtube.com/watch?v=KWvI_LsCKKs) — Blind Snooks Eaglin | - |
-| 2026-12-06 | `quick_picks` | [Cool Off](https://music.youtube.com/watch?v=pMKckP_zDWg) — Omni Gardens | - |
 
 ---
 
@@ -62,12 +62,12 @@
 
 | Target | Tag | Progress | Remaining |
 |---|---|---|---:|
+| **Surprise Chef** — 10h | `HOT` | `[#########-] 9.8/10h` | 12m |
 | **LA LOM** — 50 plays | `HOT` | `[#########-] 49/50` | 1 play |
 | **Tim O'Brien** — 25 tracks | `HOT` | `[#########-] 24/25` | 1 track |
 | **Never Could Toe the Mark — Waylon Jennings** — 10 plays | `HOT` | `[#########-] 9/10` | 1 play |
 | **Fleetwood Mac** — 30h | `HOT` | `[#########-] 29.8/30h` | 12m |
 | **BALTHVS** — 25 plays | `HOT` | `[########--] 21/25` | 4 plays |
-| **Dorothy Ashby** — 25 tracks | `HOT` | `[########--] 21/25` | 4 tracks |
 | **Ace of Spades — Motörhead** — 10 plays | `DUSTY` | `[########--] 8/10` | 2 plays (107d idle) |
 | **Aurelia Anne Cohen** — 1h | `RARE` | `[#########-] 54m/1h` | 6m (Classical) |
 | **Aleksandir** — 1h | `SMALL` | `[########--] 50m/1h` | 10m |
@@ -78,6 +78,8 @@
 
 | Date | Type | Milestone |
 |---|---|---|
+| 2026-12-08 | `ARTIST` | **Phish** — 370 hours |
+| 2026-12-08 | `DEPTH` | **Surprise Chef** — 25 unique tracks |
 | 2026-12-08 | `RADAR` | **Daily Radar** — 15 picks spun |
 | 2026-12-08 | `ARTIST` | **LA LOM** — 2 hours |
 | 2026-12-07 | `DISCOVERY` | **Discover Shelves** — 85 hits |
@@ -106,8 +108,6 @@
 | 2026-12-02 | `ARTIST` | **The Staple Singers** — 1 hour |
 | 2026-12-01 | `ALBUM` | **Manzanita — The Tony Rice Unit** — 50 plays |
 | 2026-12-01 | `DISCOVERY` | **Discover Shelves** — 35 hits |
-| 2026-12-01 | `ARTIST` | **Hiroshi Yoshimura** — 25 plays |
-| 2026-12-01 | `ARTIST` | **Omni Gardens** — 1 hour |
 
 ---
 
@@ -115,10 +115,10 @@
 
 | Metric | Value | Date / Period |
 |---|---:|---|
-| Total Plays | 69,635 | Since 2024-01 |
-| Total Hours | 7,012.5h | Since 2024-01 |
+| Total Plays | 69,657 | Since 2024-01 |
+| Total Hours | 7,014.5h | Since 2024-01 |
 | Unique Artists | 4,761 | Since 2024-01 |
-| Liked Songs | 363.5h | Since 2024-01 |
+| Liked Songs | 363.6h | Since 2024-01 |
 | Longest Streak | 153 days | Ended 2026-09-22 |
 | Peak Day | 502 plays | 2024-08-20 |
 | Peak Week | 2,219 plays | 2026-W27 |

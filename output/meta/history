@@ -4,8 +4,8 @@ API:
   records_length: 200
   time: 0.81
 CSV File:
-  lines: 69640
-  lines_added: 35
+  lines: 69662
+  lines_added: 22
   size: 8.8M
 Sync:
-  last_sync_at: '2026-12-08T22:19:26Z'
+  last_sync_at: '2026-12-09T01:19:32Z'

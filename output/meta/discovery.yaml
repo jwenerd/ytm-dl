@@ -316,6 +316,17 @@ hits:
     tier: shelf
     title: East of Somewhere Else
     url: https://music.youtube.com/watch?v=Cw5d_VTa6wA
+  E7eZh4qgVko:
+    artist: Surprise Chef
+    first_played_date: '2026-12-08'
+    kind: shelf_song
+    liked_date: ''
+    pitched_date: '2026-11-02'
+    same_day: false
+    source: quick_picks
+    tier: shelf
+    title: The Reno
+    url: https://music.youtube.com/watch?v=E7eZh4qgVko
   En1RmwFMKQs:
     artist: The Sweet Enoughs
     first_played_date: '2026-11-29'
@@ -591,6 +602,17 @@ hits:
     tier: shelf
     title: I Think I'm Going To Kill Myself
     url: https://music.youtube.com/watch?v=POD9Hq0EqXA
+  POe6MdLla9A:
+    artist: Surprise Chef
+    first_played_date: '2026-12-08'
+    kind: shelf_song
+    liked_date: ''
+    pitched_date: '2026-10-27'
+    same_day: false
+    source: quick_picks
+    tier: shelf
+    title: Frogs In A Pond
+    url: https://music.youtube.com/watch?v=POe6MdLla9A
   PZy15EY2uzI:
     artist: Okonski
     first_played_date: '2026-11-29'
@@ -1199,7 +1221,7 @@ hits:
 meta:
   schema_version: 1
   tracking_started_at: '2026-11-29'
-  updated_at: '2026-12-08T22:19:29.393851+00:00'
+  updated_at: '2026-12-09T01:19:35.494419+00:00'
 radar_picks:
   -6kWvdgbkoM:
     artist: The Allman Brothers Band
