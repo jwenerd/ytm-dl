@@ -2,7 +2,7 @@
 
 [<- README](README.md)
 
-`Updated: 2026-12-09` | `Plays: 69,658` | `Hours: 7,014.8h` | `Artists: 4,761` | `Liked: 363.7h` | `Unlocked: 6,659`
+`Updated: 2026-12-09` | `Plays: 69,667` | `Hours: 7,015.3h` | `Artists: 4,761` | `Liked: 363.7h` | `Unlocked: 6,660`
 
 ---
 
@@ -12,17 +12,17 @@
 | Artist | Type | 14d Plays | Tracks | Context |
 |---|---|---:|---:|---|
 | LA LOM | `SURGE` | 48 | 39 | 22.7x vs 90d |
-| Justice | `SURGE` | 36 | 30 | 4.0x vs 90d |
-| The Sweet Enoughs | `SURGE` | 25 | 20 | 12.1x vs 90d |
+| Justice | `SURGE` | 35 | 29 | 3.9x vs 90d |
 | ProleteR | `SURGE` | 24 | 20 | 12.5x vs 90d |
-| Omni Gardens | `SURGE` | 23 | 21 | 7.4x vs 90d |
-| Surprise Chef | `SURGE` | 20 | 17 | 3.6x vs 90d |
+| The Sweet Enoughs | `SURGE` | 24 | 20 | 10.8x vs 90d |
+| Omni Gardens | `SURGE` | 22 | 21 | 6.8x vs 90d |
+| Surprise Chef | `SURGE` | 19 | 17 | 3.3x vs 90d |
 
 ### Album Binges & Taste Phases
 - `ALBUM` **A Cross The Universe** — Justice (17 plays, 17 tracks / 7d)
 - `ALBUM` **Frogs In A Pond** — Surprise Chef (15 plays, 13 tracks / 7d)
 - `ALBUM` **The Los Angeles League Of Musicians** — LA LOM (15 plays, 13 tracks / 7d)
-- `PHASE` **Cumbia** (16.2x baseline, 49 plays) · **Instrumental Hip-Hop** (8.9x baseline, 27 plays) · **Hip-Hop** (8.8x baseline, 28 plays) · **New Age** (8.7x baseline, 51 plays)
+- `PHASE` **Cumbia** (17.6x baseline, 49 plays) · **Electro Swing** (9.3x baseline, 26 plays) · **Exotica** (9.0x baseline, 25 plays) · **Instrumental Hip-Hop** (8.8x baseline, 26 plays)
 
 ---
 
@@ -66,9 +66,9 @@
 | **LA LOM** — 50 plays | `HOT` | `[#########-] 49/50` | 1 play |
 | **Tim O'Brien** — 25 tracks | `HOT` | `[#########-] 24/25` | 1 track |
 | **Never Could Toe the Mark — Waylon Jennings** — 10 plays | `HOT` | `[#########-] 9/10` | 1 play |
-| **Fleetwood Mac** — 30h | `HOT` | `[#########-] 29.8/30h` | 12m |
-| **BALTHVS** — 25 plays | `HOT` | `[########--] 21/25` | 4 plays |
-| **Ace of Spades — Motörhead** — 10 plays | `DUSTY` | `[########--] 8/10` | 2 plays (107d idle) |
+| **Discover Shelves** — 90 hits | `HOT` | `[########--] 89/90` | 1 hit |
+| **You Don't Have to Do That — John Hartford** — 20 plays | `HOT` | `[########--] 18/20` | 2 plays |
+| **Ace of Spades — Motörhead** — 10 plays | `DUSTY` | `[########--] 8/10` | 2 plays (108d idle) |
 | **Aurelia Anne Cohen** — 1h | `RARE` | `[#########-] 54m/1h` | 6m (Classical) |
 | **Aleksandir** — 1h | `SMALL` | `[########--] 50m/1h` | 10m |
 
@@ -78,6 +78,7 @@
 
 | Date | Type | Milestone |
 |---|---|---|
+| 2026-12-09 | `ALBUM` | **Nobody Knows What You Do — John Hartford** — 225 plays |
 | 2026-12-08 | `ARTIST` | **Phish** — 370 hours |
 | 2026-12-08 | `DEPTH` | **Surprise Chef** — 25 unique tracks |
 | 2026-12-08 | `RADAR` | **Daily Radar** — 15 picks spun |
@@ -107,7 +108,6 @@
 | 2026-12-02 | `ARTIST` | **ProleteR** — 2 hours |
 | 2026-12-02 | `ARTIST` | **The Staple Singers** — 1 hour |
 | 2026-12-01 | `ALBUM` | **Manzanita — The Tony Rice Unit** — 50 plays |
-| 2026-12-01 | `DISCOVERY` | **Discover Shelves** — 35 hits |
 
 ---
 
@@ -115,8 +115,8 @@
 
 | Metric | Value | Date / Period |
 |---|---:|---|
-| Total Plays | 69,658 | Since 2024-01 |
-| Total Hours | 7,014.8h | Since 2024-01 |
+| Total Plays | 69,667 | Since 2024-01 |
+| Total Hours | 7,015.3h | Since 2024-01 |
 | Unique Artists | 4,761 | Since 2024-01 |
 | Liked Songs | 363.7h | Since 2024-01 |
 | Longest Streak | 153 days | Ended 2026-09-22 |
