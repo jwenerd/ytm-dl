@@ -2,7 +2,7 @@
 
 [<- README](README.md)
 
-`Updated: 2026-12-10` | `Plays: 69,712` | `Hours: 7,018.7h` | `Artists: 4,774` | `Liked: 363.7h` | `Unlocked: 6,666`
+`Updated: 2026-12-10` | `Plays: 69,713` | `Hours: 7,018.8h` | `Artists: 4,775` | `Liked: 363.7h` | `Unlocked: 6,666`
 
 ---
 
@@ -12,17 +12,17 @@
 | Artist | Type | 14d Plays | Tracks | Context |
 |---|---|---:|---:|---|
 | LA LOM | `SURGE` | 48 | 39 | 22.7x vs 90d |
-| Justice | `SURGE` | 35 | 29 | 3.9x vs 90d |
+| Justice | `SURGE` | 29 | 29 | 2.9x vs 90d |
 | ProleteR | `SURGE` | 24 | 20 | 12.5x vs 90d |
 | The Sweet Enoughs | `SURGE` | 24 | 20 | 10.8x vs 90d |
-| Omni Gardens | `SURGE` | 22 | 21 | 6.8x vs 90d |
-| Surprise Chef | `SURGE` | 19 | 17 | 3.3x vs 90d |
+| Omni Gardens | `SURGE` | 20 | 20 | 5.7x vs 90d |
+| Surprise Chef | `SURGE` | 18 | 16 | 3.1x vs 90d |
 
 ### Album Binges & Taste Phases
 - `ALBUM` **A Cross The Universe** — Justice (17 plays, 17 tracks / 7d)
-- `ALBUM` **Frogs In A Pond** — Surprise Chef (15 plays, 13 tracks / 7d)
-- `ALBUM` **The Los Angeles League Of Musicians** — LA LOM (15 plays, 13 tracks / 7d)
-- `PHASE` **Cumbia** (16.3x baseline, 49 plays) · **Instrumental Hip-Hop** (9.1x baseline, 30 plays) · **Electro Swing** (8.6x baseline, 26 plays) · **Exotica** (8.3x baseline, 25 plays)
+- `ALBUM` **Frogs In A Pond** — Surprise Chef (13 plays, 13 tracks / 7d)
+- `ALBUM` **The Virgin Suicides (Original Motion Picture Score)** — Air (13 plays, 13 tracks / 7d)
+- `PHASE` **Cumbia** (17.7x baseline, 49 plays) · **Electro Swing** (9.4x baseline, 26 plays) · **Instrumental Hip-Hop** (9.1x baseline, 29 plays) · **Exotica** (9.0x baseline, 25 plays)
 
 ---
 
@@ -68,7 +68,7 @@
 | **LA LOM** — 50 plays | `HOT` | `[#########-] 49/50` | 1 play |
 | **Tim O'Brien** — 25 tracks | `HOT` | `[#########-] 24/25` | 1 track |
 | **Iron Horse** — 50 plays | `HOT` | `[#########-] 47/50` | 3 plays |
-| **Ace of Spades — Motörhead** — 10 plays | `DUSTY` | `[########--] 8/10` | 2 plays (108d idle) |
+| **Ace of Spades — Motörhead** — 10 plays | `DUSTY` | `[########--] 8/10` | 2 plays (109d idle) |
 | **Aurelia Anne Cohen** — 1h | `RARE` | `[#########-] 54m/1h` | 6m (Classical) |
 | **Aleksandir** — 1h | `SMALL` | `[########--] 50m/1h` | 10m |
 
@@ -115,9 +115,9 @@
 
 | Metric | Value | Date / Period |
 |---|---:|---|
-| Total Plays | 69,712 | Since 2024-01 |
-| Total Hours | 7,018.7h | Since 2024-01 |
-| Unique Artists | 4,774 | Since 2024-01 |
+| Total Plays | 69,713 | Since 2024-01 |
+| Total Hours | 7,018.8h | Since 2024-01 |
+| Unique Artists | 4,775 | Since 2024-01 |
 | Liked Songs | 363.7h | Since 2024-01 |
 | Longest Streak | 153 days | Ended 2026-09-22 |
 | Peak Day | 502 plays | 2024-08-20 |
