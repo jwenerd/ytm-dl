@@ -1,30 +1,31 @@
-# Daily Listening Log: 2026-12-08
+# Daily Listening Log: 2026-12-09
 *Recorded via ytm-dl | Crate-Digger Daily*
 
 **[▶ Play Rolling Daily Radar Playlist](https://music.youtube.com/playlist?list=PLd8VL-RVFUnw)**
 
-- **Stats**: 61 plays · 4h 18m · 30 artists · 4 new artists
+- **Stats**: 54 plays · 3h 53m · 41 artists · 13 new artists
 
-**The Spin:** East L.A. cumbia, Melbourne cinematic funk, and a classic live Phish Mike’s Groove anchor a four-hour crate-dig.
+**The Spin:** John Hartford’s progressive banjo-fiddle anchored a 3h 53m session that swerved straight into a deep ’90s Ninja Tune beat-digging clinic.
 
-LA LOM’s reverb-drenched surf-cumbia set the tone early, handing the deck to Surprise Chef’s moody tape-funk before Phish stretched things out with a sprawling live sequence. Scattered touches of Italian library scores and Colombian psych kept the transitions sharp.
+You opened the crate on front-porch picking before flipping the script into dusty UK breakbeats, turntablism, and Vienna dub. Thirteen first-timers kept the needle moving all afternoon without ever losing the groove’s pulse.
 
 ## On the Turntable
-- **Heavy Rotation:** LA LOM (16) · Surprise Chef (13) · Phish (9) · Piero Piccioni (2) · Los Mirlos (1) · Chicha Libre (1).
-- **First-Time Spins:** Gaby Moreno · Felt Atlas · Elia Y Elizabeth · Michel Colombier.
-- **Fresh Likes:** **[Outside Voice](https://music.youtube.com/watch?v=DghSIPIXYWQ)** — Surprise Chef.
+- **Heavy Rotation:** John Hartford (10) · The Herbaliser (3) · DJ Food (2) · Amon Tobin (2) · 9 Lazy 9 (2) · Kid Koala (2)
+- **First-Time Spins:** Kid Koala, The Cinematic Orchestra, Wagon Christ, Kruder and Dorfmeister, Money Mark
+- **Fresh Likes:** **[St  James Infirmary  - Mary Lou Williams Trio](https://music.youtube.com/watch?v=euiujAzffjA)** — hotshiawase2
 
-> **🎯 Radar Hit / Discovery:** A full **🧹 Clean Sweep**—all four picks from yesterday’s Daily Radar spun today! Herb Ellis & Remo Palmier, Will Van Horn, OMA, and Jan Fabricius & Tim O’Brien pushed **🎯 Same-Day Spin** to ×11, unlocked **🕰️ Time Capsule ×2**, and hit 15 Daily Radar plays.
+> **🔗 Lineage & Personnel:** Today’s back half played like a 1998 Ninja Tune catalog sampler. From The Herbaliser and DJ Food to Amon Tobin, Funki Porcini, DJ Vadim, and Luke Vibert’s Wagon Christ alias, you traced the exact UK breakbeat-jazz family tree alongside Beastie Boys collaborator Money Mark.
 
-> **🔗 Lineage & Personnel:** LA LOM’s 2-hour milestone sits right alongside Peruvian cumbia pioneers Los Mirlos and Brooklyn’s Chicha Libre. Meanwhile, Phish crossed 370 hours via a textbook *Mike’s Song > I Am Hydrogen > Weekapaug Groove*, and Surprise Chef hit 25 tracks.
+> **🌱 First-Timer Spotlight:** Montreal turntablist Kid Koala turns dusty 78s and spoken-word snippets into warm, comic-book-paced collages. Hearing him alongside The Cinematic Orchestra’s live-band nu-jazz shows just how wide Ninja Tune’s turn-of-the-millennium tent really stretched.
+
+> **🏅 Milestones & Obsessions:** John Hartford’s 1976 classic *Nobody Knows What You Do* crossed 225 plays, while Hot Day at the Zoo’s *Cool as Tuesday* hit 50 and Old & In The Way reached 25 tracks. You also notched 90 Discover Shelf finds via The Haunted Windchimes’ **[Out With the Crow](https://music.youtube.com/watch?v=tPijSynMPCc)**.
 
 ## Today's Radar
-- **[Little Joe and Mary ii](https://music.youtube.com/watch?v=yCS-unUfpCM)** — Khruangbin — *Sun-baked dub bass and hypnotic, clean-toned guitar lines straight out of Houston. Picks up the exact desert-cumbia thread spun by LA LOM and Hermanos Gutiérrez.*
-- **[Radian (2021 Remaster)](https://music.youtube.com/watch?v=llEt8CA7dBQ)** — Air — *French studio-synth melancholy from 2001’s 10 000 Hz Legend, all analog warmth and drifting strings. Bridges Piero Piccioni’s library cues with Michel Colombier’s orchestral pop.*
-- **[Rotoscope](https://music.youtube.com/watch?v=KqmVx0RwgRQ)** — Octave Cat — *Members of Dopapod and Lotus locking into rubbery, clavinet-driven jam-tronica. Hits the sweet spot between Phish’s pocket grooves and Surprise Chef’s analog grit.*
-- **[Solstice](https://music.youtube.com/watch?v=vtj419ogV2k)** — Brian Bennett — *Crisp 1970s British library jazz-funk driven by tight breakbeats and shimmering electric piano. Feels like a lost cousin to today’s Surprise Chef and Piero Piccioni spins.*
+- **[Chocolate Elvis](https://music.youtube.com/watch?v=33QtMIx_0K0)** — Tosca — *Richard Dorfmeister and Rupert Huber’s 1999 Vienna dub-downtempo staple rides cavernous bass and crisp rimshots. Direct lineage to today’s Kruder and Dorfmeister debut.*
+- **[Fu-yu](https://music.youtube.com/watch?v=NUXJJX1LzP0)** — DJ Krush, Toshinori Kondo — *Japanese trip-hop pioneer Krush trades nocturnal Mo’Wax beats with Kondo’s haunting, Miles-indebted electric trumpet. Built for the DJ Vadim and Amon Tobin crowd.*
+- **[Brown's Ferry Blues (feat. Merle Watson)](https://music.youtube.com/watch?v=U98-0Nb4piU)** — Doc Watson — *Crisp flatpicking and effortless father-son harmony on a timeless North Carolina folk-blues standard. The exact acoustic bedrock beneath your John Hartford and Old & In The Way spins.*
 
 ## Deep Cuts & Long Spins
-- **Liked & Forgotten:** **[Scooter Blues](https://music.youtube.com/watch?v=IpE6OcvAsVk)** — Johnny Blue Skies, Sturgill Simpson — *Liked back in April 2025 and untouched since September 10. This breezy, coastal-country cruiser brings a welcome acoustic counterpoint to today’s instrumental heavyweights.*
-- **Full Album:** **[The Olympians](https://music.youtube.com/browse/MPREb_uIvIIC0SuA4)** — The Olympians — *Toby Pazner’s Daptone Records supergroup turns mythic soul into widescreen, horn-laden cinema. Essential front-to-back listening if Surprise Chef’s tape-saturated grooves hit the mark.*
-- **Long Spin:** **[Chinese Man - The Groove Sessions (Full Album)](https://music.youtube.com/watch?v=oz5pFJRecEc)** — Chinese Man, Johnny Osbourne, Taiwan Mc, Youthstar — *Marseille’s turntablist collective weaves dusty dub, reggae, and boom-bap into one seamless mix. Built for an uninterrupted late-night headphone drift.*
+- **Liked & Forgotten:** **[Colorful Revolution](https://music.youtube.com/watch?v=T-cmm5yZ2fg)** — The Redwalls — *Liked back in April 2025 and untouched since, this Chicago quartet’s jangly, ’60s-inflected indie-rock punch deserves a fresh afternoon spin.*
+- **Full Album:** **[In Search of a Revival](https://music.youtube.com/browse/MPREb_B2eW3qZPycR)** — The Olympians — *Daptone’s 2016 orchestral-soul supergroup—featuring Menahan Street Band and Dap-Kings players—serves lush, cinematic horns tailor-made for fans of The Cinematic Orchestra.*
+- **Long Spin:** **[Descending Moonshine Dervishes](https://music.youtube.com/watch?v=cUbWzysBPsE)** — Terry Riley — *Recorded live in 1975, Riley’s hypnotic solo electric-organ marathon unfolds in shimmering minimalist cycles. Ideal late-night decompression after four hours of crate-digging.*

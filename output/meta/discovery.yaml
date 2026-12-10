@@ -1232,7 +1232,7 @@ hits:
 meta:
   schema_version: 1
   tracking_started_at: '2026-11-29'
-  updated_at: '2026-12-10T04:19:32.105704+00:00'
+  updated_at: '2026-12-10T07:19:57.699283+00:00'
 radar_picks:
   -6kWvdgbkoM:
     artist: The Allman Brothers Band
@@ -1279,6 +1279,15 @@ radar_picks:
     pitched_date: '2026-12-04'
     shelf: your_daily_discover
     title: Sligo River Blues (Original Recording)
+  33QtMIx_0K0:
+    artist: Tosca
+    in_playlist: true
+    kind: radar_song
+    period_keys:
+    - '2026-12-09'
+    pitched_date: '2026-12-09'
+    shelf: your_daily_discover
+    title: Chocolate Elvis
   35ZI2pR5spw:
     artist: Martial Solal
     in_playlist: true
@@ -1476,6 +1485,15 @@ radar_picks:
     pitched_date: '2026-12-05'
     shelf: albums_for_you
     title: Sonido Amazonico
+  MPREb_B2eW3qZPycR:
+    artist: The Olympians
+    in_playlist: false
+    kind: full_album
+    period_keys:
+    - '2026-12-09'
+    pitched_date: '2026-12-09'
+    shelf: albums_for_you
+    title: In Search of a Revival
   MPREb_IpCuRTtclfT:
     artist: Phi-Psonics
     in_playlist: false
@@ -1566,6 +1584,15 @@ radar_picks:
     pitched_date: '2026-12-05'
     shelf: your_daily_discover
     title: L'Ancienne
+  NUXJJX1LzP0:
+    artist: DJ Krush, Toshinori Kondo
+    in_playlist: true
+    kind: radar_song
+    period_keys:
+    - '2026-12-09'
+    pitched_date: '2026-12-09'
+    shelf: your_daily_discover
+    title: Fu-yu
   OYLzeNue1D8:
     artist: Arthur Verocai, Menahan Street Band
     in_playlist: true
@@ -1626,9 +1653,19 @@ radar_picks:
     kind: forgotten_song
     period_keys:
     - '2026-12-01'
+    - '2026-12-09'
     pitched_date: '2026-12-01'
     shelf: liked_songs
     title: Colorful Revolution
+  U98-0Nb4piU:
+    artist: Doc Watson
+    in_playlist: true
+    kind: radar_song
+    period_keys:
+    - '2026-12-09'
+    pitched_date: '2026-12-09'
+    shelf: your_daily_discover
+    title: Brown's Ferry Blues (feat. Merle Watson)
   XRAAHNctZ3E:
     artist: Sabrina Carpenter
     in_playlist: true
@@ -1665,6 +1702,15 @@ radar_picks:
     pitched_date: '2026-12-02'
     shelf: long_listens
     title: Phish - 7/26/2025 (4K HDR) - Saratoga Springs, NY
+  cUbWzysBPsE:
+    artist: Terry Riley
+    in_playlist: false
+    kind: long_spin
+    period_keys:
+    - '2026-12-09'
+    pitched_date: '2026-12-09'
+    shelf: long_listens
+    title: Descending Moonshine Dervishes
   eu6rBUu5-SA:
     artist: Susumu Yokota
     in_playlist: true

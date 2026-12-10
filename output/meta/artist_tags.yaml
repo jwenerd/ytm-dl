@@ -3835,6 +3835,22 @@ artists:
     - Countrypolitan
     - Bakersfield Sound
     tagged_at: '2026-11-26'
+  charlie parr:
+    country: US
+    era: 2000s
+    is_uploader: false
+    moods:
+    - raw
+    - acoustic
+    - earthy
+    name: Charlie Parr
+    primary_genre: Folk & Bluegrass
+    source: gemini
+    subgenres:
+    - Country Blues
+    - Piedmont Blues
+    - Acoustic Folk
+    tagged_at: '2026-12-10'
   charmian carr:
     country: US
     era: 1960s
@@ -5759,6 +5775,22 @@ artists:
     - Chillhop
     - Instrumental Hip-Hop
     tagged_at: '2026-11-26'
+  dorfmeister:
+    country: AT
+    era: 1990s
+    is_uploader: false
+    moods:
+    - chill
+    - smooth
+    - atmospheric
+    name: Dorfmeister
+    primary_genre: Electronic & Downtempo
+    source: gemini
+    subgenres:
+    - Downtempo
+    - Trip Hop
+    - Dub
+    tagged_at: '2026-12-10'
   dori freeman:
     country: US
     era: 2010s
@@ -7602,6 +7634,22 @@ artists:
     - Psychedelic Funk
     - Acid Rock
     tagged_at: '2026-11-26'
+  funki porcini:
+    country: GB
+    era: 1990s
+    is_uploader: false
+    moods:
+    - quirky
+    - laid-back
+    - jazzy
+    name: Funki Porcini
+    primary_genre: Electronic & Downtempo
+    source: gemini
+    subgenres:
+    - Trip Hop
+    - Downtempo
+    - Acid Jazz
+    tagged_at: '2026-12-10'
   furnace mountain:
     country: US
     era: 2000s
@@ -22714,6 +22762,22 @@ artists:
     - Americana
     - Vocal Harmony
     tagged_at: '2026-11-26'
+  the herbaliser:
+    country: GB
+    era: 1990s
+    is_uploader: false
+    moods:
+    - groovy
+    - funky
+    - cinematic
+    name: The Herbaliser
+    primary_genre: Electronic & Downtempo
+    source: gemini
+    subgenres:
+    - Trip Hop
+    - Instrumental Hip-Hop
+    - Acid Jazz
+    tagged_at: '2026-12-10'
   the highwaymen:
     country: US
     era: 1980s
@@ -26104,6 +26168,22 @@ artists:
     - Beat Tapes
     - Lo-Fi Beats
     tagged_at: '2026-11-26'
+  yppah:
+    country: US
+    era: 2000s
+    is_uploader: false
+    moods:
+    - dreamy
+    - lush
+    - melancholic
+    name: Yppah
+    primary_genre: Electronic & Downtempo
+    source: gemini
+    subgenres:
+    - Downtempo
+    - Shoegaze
+    - Post-Rock
+    tagged_at: '2026-12-10'
   yussef dayes:
     country: GB
     era: 2020s
@@ -26297,5 +26377,5 @@ artists:
     tagged_at: '2026-11-26'
 meta:
   schema_version: 1
-  total_tagged: 1672
-  updated_at: '2026-12-09T07:19:57.447449+00:00'
+  total_tagged: 1677
+  updated_at: '2026-12-10T07:19:56.811259+00:00'

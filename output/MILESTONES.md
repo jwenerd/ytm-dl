@@ -2,7 +2,7 @@
 
 [<- README](README.md)
 
-`Updated: 2026-12-09` | `Plays: 69,712` | `Hours: 7,018.7h` | `Artists: 4,774` | `Liked: 363.7h` | `Unlocked: 6,666`
+`Updated: 2026-12-10` | `Plays: 69,712` | `Hours: 7,018.7h` | `Artists: 4,774` | `Liked: 363.7h` | `Unlocked: 6,666`
 
 ---
 
@@ -22,13 +22,13 @@
 - `ALBUM` **A Cross The Universe** — Justice (17 plays, 17 tracks / 7d)
 - `ALBUM` **Frogs In A Pond** — Surprise Chef (15 plays, 13 tracks / 7d)
 - `ALBUM` **The Los Angeles League Of Musicians** — LA LOM (15 plays, 13 tracks / 7d)
-- `PHASE` **Cumbia** (16.3x baseline, 49 plays) · **Electro Swing** (8.6x baseline, 26 plays) · **Instrumental Hip-Hop** (8.5x baseline, 27 plays) · **Exotica** (8.3x baseline, 25 plays)
+- `PHASE` **Cumbia** (16.3x baseline, 49 plays) · **Instrumental Hip-Hop** (9.1x baseline, 30 plays) · **Electro Swing** (8.6x baseline, 26 plays) · **Exotica** (8.3x baseline, 25 plays)
 
 ---
 
 ## Discovery & Radar Scoreboard
 
-`Tracking Since: 2026-11-29` | `Radar Hits: 16` | `Radar Likes: 0` | `Shelf Hits: 90` | `Hit Rate: 25.8%`
+`Tracking Since: 2026-11-29` | `Radar Hits: 16` | `Radar Likes: 0` | `Shelf Hits: 90` | `Hit Rate: 23.9%`
 
 ### Discovery Badges
 | Badge | Count | Latest | Trigger |
