@@ -2,7 +2,7 @@
 
 [<- README](README.md)
 
-`Updated: 2026-12-10` | `Plays: 69,713` | `Hours: 7,018.8h` | `Artists: 4,775` | `Liked: 363.7h` | `Unlocked: 6,666`
+`Updated: 2026-12-10` | `Plays: 69,723` | `Hours: 7,019.4h` | `Artists: 4,782` | `Liked: 363.7h` | `Unlocked: 6,666`
 
 ---
 
@@ -13,7 +13,7 @@
 |---|---|---:|---:|---|
 | LA LOM | `SURGE` | 48 | 39 | 22.7x vs 90d |
 | Justice | `SURGE` | 29 | 29 | 2.9x vs 90d |
-| ProleteR | `SURGE` | 24 | 20 | 12.5x vs 90d |
+| ProleteR | `SURGE` | 25 | 21 | 13.0x vs 90d |
 | The Sweet Enoughs | `SURGE` | 24 | 20 | 10.8x vs 90d |
 | Omni Gardens | `SURGE` | 20 | 20 | 5.7x vs 90d |
 | Surprise Chef | `SURGE` | 18 | 16 | 3.1x vs 90d |
@@ -22,13 +22,13 @@
 - `ALBUM` **A Cross The Universe** — Justice (17 plays, 17 tracks / 7d)
 - `ALBUM` **Frogs In A Pond** — Surprise Chef (13 plays, 13 tracks / 7d)
 - `ALBUM` **The Virgin Suicides (Original Motion Picture Score)** — Air (13 plays, 13 tracks / 7d)
-- `PHASE` **Cumbia** (17.7x baseline, 49 plays) · **Electro Swing** (9.4x baseline, 26 plays) · **Instrumental Hip-Hop** (9.1x baseline, 29 plays) · **Exotica** (9.0x baseline, 25 plays)
+- `PHASE` **Cumbia** (17.4x baseline, 49 plays) · **Electro Swing** (9.6x baseline, 27 plays) · **Instrumental Hip-Hop** (9.3x baseline, 30 plays) · **Exotica** (8.9x baseline, 25 plays)
 
 ---
 
 ## Discovery & Radar Scoreboard
 
-`Tracking Since: 2026-11-29` | `Radar Hits: 16` | `Radar Likes: 0` | `Shelf Hits: 90` | `Hit Rate: 23.9%`
+`Tracking Since: 2026-11-29` | `Radar Hits: 16` | `Radar Likes: 0` | `Shelf Hits: 91` | `Hit Rate: 23.9%`
 
 ### Discovery Badges
 | Badge | Count | Latest | Trigger |
@@ -40,6 +40,7 @@
 ### Recent Recommendation Hits
 | Date | Source | Track | Notes |
 |---|---|---|---|
+| 2026-12-10 | `discover_mix` | [Sandy](https://music.youtube.com/watch?v=OpeaILsddHc) — Allah-Las | - |
 | 2026-12-09 | `discover_mix` | [Out With the Crow](https://music.youtube.com/watch?v=tPijSynMPCc) — The Haunted Windchimes | - |
 | 2026-12-08 | `quick_picks` | [The Reno](https://music.youtube.com/watch?v=E7eZh4qgVko) — Surprise Chef | - |
 | 2026-12-08 | `DAILY RADAR` | [The Night Has A Thousand Eyes](https://music.youtube.com/watch?v=u62YpP2Tdjw) — Herb Ellis, Remo Palmier | Same-Day |
@@ -54,7 +55,6 @@
 | 2026-12-06 | `DAILY RADAR` | [To Love Somebody](https://music.youtube.com/watch?v=270pzwk5QbE) — The Flying Burrito Brothers | Same-Day |
 | 2026-12-06 | `discover_mix` | [Still Feeling Blue (2002 Remaster)](https://music.youtube.com/watch?v=zmu6jygpD00) — Gram Parsons | - |
 | 2026-12-06 | `albums_for_you` | [Moss King](https://music.youtube.com/browse/MPREb_p1wO86uLgtw) — Omni Gardens | - |
-| 2026-12-06 | `discover_mix` | [Just Can't Be](https://music.youtube.com/watch?v=YiCFgBAvLWw) — The Flying Burrito Brothers | - |
 
 ---
 
@@ -62,12 +62,12 @@
 
 | Target | Tag | Progress | Remaining |
 |---|---|---|---:|
+| **ProleteR** — 25 tracks | `HOT` | `[#########-] 24/25` | 1 track |
 | **Hot Day at the Zoo** — 15h | `HOT` | `[#########-] 14.9/15h` | 5m |
+| **Fox Hunt — Sierra Ferrell** — 10 plays | `HOT` | `[#########-] 9/10` | 1 play |
 | **The Del McCoury Band** — 2h | `HOT` | `[#########-] 1.9/2h` | 4m |
 | **The Cuckoo Bird — The Doc Watson Family** — 10 plays | `HOT` | `[#########-] 9/10` | 1 play |
 | **LA LOM** — 50 plays | `HOT` | `[#########-] 49/50` | 1 play |
-| **Tim O'Brien** — 25 tracks | `HOT` | `[#########-] 24/25` | 1 track |
-| **Iron Horse** — 50 plays | `HOT` | `[#########-] 47/50` | 3 plays |
 | **Ace of Spades — Motörhead** — 10 plays | `DUSTY` | `[########--] 8/10` | 2 plays (109d idle) |
 | **Aurelia Anne Cohen** — 1h | `RARE` | `[#########-] 54m/1h` | 6m (Classical) |
 | **Aleksandir** — 1h | `SMALL` | `[########--] 50m/1h` | 10m |
@@ -115,9 +115,9 @@
 
 | Metric | Value | Date / Period |
 |---|---:|---|
-| Total Plays | 69,713 | Since 2024-01 |
-| Total Hours | 7,018.8h | Since 2024-01 |
-| Unique Artists | 4,775 | Since 2024-01 |
+| Total Plays | 69,723 | Since 2024-01 |
+| Total Hours | 7,019.4h | Since 2024-01 |
+| Unique Artists | 4,782 | Since 2024-01 |
 | Liked Songs | 363.7h | Since 2024-01 |
 | Longest Streak | 153 days | Ended 2026-09-22 |
 | Peak Day | 502 plays | 2024-08-20 |
