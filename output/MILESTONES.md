@@ -2,7 +2,7 @@
 
 [<- README](README.md)
 
-`Updated: 2026-12-09` | `Plays: 69,667` | `Hours: 7,015.3h` | `Artists: 4,761` | `Liked: 363.7h` | `Unlocked: 6,660`
+`Updated: 2026-12-09` | `Plays: 69,668` | `Hours: 7,015.3h` | `Artists: 4,761` | `Liked: 363.7h` | `Unlocked: 6,660`
 
 ---
 
@@ -22,7 +22,7 @@
 - `ALBUM` **A Cross The Universe** — Justice (17 plays, 17 tracks / 7d)
 - `ALBUM` **Frogs In A Pond** — Surprise Chef (15 plays, 13 tracks / 7d)
 - `ALBUM` **The Los Angeles League Of Musicians** — LA LOM (15 plays, 13 tracks / 7d)
-- `PHASE` **Cumbia** (17.6x baseline, 49 plays) · **Electro Swing** (9.3x baseline, 26 plays) · **Exotica** (9.0x baseline, 25 plays) · **Instrumental Hip-Hop** (8.8x baseline, 26 plays)
+- `PHASE` **Cumbia** (17.5x baseline, 49 plays) · **Electro Swing** (9.3x baseline, 26 plays) · **Exotica** (8.9x baseline, 25 plays) · **Instrumental Hip-Hop** (8.8x baseline, 26 plays)
 
 ---
 
@@ -115,7 +115,7 @@
 
 | Metric | Value | Date / Period |
 |---|---:|---|
-| Total Plays | 69,667 | Since 2024-01 |
+| Total Plays | 69,668 | Since 2024-01 |
 | Total Hours | 7,015.3h | Since 2024-01 |
 | Unique Artists | 4,761 | Since 2024-01 |
 | Liked Songs | 363.7h | Since 2024-01 |
