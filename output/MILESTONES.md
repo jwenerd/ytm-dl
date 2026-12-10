@@ -2,7 +2,7 @@
 
 [<- README](README.md)
 
-`Updated: 2026-12-09` | `Plays: 69,696` | `Hours: 7,017.3h` | `Artists: 4,769` | `Liked: 363.7h` | `Unlocked: 6,664`
+`Updated: 2026-12-09` | `Plays: 69,712` | `Hours: 7,018.7h` | `Artists: 4,774` | `Liked: 363.7h` | `Unlocked: 6,666`
 
 ---
 
@@ -22,7 +22,7 @@
 - `ALBUM` **A Cross The Universe** — Justice (17 plays, 17 tracks / 7d)
 - `ALBUM` **Frogs In A Pond** — Surprise Chef (15 plays, 13 tracks / 7d)
 - `ALBUM` **The Los Angeles League Of Musicians** — LA LOM (15 plays, 13 tracks / 7d)
-- `PHASE` **Cumbia** (16.7x baseline, 49 plays) · **Electro Swing** (8.9x baseline, 26 plays) · **Exotica** (8.5x baseline, 25 plays) · **Instrumental Hip-Hop** (8.4x baseline, 26 plays)
+- `PHASE` **Cumbia** (16.3x baseline, 49 plays) · **Electro Swing** (8.6x baseline, 26 plays) · **Instrumental Hip-Hop** (8.5x baseline, 27 plays) · **Exotica** (8.3x baseline, 25 plays)
 
 ---
 
@@ -83,6 +83,8 @@
 | 2026-12-09 | `ALBUM` | **Long Time Coming — Sierra Ferrell** — 75 plays |
 | 2026-12-09 | `ALBUM` | **Cool as Tuesday — Hot Day at the Zoo** — 50 plays |
 | 2026-12-09 | `DEPTH` | **Old & In The Way** — 25 unique tracks |
+| 2026-12-09 | `ARTIST` | **Up** — 1 hour |
+| 2026-12-09 | `ARTIST` | **Bustle & Out** — 1 hour |
 | 2026-12-08 | `ARTIST` | **Phish** — 370 hours |
 | 2026-12-08 | `DEPTH` | **Surprise Chef** — 25 unique tracks |
 | 2026-12-08 | `RADAR` | **Daily Radar** — 15 picks spun |
@@ -106,8 +108,6 @@
 | 2026-12-03 | `ARTIST` | **L'Eclair** — 1 hour |
 | 2026-12-03 | `ARTIST` | **Beats Antique** — 1 hour |
 | 2026-12-02 | `DISCOVERY` | **Discover Shelves** — 40 hits |
-| 2026-12-02 | `ARTIST` | **The Avalanches** — 25 plays |
-| 2026-12-02 | `DEPTH` | **The Avalanches** — 25 unique tracks |
 
 ---
 
@@ -115,9 +115,9 @@
 
 | Metric | Value | Date / Period |
 |---|---:|---|
-| Total Plays | 69,696 | Since 2024-01 |
-| Total Hours | 7,017.3h | Since 2024-01 |
-| Unique Artists | 4,769 | Since 2024-01 |
+| Total Plays | 69,712 | Since 2024-01 |
+| Total Hours | 7,018.7h | Since 2024-01 |
+| Unique Artists | 4,774 | Since 2024-01 |
 | Liked Songs | 363.7h | Since 2024-01 |
 | Longest Streak | 153 days | Ended 2026-09-22 |
 | Peak Day | 502 plays | 2024-08-20 |

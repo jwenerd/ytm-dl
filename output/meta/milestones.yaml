@@ -2,8 +2,8 @@ meta:
   first_history_date: '2024-01-13'
   last_history_date: '2026-12-09'
   schema_version: 1
-  total_unlocked: 6664
-  updated_at: '2026-12-10T04:19:33.985555+00:00'
+  total_unlocked: 6666
+  updated_at: '2026-12-10T06:19:30.333625+00:00'
 records:
   longest_streak_days: 153
   longest_streak_end: '2026-09-22'
@@ -8966,6 +8966,12 @@ unlocked:
     category: artist_hours
     date: '2026-07-11'
     entity: Buffalo
+    threshold: 1
+  artist:bustle & out:hours:1:
+    backfilled: false
+    category: artist_hours
+    date: '2026-12-09'
+    entity: Bustle & Out
     threshold: 1
   artist:bvdub:hours:1:
     backfilled: true
@@ -27177,6 +27183,12 @@ unlocked:
     date: '2026-08-16'
     entity: Universe Power
     threshold: 80
+  artist:up:hours:1:
+    backfilled: false
+    category: artist_hours
+    date: '2026-12-09'
+    entity: Up
+    threshold: 1
   artist:utah phillips:hours:1:
     backfilled: true
     category: artist_hours
