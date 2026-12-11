@@ -2,7 +2,7 @@
 
 [<- README](README.md)
 
-`Updated: 2026-12-10` | `Plays: 69,723` | `Hours: 7,019.4h` | `Artists: 4,782` | `Liked: 363.7h` | `Unlocked: 6,666`
+`Updated: 2026-12-10` | `Plays: 69,731` | `Hours: 7,019.8h` | `Artists: 4,786` | `Liked: 363.7h` | `Unlocked: 6,666`
 
 ---
 
@@ -22,7 +22,7 @@
 - `ALBUM` **A Cross The Universe** — Justice (17 plays, 17 tracks / 7d)
 - `ALBUM` **Frogs In A Pond** — Surprise Chef (13 plays, 13 tracks / 7d)
 - `ALBUM` **The Virgin Suicides (Original Motion Picture Score)** — Air (13 plays, 13 tracks / 7d)
-- `PHASE` **Cumbia** (17.4x baseline, 49 plays) · **Electro Swing** (9.6x baseline, 27 plays) · **Instrumental Hip-Hop** (9.3x baseline, 30 plays) · **Exotica** (8.9x baseline, 25 plays)
+- `PHASE` **Cumbia** (17.2x baseline, 49 plays) · **Electro Swing** (9.5x baseline, 27 plays) · **Instrumental Hip-Hop** (9.2x baseline, 30 plays) · **Exotica** (8.8x baseline, 25 plays)
 
 ---
 
@@ -63,11 +63,11 @@
 | Target | Tag | Progress | Remaining |
 |---|---|---|---:|
 | **ProleteR** — 25 tracks | `HOT` | `[#########-] 24/25` | 1 track |
+| **Esther Rose** — 25 plays | `HOT` | `[#########-] 23/25` | 2 plays |
 | **Hot Day at the Zoo** — 15h | `HOT` | `[#########-] 14.9/15h` | 5m |
 | **Fox Hunt — Sierra Ferrell** — 10 plays | `HOT` | `[#########-] 9/10` | 1 play |
 | **The Del McCoury Band** — 2h | `HOT` | `[#########-] 1.9/2h` | 4m |
-| **The Cuckoo Bird — The Doc Watson Family** — 10 plays | `HOT` | `[#########-] 9/10` | 1 play |
-| **LA LOM** — 50 plays | `HOT` | `[#########-] 49/50` | 1 play |
+| **Library** — 4,800 artists | `HOT` | `[#########-] 4,786/4,800` | 14 artists |
 | **Ace of Spades — Motörhead** — 10 plays | `DUSTY` | `[########--] 8/10` | 2 plays (109d idle) |
 | **Aurelia Anne Cohen** — 1h | `RARE` | `[#########-] 54m/1h` | 6m (Classical) |
 | **Aleksandir** — 1h | `SMALL` | `[########--] 50m/1h` | 10m |
@@ -115,9 +115,9 @@
 
 | Metric | Value | Date / Period |
 |---|---:|---|
-| Total Plays | 69,723 | Since 2024-01 |
-| Total Hours | 7,019.4h | Since 2024-01 |
-| Unique Artists | 4,782 | Since 2024-01 |
+| Total Plays | 69,731 | Since 2024-01 |
+| Total Hours | 7,019.8h | Since 2024-01 |
+| Unique Artists | 4,786 | Since 2024-01 |
 | Liked Songs | 363.7h | Since 2024-01 |
 | Longest Streak | 153 days | Ended 2026-09-22 |
 | Peak Day | 502 plays | 2024-08-20 |
