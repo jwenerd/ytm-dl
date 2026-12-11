@@ -2,8 +2,8 @@ meta:
   first_history_date: '2024-01-13'
   last_history_date: '2026-12-11'
   schema_version: 1
-  total_unlocked: 6669
-  updated_at: '2026-12-11T13:19:31.105990+00:00'
+  total_unlocked: 6672
+  updated_at: '2026-12-11T22:19:26.965310+00:00'
 records:
   longest_streak_days: 153
   longest_streak_end: '2026-09-22'
@@ -27933,6 +27933,12 @@ unlocked:
     date: '2026-09-16'
     entity: Ween
     threshold: 600
+  artist:ween:plays:650:
+    backfilled: false
+    category: artist_plays
+    date: '2026-12-11'
+    entity: Ween
+    threshold: 650
   artist:ween:tracks:25:
     backfilled: true
     category: artist_tracks
@@ -29655,6 +29661,12 @@ unlocked:
     date: '2026-12-09'
     entity: Discover Shelves
     threshold: 90
+  discovery:shelf_discoveries:95:
+    backfilled: false
+    category: shelf_discoveries
+    date: '2026-12-11'
+    entity: Discover Shelves
+    threshold: 95
   liked:hours:100:
     backfilled: true
     category: liked_hours
@@ -32611,6 +32623,12 @@ unlocked:
     category: track_plays
     date: '2026-07-24'
     entity: Hey Me, Hey Mama — Sierra Ferrell
+    threshold: 10
+  track:G3lywwIxsfU:10:
+    backfilled: false
+    category: track_plays
+    date: '2026-12-11'
+    entity: Flutes of Chi — Ween
     threshold: 10
   track:G5KbL4LAUL8:10:
     backfilled: true

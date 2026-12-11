@@ -250,6 +250,17 @@ hits:
     tier: shelf
     title: Quiero Despertar
     url: https://music.youtube.com/watch?v=6NeRnJMgAPI
+  70N3jHQ1h2s:
+    artist: Misha Panfilov, Tomo Katsurada
+    first_played_date: '2026-12-11'
+    kind: shelf_song
+    liked_date: ''
+    pitched_date: '2026-10-24'
+    same_day: false
+    source: discover_mix
+    tier: shelf
+    title: Mostra
+    url: https://music.youtube.com/watch?v=70N3jHQ1h2s
   9WNCJx0KAbg:
     artist: Okonski
     first_played_date: '2026-11-29'
@@ -349,6 +360,17 @@ hits:
     tier: shelf
     title: Lena's Song
     url: https://music.youtube.com/watch?v=En1RmwFMKQs
+  Ep4Ow3CKzfE:
+    artist: Barefoot Jerry
+    first_played_date: '2026-12-11'
+    kind: shelf_song
+    liked_date: ''
+    pitched_date: '2026-10-26'
+    same_day: false
+    source: discover_mix
+    tier: shelf
+    title: Smokies
+    url: https://music.youtube.com/watch?v=Ep4Ow3CKzfE
   FIdXtnL_amw:
     artist: Okonski
     first_played_date: '2026-11-29'
@@ -470,6 +492,17 @@ hits:
     tier: shelf
     title: Don't You Lie To Me
     url: https://music.youtube.com/watch?v=KWvI_LsCKKs
+  M4qkx9fLFKI:
+    artist: World News
+    first_played_date: '2026-12-11'
+    kind: shelf_song
+    liked_date: ''
+    pitched_date: '2026-11-10'
+    same_day: false
+    source: discover_mix
+    tier: shelf
+    title: The Tinman
+    url: https://music.youtube.com/watch?v=M4qkx9fLFKI
   MPREb_2Tthi7mXhr8:
     artist: Martial Solal
     first_played_date: '2026-11-29'
@@ -756,6 +789,17 @@ hits:
     tier: shelf
     title: Lorena
     url: https://music.youtube.com/watch?v=VzF5prqfYuA
+  XE61iR5sVdI:
+    artist: The Sorcerers
+    first_played_date: '2026-12-11'
+    kind: shelf_song
+    liked_date: ''
+    pitched_date: '2026-11-16'
+    same_day: false
+    source: discover_mix
+    tier: shelf
+    title: Pinch of the Death Nerve
+    url: https://music.youtube.com/watch?v=XE61iR5sVdI
   Xb_fD_iS-58:
     artist: John Fahey
     first_played_date: '2026-12-05'
@@ -844,6 +888,17 @@ hits:
     tier: shelf
     title: CREEK
     url: https://music.youtube.com/watch?v=aFIu8nSU-c4
+  aXK0thLdPP8:
+    artist: Saturno 4000
+    first_played_date: '2026-12-11'
+    kind: shelf_song
+    liked_date: ''
+    pitched_date: '2026-11-03'
+    same_day: false
+    source: discover_mix
+    tier: shelf
+    title: Ma Belle Fille
+    url: https://music.youtube.com/watch?v=aXK0thLdPP8
   ahG6dJEUN6A:
     artist: L'Eclair
     first_played_date: '2026-12-03'
@@ -1097,6 +1152,17 @@ hits:
     tier: shelf
     title: Popcorn Andino
     url: https://music.youtube.com/watch?v=mzsyCovCz0A
+  ngj3cK_5XA8:
+    artist: Surprise Chef
+    first_played_date: '2026-12-11'
+    kind: shelf_song
+    liked_date: ''
+    pitched_date: '2026-10-13'
+    same_day: false
+    source: discover_mix
+    tier: shelf
+    title: Consulate Case
+    url: https://music.youtube.com/watch?v=ngj3cK_5XA8
   nj_Pa8EqyeU:
     artist: Tia Blake
     first_played_date: '2026-12-05'
@@ -1265,7 +1331,7 @@ hits:
 meta:
   schema_version: 1
   tracking_started_at: '2026-11-29'
-  updated_at: '2026-12-11T10:19:32.441241+00:00'
+  updated_at: '2026-12-11T22:19:25.093547+00:00'
 radar_picks:
   -6kWvdgbkoM:
     artist: The Allman Brothers Band
