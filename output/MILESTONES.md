@@ -2,7 +2,7 @@
 
 [<- README](README.md)
 
-`Updated: 2026-12-11` | `Plays: 69,749` | `Hours: 7,022.1h` | `Artists: 4,799` | `Liked: 363.7h` | `Unlocked: 6,668`
+`Updated: 2026-12-11` | `Plays: 69,750` | `Hours: 7,022.2h` | `Artists: 4,800` | `Liked: 363.7h` | `Unlocked: 6,669`
 
 ---
 
@@ -22,7 +22,7 @@
 - `ALBUM` **A Cross The Universe** — Justice (17 plays, 17 tracks / 7d)
 - `ALBUM` **Frogs In A Pond** — Surprise Chef (13 plays, 13 tracks / 7d)
 - `ALBUM` **The Virgin Suicides (Original Motion Picture Score)** — Air (13 plays, 13 tracks / 7d)
-- `PHASE` **Cumbia** (17.0x baseline, 50 plays) · **Electro Swing** (9.2x baseline, 27 plays) · **Instrumental Hip-Hop** (8.9x baseline, 30 plays) · **Exotica** (8.5x baseline, 25 plays)
+- `PHASE` **Cumbia** (17.8x baseline, 50 plays) · **Instrumental Hip-Hop** (9.6x baseline, 30 plays) · **Electro Swing** (9.6x baseline, 27 plays) · **Exotica** (8.9x baseline, 25 plays)
 
 ---
 
@@ -62,13 +62,13 @@
 
 | Target | Tag | Progress | Remaining |
 |---|---|---|---:|
-| **Library** — 4,800 artists | `HOT` | `[#########-] 4,799/4,800` | 1 artist |
 | **ProleteR** — 25 tracks | `HOT` | `[#########-] 24/25` | 1 track |
-| **Esther Rose** — 25 plays | `HOT` | `[#########-] 23/25` | 2 plays |
 | **Hot Day at the Zoo** — 15h | `HOT` | `[#########-] 14.9/15h` | 5m |
+| **Esther Rose** — 25 plays | `HOT` | `[#########-] 23/25` | 2 plays |
 | **Brian Eno** — 20h | `HOT` | `[#########-] 19.5/20h` | 28m |
 | **Being For The Benefit Of Mr. Kite! (Remastered 2009) — The Beatles** — 10 plays | `HOT` | `[#########-] 9/10` | 1 play |
-| **Ace of Spades — Motörhead** — 10 plays | `DUSTY` | `[########--] 8/10` | 2 plays (109d idle) |
+| **Fox Hunt — Sierra Ferrell** — 10 plays | `HOT` | `[#########-] 9/10` | 1 play |
+| **Ace of Spades — Motörhead** — 10 plays | `DUSTY` | `[########--] 8/10` | 2 plays (110d idle) |
 | **Aurelia Anne Cohen** — 1h | `RARE` | `[#########-] 54m/1h` | 6m (Classical) |
 | **Aleksandir** — 1h | `SMALL` | `[########--] 50m/1h` | 10m |
 
@@ -78,6 +78,7 @@
 
 | Date | Type | Milestone |
 |---|---|---|
+| 2026-12-11 | `CATALOG` | **4,800** unique artists |
 | 2026-12-10 | `ARTIST` | **LA LOM** — 50 plays |
 | 2026-12-10 | `ARTIST` | **Monster FM** — 1 hour |
 | 2026-12-09 | `ALBUM` | **Nobody Knows What You Do — John Hartford** — 225 plays |
@@ -107,7 +108,6 @@
 | 2026-12-03 | `DEPTH` | **LA LOM** — 25 unique tracks |
 | 2026-12-03 | `RADAR` | **Daily Radar** — 5 picks spun |
 | 2026-12-03 | `ARTIST` | **LA LOM** — 1 hour |
-| 2026-12-03 | `ARTIST` | **L'Eclair** — 1 hour |
 
 ---
 
@@ -115,9 +115,9 @@
 
 | Metric | Value | Date / Period |
 |---|---:|---|
-| Total Plays | 69,749 | Since 2024-01 |
-| Total Hours | 7,022.1h | Since 2024-01 |
-| Unique Artists | 4,799 | Since 2024-01 |
+| Total Plays | 69,750 | Since 2024-01 |
+| Total Hours | 7,022.2h | Since 2024-01 |
+| Unique Artists | 4,800 | Since 2024-01 |
 | Liked Songs | 363.7h | Since 2024-01 |
 | Longest Streak | 153 days | Ended 2026-09-22 |
 | Peak Day | 502 plays | 2024-08-20 |

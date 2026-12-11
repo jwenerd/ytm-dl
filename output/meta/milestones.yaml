@@ -1,9 +1,9 @@
 meta:
   first_history_date: '2024-01-13'
-  last_history_date: '2026-12-10'
+  last_history_date: '2026-12-11'
   schema_version: 1
-  total_unlocked: 6668
-  updated_at: '2026-12-11T10:19:32.139021+00:00'
+  total_unlocked: 6669
+  updated_at: '2026-12-11T13:19:31.105990+00:00'
 records:
   longest_streak_days: 153
   longest_streak_end: '2026-09-22'
@@ -28659,6 +28659,12 @@ unlocked:
     date: '2026-11-29'
     entity: Library
     threshold: 4700
+  catalog:artists:4800:
+    backfilled: false
+    category: catalog_artists
+    date: '2026-12-11'
+    entity: Library
+    threshold: 4800
   catalog:artists:500:
     backfilled: true
     category: catalog_artists
