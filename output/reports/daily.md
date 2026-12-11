@@ -1,31 +1,30 @@
-# Daily Listening Log: 2026-12-09
+# Daily Listening Log: 2026-12-10
 *Recorded via ytm-dl | Crate-Digger Daily*
 
 **[▶ Play Rolling Daily Radar Playlist](https://music.youtube.com/playlist?list=PLd8VL-RVFUnw)**
 
-- **Stats**: 54 plays · 3h 53m · 41 artists · 13 new artists
+- **Stats**: 25 plays · 1h 32m · 28 artists · 15 new artists
 
-**The Spin:** John Hartford’s progressive banjo-fiddle anchored a 3h 53m session that swerved straight into a deep ’90s Ninja Tune beat-digging clinic.
+**The Spin:** Colombian cumbia brass collides with British art-rock, heavy proto-metal riffs, and Lebanese folk across a restless crate-dig.
 
-You opened the crate on front-porch picking before flipping the script into dusty UK breakbeats, turntablism, and Vienna dub. Thirteen first-timers kept the needle moving all afternoon without ever losing the groove’s pulse.
+You kept the needle moving across twenty-five tracks with barely a repeat, letting Juan Carlos Quintero and The Bongo Hop steer the Latin pulse before swerving into '70s art-pop, Wings synth-funk, and raw UK psych-rock.
 
 ## On the Turntable
-- **Heavy Rotation:** John Hartford (10) · The Herbaliser (3) · DJ Food (2) · Amon Tobin (2) · 9 Lazy 9 (2) · Kid Koala (2)
-- **First-Time Spins:** Kid Koala, The Cinematic Orchestra, Wagon Christ, Kruder and Dorfmeister, Money Mark
-- **Fresh Likes:** **[St  James Infirmary  - Mary Lou Williams Trio](https://music.youtube.com/watch?v=euiujAzffjA)** — hotshiawase2
+- **Heavy Rotation:** Juan Carlos Quintero (2) · The Bongo Hop (2) · Rogér Fakhr (1) · Wicked Lady (1) · Brian Eno (1)
+- **First-Time Spins:** The Bongo Hop, Wicked Lady, Combo Lulo, Yazmin Lacey, and Juan Carlos Quintero.
 
-> **🔗 Lineage & Personnel:** Today’s back half played like a 1998 Ninja Tune catalog sampler. From The Herbaliser and DJ Food to Amon Tobin, Funki Porcini, DJ Vadim, and Luke Vibert’s Wagon Christ alias, you traced the exact UK breakbeat-jazz family tree alongside Beastie Boys collaborator Money Mark.
+> **🔗 Lineage & Personnel:** Brian Eno's 1974 *Here Come the Warm Jets* ("Dead Finks Don't Talk") sits beside Paul McCartney & Wings' 1979 horn-laced "Arrow Through Me," bridging glam art-rock and late-'70s British studio funk.
 
-> **🌱 First-Timer Spotlight:** Montreal turntablist Kid Koala turns dusty 78s and spoken-word snippets into warm, comic-book-paced collages. Hearing him alongside The Cinematic Orchestra’s live-band nu-jazz shows just how wide Ninja Tune’s turn-of-the-millennium tent really stretched.
+> **🌱 First-Timer Spotlight:** French trumpeter Étienne Sevet's project The Bongo Hop earned today's lone repeat with ["Sonora (feat. Nidia Góngora)"](https://music.youtube.com/watch?v=AqZhc_IE-RI), pairing Colombian Pacific vocals with punchy brass right alongside Combo Lulo.
 
-> **🏅 Milestones & Obsessions:** John Hartford’s 1976 classic *Nobody Knows What You Do* crossed 225 plays, while Hot Day at the Zoo’s *Cool as Tuesday* hit 50 and Old & In The Way reached 25 tracks. You also notched 90 Discover Shelf finds via The Haunted Windchimes’ **[Out With the Crow](https://music.youtube.com/watch?v=tPijSynMPCc)**.
+> **🎯 Radar Hit / Discovery:** Two September `discover_mix` picks landed today: Allah-Las's sun-bleached ["Sandy"](https://music.youtube.com/watch?v=OpeaILsddHc) and Rogér Fakhr's cult 1977 Beirut folk-psych cut ["Everything You Want"](https://music.youtube.com/watch?v=ILVpdJmT74o), pushing your shelf-hit tally to 92 (23.9% Radar hit rate).
 
 ## Today's Radar
-- **[Chocolate Elvis](https://music.youtube.com/watch?v=33QtMIx_0K0)** — Tosca — *Richard Dorfmeister and Rupert Huber’s 1999 Vienna dub-downtempo staple rides cavernous bass and crisp rimshots. Direct lineage to today’s Kruder and Dorfmeister debut.*
-- **[Fu-yu](https://music.youtube.com/watch?v=NUXJJX1LzP0)** — DJ Krush, Toshinori Kondo — *Japanese trip-hop pioneer Krush trades nocturnal Mo’Wax beats with Kondo’s haunting, Miles-indebted electric trumpet. Built for the DJ Vadim and Amon Tobin crowd.*
-- **[Brown's Ferry Blues (feat. Merle Watson)](https://music.youtube.com/watch?v=U98-0Nb4piU)** — Doc Watson — *Crisp flatpicking and effortless father-son harmony on a timeless North Carolina folk-blues standard. The exact acoustic bedrock beneath your John Hartford and Old & In The Way spins.*
+- **[King Size](https://music.youtube.com/watch?v=pz0OjHUd8RM)** — Kruder & Dorfmeister — *Deep '90s Viennese dub-downtempo built on sub-bass warmth and crisp breakbeats. A smoky cool-down after today's punchy Afro-Colombian brass.*
+- **[Cajun Moon](https://music.youtube.com/watch?v=-298OTFZNzk)** — J.J. Cale — *Laid-back 1974 Tulsa swamp-groove powered by dry percussion and understated guitar. Bridges Rogér Fakhr's intimacy with McCartney's late-'70s pocket.*
+- **[Bells Of DOOM](https://music.youtube.com/watch?v=wbYiR-kCOOg)** — MF DOOM, The Prof. — *Chime-laced underground hip-hop from the 2003 Special Herbs era. Brings sharp boom-bap sample craft to contrast Brian Eno's eccentricity.*
 
 ## Deep Cuts & Long Spins
-- **Liked & Forgotten:** **[Colorful Revolution](https://music.youtube.com/watch?v=T-cmm5yZ2fg)** — The Redwalls — *Liked back in April 2025 and untouched since, this Chicago quartet’s jangly, ’60s-inflected indie-rock punch deserves a fresh afternoon spin.*
-- **Full Album:** **[In Search of a Revival](https://music.youtube.com/browse/MPREb_B2eW3qZPycR)** — The Olympians — *Daptone’s 2016 orchestral-soul supergroup—featuring Menahan Street Band and Dap-Kings players—serves lush, cinematic horns tailor-made for fans of The Cinematic Orchestra.*
-- **Long Spin:** **[Descending Moonshine Dervishes](https://music.youtube.com/watch?v=cUbWzysBPsE)** — Terry Riley — *Recorded live in 1975, Riley’s hypnotic solo electric-organ marathon unfolds in shimmering minimalist cycles. Ideal late-night decompression after four hours of crate-digging.*
+- **Liked & Forgotten:** **[Do Right Woman](https://music.youtube.com/watch?v=ADSYbRZM38k)** — Chuck Darwin & the Knuckle Draggers — *Liked in May 2025 and untouched since October 2026, this gritty roots-rock take on Dan Penn's standard matches Wicked Lady's raw edges.*
+- **Full Album:** **[Family Portrait](https://music.youtube.com/browse/MPREb_7jUTHvdB7Ex)** — Ross from Friends — *Felix Weatherall's 2018 Brainfeeder LP turns lo-fi house into sample-heavy electronic storytelling. Worth a full spin for club warmth without the rush.*
+- **Long Spin:** **[Psychedelic Cumbia Journey: Hypnotic Latin Grooves & Trippy Sounds](https://music.youtube.com/watch?v=wb8qGkBAPdM)** — Monster FM — *An extended dive into fuzz-guitar chicha and echo-drenched Latin percussion. Built for riding the high from The Bongo Hop and Combo Lulo.*

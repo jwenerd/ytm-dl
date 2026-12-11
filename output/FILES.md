@@ -32,11 +32,12 @@
 |[`history/2026-11.csv` ](history/2026-11.csv)                                    |644  |79K |
 |[`history/2026-12.csv` ](history/2026-12.csv)                                    |394  |46K |
 |[`home/acid_pauli.csv` ](home/acid_pauli.csv)                                    |11   |1.7K|
-|[`home/albums_for_you.csv` ](home/albums_for_you.csv)                            |219  |23K |
+|[`home/albums_for_you.csv` ](home/albums_for_you.csv)                            |220  |23K |
 |[`home/all_time_essentials.csv` ](home/all_time_essentials.csv)                  |12   |2.0K|
 |[`home/autumn_loading.csv` ](home/autumn_loading.csv)                            |17   |2.8K|
 |[`home/blues.csv` ](home/blues.csv)                                              |11   |1.1K|
 |[`home/bonobo.csv` ](home/bonobo.csv)                                            |30   |3.8K|
+|[`home/celebrating_hanukkah.csv` ](home/celebrating_hanukkah.csv)                |11   |1.6K|
 |[`home/country_americana.csv` ](home/country_americana.csv)                      |30   |3.7K|
 |[`home/covers_and_remixes.csv` ](home/covers_and_remixes.csv)                    |208  |23K |
 |[`home/daft_punk.csv` ](home/daft_punk.csv)                                      |11   |1.3K|
@@ -47,10 +48,10 @@
 |[`home/ethereal_rhythms.csv` ](home/ethereal_rhythms.csv)                        |11   |1.6K|
 |[`home/fall_vibes.csv` ](home/fall_vibes.csv)                                    |18   |3.1K|
 |[`home/featured_playlists_for_you.csv` ](home/featured_playlists_for_you.csv)    |68   |11K |
-|[`home/folk_acoustic.csv` ](home/folk_acoustic.csv)                              |32   |3.7K|
-|[`home/forgotten_favorites.csv` ](home/forgotten_favorites.csv)                  |120  |13K |
+|[`home/folk_acoustic.csv` ](home/folk_acoustic.csv)                              |35   |4.0K|
+|[`home/forgotten_favorites.csv` ](home/forgotten_favorites.csv)                  |121  |14K |
 |[`home/fresh_finds_old_favorites.csv` ](home/fresh_finds_old_favorites.csv)      |6    |855B|
-|[`home/from_the_community.csv` ](home/from_the_community.csv)                    |321  |43K |
+|[`home/from_the_community.csv` ](home/from_the_community.csv)                    |326  |43K |
 |[`home/from_your_library.csv` ](home/from_your_library.csv)                      |56   |6.3K|
 |[`home/grateful_dead.csv` ](home/grateful_dead.csv)                              |20   |2.4K|
 |[`home/green_house.csv` ](home/green_house.csv)                                  |73   |9.0K|
@@ -61,8 +62,9 @@
 |[`home/john_r_miller.csv` ](home/john_r_miller.csv)                              |13   |1.5K|
 |[`home/justice.csv` ](home/justice.csv)                                          |21   |2.5K|
 |[`home/keep_listening.csv` ](home/keep_listening.csv)                            |1647 |87K |
-|[`home/leclair.csv` ](home/leclair.csv)                                          |16   |1.9K|
-|[`home/listen_again.csv` ](home/listen_again.csv)                                |201  |22K |
+|[`home/la_lom.csv` ](home/la_lom.csv)                                            |11   |1.2K|
+|[`home/leclair.csv` ](home/leclair.csv)                                          |22   |2.6K|
+|[`home/listen_again.csv` ](home/listen_again.csv)                                |204  |23K |
 |[`home/listen_together.csv` ](home/listen_together.csv)                          |10   |963B|
 |[`home/live_performances.csv` ](home/live_performances.csv)                      |168  |21K |
 |[`home/long_listens.csv` ](home/long_listens.csv)                                |300  |39K |
@@ -74,7 +76,7 @@
 |[`home/mixed_for_you.csv` ](home/mixed_for_you.csv)                              |9    |1.6K|
 |[`home/mulatu_astatke.csv` ](home/mulatu_astatke.csv)                            |11   |1.4K|
 |[`home/music_videos_for_you.csv` ](home/music_videos_for_you.csv)                |232  |25K |
-|[`home/new_releases.csv` ](home/new_releases.csv)                                |199  |22K |
+|[`home/new_releases.csv` ](home/new_releases.csv)                                |203  |22K |
 |[`home/new_trending_songs.csv` ](home/new_trending_songs.csv)                    |11   |1.7K|
 |[`home/okonski.csv` ](home/okonski.csv)                                          |36   |4.3K|
 |[`home/phish.csv` ](home/phish.csv)                                              |17   |2.0K|
@@ -85,7 +87,7 @@
 |[`home/reggae_caribbean.csv` ](home/reggae_caribbean.csv)                        |11   |1.4K|
 |[`home/shows_for_you.csv` ](home/shows_for_you.csv)                              |78   |11K |
 |[`home/shpongle.csv` ](home/shpongle.csv)                                        |45   |5.5K|
-|[`home/song_mixes.csv` ](home/song_mixes.csv)                                    |131  |13K |
+|[`home/song_mixes.csv` ](home/song_mixes.csv)                                    |140  |14K |
 |[`home/songs_for_thanksgiving.csv` ](home/songs_for_thanksgiving.csv)            |11   |1.9K|
 |[`home/soundtracks_musicals.csv` ](home/soundtracks_musicals.csv)                |11   |1.5K|
 |[`home/that_summer_feeling.csv` ](home/that_summer_feeling.csv)                  |15   |2.5K|
@@ -95,8 +97,8 @@
 |[`home/throwbacks.csv` ](home/throwbacks.csv)                                    |15   |2.5K|
 |[`home/todays_biggest_hits.csv` ](home/todays_biggest_hits.csv)                  |14   |2.3K|
 |[`home/trending_community_playlists.csv` ](home/trending_community_playlists.csv)|25   |3.3K|
-|[`home/trending_songs_for_you.csv` ](home/trending_songs_for_you.csv)            |716  |75K |
-|[`home/your_daily_discover.csv` ](home/your_daily_discover.csv)                  |506  |50K |
+|[`home/trending_songs_for_you.csv` ](home/trending_songs_for_you.csv)            |728  |76K |
+|[`home/your_daily_discover.csv` ](home/your_daily_discover.csv)                  |513  |51K |
 |[`library_albums.csv` ](library_albums.csv)                                      |1350 |91K |
 |[`library_artists.csv` ](library_artists.csv)                                    |76   |3.2K|
 |[`library_songs.csv` ](library_songs.csv)                                        |8665 |760K|
@@ -106,16 +108,16 @@
 |[`library_upload_songs.csv` ](library_upload_songs.csv)                          |19180|1.5M|
 |[`liked_songs.csv` ](liked_songs.csv)                                            |2431 |283K|
 |[`mixes/archive_mix.csv` ](mixes/archive_mix.csv)                                |132  |18K |
-|[`mixes/chill_supermix.csv` ](mixes/chill_supermix.csv)                          |7061 |982K|
+|[`mixes/chill_supermix.csv` ](mixes/chill_supermix.csv)                          |7104 |988K|
 |[`mixes/discover_mix.csv` ](mixes/discover_mix.csv)                              |7235 |1.0M|
-|[`mixes/energy_supermix.csv` ](mixes/energy_supermix.csv)                        |4122 |567K|
-|[`mixes/feel_good_supermix.csv` ](mixes/feel_good_supermix.csv)                  |4755 |697K|
-|[`mixes/focus_supermix.csv` ](mixes/focus_supermix.csv)                          |6536 |939K|
-|[`mixes/my_supermix.csv` ](mixes/my_supermix.csv)                                |13790|1.9M|
+|[`mixes/energy_supermix.csv` ](mixes/energy_supermix.csv)                        |4179 |574K|
+|[`mixes/feel_good_supermix.csv` ](mixes/feel_good_supermix.csv)                  |4797 |702K|
+|[`mixes/focus_supermix.csv` ](mixes/focus_supermix.csv)                          |6571 |943K|
+|[`mixes/my_supermix.csv` ](mixes/my_supermix.csv)                                |13896|1.9M|
 |[`mixes/new_release_mix.csv` ](mixes/new_release_mix.csv)                        |2823 |390K|
-|[`mixes/party_supermix.csv` ](mixes/party_supermix.csv)                          |5831 |806K|
+|[`mixes/party_supermix.csv` ](mixes/party_supermix.csv)                          |5879 |813K|
 |[`mixes/replay_mix.csv` ](mixes/replay_mix.csv)                                  |1746 |252K|
-|[`mixes/romantic_supermix.csv` ](mixes/romantic_supermix.csv)                    |4711 |648K|
-|[`mixes/sad_songs_supermix.csv` ](mixes/sad_songs_supermix.csv)                  |5250 |770K|
-|[`mixes/sleep_supermix.csv` ](mixes/sleep_supermix.csv)                          |4933 |725K|
-|[`mixes/workout_supermix.csv` ](mixes/workout_supermix.csv)                      |4673 |623K|
+|[`mixes/romantic_supermix.csv` ](mixes/romantic_supermix.csv)                    |4778 |657K|
+|[`mixes/sad_songs_supermix.csv` ](mixes/sad_songs_supermix.csv)                  |5273 |773K|
+|[`mixes/sleep_supermix.csv` ](mixes/sleep_supermix.csv)                          |4944 |727K|
+|[`mixes/workout_supermix.csv` ](mixes/workout_supermix.csv)                      |4686 |625K|

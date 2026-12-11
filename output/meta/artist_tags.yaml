@@ -24829,6 +24829,22 @@ artists:
     - Progressive Bluegrass
     - Indie Folk
     tagged_at: '2026-11-26'
+  tres muchachos & companeros:
+    country: KR
+    era: 2010s
+    is_uploader: false
+    moods:
+    - lively
+    - rhythmic
+    - festive
+    name: Tres Muchachos & Companeros
+    primary_genre: World & Latin
+    source: gemini
+    subgenres:
+    - Afro-Cuban
+    - Latin Jazz
+    - Salsa
+    tagged_at: '2026-12-11'
   trevor pinnock:
     country: GB
     era: 1980s
@@ -26375,7 +26391,23 @@ artists:
     - Contemporary Classical
     - Chamber Music
     tagged_at: '2026-11-26'
+  σtella:
+    country: GR
+    era: 2010s
+    is_uploader: false
+    moods:
+    - breezy
+    - melodic
+    - nostalgic
+    name: Σtella
+    primary_genre: Pop
+    source: gemini
+    subgenres:
+    - Indie Pop
+    - Synthpop
+    - Retro Pop
+    tagged_at: '2026-12-11'
 meta:
   schema_version: 1
-  total_tagged: 1677
-  updated_at: '2026-12-10T07:19:56.811259+00:00'
+  total_tagged: 1679
+  updated_at: '2026-12-11T07:19:52.030761+00:00'
