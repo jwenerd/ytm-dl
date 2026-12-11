@@ -3,28 +3,28 @@
 
 **[▶ Play Rolling Daily Radar Playlist](https://music.youtube.com/playlist?list=PLd8VL-RVFUnw)**
 
-- **Stats**: 25 plays · 1h 32m · 28 artists · 15 new artists
+- **Stats**: 37 plays · 3h 26m · 41 artists · 25 new artists
 
-**The Spin:** Colombian cumbia brass collides with British art-rock, heavy proto-metal riffs, and Lebanese folk across a restless crate-dig.
+**The Spin:** A three-and-a-half-hour cumbia, salsa, and dub expedition anchored by Colombian guitar and hypnotic rebajada grooves.
 
-You kept the needle moving across twenty-five tracks with barely a repeat, letting Juan Carlos Quintero and The Bongo Hop steer the Latin pulse before swerving into '70s art-pop, Wings synth-funk, and raw UK psych-rock.
+You spent today digging deep into Latin rhythm, letting Juan Carlos Quintero and The Bongo Hop set the pace. Between slowed-down Monterrey cumbia, Peruvian chicha, and Justice, 25 new artists walked in.
 
 ## On the Turntable
-- **Heavy Rotation:** Juan Carlos Quintero (2) · The Bongo Hop (2) · Rogér Fakhr (1) · Wicked Lady (1) · Brian Eno (1)
-- **First-Time Spins:** The Bongo Hop, Wicked Lady, Combo Lulo, Yazmin Lacey, and Juan Carlos Quintero.
+- **Heavy Rotation:** Juan Carlos Quintero (2) · The Bongo Hop (2) · Frente Cumbiero (1) · Mad Professor (1) · Sonido Gallo Negro (1)
+- **First-Time Spins:** Frente Cumbiero, Mad Professor, Sonido Gallo Negro, The Bongo Hop, Juan Carlos Quintero.
 
-> **🔗 Lineage & Personnel:** Brian Eno's 1974 *Here Come the Warm Jets* ("Dead Finks Don't Talk") sits beside Paul McCartney & Wings' 1979 horn-laced "Arrow Through Me," bridging glam art-rock and late-'70s British studio funk.
+> **🔗 Lineage & Personnel:** Frente Cumbiero’s Mario Galeano teamed with UK dub pioneer Mad Professor on *Chucusteady*, fusing Bogotá brass with Ariwa tape echo. Meanwhile, repeat spin *Sonora* by The Bongo Hop spotlights Quantic-collaborator Nidia Góngora’s Pacific-coast vocals.
 
-> **🌱 First-Timer Spotlight:** French trumpeter Étienne Sevet's project The Bongo Hop earned today's lone repeat with ["Sonora (feat. Nidia Góngora)"](https://music.youtube.com/watch?v=AqZhc_IE-RI), pairing Colombian Pacific vocals with punchy brass right alongside Combo Lulo.
+> **⚡ Double-Take / Hard Left Turn:** Amidst Los Destellos’ Peruvian chicha and *Saxo del guaguanco*, you dropped Justice and Djo’s *The Night's Coming* beside an acoustic *Golden Brown* cover. That baroque-to-electro-to-rebajada whiplash is pure crate-digger joy.
 
-> **🎯 Radar Hit / Discovery:** Two September `discover_mix` picks landed today: Allah-Las's sun-bleached ["Sandy"](https://music.youtube.com/watch?v=OpeaILsddHc) and Rogér Fakhr's cult 1977 Beirut folk-psych cut ["Everything You Want"](https://music.youtube.com/watch?v=ILVpdJmT74o), pushing your shelf-hit tally to 92 (23.9% Radar hit rate).
+> **🏅 Milestones & Discovery:** LA LOM crossed 50 plays today, while Monster FM hit one hour. You also cashed in three Discover Mix sleepers—Allah-Las, Rogér Fakhr, and Sonido Gallo Negro—holding a 22.2% hit rate.
 
 ## Today's Radar
-- **[King Size](https://music.youtube.com/watch?v=pz0OjHUd8RM)** — Kruder & Dorfmeister — *Deep '90s Viennese dub-downtempo built on sub-bass warmth and crisp breakbeats. A smoky cool-down after today's punchy Afro-Colombian brass.*
-- **[Cajun Moon](https://music.youtube.com/watch?v=-298OTFZNzk)** — J.J. Cale — *Laid-back 1974 Tulsa swamp-groove powered by dry percussion and understated guitar. Bridges Rogér Fakhr's intimacy with McCartney's late-'70s pocket.*
-- **[Bells Of DOOM](https://music.youtube.com/watch?v=wbYiR-kCOOg)** — MF DOOM, The Prof. — *Chime-laced underground hip-hop from the 2003 Special Herbs era. Brings sharp boom-bap sample craft to contrast Brian Eno's eccentricity.*
+- **[King Size](https://music.youtube.com/watch?v=pz0OjHUd8RM)** — Kruder & Dorfmeister — *1998 Viennese downtempo dub built on cavernous basslines and smoky Rhodes. It locks right into Monster FM’s slowed-down, hypnotic cumbia rebajada headspace.*
+- **[Palace of the Tiger Women](https://music.youtube.com/watch?v=yV5JiG1DV7E)** — Kava Kon — *Retro-futuristic exotica dripping with surf-twang guitars, vibraphones, and lounge percussion. Think of it as the tiki cousin to Sonido Gallo Negro’s psychedelic cumbia.*
+- **[Bells Of DOOM](https://music.youtube.com/watch?v=wbYiR-kCOOg)** — MF DOOM, The Prof. — *Grimy boom-bap anchored by eerie chimes and DOOM’s labyrinthine rhymes. A sharp palate-cleanser from dub-cumbia into dusty mid-2000s underground hip-hop.*
 
 ## Deep Cuts & Long Spins
-- **Liked & Forgotten:** **[Do Right Woman](https://music.youtube.com/watch?v=ADSYbRZM38k)** — Chuck Darwin & the Knuckle Draggers — *Liked in May 2025 and untouched since October 2026, this gritty roots-rock take on Dan Penn's standard matches Wicked Lady's raw edges.*
-- **Full Album:** **[Family Portrait](https://music.youtube.com/browse/MPREb_7jUTHvdB7Ex)** — Ross from Friends — *Felix Weatherall's 2018 Brainfeeder LP turns lo-fi house into sample-heavy electronic storytelling. Worth a full spin for club warmth without the rush.*
-- **Long Spin:** **[Psychedelic Cumbia Journey: Hypnotic Latin Grooves & Trippy Sounds](https://music.youtube.com/watch?v=wb8qGkBAPdM)** — Monster FM — *An extended dive into fuzz-guitar chicha and echo-drenched Latin percussion. Built for riding the high from The Bongo Hop and Combo Lulo.*
+- **Liked & Forgotten:** **[Do Right Woman](https://music.youtube.com/watch?v=ADSYbRZM38k)** — Chuck Darwin & the Knuckle Draggers — *Liked May 2025 and untouched since October 2, this gritty barroom-soul take on the Dan Penn classic brings raw heartache that pairs with today’s analog warmth.*
+- **Full Album:** **[It All Depends](https://music.youtube.com/browse/MPREb_nQC5cX0SjhG)** — Roderic — *Mexican producer Roderic weaves acoustic guitars, dusty house percussion, and warm synths into a seamless nocturnal LP. Ideal if you’re chasing Wonderwheel-style organic electronics.*
+- **Long Spin:** **[Psychedelic Cumbia Journey: Hypnotic Latin Grooves & Trippy Sounds](https://music.youtube.com/watch?v=wb8qGkBAPdM)** — Monster FM — *Fresh off their one-hour milestone, Monster FM’s extended mix stretches out fuzz-guitar chicha and rebajada pulse for hours of uninterrupted groove.*
