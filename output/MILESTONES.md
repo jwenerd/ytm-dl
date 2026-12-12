@@ -2,7 +2,7 @@
 
 [<- README](README.md)
 
-`Updated: 2026-12-11` | `Plays: 69,768` | `Hours: 7,023.2h` | `Artists: 4,805` | `Liked: 363.7h` | `Unlocked: 6,672`
+`Updated: 2026-12-11` | `Plays: 69,772` | `Hours: 7,024.0h` | `Artists: 4,805` | `Liked: 363.7h` | `Unlocked: 6,673`
 
 ---
 
@@ -22,13 +22,13 @@
 - `ALBUM` **A Cross The Universe** — Justice (17 plays, 17 tracks / 7d)
 - `ALBUM` **Frogs In A Pond** — Surprise Chef (13 plays, 13 tracks / 7d)
 - `ALBUM` **The Virgin Suicides (Original Motion Picture Score)** — Air (13 plays, 13 tracks / 7d)
-- `PHASE` **Cumbia** (17.2x baseline, 50 plays) · **Instrumental Hip-Hop** (9.3x baseline, 30 plays) · **Electro Swing** (9.3x baseline, 27 plays) · **Exotica** (8.6x baseline, 25 plays)
+- `PHASE` **Cumbia** (17.1x baseline, 50 plays) · **Instrumental Hip-Hop** (9.3x baseline, 30 plays) · **Electro Swing** (9.2x baseline, 27 plays) · **Exotica** (8.6x baseline, 25 plays)
 
 ---
 
 ## Discovery & Radar Scoreboard
 
-`Tracking Since: 2026-11-29` | `Radar Hits: 16` | `Radar Likes: 0` | `Shelf Hits: 99` | `Hit Rate: 22.2%`
+`Tracking Since: 2026-11-29` | `Radar Hits: 16` | `Radar Likes: 0` | `Shelf Hits: 100` | `Hit Rate: 22.2%`
 
 ### Discovery Badges
 | Badge | Count | Latest | Trigger |
@@ -42,6 +42,7 @@
 |---|---|---|---|
 | 2026-12-11 | `discover_mix` | [The Tinman](https://music.youtube.com/watch?v=M4qkx9fLFKI) — World News | - |
 | 2026-12-11 | `discover_mix` | [Smokies](https://music.youtube.com/watch?v=Ep4Ow3CKzfE) — Barefoot Jerry | - |
+| 2026-12-11 | `new_releases` | [Room for the Elephant](https://music.youtube.com/browse/MPREb_1oBYh5Kri8l) — Nils Frahm | - |
 | 2026-12-11 | `discover_mix` | [Pinch of the Death Nerve](https://music.youtube.com/watch?v=XE61iR5sVdI) — The Sorcerers | - |
 | 2026-12-11 | `discover_mix` | [Mostra](https://music.youtube.com/watch?v=70N3jHQ1h2s) — Misha Panfilov, Tomo Katsurada | - |
 | 2026-12-11 | `discover_mix` | [Ma Belle Fille](https://music.youtube.com/watch?v=aXK0thLdPP8) — Saturno 4000 | - |
@@ -54,7 +55,6 @@
 | 2026-12-08 | `DAILY RADAR` | [The Night Has A Thousand Eyes](https://music.youtube.com/watch?v=u62YpP2Tdjw) — Herb Ellis, Remo Palmier | Same-Day |
 | 2026-12-08 | `DAILY RADAR` | [Silver Dollar Jim](https://music.youtube.com/watch?v=fBW0RBSZu24) — Will Van Horn | Same-Day |
 | 2026-12-08 | `discover_mix` | [Oro](https://music.youtube.com/watch?v=2RNaWOyoquQ) — Opez | - |
-| 2026-12-08 | `discover_mix` | [Oceanic Feeling](https://music.youtube.com/watch?v=RWj28Rmy_CI) — Molly Lewis | - |
 
 ---
 
@@ -80,7 +80,7 @@
 |---|---|---|
 | 2026-12-11 | `CATALOG` | **4,800** unique artists |
 | 2026-12-11 | `ARTIST` | **Ween** — 650 plays |
-| 2026-12-11 | `DISCOVERY` | **Discover Shelves** — 95 hits |
+| 2026-12-11 | `DISCOVERY` | **Discover Shelves** — 100 hits |
 | 2026-12-11 | `TRACK` | **Flutes of Chi — Ween** — 10 plays |
 | 2026-12-10 | `ARTIST` | **LA LOM** — 50 plays |
 | 2026-12-10 | `ARTIST` | **Monster FM** — 1 hour |
@@ -115,8 +115,8 @@
 
 | Metric | Value | Date / Period |
 |---|---:|---|
-| Total Plays | 69,768 | Since 2024-01 |
-| Total Hours | 7,023.2h | Since 2024-01 |
+| Total Plays | 69,772 | Since 2024-01 |
+| Total Hours | 7,024.0h | Since 2024-01 |
 | Unique Artists | 4,805 | Since 2024-01 |
 | Liked Songs | 363.7h | Since 2024-01 |
 | Longest Streak | 153 days | Ended 2026-09-22 |
