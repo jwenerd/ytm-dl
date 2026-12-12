@@ -4,9 +4,9 @@ slug: song_mixes
 browse_id: null
 thumbnail: null
 item_size: COLLECTION_STYLE_ITEM_SIZE_MEDIUM
-total_items: 139
-new_items_latest_run: 9
+total_items: 154
+new_items_latest_run: 15
 latest_batch_size: 20
 first_captured: '2026-12-01T10:20:01Z'
-last_captured: '2026-12-11T07:19:43Z'
-run_id: gh-7258
+last_captured: '2026-12-12T07:19:41Z'
+run_id: gh-7267

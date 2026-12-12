@@ -1,30 +1,30 @@
-# Daily Listening Log: 2026-12-10
+# Daily Listening Log: 2026-12-11
 *Recorded via ytm-dl | Crate-Digger Daily*
 
 **[▶ Play Rolling Daily Radar Playlist](https://music.youtube.com/playlist?list=PLd8VL-RVFUnw)**
 
-- **Stats**: 37 plays · 3h 26m · 41 artists · 25 new artists
+- **Stats**: 23 plays · 1h 49m · 12 artists · 6 new artists
 
-**The Spin:** A three-and-a-half-hour cumbia, salsa, and dub expedition anchored by Colombian guitar and hypnotic rebajada grooves.
+**The Spin:** Ween's *White Pepper* shapeshifting anchors a crate-digging run through Berlin felt piano, Melbourne soul, and 70s Nashville grooves.
 
-You spent today digging deep into Latin rhythm, letting Juan Carlos Quintero and The Bongo Hop set the pace. Between slowed-down Monterrey cumbia, Peruvian chicha, and Justice, 25 new artists walked in.
+Ween owned nearly half the afternoon, bouncing from "Flutes of Chi" to the snarling surf-punk of "Stroker Ace." Around that Boognish core, Nils Frahm’s *Room for the Elephant* cooled the room before Discover shelves linked Leeds Ethio-jazz, Estonian funk, and 70s Nashville grooves.
 
 ## On the Turntable
-- **Heavy Rotation:** Juan Carlos Quintero (2) · The Bongo Hop (2) · Frente Cumbiero (1) · Mad Professor (1) · Sonido Gallo Negro (1)
-- **First-Time Spins:** Frente Cumbiero, Mad Professor, Sonido Gallo Negro, The Bongo Hop, Juan Carlos Quintero.
+- **Heavy Rotation:** Ween (10) · Nils Frahm (4) · Surprise Chef (1) · The Sorcerers (1) · Barefoot Jerry (1) · Mark-Almond (1)
+- **First-Time Spins:** Barefoot Jerry · Tomo Katsurada · World News · Saturno 4000 · Mark-Almond
 
-> **🔗 Lineage & Personnel:** Frente Cumbiero’s Mario Galeano teamed with UK dub pioneer Mad Professor on *Chucusteady*, fusing Bogotá brass with Ariwa tape echo. Meanwhile, repeat spin *Sonora* by The Bongo Hop spotlights Quantic-collaborator Nidia Góngora’s Pacific-coast vocals.
+> **🌱 First-Timer Spotlight:** Barefoot Jerry’s "[Smokies](https://music.youtube.com/watch?v=Ep4Ow3CKzfE)" brings 1970s Nashville session aces (ex-Area Code 615) into the mix. Their loose, Appalachian-tinged country-rock pairs effortlessly with Ween’s genre-hopping Americana.
 
-> **⚡ Double-Take / Hard Left Turn:** Amidst Los Destellos’ Peruvian chicha and *Saxo del guaguanco*, you dropped Justice and Djo’s *The Night's Coming* beside an acoustic *Golden Brown* cover. That baroque-to-electro-to-rebajada whiplash is pure crate-digger joy.
+> **🔗 Lineage & Personnel:** On "[Mostra](https://music.youtube.com/watch?v=70N3jHQ1h2s)," Estonian library-groove auteur Misha Panfilov teams up with Kikagaku Moyo co-founder Tomo Katsurada—bridging Tokyo psych-folk with the cinematic funk of Surprise Chef and The Sorcerers.
 
-> **🏅 Milestones & Discovery:** LA LOM crossed 50 plays today, while Monster FM hit one hour. You also cashed in three Discover Mix sleepers—Allah-Las, Rogér Fakhr, and Sonido Gallo Negro—holding a 22.2% hit rate.
+> **🏅 Milestones & Obsessions:** Big counter numbers today: your library crossed 4,800 artists, Ween hit 650 plays ("Flutes of Chi" reached 10), and seven shelf-pulled spins pushed Discover Shelves past 100 hits.
 
 ## Today's Radar
-- **[King Size](https://music.youtube.com/watch?v=pz0OjHUd8RM)** — Kruder & Dorfmeister — *1998 Viennese downtempo dub built on cavernous basslines and smoky Rhodes. It locks right into Monster FM’s slowed-down, hypnotic cumbia rebajada headspace.*
-- **[Palace of the Tiger Women](https://music.youtube.com/watch?v=yV5JiG1DV7E)** — Kava Kon — *Retro-futuristic exotica dripping with surf-twang guitars, vibraphones, and lounge percussion. Think of it as the tiki cousin to Sonido Gallo Negro’s psychedelic cumbia.*
-- **[Bells Of DOOM](https://music.youtube.com/watch?v=wbYiR-kCOOg)** — MF DOOM, The Prof. — *Grimy boom-bap anchored by eerie chimes and DOOM’s labyrinthine rhymes. A sharp palate-cleanser from dub-cumbia into dusty mid-2000s underground hip-hop.*
+- **[Ho Renomo](https://music.youtube.com/watch?v=4-W2r7aNtUc)** — Brian Eno, Cluster — *Recorded with Conny Plank in 1977, this Sky Records classic floats on warm analog synth pulses. It’s a direct ancestor to Nils Frahm’s unhurried keyboard meditation.*
+- **[Fat Mama](https://music.youtube.com/watch?v=_6HxCR-_rYc)** — Herbie Hancock — *From 1969’s Fat Albert Rotunda, Herbie’s Fender Rhodes and punchy horns strut with soul-jazz swagger. That tight pocket sits right beside Surprise Chef’s Melbourne funk.*
+- **[Brace Brace](https://music.youtube.com/watch?v=byD8EfroyoE)** — Bonobo — *Crisp breakbeats and plucked strings give this Ninja Tune cut a nocturnal pulse. Spin it to trade Ween’s daytime mischief for hypnotic late-night head-nodding.*
 
 ## Deep Cuts & Long Spins
-- **Liked & Forgotten:** **[Do Right Woman](https://music.youtube.com/watch?v=ADSYbRZM38k)** — Chuck Darwin & the Knuckle Draggers — *Liked May 2025 and untouched since October 2, this gritty barroom-soul take on the Dan Penn classic brings raw heartache that pairs with today’s analog warmth.*
-- **Full Album:** **[It All Depends](https://music.youtube.com/browse/MPREb_nQC5cX0SjhG)** — Roderic — *Mexican producer Roderic weaves acoustic guitars, dusty house percussion, and warm synths into a seamless nocturnal LP. Ideal if you’re chasing Wonderwheel-style organic electronics.*
-- **Long Spin:** **[Psychedelic Cumbia Journey: Hypnotic Latin Grooves & Trippy Sounds](https://music.youtube.com/watch?v=wb8qGkBAPdM)** — Monster FM — *Fresh off their one-hour milestone, Monster FM’s extended mix stretches out fuzz-guitar chicha and rebajada pulse for hours of uninterrupted groove.*
+- **Liked & Forgotten:** **[Grandma's Curtains (feat. Eric Gales)](https://music.youtube.com/watch?v=wGY3O9rEzp0)** — Ghost-Note — *Liked on 2026-09-12 and unplayed since. Snarky Puppy’s percussion duo locks in behind Eric Gales’ blistering Stratocaster—pure, overdue funk-rock therapy.*
+- **Full Album:** **[Up on the Sun](https://music.youtube.com/browse/MPREb_wPRUdYdHau1)** — Meat Puppets — *SST’s 1985 desert-psych classic trades hardcore speed for sun-bleached, twangy guitar harmonies. If Ween’s country-warped side hit today, start here.*
+- **Long Spin:** **[AIR - Pocket Symphony (Full Album - Official Audio) (feat. Jarvis Cocker & Charlotte Gainsbourg)](https://music.youtube.com/watch?v=7AAB5o3tIcU)** — Air — *Produced with Nigel Godrich in 2007, this koto-laced French downtempo suite unfolds like a midnight film score. Let it run after Frahm fades.*

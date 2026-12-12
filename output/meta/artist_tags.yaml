@@ -23706,6 +23706,22 @@ artists:
     - Traditional Country
     - Soundtrack
     tagged_at: '2026-11-26'
+  the sorcerers:
+    country: GB
+    era: 2010s
+    is_uploader: false
+    moods:
+    - cinematic
+    - mysterious
+    - hypnotic
+    name: The Sorcerers
+    primary_genre: Jazz
+    source: gemini
+    subgenres:
+    - Ethio-jazz
+    - Cinematic Soul
+    - Library Music
+    tagged_at: '2026-12-12'
   the spinners:
     country: US
     era: 1970s
@@ -26409,5 +26425,5 @@ artists:
     tagged_at: '2026-12-11'
 meta:
   schema_version: 1
-  total_tagged: 1679
-  updated_at: '2026-12-11T07:19:52.030761+00:00'
+  total_tagged: 1680
+  updated_at: '2026-12-12T07:19:46.115926+00:00'
