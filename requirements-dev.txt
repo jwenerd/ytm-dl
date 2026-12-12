@@ -1,4 +1,4 @@
-diff-cover>=11.0.4
+diff-cover>=12.0.0
 packaging==26.4
 pre-commit>=4.7.0
 pytest>=9.2.0

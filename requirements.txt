@@ -1,8 +1,8 @@
 certifi==2026.11.20
 charset-normalizer==3.5.3
-idna==3.20
+idna==3.21
 marshmallow==4.4.0
-platformdirs==4.14.8
+platformdirs==4.14.9
 py-markdown-table==2.0.0
 PyYAML==6.0.4
 requests==2.34.2
