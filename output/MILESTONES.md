@@ -2,7 +2,7 @@
 
 [<- README](README.md)
 
-`Updated: 2026-12-12` | `Plays: 69,786` | `Hours: 7,025.3h` | `Artists: 4,807` | `Liked: 363.7h` | `Unlocked: 6,673`
+`Updated: 2026-12-12` | `Plays: 69,795` | `Hours: 7,025.7h` | `Artists: 4,815` | `Liked: 363.7h` | `Unlocked: 6,673`
 
 ---
 
@@ -22,13 +22,13 @@
 - `ALBUM` **Frogs In A Pond** — Surprise Chef (13 plays, 13 tracks / 7d)
 - `ALBUM` **Live At Thalia Hall** — LA LOM (11 plays, 11 tracks / 7d)
 - `ALBUM` **Nobody Knows What You Do** — John Hartford (9 plays, 9 tracks / 7d)
-- `PHASE` **Cumbia** (16.9x baseline, 50 plays) · **Instrumental Hip-Hop** (9.3x baseline, 31 plays) · **Electro Swing** (9.1x baseline, 27 plays) · **Hip-Hop** (8.4x baseline, 28 plays)
+- `PHASE` **Cumbia** (16.6x baseline, 50 plays) · **Instrumental Hip-Hop** (9.5x baseline, 32 plays) · **Electro Swing** (9.0x baseline, 27 plays) · **Hip-Hop** (8.6x baseline, 29 plays)
 
 ---
 
 ## Discovery & Radar Scoreboard
 
-`Tracking Since: 2026-11-29` | `Radar Hits: 18` | `Radar Likes: 0` | `Shelf Hits: 100` | `Hit Rate: 23.1%`
+`Tracking Since: 2026-11-29` | `Radar Hits: 18` | `Radar Likes: 0` | `Shelf Hits: 102` | `Hit Rate: 23.1%`
 
 ### Discovery Badges
 | Badge | Count | Latest | Trigger |
@@ -40,6 +40,8 @@
 ### Recent Recommendation Hits
 | Date | Source | Track | Notes |
 |---|---|---|---|
+| 2026-12-12 | `discover_mix` | [Magic Mountain](https://music.youtube.com/watch?v=ZQdtdKVRVi8) — Hollow Ship | - |
+| 2026-12-12 | `discover_mix` | [Jazz 104](https://music.youtube.com/watch?v=SIVPtZqdzW4) — Max Graef | - |
 | 2026-12-12 | `DAILY RADAR` | [Grandma's Curtains (feat. Eric Gales)](https://music.youtube.com/watch?v=wGY3O9rEzp0) — Ghost-Note | Same-Day |
 | 2026-12-12 | `DAILY RADAR` | [Brace Brace](https://music.youtube.com/watch?v=byD8EfroyoE) — Bonobo | Same-Day |
 | 2026-12-11 | `discover_mix` | [The Tinman](https://music.youtube.com/watch?v=M4qkx9fLFKI) — World News | - |
@@ -53,8 +55,6 @@
 | 2026-12-10 | `discover_mix` | [Everything You Want](https://music.youtube.com/watch?v=ILVpdJmT74o) — Rogér Fakhr | - |
 | 2026-12-10 | `discover_mix` | [El Mercado De Los Brujos](https://music.youtube.com/watch?v=DcMZ88Kx7CI) — Sonido Gallo Negro | - |
 | 2026-12-09 | `discover_mix` | [Out With the Crow](https://music.youtube.com/watch?v=tPijSynMPCc) — The Haunted Windchimes | - |
-| 2026-12-08 | `quick_picks` | [The Reno](https://music.youtube.com/watch?v=E7eZh4qgVko) — Surprise Chef | - |
-| 2026-12-08 | `DAILY RADAR` | [The Night Has A Thousand Eyes](https://music.youtube.com/watch?v=u62YpP2Tdjw) — Herb Ellis, Remo Palmier | Same-Day |
 
 ---
 
@@ -115,9 +115,9 @@
 
 | Metric | Value | Date / Period |
 |---|---:|---|
-| Total Plays | 69,786 | Since 2024-01 |
-| Total Hours | 7,025.3h | Since 2024-01 |
-| Unique Artists | 4,807 | Since 2024-01 |
+| Total Plays | 69,795 | Since 2024-01 |
+| Total Hours | 7,025.7h | Since 2024-01 |
+| Unique Artists | 4,815 | Since 2024-01 |
 | Liked Songs | 363.7h | Since 2024-01 |
 | Longest Streak | 153 days | Ended 2026-09-22 |
 | Peak Day | 502 plays | 2024-08-20 |
