@@ -2,7 +2,7 @@
 
 [<- README](README.md)
 
-`Updated: 2026-12-13` | `Plays: 69,795` | `Hours: 7,025.7h` | `Artists: 4,815` | `Liked: 363.7h` | `Unlocked: 6,673`
+`Updated: 2026-12-13` | `Plays: 69,799` | `Hours: 7,025.9h` | `Artists: 4,819` | `Liked: 363.7h` | `Unlocked: 6,673`
 
 ---
 
@@ -12,17 +12,17 @@
 | Artist | Type | 14d Plays | Tracks | Context |
 |---|---|---:|---:|---|
 | LA LOM | `SURGE` | 49 | 39 | 23.2x vs 90d |
-| Justice | `SURGE` | 30 | 30 | 3.0x vs 90d |
-| ProleteR | `SURGE` | 25 | 21 | 13.0x vs 90d |
-| The Sweet Enoughs | `SURGE` | 24 | 20 | 10.8x vs 90d |
 | Omni Gardens | `SURGE` | 20 | 20 | 5.7x vs 90d |
-| Surprise Chef | `SURGE` | 19 | 17 | 3.6x vs 90d |
+| Surprise Chef | `SURGE` | 17 | 15 | 4.3x vs 90d |
+| Air | `SURGE` | 13 | 13 | 7.0x vs 90d |
+| Mort Garson | `SURGE` | 11 | 11 | 5.2x vs 90d |
+| naran ratan | `SURGE` | 11 | 11 | 4.9x vs 90d |
 
 ### Album Binges & Taste Phases
 - `ALBUM` **Frogs In A Pond** — Surprise Chef (13 plays, 13 tracks / 7d)
 - `ALBUM` **Live At Thalia Hall** — LA LOM (11 plays, 11 tracks / 7d)
 - `ALBUM` **Nobody Knows What You Do** — John Hartford (9 plays, 9 tracks / 7d)
-- `PHASE` **Cumbia** (16.6x baseline, 50 plays) · **Instrumental Hip-Hop** (9.5x baseline, 32 plays) · **Electro Swing** (9.0x baseline, 27 plays) · **Hip-Hop** (8.6x baseline, 29 plays)
+- `PHASE` **Cumbia** (20.8x baseline, 50 plays) · **Cinematic Soul** (9.2x baseline, 22 plays) · **Instrumental Funk** (7.5x baseline, 18 plays) · **New Age** (5.9x baseline, 36 plays)
 
 ---
 
@@ -62,13 +62,13 @@
 
 | Target | Tag | Progress | Remaining |
 |---|---|---|---:|
+| **30d Streak** | `HOT` | `[#########-] 28/30d` | 2d |
 | **Surprise Chef** — 10h | `HOT` | `[#########-] 9.9/10h` | 9m |
 | **Too Long / Steam Machine — Daft Punk** — 20 plays | `HOT` | `[#########-] 19/20` | 1 play |
 | **Urmel — okuma** — 20 plays | `HOT` | `[#########-] 19/20` | 1 play |
-| **Wax Tailor** — 150 plays | `HOT` | `[#########-] 143/150` | 7 plays |
 | **Ween** — 100 tracks | `HOT` | `[#########-] 98/100` | 2 tracks |
-| **ProleteR** — 25 tracks | `HOT` | `[#########-] 24/25` | 1 track |
-| **Ace of Spades — Motörhead** — 10 plays | `DUSTY` | `[########--] 8/10` | 2 plays (111d idle) |
+| **Wax Tailor** — 150 plays | `HOT` | `[#########-] 143/150` | 7 plays |
+| **Ace of Spades — Motörhead** — 10 plays | `DUSTY` | `[########--] 8/10` | 2 plays (112d idle) |
 | **Aurelia Anne Cohen** — 1h | `RARE` | `[#########-] 54m/1h` | 6m (Classical) |
 | **Aleksandir** — 1h | `SMALL` | `[########--] 50m/1h` | 10m |
 
@@ -115,9 +115,9 @@
 
 | Metric | Value | Date / Period |
 |---|---:|---|
-| Total Plays | 69,795 | Since 2024-01 |
-| Total Hours | 7,025.7h | Since 2024-01 |
-| Unique Artists | 4,815 | Since 2024-01 |
+| Total Plays | 69,799 | Since 2024-01 |
+| Total Hours | 7,025.9h | Since 2024-01 |
+| Unique Artists | 4,819 | Since 2024-01 |
 | Liked Songs | 363.7h | Since 2024-01 |
 | Longest Streak | 153 days | Ended 2026-09-22 |
 | Peak Day | 502 plays | 2024-08-20 |
