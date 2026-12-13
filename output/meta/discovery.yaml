@@ -10,7 +10,7 @@ badges:
     latest_detail: 2026-12-07 (4/4 picks)
     title: "\U0001F9F9 Clean Sweep"
   same_day_spin:
-    count: 11
+    count: 13
     events:
     - date: '2026-12-01'
       detail: Green (SFX Version) — Hiroshi Yoshimura
@@ -45,12 +45,18 @@ badges:
     - date: '2026-12-08'
       detail: The Night Has A Thousand Eyes — Herb Ellis, Remo Palmier
       key: same_day:u62YpP2Tdjw
+    - date: '2026-12-12'
+      detail: Brace Brace — Bonobo
+      key: same_day:byD8EfroyoE
+    - date: '2026-12-12'
+      detail: Grandma's Curtains (feat. Eric Gales) — Ghost-Note
+      key: same_day:wGY3O9rEzp0
     first_date: '2026-12-01'
-    latest_date: '2026-12-08'
-    latest_detail: The Night Has A Thousand Eyes — Herb Ellis, Remo Palmier
+    latest_date: '2026-12-12'
+    latest_detail: Grandma's Curtains (feat. Eric Gales) — Ghost-Note
     title: "\U0001F3AF Same-Day Spin"
   time_capsule:
-    count: 2
+    count: 3
     events:
     - date: '2026-12-01'
       detail: Chase — Giorgio Moroder
@@ -58,9 +64,12 @@ badges:
     - date: '2026-12-08'
       detail: Lonesome Armadillo — Jan Fabricius, Tim O'Brien
       key: time_capsule:Y8-EZqbS8-4
+    - date: '2026-12-12'
+      detail: Grandma's Curtains (feat. Eric Gales) — Ghost-Note
+      key: time_capsule:wGY3O9rEzp0
     first_date: '2026-12-01'
-    latest_date: '2026-12-08'
-    latest_detail: Lonesome Armadillo — Jan Fabricius, Tim O'Brien
+    latest_date: '2026-12-12'
+    latest_detail: Grandma's Curtains (feat. Eric Gales) — Ghost-Note
     title: "\U0001F570️ Time Capsule"
 hits:
   -gaGJWuExjo:
@@ -965,6 +974,17 @@ hits:
     tier: shelf
     title: Geodesic Dome I
     url: https://music.youtube.com/watch?v=bZUJXZGPGcw
+  byD8EfroyoE:
+    artist: Bonobo
+    first_played_date: '2026-12-12'
+    kind: radar_song
+    liked_date: ''
+    pitched_date: '2026-12-11'
+    same_day: true
+    source: daily_radar
+    tier: radar
+    title: Brace Brace
+    url: https://music.youtube.com/watch?v=byD8EfroyoE
   eZtgXdJ5Qc4:
     artist: Rosinha De Valença
     first_played_date: '2026-12-05'
@@ -1328,6 +1348,17 @@ hits:
     tier: shelf
     title: Walk Like a Motherfucker
     url: https://music.youtube.com/watch?v=vAinn3PSo88
+  wGY3O9rEzp0:
+    artist: Ghost-Note
+    first_played_date: '2026-12-12'
+    kind: forgotten_song
+    liked_date: ''
+    pitched_date: '2026-12-11'
+    same_day: true
+    source: daily_radar
+    tier: radar
+    title: Grandma's Curtains (feat. Eric Gales)
+    url: https://music.youtube.com/watch?v=wGY3O9rEzp0
   zmu6jygpD00:
     artist: Gram Parsons
     first_played_date: '2026-12-06'
@@ -1342,7 +1373,7 @@ hits:
 meta:
   schema_version: 1
   tracking_started_at: '2026-11-29'
-  updated_at: '2026-12-12T07:19:47.159829+00:00'
+  updated_at: '2026-12-13T01:19:28.347126+00:00'
 radar_picks:
   -6kWvdgbkoM:
     artist: The Allman Brothers Band

@@ -2,7 +2,7 @@
 
 [<- README](README.md)
 
-`Updated: 2026-12-12` | `Plays: 69,772` | `Hours: 7,024.0h` | `Artists: 4,805` | `Liked: 363.7h` | `Unlocked: 6,673`
+`Updated: 2026-12-12` | `Plays: 69,786` | `Hours: 7,025.3h` | `Artists: 4,807` | `Liked: 363.7h` | `Unlocked: 6,673`
 
 ---
 
@@ -16,30 +16,32 @@
 | ProleteR | `SURGE` | 25 | 21 | 13.0x vs 90d |
 | The Sweet Enoughs | `SURGE` | 24 | 20 | 10.8x vs 90d |
 | Omni Gardens | `SURGE` | 20 | 20 | 5.7x vs 90d |
-| Surprise Chef | `SURGE` | 19 | 17 | 3.3x vs 90d |
+| Surprise Chef | `SURGE` | 19 | 17 | 3.6x vs 90d |
 
 ### Album Binges & Taste Phases
-- `ALBUM` **A Cross The Universe** — Justice (17 plays, 17 tracks / 7d)
 - `ALBUM` **Frogs In A Pond** — Surprise Chef (13 plays, 13 tracks / 7d)
-- `ALBUM` **The Virgin Suicides (Original Motion Picture Score)** — Air (13 plays, 13 tracks / 7d)
-- `PHASE` **Cumbia** (17.1x baseline, 50 plays) · **Instrumental Hip-Hop** (9.3x baseline, 30 plays) · **Electro Swing** (9.2x baseline, 27 plays) · **Exotica** (8.6x baseline, 25 plays)
+- `ALBUM` **Live At Thalia Hall** — LA LOM (11 plays, 11 tracks / 7d)
+- `ALBUM` **Nobody Knows What You Do** — John Hartford (9 plays, 9 tracks / 7d)
+- `PHASE` **Cumbia** (16.9x baseline, 50 plays) · **Instrumental Hip-Hop** (9.3x baseline, 31 plays) · **Electro Swing** (9.1x baseline, 27 plays) · **Hip-Hop** (8.4x baseline, 28 plays)
 
 ---
 
 ## Discovery & Radar Scoreboard
 
-`Tracking Since: 2026-11-29` | `Radar Hits: 16` | `Radar Likes: 0` | `Shelf Hits: 100` | `Hit Rate: 20.5%`
+`Tracking Since: 2026-11-29` | `Radar Hits: 18` | `Radar Likes: 0` | `Shelf Hits: 100` | `Hit Rate: 23.1%`
 
 ### Discovery Badges
 | Badge | Count | Latest | Trigger |
 |---|---:|---|---|
-| `🎯 Same-Day Spin` | ×11 | 2026-12-08 | The Night Has A Thousand Eyes — Herb Ellis, Remo Palmier |
-| `🕰️ Time Capsule` | ×2 | 2026-12-08 | Lonesome Armadillo — Jan Fabricius, Tim O'Brien |
+| `🎯 Same-Day Spin` | ×13 | 2026-12-12 | Grandma's Curtains (feat. Eric Gales) — Ghost-Note |
+| `🕰️ Time Capsule` | ×3 | 2026-12-12 | Grandma's Curtains (feat. Eric Gales) — Ghost-Note |
 | `🧹 Clean Sweep` | ×1 | 2026-12-08 | 2026-12-07 (4/4 picks) |
 
 ### Recent Recommendation Hits
 | Date | Source | Track | Notes |
 |---|---|---|---|
+| 2026-12-12 | `DAILY RADAR` | [Grandma's Curtains (feat. Eric Gales)](https://music.youtube.com/watch?v=wGY3O9rEzp0) — Ghost-Note | Same-Day |
+| 2026-12-12 | `DAILY RADAR` | [Brace Brace](https://music.youtube.com/watch?v=byD8EfroyoE) — Bonobo | Same-Day |
 | 2026-12-11 | `discover_mix` | [The Tinman](https://music.youtube.com/watch?v=M4qkx9fLFKI) — World News | - |
 | 2026-12-11 | `discover_mix` | [Smokies](https://music.youtube.com/watch?v=Ep4Ow3CKzfE) — Barefoot Jerry | - |
 | 2026-12-11 | `new_releases` | [Room for the Elephant](https://music.youtube.com/browse/MPREb_1oBYh5Kri8l) — Nils Frahm | - |
@@ -53,8 +55,6 @@
 | 2026-12-09 | `discover_mix` | [Out With the Crow](https://music.youtube.com/watch?v=tPijSynMPCc) — The Haunted Windchimes | - |
 | 2026-12-08 | `quick_picks` | [The Reno](https://music.youtube.com/watch?v=E7eZh4qgVko) — Surprise Chef | - |
 | 2026-12-08 | `DAILY RADAR` | [The Night Has A Thousand Eyes](https://music.youtube.com/watch?v=u62YpP2Tdjw) — Herb Ellis, Remo Palmier | Same-Day |
-| 2026-12-08 | `DAILY RADAR` | [Silver Dollar Jim](https://music.youtube.com/watch?v=fBW0RBSZu24) — Will Van Horn | Same-Day |
-| 2026-12-08 | `discover_mix` | [Oro](https://music.youtube.com/watch?v=2RNaWOyoquQ) — Opez | - |
 
 ---
 
@@ -63,12 +63,12 @@
 | Target | Tag | Progress | Remaining |
 |---|---|---|---:|
 | **Surprise Chef** — 10h | `HOT` | `[#########-] 9.9/10h` | 9m |
+| **Too Long / Steam Machine — Daft Punk** — 20 plays | `HOT` | `[#########-] 19/20` | 1 play |
+| **Urmel — okuma** — 20 plays | `HOT` | `[#########-] 19/20` | 1 play |
+| **Wax Tailor** — 150 plays | `HOT` | `[#########-] 143/150` | 7 plays |
 | **Ween** — 100 tracks | `HOT` | `[#########-] 98/100` | 2 tracks |
 | **ProleteR** — 25 tracks | `HOT` | `[#########-] 24/25` | 1 track |
-| **Hot Day at the Zoo** — 15h | `HOT` | `[#########-] 14.9/15h` | 5m |
-| **Esther Rose** — 25 plays | `HOT` | `[#########-] 23/25` | 2 plays |
-| **Being For The Benefit Of Mr. Kite! (Remastered 2009) — The Beatles** — 10 plays | `HOT` | `[#########-] 9/10` | 1 play |
-| **Ace of Spades — Motörhead** — 10 plays | `DUSTY` | `[########--] 8/10` | 2 plays (110d idle) |
+| **Ace of Spades — Motörhead** — 10 plays | `DUSTY` | `[########--] 8/10` | 2 plays (111d idle) |
 | **Aurelia Anne Cohen** — 1h | `RARE` | `[#########-] 54m/1h` | 6m (Classical) |
 | **Aleksandir** — 1h | `SMALL` | `[########--] 50m/1h` | 10m |
 
@@ -115,9 +115,9 @@
 
 | Metric | Value | Date / Period |
 |---|---:|---|
-| Total Plays | 69,772 | Since 2024-01 |
-| Total Hours | 7,024.0h | Since 2024-01 |
-| Unique Artists | 4,805 | Since 2024-01 |
+| Total Plays | 69,786 | Since 2024-01 |
+| Total Hours | 7,025.3h | Since 2024-01 |
+| Unique Artists | 4,807 | Since 2024-01 |
 | Liked Songs | 363.7h | Since 2024-01 |
 | Longest Streak | 153 days | Ended 2026-09-22 |
 | Peak Day | 502 plays | 2024-08-20 |
