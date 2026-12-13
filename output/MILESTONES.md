@@ -2,7 +2,7 @@
 
 [<- README](README.md)
 
-`Updated: 2026-12-13` | `Plays: 69,799` | `Hours: 7,025.9h` | `Artists: 4,819` | `Liked: 363.7h` | `Unlocked: 6,673`
+`Updated: 2026-12-13` | `Plays: 69,809` | `Hours: 7,026.5h` | `Artists: 4,824` | `Liked: 363.9h` | `Unlocked: 6,674`
 
 ---
 
@@ -22,13 +22,13 @@
 - `ALBUM` **Frogs In A Pond** — Surprise Chef (13 plays, 13 tracks / 7d)
 - `ALBUM` **Live At Thalia Hall** — LA LOM (11 plays, 11 tracks / 7d)
 - `ALBUM` **Nobody Knows What You Do** — John Hartford (9 plays, 9 tracks / 7d)
-- `PHASE` **Cumbia** (20.8x baseline, 50 plays) · **Cinematic Soul** (9.2x baseline, 22 plays) · **Instrumental Funk** (7.5x baseline, 18 plays) · **New Age** (5.9x baseline, 36 plays)
+- `PHASE` **Cumbia** (20.4x baseline, 50 plays) · **Cinematic Soul** (9.0x baseline, 22 plays) · **Instrumental Funk** (7.3x baseline, 18 plays) · **New Age** (5.7x baseline, 36 plays)
 
 ---
 
 ## Discovery & Radar Scoreboard
 
-`Tracking Since: 2026-11-29` | `Radar Hits: 18` | `Radar Likes: 0` | `Shelf Hits: 102` | `Hit Rate: 21.7%`
+`Tracking Since: 2026-11-29` | `Radar Hits: 18` | `Radar Likes: 0` | `Shelf Hits: 105` | `Hit Rate: 21.7%`
 
 ### Discovery Badges
 | Badge | Count | Latest | Trigger |
@@ -40,6 +40,9 @@
 ### Recent Recommendation Hits
 | Date | Source | Track | Notes |
 |---|---|---|---|
+| 2026-12-13 | `discover_mix` | [The Word 2](https://music.youtube.com/watch?v=yeCcPhEdwws) — Shigeo Sekito | - |
+| 2026-12-13 | `discover_mix` | [Nicole](https://music.youtube.com/watch?v=HgqLVUhT0k0) — Enrico Intra | - |
+| 2026-12-13 | `discover_mix` | [Love Montage](https://music.youtube.com/watch?v=PsOVe0auGDc) — Michael Small | - |
 | 2026-12-12 | `discover_mix` | [Magic Mountain](https://music.youtube.com/watch?v=ZQdtdKVRVi8) — Hollow Ship | - |
 | 2026-12-12 | `discover_mix` | [Jazz 104](https://music.youtube.com/watch?v=SIVPtZqdzW4) — Max Graef | - |
 | 2026-12-12 | `DAILY RADAR` | [Grandma's Curtains (feat. Eric Gales)](https://music.youtube.com/watch?v=wGY3O9rEzp0) — Ghost-Note | Same-Day |
@@ -52,9 +55,6 @@
 | 2026-12-11 | `discover_mix` | [Ma Belle Fille](https://music.youtube.com/watch?v=aXK0thLdPP8) — Saturno 4000 | - |
 | 2026-12-11 | `discover_mix` | [Consulate Case](https://music.youtube.com/watch?v=ngj3cK_5XA8) — Surprise Chef | - |
 | 2026-12-10 | `discover_mix` | [Sandy](https://music.youtube.com/watch?v=OpeaILsddHc) — Allah-Las | - |
-| 2026-12-10 | `discover_mix` | [Everything You Want](https://music.youtube.com/watch?v=ILVpdJmT74o) — Rogér Fakhr | - |
-| 2026-12-10 | `discover_mix` | [El Mercado De Los Brujos](https://music.youtube.com/watch?v=DcMZ88Kx7CI) — Sonido Gallo Negro | - |
-| 2026-12-09 | `discover_mix` | [Out With the Crow](https://music.youtube.com/watch?v=tPijSynMPCc) — The Haunted Windchimes | - |
 
 ---
 
@@ -62,12 +62,12 @@
 
 | Target | Tag | Progress | Remaining |
 |---|---|---|---:|
+| **Shpongle** — 50 tracks | `HOT` | `[#########-] 49/50` | 1 track |
 | **30d Streak** | `HOT` | `[#########-] 28/30d` | 2d |
+| **The Olympians** — 10h | `HOT` | `[#########-] 9.4/10h` | 39m |
 | **Surprise Chef** — 10h | `HOT` | `[#########-] 9.9/10h` | 9m |
 | **Too Long / Steam Machine — Daft Punk** — 20 plays | `HOT` | `[#########-] 19/20` | 1 play |
 | **Urmel — okuma** — 20 plays | `HOT` | `[#########-] 19/20` | 1 play |
-| **Ween** — 100 tracks | `HOT` | `[#########-] 98/100` | 2 tracks |
-| **Wax Tailor** — 150 plays | `HOT` | `[#########-] 143/150` | 7 plays |
 | **Ace of Spades — Motörhead** — 10 plays | `DUSTY` | `[########--] 8/10` | 2 plays (112d idle) |
 | **Aurelia Anne Cohen** — 1h | `RARE` | `[#########-] 54m/1h` | 6m (Classical) |
 | **Aleksandir** — 1h | `SMALL` | `[########--] 50m/1h` | 10m |
@@ -78,6 +78,7 @@
 
 | Date | Type | Milestone |
 |---|---|---|
+| 2026-12-13 | `DISCOVERY` | **Discover Shelves** — 105 hits |
 | 2026-12-11 | `CATALOG` | **4,800** unique artists |
 | 2026-12-11 | `ARTIST` | **Ween** — 650 plays |
 | 2026-12-11 | `DISCOVERY` | **Discover Shelves** — 100 hits |
@@ -107,7 +108,6 @@
 | 2026-12-04 | `ARTIST` | **Railroad Earth** — 5 hours |
 | 2026-12-03 | `CATALOG` | **7,000** listening hours |
 | 2026-12-03 | `DISCOVERY` | **Discover Shelves** — 55 hits |
-| 2026-12-03 | `ARTIST` | **LA LOM** — 25 plays |
 
 ---
 
@@ -115,10 +115,10 @@
 
 | Metric | Value | Date / Period |
 |---|---:|---|
-| Total Plays | 69,799 | Since 2024-01 |
-| Total Hours | 7,025.9h | Since 2024-01 |
-| Unique Artists | 4,819 | Since 2024-01 |
-| Liked Songs | 363.7h | Since 2024-01 |
+| Total Plays | 69,809 | Since 2024-01 |
+| Total Hours | 7,026.5h | Since 2024-01 |
+| Unique Artists | 4,824 | Since 2024-01 |
+| Liked Songs | 363.9h | Since 2024-01 |
 | Longest Streak | 153 days | Ended 2026-09-22 |
 | Peak Day | 502 plays | 2024-08-20 |
 | Peak Week | 2,219 plays | 2026-W27 |
