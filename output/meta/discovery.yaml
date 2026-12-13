@@ -1395,7 +1395,7 @@ hits:
 meta:
   schema_version: 1
   tracking_started_at: '2026-11-29'
-  updated_at: '2026-12-13T04:19:33.118623+00:00'
+  updated_at: '2026-12-13T07:19:50.839364+00:00'
 radar_picks:
   -6kWvdgbkoM:
     artist: The Allman Brothers Band
@@ -1478,6 +1478,15 @@ radar_picks:
     pitched_date: '2026-12-06'
     shelf: your_daily_discover
     title: Once Upon a Time
+  3kv8xnzS7ms:
+    artist: John Zorn
+    in_playlist: false
+    kind: long_spin
+    period_keys:
+    - '2026-12-12'
+    pitched_date: '2026-12-12'
+    shelf: long_listens
+    title: Mount Analogue
   3mtQG05jwWY:
     artist: William Tyler
     in_playlist: true
@@ -1585,6 +1594,7 @@ radar_picks:
     kind: radar_song
     period_keys:
     - '2026-12-04'
+    - '2026-12-12'
     pitched_date: '2026-12-04'
     shelf: discover_mix
     title: Shrimp Dance
@@ -1659,6 +1669,15 @@ radar_picks:
     pitched_date: '2026-12-01'
     shelf: albums_for_you
     title: Green (SFX Version)
+  MPREb_7jUTHvdB7Ex:
+    artist: Ross from Friends
+    in_playlist: false
+    kind: full_album
+    period_keys:
+    - '2026-12-12'
+    pitched_date: '2026-12-12'
+    shelf: albums_for_you
+    title: Family Portrait
   MPREb_9TTA29FOnOx:
     artist: Chicha Libre
     in_playlist: false
@@ -1930,6 +1949,15 @@ radar_picks:
     pitched_date: '2026-12-09'
     shelf: long_listens
     title: Descending Moonshine Dervishes
+  dzHAZWvcMDU:
+    artist: Lemon Jelly
+    in_playlist: true
+    kind: radar_song
+    period_keys:
+    - '2026-12-12'
+    pitched_date: '2026-12-12'
+    shelf: your_daily_discover
+    title: A Tune For Jack
   eu6rBUu5-SA:
     artist: Susumu Yokota
     in_playlist: true
@@ -1975,6 +2003,15 @@ radar_picks:
     pitched_date: '2026-12-06'
     shelf: long_listens
     title: Watermusic II
+  kOwgoRoDBMM:
+    artist: Lagartijeando
+    in_playlist: true
+    kind: forgotten_song
+    period_keys:
+    - '2026-12-12'
+    pitched_date: '2026-12-12'
+    shelf: liked_songs
+    title: Añoranza en las Yungas
   llEt8CA7dBQ:
     artist: Air
     in_playlist: true
@@ -2075,6 +2112,15 @@ radar_picks:
     pitched_date: '2026-12-10'
     shelf: your_daily_discover
     title: Bells Of DOOM
+  x2FKY7ZQIbA:
+    artist: The Herbaliser
+    in_playlist: true
+    kind: radar_song
+    period_keys:
+    - '2026-12-12'
+    pitched_date: '2026-12-12'
+    shelf: your_daily_discover
+    title: Shattered Soul
   x81du4NMHZ0:
     artist: The Stanley Brothers
     in_playlist: true
