@@ -1428,7 +1428,7 @@ hits:
 meta:
   schema_version: 1
   tracking_started_at: '2026-11-29'
-  updated_at: '2026-12-13T22:19:39.669320+00:00'
+  updated_at: '2026-12-14T07:19:49.923859+00:00'
 radar_picks:
   -6kWvdgbkoM:
     artist: The Allman Brothers Band
@@ -1458,6 +1458,15 @@ radar_picks:
     pitched_date: '2026-11-30'
     shelf: your_daily_discover
     title: One Day I Wish To Have This Kind Of Time
+  1AvS05IkDkI:
+    artist: Ghost-Note
+    in_playlist: true
+    kind: forgotten_song
+    period_keys:
+    - '2026-12-13'
+    pitched_date: '2026-12-13'
+    shelf: liked_songs
+    title: JB's Out! (Do It Babay) (feat. MacKenzie)
   270pzwk5QbE:
     artist: The Flying Burrito Brothers
     in_playlist: true
@@ -1649,6 +1658,15 @@ radar_picks:
     pitched_date: '2026-11-29'
     shelf: your_daily_discover
     title: Mokuba
+  GPF4k1Ffkm8:
+    artist: Mirabelle Rose, Younger Brother
+    in_playlist: true
+    kind: radar_song
+    period_keys:
+    - '2026-12-13'
+    pitched_date: '2026-12-13'
+    shelf: your_daily_discover
+    title: I Belong To Nowhere
   GkW-WpU_35Q:
     artist: Opez
     in_playlist: true
@@ -1783,6 +1801,15 @@ radar_picks:
     pitched_date: '2026-12-03'
     shelf: albums_for_you
     title: Step Down
+  MPREb_gisRh733APM:
+    artist: Mac DeMarco
+    in_playlist: false
+    kind: full_album
+    period_keys:
+    - '2026-12-13'
+    pitched_date: '2026-12-13'
+    shelf: albums_for_you
+    title: This Old Dog
   MPREb_lTojEybqi1h:
     artist: El Michels Affair
     in_playlist: false
@@ -1919,6 +1946,15 @@ radar_picks:
     pitched_date: '2026-12-09'
     shelf: your_daily_discover
     title: Brown's Ferry Blues (feat. Merle Watson)
+  WSVvMdfcp7I:
+    artist: The Budos Band
+    in_playlist: true
+    kind: radar_song
+    period_keys:
+    - '2026-12-13'
+    pitched_date: '2026-12-13'
+    shelf: your_daily_discover
+    title: T.I.B.W.F.
   XRAAHNctZ3E:
     artist: Sabrina Carpenter
     in_playlist: true
@@ -2090,6 +2126,15 @@ radar_picks:
     pitched_date: '2026-12-10'
     shelf: your_daily_discover
     title: King Size
+  qVL3lvk7PzU:
+    artist: RJD2
+    in_playlist: true
+    kind: radar_song
+    period_keys:
+    - '2026-12-13'
+    pitched_date: '2026-12-13'
+    shelf: your_daily_discover
+    title: Ghostwriter
   tnPIZMyC_VY:
     artist: OMA
     in_playlist: true
@@ -2108,6 +2153,16 @@ radar_picks:
     pitched_date: '2026-12-07'
     shelf: your_daily_discover
     title: The Night Has A Thousand Eyes
+  vT7xL5MAK4k:
+    artist: Seven Beats Music
+    in_playlist: false
+    kind: long_spin
+    period_keys:
+    - '2026-12-13'
+    pitched_date: '2026-12-13'
+    shelf: long_listens
+    title: BEST DUB COMPILATION 2024 • Perfect Chill Music • Special Coffeeshop Selection
+      [Seven Beats Music]
   vtj419ogV2k:
     artist: Brian Bennett
     in_playlist: true

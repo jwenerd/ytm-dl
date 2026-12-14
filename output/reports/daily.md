@@ -1,28 +1,31 @@
-# Daily Listening Log: 2026-12-12
+# Daily Listening Log: 2026-12-13
 *Recorded via ytm-dl | Crate-Digger Daily*
 
 **[▶ Play Rolling Daily Radar Playlist](https://music.youtube.com/playlist?list=PLd8VL-RVFUnw)**
 
-- **Stats**: 23 plays · 1h 42m · 18 artists · 10 new artists
+- **Stats**: 14 plays · 52m · 13 artists · 9 new artists
 
-**The Spin:** French-touch robotics collide with dusty MPC beat-tapes, Berlin house-jazz, and Swedish psych in a crate-digger's dream session.
+**The Spin:** Shpongle's psybient dub anchors a crate-digger's dream of 70s Italian library jazz, Daptone soul, and Japanese Electone grooves.
 
-Daft Punk anchored the turntable with six plays, setting a neon electronic pulse that loosened into Parisian beatmaker Onra, Polish trip-hop from Emapea, and Sydney soulsters Dojo Cuts.
+You kicked off with three cuts from Shpongle's 2001 *Tales of the Inexpressible* before the needle wandered across continents. From smoky European film scores to Tokyo organ records and Daptone horns, this 52-minute run felt like raiding the store's best uncategorized bin.
 
 ## On the Turntable
-- **Heavy Rotation:** Daft Punk (6) · okuma (2) · Hollow Ship (1) · Dojo Cuts (1) · Max Graef (1) · Onra (1)
-- **First-Time Spins:** Hollow Ship, Max Graef, Onra, DJ Low Cut, your best friend jippy
+- **Heavy Rotation:** Shpongle (3) · Enrico Intra (1) · Michael Small (1) · The Olympians (1) · Shigeo Sekito (1)
+- **First-Time Spins:** Enrico Intra, Michael Small, Shigeo Sekito, El Arkeologo, Scattle
+- **Fresh Likes:** **[La rue](https://music.youtube.com/watch?v=shjJn5UL9yw)** — Cortex · **[宇多野 - Utano](https://music.youtube.com/watch?v=crsLQGlEj4Q)** — Meitei · **[Take a Break](https://music.youtube.com/watch?v=kY9SyuRQ070)** — Sven Wunder · **[Souvenir dItalie](https://music.youtube.com/watch?v=vi5jENcPqDw)** — Lelio Luttazzi
 
-> **🎯 Radar Hit / Discovery:** Two Daily Radar picks landed same-day: Bonobo's ["Brace Brace"](https://music.youtube.com/watch?v=byD8EfroyoE) and Ghost-Note's ["Grandma's Curtains (feat. Eric Gales)"](https://music.youtube.com/watch?v=wGY3O9rEzp0), pushing **Same-Day Spin** to 13 and unlocking **Time Capsule ×3**. Discover-shelf hits Hollow Ship and Max Graef also boosted your 23.1% radar hit rate.
+> **🔗 Lineage & Personnel:** Simon Posford and Raja Ram's Shpongle set the pace, while Daptone's The Olympians and Shigeo Sekito's 1975 "The Word 2"—the exact Electone organ gem Mac DeMarco sampled for "Chamber of Reflection"—anchored the crate-digger's thread.
 
-> **🔗 Lineage & Personnel:** Ghost-Note is led by Snarky Puppy percussionists Robert "Sput" Searight and Nate Werth, trading heavy pocket grooves with blues-rocker Eric Gales. Meanwhile, Berlin's Max Graef brings tape-saturated brass to ["Jazz 104"](https://music.youtube.com/watch?v=SIVPtZqdzW4), bridging live funk and Onra's MPC swing.
+> **🌱 First-Timer Spotlight:** Nine fresh names landed today, led by Milanese jazz pianist Enrico Intra's "Nicole" and *Klute* composer Michael Small's "Love Montage," bringing lush late-night cinema elegance straight off the Discover Mix.
+
+> **🏅 Milestones & Obsessions:** Today's three Discover Mix pulls—Sekito, Intra, and Small—pushed you past **105 Discover Shelf hits**. Paired with four crate-ready likes from Cortex to Sven Wunder, your radar is locked in.
 
 ## Today's Radar
-- **[A Tune For Jack](https://music.youtube.com/watch?v=dzHAZWvcMDU)** — Lemon Jelly — *Fred Deakin and Nick Franglen's 2000 downtempo classic layers acoustic guitar loops and vintage vocal snippets. A sun-drenched cousin to Daft Punk's sample craft.*
-- **[Shattered Soul](https://music.youtube.com/watch?v=x2FKY7ZQIbA)** — The Herbaliser — *Ninja Tune veterans Jake Wherry and Ollie Teeba serve up cinematic, brass-punched hip-hop breaks. Bridges DJ Low Cut's boom-bap straight into Ghost-Note's pocket.*
-- **[Shrimp Dance](https://music.youtube.com/watch?v=AGFeW3HOjZE)** — Hiroshi Suzuki — *From 1975's cult Japanese jazz-funk LP Cat, riding crisp drums and silky Rhodes. Slots right beside Max Graef's "Jazz 104."*
+- **[I Belong To Nowhere](https://music.youtube.com/watch?v=GPF4k1Ffkm8)** — Mirabelle Rose, Younger Brother — *Simon Posford's project with Benji Vaughan swaps psy-dub flutes for lush downtempo electronica. Cleanest bridge out of today's Shpongle anchor.*
+- **[T.I.B.W.F.](https://music.youtube.com/watch?v=WSVvMdfcp7I)** — The Budos Band — *Staten Island's Daptone heavyweights lock into brassy Afro-soul and greasy organ. If The Olympians' "Strawberry Kiwi" hit, meet its fuzz-drenched labelmate.*
+- **[Ghostwriter](https://music.youtube.com/watch?v=qVL3lvk7PzU)** — RJD2 — *Dusty 2002 breakbeats, weeping brass, and acoustic guitar flips from Deadringer. Pairs naturally with Shigeo Sekito and Cortex's sample-ready textures.*
 
 ## Deep Cuts & Long Spins
-- **Liked & Forgotten:** **[Añoranza en las Yungas](https://music.youtube.com/watch?v=kOwgoRoDBMM)** — Lagartijeando — *Liked 2026-09-13 and unplayed since 2026-09-28, Matías Zundel's Andean charango and organic downtempo deserve a spin alongside Bonobo's textural electronics.*
-- **Full Album:** **[Family Portrait](https://music.youtube.com/browse/MPREb_7jUTHvdB7Ex)** — Ross from Friends — *Felix Weatherall's 2018 Brainfeeder debut turns lo-fi house and vocal chops into a headphone-ready suite. Rewards a front-to-back listen after Daft Punk.*
-- **Long Spin:** **[Mount Analogue](https://music.youtube.com/watch?v=3kv8xnzS7ms)** — John Zorn — *This 2012 Tzadik chamber-groove suite trades skronk for hypnotic percussion and bass. Put it on when you're ready to stretch beyond beat tapes.*
+- **Liked & Forgotten:** **[JB's Out! (Do It Babay) (feat. MacKenzie)](https://music.youtube.com/watch?v=1AvS05IkDkI)** — Ghost-Note — *Liked 2026-09-12 and unplayed since, this Snarky Puppy-offshoot percussion crew brings rubbery clavinet and horn stabs to wake the room.*
+- **Full Album:** **[This Old Dog](https://music.youtube.com/browse/MPREb_gisRh733APM)** — Mac DeMarco — *Warm 2017 synth-and-acoustic confessionalism trading slacker jangle for hazy intimacy. A natural follow-up after spinning Shigeo Sekito.*
+- **Long Spin:** **[BEST DUB COMPILATION 2024 • Perfect Chill Music • Special Coffeeshop Selection [Seven Beats Music]](https://music.youtube.com/watch?v=vT7xL5MAK4k)** — Seven Beats Music — *Spring-reverb basslines and unhurried steppers rhythms built for zoning out, picking up right where Shpongle's dub excursions left off.*

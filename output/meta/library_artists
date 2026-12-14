@@ -4,7 +4,7 @@ API:
     order: recently_added
   method: get_library_artists
   records_length: 75
-  time: 0.7
+  time: 0.6
 CSV File:
   lines: 76
   size: 3.2K
