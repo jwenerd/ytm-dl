@@ -1403,6 +1403,17 @@ hits:
     tier: radar
     title: Grandma's Curtains (feat. Eric Gales)
     url: https://music.youtube.com/watch?v=wGY3O9rEzp0
+  x2FKY7ZQIbA:
+    artist: The Herbaliser
+    first_played_date: '2026-12-14'
+    kind: radar_song
+    liked_date: ''
+    pitched_date: '2026-12-12'
+    same_day: false
+    source: daily_radar
+    tier: radar
+    title: Shattered Soul
+    url: https://music.youtube.com/watch?v=x2FKY7ZQIbA
   yeCcPhEdwws:
     artist: Shigeo Sekito
     first_played_date: '2026-12-13'
@@ -1428,7 +1439,7 @@ hits:
 meta:
   schema_version: 1
   tracking_started_at: '2026-11-29'
-  updated_at: '2026-12-14T07:19:49.923859+00:00'
+  updated_at: '2026-12-14T19:19:40.393827+00:00'
 radar_picks:
   -6kWvdgbkoM:
     artist: The Allman Brothers Band

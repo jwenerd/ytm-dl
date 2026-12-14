@@ -2,7 +2,7 @@
 
 [<- README](README.md)
 
-`Updated: 2026-12-14` | `Plays: 69,809` | `Hours: 7,026.5h` | `Artists: 4,824` | `Liked: 363.9h` | `Unlocked: 6,674`
+`Updated: 2026-12-14` | `Plays: 69,821` | `Hours: 7,027.7h` | `Artists: 4,830` | `Liked: 363.9h` | `Unlocked: 6,674`
 
 ---
 
@@ -12,8 +12,8 @@
 | Artist | Type | 14d Plays | Tracks | Context |
 |---|---|---:|---:|---|
 | LA LOM | `SURGE` | 49 | 39 | 23.2x vs 90d |
-| Omni Gardens | `SURGE` | 20 | 20 | 5.7x vs 90d |
-| Surprise Chef | `SURGE` | 17 | 15 | 4.3x vs 90d |
+| Omni Gardens | `SURGE` | 20 | 20 | 5.9x vs 90d |
+| Surprise Chef | `SURGE` | 17 | 15 | 4.9x vs 90d |
 | Air | `SURGE` | 13 | 13 | 7.0x vs 90d |
 | Mort Garson | `SURGE` | 11 | 11 | 5.2x vs 90d |
 | naran ratan | `SURGE` | 11 | 11 | 4.9x vs 90d |
@@ -22,13 +22,13 @@
 - `ALBUM` **Frogs In A Pond** — Surprise Chef (13 plays, 13 tracks / 7d)
 - `ALBUM` **Live At Thalia Hall** — LA LOM (11 plays, 11 tracks / 7d)
 - `ALBUM` **Nobody Knows What You Do** — John Hartford (9 plays, 9 tracks / 7d)
-- `PHASE` **Cumbia** (20.4x baseline, 50 plays) · **Cinematic Soul** (9.0x baseline, 22 plays) · **Instrumental Funk** (7.3x baseline, 18 plays) · **New Age** (5.7x baseline, 36 plays)
+- `PHASE` **Cumbia** (21.1x baseline, 50 plays) · **Cinematic Soul** (9.3x baseline, 22 plays) · **Instrumental Funk** (7.6x baseline, 18 plays) · **World & Latin** (6.2x baseline, 51 plays)
 
 ---
 
 ## Discovery & Radar Scoreboard
 
-`Tracking Since: 2026-11-29` | `Radar Hits: 18` | `Radar Likes: 0` | `Shelf Hits: 105` | `Hit Rate: 20.2%`
+`Tracking Since: 2026-11-29` | `Radar Hits: 19` | `Radar Likes: 0` | `Shelf Hits: 105` | `Hit Rate: 21.3%`
 
 ### Discovery Badges
 | Badge | Count | Latest | Trigger |
@@ -40,6 +40,7 @@
 ### Recent Recommendation Hits
 | Date | Source | Track | Notes |
 |---|---|---|---|
+| 2026-12-14 | `DAILY RADAR` | [Shattered Soul](https://music.youtube.com/watch?v=x2FKY7ZQIbA) — The Herbaliser | - |
 | 2026-12-13 | `discover_mix` | [The Word 2](https://music.youtube.com/watch?v=yeCcPhEdwws) — Shigeo Sekito | - |
 | 2026-12-13 | `discover_mix` | [Nicole](https://music.youtube.com/watch?v=HgqLVUhT0k0) — Enrico Intra | - |
 | 2026-12-13 | `discover_mix` | [Love Montage](https://music.youtube.com/watch?v=PsOVe0auGDc) — Michael Small | - |
@@ -54,7 +55,6 @@
 | 2026-12-11 | `discover_mix` | [Mostra](https://music.youtube.com/watch?v=70N3jHQ1h2s) — Misha Panfilov, Tomo Katsurada | - |
 | 2026-12-11 | `discover_mix` | [Ma Belle Fille](https://music.youtube.com/watch?v=aXK0thLdPP8) — Saturno 4000 | - |
 | 2026-12-11 | `discover_mix` | [Consulate Case](https://music.youtube.com/watch?v=ngj3cK_5XA8) — Surprise Chef | - |
-| 2026-12-10 | `discover_mix` | [Sandy](https://music.youtube.com/watch?v=OpeaILsddHc) — Allah-Las | - |
 
 ---
 
@@ -62,15 +62,15 @@
 
 | Target | Tag | Progress | Remaining |
 |---|---|---|---:|
+| **30d Streak** | `HOT` | `[#########-] 29/30d` | 1d |
 | **Shpongle** — 50 tracks | `HOT` | `[#########-] 49/50` | 1 track |
-| **30d Streak** | `HOT` | `[#########-] 28/30d` | 2d |
+| **Bonobo** — 75 tracks | `HOT` | `[########--] 71/75` | 4 tracks |
 | **The Olympians** — 10h | `HOT` | `[#########-] 9.4/10h` | 39m |
 | **Surprise Chef** — 10h | `HOT` | `[#########-] 9.9/10h` | 9m |
-| **Too Long / Steam Machine — Daft Punk** — 20 plays | `HOT` | `[#########-] 19/20` | 1 play |
-| **Urmel — okuma** — 20 plays | `HOT` | `[#########-] 19/20` | 1 play |
-| **Ace of Spades — Motörhead** — 10 plays | `DUSTY` | `[########--] 8/10` | 2 plays (112d idle) |
-| **Aurelia Anne Cohen** — 1h | `RARE` | `[#########-] 54m/1h` | 6m (Classical) |
-| **Aleksandir** — 1h | `SMALL` | `[########--] 50m/1h` | 10m |
+| **Daily Radar** — 20 plays | `HOT` | `[########--] 19/20` | 1 play |
+| **The Mills Brothers** — 2h | `RARE` | `[#########-] 1.9/2h` | 4m (1930s) |
+| **The Best Sleep Healing Frequency (Deeply Relaxing) — Powerthoughts Meditation Club** — 10 plays | `DUSTY` | `[########--] 8/10` | 2 plays (115d idle) |
+| **Miss You — The Rolling Stones** — 10 plays | `TRACK` | `[########--] 8/10` | 2 plays |
 
 ---
 
@@ -115,9 +115,9 @@
 
 | Metric | Value | Date / Period |
 |---|---:|---|
-| Total Plays | 69,809 | Since 2024-01 |
-| Total Hours | 7,026.5h | Since 2024-01 |
-| Unique Artists | 4,824 | Since 2024-01 |
+| Total Plays | 69,821 | Since 2024-01 |
+| Total Hours | 7,027.7h | Since 2024-01 |
+| Unique Artists | 4,830 | Since 2024-01 |
 | Liked Songs | 363.9h | Since 2024-01 |
 | Longest Streak | 153 days | Ended 2026-09-22 |
 | Peak Day | 502 plays | 2024-08-20 |
