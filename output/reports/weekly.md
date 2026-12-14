@@ -1,30 +1,30 @@
-# Weekly Crate Digest: 2026-W49 (Nov 30 - Dec 07)
+# Weekly Crate Digest: 2026-W50 (Dec 07 - Dec 14)
 *Recorded via ytm-dl | Crate-Digger Weekly*
 
-- **Stats**: 273 plays · 17h 34m · 127 artists · 41 new artists
+- **Stats**: 217 plays · 16h 25m · 151 artists · 68 new artists
 
-**The Spin:** East L.A. cumbia-surf grooves collided with botanical Moog synth, Japanese ambient, and cosmic-country Byrds lineage across seventeen rich hours.
+**The Spin:** Reverberating L.A. cumbia, Melbourne cinematic funk, and Appalachian bluegrass collide in a gloriously unhinged 16-hour crate-dig.
 
-LA LOM’s reverb-drenched guitar and percussion anchored the counter all week, while Omni Gardens, naran ratan, and Mort Garson turned the back room into a lush greenhouse of warm synthesizers. By the weekend, Justice’s French-touch crunch and a deep Laurel Canyon country-rock detour kept the needles jumping without ever losing the thread.
+LA LOM and Surprise Chef held down the main turntable this week, bathing the shop in spring-reverb guitar, dusty Rhodes chords, and tight rhythm sections. Whenever the groove got too comfortable, you swerved hard into John Hartford's fiddle-and-banjo picking, Ween's genre-bending mischief, and Shpongle's psychedelic circuitry—pulling 68 brand-new artists into the stacks along the way.
 
 ## On the Turntable
-- **Heavy Rotation:** LA LOM (32) · Omni Gardens (20) · Justice (18) · Air (13) · naran ratan (11) · Mort Garson (10)
-- **First-Time Spins:** Susumu Yokota, Gene Clark, Dillard & Clark, Terry Reid, Emitt Rhodes
-- **Fresh Likes:** **['72 Monte Carlo](https://music.youtube.com/watch?v=-lBuSqH8VrU)** — LA LOM · **[Juana La Cubana](https://music.youtube.com/watch?v=C--s8HrpJtw)** — LA LOM · **[CREEK](https://music.youtube.com/watch?v=aFIu8nSU-c4)** — Hiroshi Yoshimura · **[Tube](https://music.youtube.com/watch?v=_M6kb28XNTo)** — Phish
+- **Heavy Rotation:** LA LOM (17) · Surprise Chef (14) · Ween (10) · John Hartford (10) · Phish (9) · Daft Punk (6)
+- **First-Time Spins:** The Bongo Hop · Kid Koala · Shigeo Sekito · 9 Lazy 9 · Enrico Intra
+- **Fresh Likes:** **[La rue](https://music.youtube.com/watch?v=shjJn5UL9yw)** — Cortex · **[宇多野 - Utano](https://music.youtube.com/watch?v=crsLQGlEj4Q)** — Meitei · **[Take a Break](https://music.youtube.com/watch?v=kY9SyuRQ070)** — Sven Wunder · **[Outside Voice](https://music.youtube.com/watch?v=DghSIPIXYWQ)** — Surprise Chef
 
-> **🔗 Lineage & Personnel:** First-time spins for Gene Clark and Dillard & Clark lock right into The Flying Burrito Brothers. After leaving The Byrds, Clark cut 1968's *The Fantastic Expedition of Dillard & Clark* with bluegrass banjoist Doug Dillard, while Gram Parsons and Chris Hillman spun off into the Burrito Brothers' country-rock milestone *The Gilded Palace of Sin* a year later.
+> **⚡ Double-Take / Hard Left Turn:** Spinning *La Danza De Los Mirlos* back-to-back by Peruvian chicha pioneers Los Mirlos and L.A. revivalists LA LOM showed exactly how that surf-cumbia DNA traveled north. Meanwhile, The Bongo Hop's "Sonora" with Nidia Góngora was your lone repeat earworm, bridging Colombian Pacific marimba and brass with your instrumental hip-hop kick.
 
-> **🎯 Radar Hit / Discovery:** Daily Radar went 12-for-51 (23.5%) this week alongside 84 shelf hits, racking up `Same-Day Spin ×7`—including LA LOM's *Alvarado*, Hiroshi Yoshimura's *Green (SFX Version)*, and Susumu Yokota's *Tobiume*. Giorgio Moroder's *Chase* also triggered a `Time Capsule ×1` badge on December 1.
+> **🎯 Radar Hit / Discovery:** You swept all four Daily Radar picks on December 7 for a Clean Sweep, led by Will Van Horn's pedal-steel swirl and OMA's live hip-hop pocket. Adding Same-Day Spins for Bonobo's "Brace Brace" and Ghost-Note's Eric Gales feature pushed you to 13 Same-Day Spins, 105 shelf discoveries, and a crisp 20.2% Radar hit rate.
 
-> **🏅 Milestones & Obsessions:** Your library officially crossed 7,000 catalog hours on December 3, while The Tony Rice Unit's *Manzanita* hit 50 plays and both Omni Gardens and Air topped 25. LA LOM surged 14.4x over your 90-day baseline, flanked by full-album binges on L'Eclair's *Confusions* and The Sweet Enoughs' *Marshmallow*.
+> **🏅 Milestones & Obsessions:** A massive milestone week behind the counter: your library crossed 4,800 artists, Ween hit 650 plays, Phish passed 370 hours, and John Hartford's *Nobody Knows What You Do* reached 225 spins. That cumbia surge (23.2x for LA LOM) also shared shelf space with full-album binges of Surprise Chef's *Frogs In A Pond* and Air's *The Virgin Suicides*.
 
 ## Radar Picks
-- **[Ode to an African Violet](https://music.youtube.com/watch?v=o-KDr3a3-FU)** — Mort Garson — *Bubbling, tender 1976 Moog melodies from Garson's cult botanical LP *Mother Earth's Plantasia*. It's the direct analog ancestor to the leafy, meditative synth world of Omni Gardens and naran ratan.*
-- **[Umbra](https://music.youtube.com/watch?v=GkW-WpU_35Q)** — Opez — *Italian duo serving shadowy, spaghetti-western surf guitar over dusty downtempo percussion. Drops seamlessly between LA LOM's nocturnal cumbia instrumentals and L'Eclair's hypnotic groove.*
-- **[L'Ancienne](https://music.youtube.com/watch?v=MRKvA3PY9RE)** — DjRUM — *UK producer weaving intricate acoustic piano, cello, and crisp breakbeats into cinematic electronica. Bridges your Susumu Yokota ambient streak with Justice's heavier rhythmic pulse.*
-- **[Risin' Sun Blues](https://music.youtube.com/watch?v=x4BXmi-JjWQ)** — Doc Watson — *Crisp, unadorned flatpicking and weathered Carolina baritone from an acoustic giant. Essential roots listening right alongside your *Manzanita* milestone and Dillard & Clark discoveries.*
+- **[Ho Renomo](https://music.youtube.com/watch?v=4-W2r7aNtUc)** — Brian Eno, Cluster — *Warm 1977 motorik-ambient pulse recorded at Conny Plank's studio, blending Dieter Moebius's analog shimmer with gentle piano. Pairs effortlessly with this week's Nils Frahm and Meitei spins.*
+- **[Fat Mama](https://music.youtube.com/watch?v=_6HxCR-_rYc)** — Herbie Hancock — *1969 Fat Albert Rotunda-era jazz-funk driven by Fender Rhodes grease and crisp brass stabs. Bridges your Cortex and Surprise Chef crate-digs straight into classic Blue Note territory.*
+- **[Shattered Soul](https://music.youtube.com/watch?v=x2FKY7ZQIbA)** — The Herbaliser — *Ninja Tune's late-'90s London crew chopping moody upright bass, cinematic horns, and crisp breakbeats. Keeps your Kid Koala, 9 Lazy 9, and instrumental hip-hop thread rolling.*
+- **[Little Joe and Mary ii](https://music.youtube.com/watch?v=yCS-unUfpCM)** — Khruangbin — *Sun-baked Houston surf-dub riding Mark Speer's spring-reverb guitar and Laura Lee's hypnotic pocket. A natural companion to LA LOM's reverb-drenched cumbia grooves.*
 
 ## Deep Cuts & Long Spins
-- **Liked & Forgotten:** **[The Carter Family No Depression In Heaven](https://music.youtube.com/watch?v=3mtVnACg53Y)** — The Carter Family — *Liked back on May 2, 2025 and untouched since September 11, this 1936 gospel-country standard is the bedrock beneath your cosmic-country binge. Give it a spin after The Flying Burrito Brothers.*
-- **Full Album:** **[Maze Of Sounds (feat. The Soul Surfers)](https://music.youtube.com/browse/MPREb_PotzwBKsifC)** — Janko Nilovic — *Library-music legend Nilovic teams with Russian funk outfit The Soul Surfers for brassy, cinematic grooves. Front-to-back gold if you're still riding Surprise Chef and LA LOM.*
-- **Long Spin:** **[Watermusic II](https://music.youtube.com/watch?v=iubgXSsc_jU)** — William Basinski — *An unbroken hour of shimmering, slowly decaying tape loops that feel like floating in warm currents. Ideal late-night decompression after Hiroshi Yoshimura's *Green*.*
+- **Liked & Forgotten:** **[JB's Out! (Do It Babay) (feat. MacKenzie)](https://music.youtube.com/watch?v=1AvS05IkDkI)** — Ghost-Note — *Liked back on 2026-09-12 and unplayed since, this Snarky Puppy-offshoot percussive funk blowout is overdue. After you nailed their Eric Gales feature on Radar, let this pocket-heavy groove keep the momentum going.*
+- **Full Album:** **[Up on the Sun](https://music.youtube.com/browse/MPREb_wPRUdYdHau1)** — Meat Puppets — *SST Records' 1985 desert-psych masterpiece trades punk fury for sunlit, Grateful Dead-indebted guitar interplay. It hits the exact sweet spot between your Ween weirdness, Phish jams, and John Hartford twang.*
+- **Long Spin:** **[BEST DUB COMPILATION 2024 • Perfect Chill Music • Special Coffeeshop Selection [Seven Beats Music]](https://music.youtube.com/watch?v=vT7xL5MAK4k)** — Seven Beats Music — *Queue up this hazy, bass-heavy dub mix when you want an uninterrupted backdrop for late-night crate sorting. Its spring-reverb echoes and laid-back skank lock right into your cumbia and exotica mood.*
