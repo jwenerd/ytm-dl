@@ -2,7 +2,7 @@
 
 [<- README](README.md)
 
-`Updated: 2026-12-14` | `Plays: 69,821` | `Hours: 7,027.7h` | `Artists: 4,830` | `Liked: 363.9h` | `Unlocked: 6,674`
+`Updated: 2026-12-14` | `Plays: 69,822` | `Hours: 7,027.7h` | `Artists: 4,831` | `Liked: 363.9h` | `Unlocked: 6,674`
 
 ---
 
@@ -22,7 +22,7 @@
 - `ALBUM` **Frogs In A Pond** — Surprise Chef (13 plays, 13 tracks / 7d)
 - `ALBUM` **Live At Thalia Hall** — LA LOM (11 plays, 11 tracks / 7d)
 - `ALBUM` **Nobody Knows What You Do** — John Hartford (9 plays, 9 tracks / 7d)
-- `PHASE` **Cumbia** (21.1x baseline, 50 plays) · **Cinematic Soul** (9.3x baseline, 22 plays) · **Instrumental Funk** (7.6x baseline, 18 plays) · **World & Latin** (6.2x baseline, 51 plays)
+- `PHASE` **Cumbia** (21.1x baseline, 50 plays) · **Cinematic Soul** (9.3x baseline, 22 plays) · **Instrumental Funk** (7.6x baseline, 18 plays) · **World & Latin** (6.1x baseline, 51 plays)
 
 ---
 
@@ -115,9 +115,9 @@
 
 | Metric | Value | Date / Period |
 |---|---:|---|
-| Total Plays | 69,821 | Since 2024-01 |
+| Total Plays | 69,822 | Since 2024-01 |
 | Total Hours | 7,027.7h | Since 2024-01 |
-| Unique Artists | 4,830 | Since 2024-01 |
+| Unique Artists | 4,831 | Since 2024-01 |
 | Liked Songs | 363.9h | Since 2024-01 |
 | Longest Streak | 153 days | Ended 2026-09-22 |
 | Peak Day | 502 plays | 2024-08-20 |
