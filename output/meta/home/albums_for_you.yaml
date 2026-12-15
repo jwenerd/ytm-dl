@@ -4,9 +4,9 @@ slug: albums_for_you
 browse_id: null
 thumbnail: null
 item_size: COLLECTION_STYLE_ITEM_SIZE_MEDIUM
-total_items: 222
+total_items: 223
 new_items_latest_run: 1
 latest_batch_size: 10
 first_captured: '2026-09-12T19:29:50Z'
-last_captured: '2026-12-14T07:19:48Z'
-run_id: gh-7285
+last_captured: '2026-12-15T07:19:44Z'
+run_id: gh-7294

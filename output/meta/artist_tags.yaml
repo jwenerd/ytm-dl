@@ -5447,6 +5447,22 @@ artists:
     - Film Score
     - Children's Music
     tagged_at: '2026-11-26'
+  dj food:
+    country: GB
+    era: 1990s
+    is_uploader: false
+    moods:
+    - funky
+    - trippy
+    - eclectic
+    name: DJ Food
+    primary_genre: Electronic & Downtempo
+    source: gemini
+    subgenres:
+    - Turntablism
+    - Trip Hop
+    - Downtempo
+    tagged_at: '2026-12-15'
   dj frane:
     country: US
     era: 2000s
@@ -5682,6 +5698,21 @@ artists:
     - Folk Rock
     - Singer-Songwriter
     tagged_at: '2026-11-26'
+  don reno:
+    country: US
+    era: 1950s
+    is_uploader: false
+    moods:
+    - energetic
+    - virtuosic
+    - twangy
+    name: Don Reno
+    primary_genre: Folk & Bluegrass
+    source: gemini
+    subgenres:
+    - Bluegrass
+    - Country
+    tagged_at: '2026-12-15'
   don reno & red smiley:
     country: US
     era: 1950s
@@ -6138,6 +6169,21 @@ artists:
     - Contemporary Folk
     - Dance-Pop
     tagged_at: '2026-11-26'
+  eddie adcock:
+    country: US
+    era: 1960s
+    is_uploader: false
+    moods:
+    - virtuosic
+    - acoustic
+    - lively
+    name: Eddie Adcock
+    primary_genre: Folk & Bluegrass
+    source: gemini
+    subgenres:
+    - Bluegrass
+    - Country
+    tagged_at: '2026-12-15'
   eddy grant:
     country: GY
     era: 1980s
@@ -9558,6 +9604,21 @@ artists:
     - Laiko
     - Greek Folk
     tagged_at: '2026-11-26'
+  iron & wine:
+    country: US
+    era: 2000s
+    is_uploader: false
+    moods:
+    - intimate
+    - melancholic
+    - warm
+    name: Iron & Wine
+    primary_genre: Folk & Bluegrass
+    source: gemini
+    subgenres:
+    - Indie Folk
+    - Contemporary Folk
+    tagged_at: '2026-12-15'
   iron horse:
     country: US
     era: 2000s
@@ -13695,6 +13756,22 @@ artists:
     - Samba-Jazz
     - Latin Jazz
     tagged_at: '2026-11-26'
+  luke bell:
+    country: US
+    era: 2010s
+    is_uploader: false
+    moods:
+    - nostalgic
+    - plaintive
+    - earthy
+    name: Luke Bell
+    primary_genre: Country & Americana
+    source: gemini
+    subgenres:
+    - Honky Tonk
+    - Traditional Country
+    - Americana
+    tagged_at: '2026-12-15'
   líom:
     country: DE
     era: 2020s
@@ -21333,6 +21410,21 @@ artists:
     - Glitch
     - Ambient Techno
     tagged_at: '2026-11-26'
+  tennessee ernie ford:
+    country: US
+    era: 1950s
+    is_uploader: false
+    moods:
+    - booming
+    - warm
+    - soulful
+    name: Tennessee Ernie Ford
+    primary_genre: Country & Americana
+    source: gemini
+    subgenres:
+    - Traditional Country
+    - Gospel
+    tagged_at: '2026-12-15'
   tentendo:
     country: AU
     era: 2010s
@@ -26425,5 +26517,5 @@ artists:
     tagged_at: '2026-12-11'
 meta:
   schema_version: 1
-  total_tagged: 1680
-  updated_at: '2026-12-12T07:19:46.115926+00:00'
+  total_tagged: 1686
+  updated_at: '2026-12-15T07:19:50.420394+00:00'

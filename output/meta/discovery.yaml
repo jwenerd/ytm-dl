@@ -1516,7 +1516,7 @@ hits:
 meta:
   schema_version: 1
   tracking_started_at: '2026-11-29'
-  updated_at: '2026-12-15T04:19:29.742626+00:00'
+  updated_at: '2026-12-15T07:19:51.633634+00:00'
 radar_picks:
   -6kWvdgbkoM:
     artist: The Allman Brothers Band
@@ -1555,6 +1555,16 @@ radar_picks:
     pitched_date: '2026-12-13'
     shelf: liked_songs
     title: JB's Out! (Do It Babay) (feat. MacKenzie)
+  1MFY-rwsK9w:
+    artist: Adam Gang
+    in_playlist: true
+    kind: forgotten_song
+    period_keys:
+    - '2026-12-14'
+    pitched_date: '2026-12-14'
+    shelf: liked_songs
+    title: Hang in Two Parts (feat. Jack Dunlevie, Tom Amend, Jean-Luc Davis & Kevin
+      Matthews)
   270pzwk5QbE:
     artist: The Flying Burrito Brothers
     in_playlist: true
@@ -1569,6 +1579,7 @@ radar_picks:
     kind: radar_song
     period_keys:
     - '2026-12-04'
+    - '2026-12-14'
     pitched_date: '2026-12-04'
     shelf: your_daily_discover
     title: Sligo River Blues (Original Recording)
@@ -1680,6 +1691,15 @@ radar_picks:
     pitched_date: '2026-12-03'
     shelf: long_listens
     title: El Leopardo Psicodelico - Cumbia Psicodélica Mixtape
+  5FcTkR-38yQ:
+    artist: ProleteR
+    in_playlist: false
+    kind: long_spin
+    period_keys:
+    - '2026-12-14'
+    pitched_date: '2026-12-14'
+    shelf: long_listens
+    title: ProleteR - Curses From Past Times (FULL ALBUM)
   5OfrPrZZDzg:
     artist: Paul Desmond
     in_playlist: true
@@ -1708,6 +1728,15 @@ radar_picks:
     pitched_date: '2026-12-02'
     shelf: your_daily_discover
     title: It's Easier
+  9J_7QwB5Syk:
+    artist: Tosca
+    in_playlist: true
+    kind: radar_song
+    period_keys:
+    - '2026-12-14'
+    pitched_date: '2026-12-14'
+    shelf: your_daily_discover
+    title: Suzuki
   ADSYbRZM38k:
     artist: Chuck Darwin & the Knuckle Draggers
     in_playlist: true
@@ -1871,6 +1900,15 @@ radar_picks:
     pitched_date: '2026-12-06'
     shelf: albums_for_you
     title: Maze Of Sounds (feat. The Soul Surfers)
+  MPREb_QeXFozXrxDC:
+    artist: Ross from Friends
+    in_playlist: false
+    kind: full_album
+    period_keys:
+    - '2026-12-14'
+    pitched_date: '2026-12-14'
+    shelf: albums_for_you
+    title: Tread
   MPREb_Rl9FQqAwMbw:
     artist: Mildlife
     in_playlist: false
@@ -2115,6 +2153,15 @@ radar_picks:
     pitched_date: '2026-12-12'
     shelf: your_daily_discover
     title: A Tune For Jack
+  eoz4l8Y5qck:
+    artist: Willie Nelson
+    in_playlist: true
+    kind: radar_song
+    period_keys:
+    - '2026-12-14'
+    pitched_date: '2026-12-14'
+    shelf: your_daily_discover
+    title: Stardust
   eu6rBUu5-SA:
     artist: Susumu Yokota
     in_playlist: true
