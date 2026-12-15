@@ -2,7 +2,7 @@
 
 [<- README](README.md)
 
-`Updated: 2026-12-15` | `Plays: 69,891` | `Hours: 7,031.1h` | `Artists: 4,859` | `Liked: 364.1h` | `Unlocked: 6,680`
+`Updated: 2026-12-15` | `Plays: 69,924` | `Hours: 7,033.4h` | `Artists: 4,867` | `Liked: 364.3h` | `Unlocked: 6,682`
 
 ---
 
@@ -12,16 +12,17 @@
 | Artist | Type | 14d Plays | Tracks | Context |
 |---|---|---:|---:|---|
 | LA LOM | `SURGE` | 49 | 39 | 23.2x vs 90d |
-| Surprise Chef | `SURGE` | 18 | 16 | 6.5x vs 90d |
+| Surprise Chef | `SURGE` | 19 | 17 | 6.8x vs 90d |
+| High Tone | `BREAKOUT` | 17 | 17 | First 30d |
 | Air | `SURGE` | 13 | 13 | 7.0x vs 90d |
 | Mort Garson | `SURGE` | 11 | 11 | 5.2x vs 90d |
 | naran ratan | `SURGE` | 11 | 11 | 4.9x vs 90d |
 
 ### Album Binges & Taste Phases
+- `ALBUM` **Bass Température** — High Tone (12 plays, 12 tracks / 7d)
 - `ALBUM` **Nobody Knows What You Do** — John Hartford (9 plays, 9 tracks / 7d)
-- `ALBUM` **Alive 2007** — Daft Punk (6 plays, 6 tracks / 7d)
-- `ALBUM` **The Mollusk** — Ween (6 plays, 6 tracks / 7d)
-- `PHASE` **Cumbia** (20.5x baseline, 51 plays) · **Cinematic Soul** (8.0x baseline, 20 plays) · **Instrumental Funk** (7.6x baseline, 19 plays) · **World & Latin** (7.1x baseline, 52 plays)
+- `ALBUM` **Dog with a Rope (Quantic Presenta Flowering Inferno)** — Flowering Inferno (7 plays, 7 tracks / 7d)
+- `PHASE` **Cumbia** (21.8x baseline, 58 plays) · **Cinematic Soul** (8.3x baseline, 22 plays) · **Instrumental Funk** (7.5x baseline, 20 plays) · **World & Latin** (6.7x baseline, 52 plays)
 
 ---
 
@@ -61,12 +62,12 @@
 
 | Target | Tag | Progress | Remaining |
 |---|---|---|---:|
-| **Surprise Chef** — 10h | `HOT` | `[#########-] 9.9/10h` | 7m |
-| **Adam Gang** — 1h | `HOT` | `[#########-] 54m/1h` | 6m |
+| **Quantic** — 5h | `HOT` | `[#########-] 5.0/5h` | 1m |
+| **Surprise Chef** — 10h | `HOT` | `[#########-] 9.9/10h` | 4m |
+| **Flowering Inferno** — 25 plays | `HOT` | `[#########-] 24/25` | 1 play |
+| **Library** — 70,000 plays | `HOT` | `[#########-] 69,924/70,000` | 76 plays |
+| **El Búho** — 25 tracks | `HOT` | `[#########-] 23/25` | 2 tracks |
 | **Jerry Douglas** — 25 tracks | `HOT` | `[#########-] 24/25` | 1 track |
-| **Library** — 70,000 plays | `HOT` | `[#########-] 69,891/70,000` | 109 plays |
-| **The Seldom Scene** — 25 tracks | `HOT` | `[#########-] 23/25` | 2 tracks |
-| **Bobby Hicks** — 200 plays | `HOT` | `[#########-] 196/200` | 4 plays |
 | **The Mills Brothers** — 2h | `RARE` | `[#########-] 1.9/2h` | 4m (1930s) |
 | **The Best Sleep Healing Frequency (Deeply Relaxing) — Powerthoughts Meditation Club** — 10 plays | `DUSTY` | `[########--] 8/10` | 2 plays (116d idle) |
 | **Miss You — The Rolling Stones** — 10 plays | `TRACK` | `[########--] 8/10` | 2 plays |
@@ -79,7 +80,9 @@
 |---|---|---|
 | 2026-12-15 | `DISCOVERY` | **Discover Shelves** — 115 hits |
 | 2026-12-15 | `DEPTH` | **Willie Nelson** — 25 unique tracks |
+| 2026-12-15 | `ALBUM` | **Enter The 37th Chamber — El Michels Affair** — 25 plays |
 | 2026-12-15 | `RADAR` | **Daily Radar** — 20 picks spun |
+| 2026-12-15 | `ARTIST` | **High Tone** — 1 hour |
 | 2026-12-14 | `DISCOVERY` | **Discover Shelves** — 110 hits |
 | 2026-12-14 | `ARTIST` | **The Dillards** — 25 plays |
 | 2026-12-14 | `ARTIST` | **Earl Scruggs** — 25 plays |
@@ -105,8 +108,6 @@
 | 2026-12-06 | `DISCOVERY` | **Discover Shelves** — 80 hits |
 | 2026-12-06 | `ARTIST` | **Omni Gardens** — 25 plays |
 | 2026-12-05 | `DISCOVERY` | **Discover Shelves** — 75 hits |
-| 2026-12-05 | `ARTIST` | **Air** — 25 plays |
-| 2026-12-05 | `RADAR` | **Daily Radar** — 10 picks spun |
 
 ---
 
@@ -114,10 +115,10 @@
 
 | Metric | Value | Date / Period |
 |---|---:|---|
-| Total Plays | 69,891 | Since 2024-01 |
-| Total Hours | 7,031.1h | Since 2024-01 |
-| Unique Artists | 4,859 | Since 2024-01 |
-| Liked Songs | 364.1h | Since 2024-01 |
+| Total Plays | 69,924 | Since 2024-01 |
+| Total Hours | 7,033.4h | Since 2024-01 |
+| Unique Artists | 4,867 | Since 2024-01 |
+| Liked Songs | 364.3h | Since 2024-01 |
 | Longest Streak | 153 days | Ended 2026-09-22 |
 | Peak Day | 502 plays | 2024-08-20 |
 | Peak Week | 2,219 plays | 2026-W27 |

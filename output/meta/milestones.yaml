@@ -2,8 +2,8 @@ meta:
   first_history_date: '2024-01-13'
   last_history_date: '2026-12-15'
   schema_version: 1
-  total_unlocked: 6680
-  updated_at: '2026-12-15T19:19:41.091759+00:00'
+  total_unlocked: 6682
+  updated_at: '2026-12-15T22:19:32.723588+00:00'
 records:
   longest_streak_days: 153
   longest_streak_end: '2026-09-22'
@@ -1700,6 +1700,12 @@ unlocked:
     date: '2026-06-28'
     entity: Endless Falls — loscil
     threshold: 75
+  album:enter the 37th chamber:el michels affair:25:
+    backfilled: false
+    category: album_plays
+    date: '2026-12-15'
+    entity: Enter The 37th Chamber — El Michels Affair
+    threshold: 25
   album:esperanza:hermanos gutiérrez:25:
     backfilled: true
     category: album_plays
@@ -13545,6 +13551,12 @@ unlocked:
     date: '2024-06-17'
     entity: Hermanos Gutiérrez
     threshold: 50
+  artist:high tone:hours:1:
+    backfilled: false
+    category: artist_hours
+    date: '2026-12-15'
+    entity: High Tone
+    threshold: 1
   artist:hikko mori:hours:1:
     backfilled: true
     category: artist_hours
