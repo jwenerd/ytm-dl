@@ -2,7 +2,7 @@
 
 [<- README](README.md)
 
-`Updated: 2026-12-14` | `Plays: 69,822` | `Hours: 7,027.7h` | `Artists: 4,831` | `Liked: 363.9h` | `Unlocked: 6,674`
+`Updated: 2026-12-14` | `Plays: 69,829` | `Hours: 7,028.1h` | `Artists: 4,836` | `Liked: 363.9h` | `Unlocked: 6,674`
 
 ---
 
@@ -22,13 +22,13 @@
 - `ALBUM` **Frogs In A Pond** — Surprise Chef (13 plays, 13 tracks / 7d)
 - `ALBUM` **Live At Thalia Hall** — LA LOM (11 plays, 11 tracks / 7d)
 - `ALBUM` **Nobody Knows What You Do** — John Hartford (9 plays, 9 tracks / 7d)
-- `PHASE` **Cumbia** (21.1x baseline, 50 plays) · **Cinematic Soul** (9.3x baseline, 22 plays) · **Instrumental Funk** (7.6x baseline, 18 plays) · **World & Latin** (6.1x baseline, 51 plays)
+- `PHASE` **Cumbia** (20.8x baseline, 50 plays) · **Cinematic Soul** (9.1x baseline, 22 plays) · **Instrumental Funk** (7.5x baseline, 18 plays) · **World & Latin** (6.1x baseline, 51 plays)
 
 ---
 
 ## Discovery & Radar Scoreboard
 
-`Tracking Since: 2026-11-29` | `Radar Hits: 19` | `Radar Likes: 0` | `Shelf Hits: 105` | `Hit Rate: 21.3%`
+`Tracking Since: 2026-11-29` | `Radar Hits: 19` | `Radar Likes: 0` | `Shelf Hits: 106` | `Hit Rate: 21.3%`
 
 ### Discovery Badges
 | Badge | Count | Latest | Trigger |
@@ -41,6 +41,7 @@
 | Date | Source | Track | Notes |
 |---|---|---|---|
 | 2026-12-14 | `DAILY RADAR` | [Shattered Soul](https://music.youtube.com/watch?v=x2FKY7ZQIbA) — The Herbaliser | - |
+| 2026-12-14 | `discover_mix` | [An Bradán Feasa / Gan Ainm / The Changeling](https://music.youtube.com/watch?v=hdlmv_yU0-s) — Faoileán | - |
 | 2026-12-13 | `discover_mix` | [The Word 2](https://music.youtube.com/watch?v=yeCcPhEdwws) — Shigeo Sekito | - |
 | 2026-12-13 | `discover_mix` | [Nicole](https://music.youtube.com/watch?v=HgqLVUhT0k0) — Enrico Intra | - |
 | 2026-12-13 | `discover_mix` | [Love Montage](https://music.youtube.com/watch?v=PsOVe0auGDc) — Michael Small | - |
@@ -54,7 +55,6 @@
 | 2026-12-11 | `discover_mix` | [Pinch of the Death Nerve](https://music.youtube.com/watch?v=XE61iR5sVdI) — The Sorcerers | - |
 | 2026-12-11 | `discover_mix` | [Mostra](https://music.youtube.com/watch?v=70N3jHQ1h2s) — Misha Panfilov, Tomo Katsurada | - |
 | 2026-12-11 | `discover_mix` | [Ma Belle Fille](https://music.youtube.com/watch?v=aXK0thLdPP8) — Saturno 4000 | - |
-| 2026-12-11 | `discover_mix` | [Consulate Case](https://music.youtube.com/watch?v=ngj3cK_5XA8) — Surprise Chef | - |
 
 ---
 
@@ -63,10 +63,10 @@
 | Target | Tag | Progress | Remaining |
 |---|---|---|---:|
 | **30d Streak** | `HOT` | `[#########-] 29/30d` | 1d |
+| **Del McCoury** — 1h | `HOT` | `[#########-] 55m/1h` | 5m |
 | **Shpongle** — 50 tracks | `HOT` | `[#########-] 49/50` | 1 track |
 | **Bonobo** — 75 tracks | `HOT` | `[########--] 71/75` | 4 tracks |
 | **The Olympians** — 10h | `HOT` | `[#########-] 9.4/10h` | 39m |
-| **Surprise Chef** — 10h | `HOT` | `[#########-] 9.9/10h` | 9m |
 | **Daily Radar** — 20 plays | `HOT` | `[########--] 19/20` | 1 play |
 | **The Mills Brothers** — 2h | `RARE` | `[#########-] 1.9/2h` | 4m (1930s) |
 | **The Best Sleep Healing Frequency (Deeply Relaxing) — Powerthoughts Meditation Club** — 10 plays | `DUSTY` | `[########--] 8/10` | 2 plays (115d idle) |
@@ -115,9 +115,9 @@
 
 | Metric | Value | Date / Period |
 |---|---:|---|
-| Total Plays | 69,822 | Since 2024-01 |
-| Total Hours | 7,027.7h | Since 2024-01 |
-| Unique Artists | 4,831 | Since 2024-01 |
+| Total Plays | 69,829 | Since 2024-01 |
+| Total Hours | 7,028.1h | Since 2024-01 |
+| Unique Artists | 4,836 | Since 2024-01 |
 | Liked Songs | 363.9h | Since 2024-01 |
 | Longest Streak | 153 days | Ended 2026-09-22 |
 | Peak Day | 502 plays | 2024-08-20 |
