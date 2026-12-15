@@ -1,9 +1,9 @@
 meta:
   first_history_date: '2024-01-13'
-  last_history_date: '2026-12-14'
+  last_history_date: '2026-12-15'
   schema_version: 1
-  total_unlocked: 6677
-  updated_at: '2026-12-15T04:19:31.641966+00:00'
+  total_unlocked: 6680
+  updated_at: '2026-12-15T19:19:41.091759+00:00'
 records:
   longest_streak_days: 153
   longest_streak_end: '2026-09-22'
@@ -28119,6 +28119,12 @@ unlocked:
     date: '2024-08-25'
     entity: Willie Nelson
     threshold: 50
+  artist:willie nelson:tracks:25:
+    backfilled: false
+    category: artist_tracks
+    date: '2026-12-15'
+    entity: Willie Nelson
+    threshold: 25
   artist:willie watson:hours:1:
     backfilled: true
     category: artist_hours
@@ -29559,6 +29565,12 @@ unlocked:
     date: '2026-12-08'
     entity: Daily Radar
     threshold: 15
+  discovery:radar_plays:20:
+    backfilled: false
+    category: radar_plays
+    date: '2026-12-15'
+    entity: Daily Radar
+    threshold: 20
   discovery:radar_plays:5:
     backfilled: false
     category: radar_plays
@@ -29589,6 +29601,12 @@ unlocked:
     date: '2026-12-14'
     entity: Discover Shelves
     threshold: 110
+  discovery:shelf_discoveries:115:
+    backfilled: false
+    category: shelf_discoveries
+    date: '2026-12-15'
+    entity: Discover Shelves
+    threshold: 115
   discovery:shelf_discoveries:15:
     backfilled: false
     category: shelf_discoveries

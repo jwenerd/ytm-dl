@@ -1,16 +1,19 @@
 badges:
   clean_sweep:
-    count: 1
+    count: 2
     events:
     - date: '2026-12-08'
       detail: 2026-12-07 (4/4 picks)
       key: clean_sweep:2026-12-07
+    - date: '2026-12-15'
+      detail: 2026-12-14 (4/4 picks)
+      key: clean_sweep:2026-12-14
     first_date: '2026-12-08'
-    latest_date: '2026-12-08'
-    latest_detail: 2026-12-07 (4/4 picks)
+    latest_date: '2026-12-15'
+    latest_detail: 2026-12-14 (4/4 picks)
     title: "\U0001F9F9 Clean Sweep"
   same_day_spin:
-    count: 13
+    count: 16
     events:
     - date: '2026-12-01'
       detail: Green (SFX Version) — Hiroshi Yoshimura
@@ -51,12 +54,22 @@ badges:
     - date: '2026-12-12'
       detail: Grandma's Curtains (feat. Eric Gales) — Ghost-Note
       key: same_day:wGY3O9rEzp0
+    - date: '2026-12-15'
+      detail: Hang in Two Parts (feat. Jack Dunlevie, Tom Amend, Jean-Luc Davis &
+        Kevin Matthews) — Adam Gang
+      key: same_day:1MFY-rwsK9w
+    - date: '2026-12-15'
+      detail: Suzuki — Tosca
+      key: same_day:9J_7QwB5Syk
+    - date: '2026-12-15'
+      detail: Stardust — Willie Nelson
+      key: same_day:eoz4l8Y5qck
     first_date: '2026-12-01'
-    latest_date: '2026-12-12'
-    latest_detail: Grandma's Curtains (feat. Eric Gales) — Ghost-Note
+    latest_date: '2026-12-15'
+    latest_detail: Stardust — Willie Nelson
     title: "\U0001F3AF Same-Day Spin"
   time_capsule:
-    count: 3
+    count: 4
     events:
     - date: '2026-12-01'
       detail: Chase — Giorgio Moroder
@@ -67,9 +80,14 @@ badges:
     - date: '2026-12-12'
       detail: Grandma's Curtains (feat. Eric Gales) — Ghost-Note
       key: time_capsule:wGY3O9rEzp0
+    - date: '2026-12-15'
+      detail: Hang in Two Parts (feat. Jack Dunlevie, Tom Amend, Jean-Luc Davis &
+        Kevin Matthews) — Adam Gang
+      key: time_capsule:1MFY-rwsK9w
     first_date: '2026-12-01'
-    latest_date: '2026-12-12'
-    latest_detail: Grandma's Curtains (feat. Eric Gales) — Ghost-Note
+    latest_date: '2026-12-15'
+    latest_detail: Hang in Two Parts (feat. Jack Dunlevie, Tom Amend, Jean-Luc Davis
+      & Kevin Matthews) — Adam Gang
     title: "\U0001F570️ Time Capsule"
 hits:
   -gaGJWuExjo:
@@ -127,6 +145,18 @@ hits:
     tier: shelf
     title: Grassland
     url: https://music.youtube.com/watch?v=0zZgdznH7zI
+  1MFY-rwsK9w:
+    artist: Adam Gang
+    first_played_date: '2026-12-15'
+    kind: forgotten_song
+    liked_date: ''
+    pitched_date: '2026-12-14'
+    same_day: true
+    source: daily_radar
+    tier: radar
+    title: Hang in Two Parts (feat. Jack Dunlevie, Tom Amend, Jean-Luc Davis & Kevin
+      Matthews)
+    url: https://music.youtube.com/watch?v=1MFY-rwsK9w
   25GeKyakiGM:
     artist: The Sweet Enoughs
     first_played_date: '2026-11-29'
@@ -270,6 +300,17 @@ hits:
     tier: shelf
     title: Mostra
     url: https://music.youtube.com/watch?v=70N3jHQ1h2s
+  9J_7QwB5Syk:
+    artist: Tosca
+    first_played_date: '2026-12-15'
+    kind: radar_song
+    liked_date: ''
+    pitched_date: '2026-12-14'
+    same_day: true
+    source: daily_radar
+    tier: radar
+    title: Suzuki
+    url: https://music.youtube.com/watch?v=9J_7QwB5Syk
   9WNCJx0KAbg:
     artist: Okonski
     first_played_date: '2026-11-29'
@@ -523,6 +564,17 @@ hits:
     tier: shelf
     title: Don't You Lie To Me
     url: https://music.youtube.com/watch?v=KWvI_LsCKKs
+  Kpjvjgmj69g:
+    artist: Surprise Chef
+    first_played_date: '2026-12-15'
+    kind: shelf_song
+    liked_date: ''
+    pitched_date: '2026-10-13'
+    same_day: false
+    source: discover_mix
+    tier: shelf
+    title: Tadpoles
+    url: https://music.youtube.com/watch?v=Kpjvjgmj69g
   M4qkx9fLFKI:
     artist: World News
     first_played_date: '2026-12-11'
@@ -600,6 +652,17 @@ hits:
     tier: radar
     title: Polymood
     url: https://music.youtube.com/browse/MPREb_OSP29L5YezQ
+  MPREb_fjNz0WTGST4:
+    artist: Adam Gang
+    first_played_date: '2026-12-15'
+    kind: shelf_album
+    liked_date: ''
+    pitched_date: '2026-09-15'
+    same_day: false
+    source: new_releases
+    tier: shelf
+    title: Relieved Beyond Words
+    url: https://music.youtube.com/browse/MPREb_fjNz0WTGST4
   MPREb_lmIl9UeFFxx:
     artist: Surprise Chef
     first_played_date: '2026-12-03'
@@ -875,6 +938,17 @@ hits:
     tier: shelf
     title: Lorena
     url: https://music.youtube.com/watch?v=VzF5prqfYuA
+  X47gE-6jhBA:
+    artist: Flowering Inferno, Quantic
+    first_played_date: '2026-12-15'
+    kind: shelf_song
+    liked_date: ''
+    pitched_date: '2026-11-19'
+    same_day: false
+    source: discover_mix
+    tier: shelf
+    title: Westbound Train
+    url: https://music.youtube.com/watch?v=X47gE-6jhBA
   XE61iR5sVdI:
     artist: The Sorcerers
     first_played_date: '2026-12-11'
@@ -1095,6 +1169,17 @@ hits:
     tier: shelf
     title: Soul Arch
     url: https://music.youtube.com/watch?v=ekflECSLCMg
+  eoz4l8Y5qck:
+    artist: Willie Nelson
+    first_played_date: '2026-12-15'
+    kind: radar_song
+    liked_date: ''
+    pitched_date: '2026-12-14'
+    same_day: true
+    source: daily_radar
+    tier: radar
+    title: Stardust
+    url: https://music.youtube.com/watch?v=eoz4l8Y5qck
   eu6rBUu5-SA:
     artist: Susumu Yokota
     first_played_date: '2026-12-03'
@@ -1117,6 +1202,17 @@ hits:
     tier: radar
     title: Silver Dollar Jim
     url: https://music.youtube.com/watch?v=fBW0RBSZu24
+  g-LJaQKnpug:
+    artist: Shigeo Sekito
+    first_played_date: '2026-12-15'
+    kind: shelf_song
+    liked_date: ''
+    pitched_date: '2026-10-03'
+    same_day: false
+    source: discover_mix
+    tier: shelf
+    title: Carly & Carole
+    url: https://music.youtube.com/watch?v=g-LJaQKnpug
   ghojG484bDE:
     artist: Jerry Garcia
     first_played_date: '2026-12-02'
@@ -1315,6 +1411,17 @@ hits:
     tier: shelf
     title: Betty and Dupree
     url: https://music.youtube.com/watch?v=nj_Pa8EqyeU
+  ob7hQg74bls:
+    artist: Frente Cumbiero, Minyo Crusaders
+    first_played_date: '2026-12-15'
+    kind: shelf_song
+    liked_date: ''
+    pitched_date: '2026-11-22'
+    same_day: false
+    source: discover_mix
+    tier: shelf
+    title: Cumbia del Monte Fuji
+    url: https://music.youtube.com/watch?v=ob7hQg74bls
   oj8glZ0IrIY:
     artist: The Rugged Nuggets
     first_played_date: '2026-12-03'
@@ -1436,6 +1543,17 @@ hits:
     tier: radar
     title: Affirmation
     url: https://music.youtube.com/watch?v=tnPIZMyC_VY
+  tvMUg1IgHQs:
+    artist: Menahan Street Band
+    first_played_date: '2026-12-15'
+    kind: shelf_song
+    liked_date: ''
+    pitched_date: '2026-09-12'
+    same_day: false
+    source: discover_mix
+    tier: shelf
+    title: Queens Highway
+    url: https://music.youtube.com/watch?v=tvMUg1IgHQs
   u62YpP2Tdjw:
     artist: Herb Ellis, Remo Palmier
     first_played_date: '2026-12-08'
@@ -1516,7 +1634,7 @@ hits:
 meta:
   schema_version: 1
   tracking_started_at: '2026-11-29'
-  updated_at: '2026-12-15T07:19:51.633634+00:00'
+  updated_at: '2026-12-15T19:19:38.621928+00:00'
 radar_picks:
   -6kWvdgbkoM:
     artist: The Allman Brothers Band
