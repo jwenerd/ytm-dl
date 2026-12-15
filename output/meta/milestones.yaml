@@ -2,8 +2,8 @@ meta:
   first_history_date: '2024-01-13'
   last_history_date: '2026-12-14'
   schema_version: 1
-  total_unlocked: 6674
-  updated_at: '2026-12-14T19:19:41.791683+00:00'
+  total_unlocked: 6677
+  updated_at: '2026-12-15T04:19:31.641966+00:00'
 records:
   longest_streak_days: 153
   longest_streak_end: '2026-09-22'
@@ -11175,6 +11175,12 @@ unlocked:
     date: '2026-07-26'
     entity: Earl Scruggs
     threshold: 1
+  artist:earl scruggs:plays:25:
+    backfilled: false
+    category: artist_plays
+    date: '2026-12-14'
+    entity: Earl Scruggs
+    threshold: 25
   artist:earth:hours:1:
     backfilled: true
     category: artist_hours
@@ -24831,6 +24837,12 @@ unlocked:
     date: '2026-07-24'
     entity: The Dillards
     threshold: 1
+  artist:the dillards:plays:25:
+    backfilled: false
+    category: artist_plays
+    date: '2026-12-14'
+    entity: The Dillards
+    threshold: 25
   artist:the disco biscuits:hours:1:
     backfilled: true
     category: artist_hours
@@ -29571,6 +29583,12 @@ unlocked:
     date: '2026-12-13'
     entity: Discover Shelves
     threshold: 105
+  discovery:shelf_discoveries:110:
+    backfilled: false
+    category: shelf_discoveries
+    date: '2026-12-14'
+    entity: Discover Shelves
+    threshold: 110
   discovery:shelf_discoveries:15:
     backfilled: false
     category: shelf_discoveries
