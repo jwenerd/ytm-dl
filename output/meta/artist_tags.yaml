@@ -1439,6 +1439,22 @@ artists:
     - Chillout
     - Downtempo
     tagged_at: '2026-11-26'
+  astrud gilberto:
+    country: BR
+    era: 1960s
+    is_uploader: false
+    moods:
+    - gentle
+    - breezy
+    - sensual
+    name: Astrud Gilberto
+    primary_genre: World & Latin
+    source: gemini
+    subgenres:
+    - Bossa Nova
+    - Latin Jazz
+    - MPB
+    tagged_at: '2026-12-16'
   asura:
     country: FR
     era: 2000s
@@ -9210,6 +9226,22 @@ artists:
     - Latin Instrumental
     - Western
     tagged_at: '2026-11-26'
+  high tone:
+    country: FR
+    era: 2000s
+    is_uploader: false
+    moods:
+    - hypnotic
+    - heavy
+    - groovy
+    name: High Tone
+    primary_genre: Reggae & Dub
+    source: gemini
+    subgenres:
+    - Dub
+    - French Dub
+    - Electronic
+    tagged_at: '2026-12-16'
   hiroshi suzuki:
     country: JP
     era: 1970s
@@ -16949,6 +16981,22 @@ artists:
     - Nu-Jazz
     - Downtempo
     tagged_at: '2026-11-26'
+  patrick watson:
+    country: CA
+    era: 2000s
+    is_uploader: false
+    moods:
+    - cinematic
+    - dreamy
+    - introspective
+    name: Patrick Watson
+    primary_genre: Rock
+    source: gemini
+    subgenres:
+    - Indie Rock
+    - Chamber Pop
+    - Art Pop
+    tagged_at: '2026-12-16'
   patsy cline:
     country: US
     era: 1950s
@@ -22822,6 +22870,22 @@ artists:
     - Deep Funk
     - Soul Jazz
     tagged_at: '2026-11-26'
+  the handsome family:
+    country: US
+    era: 1990s
+    is_uploader: false
+    moods:
+    - dark
+    - haunting
+    - narrative
+    name: The Handsome Family
+    primary_genre: Country & Americana
+    source: gemini
+    subgenres:
+    - Alt-Country
+    - Gothic Americana
+    - Indie Folk
+    tagged_at: '2026-12-16'
   the head and the heart:
     country: US
     era: 2010s
@@ -26517,5 +26581,5 @@ artists:
     tagged_at: '2026-12-11'
 meta:
   schema_version: 1
-  total_tagged: 1686
-  updated_at: '2026-12-15T07:19:50.420394+00:00'
+  total_tagged: 1690
+  updated_at: '2026-12-16T07:19:44.891793+00:00'

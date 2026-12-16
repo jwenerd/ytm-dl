@@ -2,7 +2,7 @@
 
 [<- README](README.md)
 
-`Updated: 2026-12-15` | `Plays: 70,010` | `Hours: 7,038.1h` | `Artists: 4,904` | `Liked: 364.3h` | `Unlocked: 6,696`
+`Updated: 2026-12-16` | `Plays: 70,011` | `Hours: 7,038.2h` | `Artists: 4,905` | `Liked: 364.3h` | `Unlocked: 6,696`
 
 ---
 
@@ -22,13 +22,13 @@
 - `ALBUM` **Bass Température** — High Tone (12 plays, 12 tracks / 7d)
 - `ALBUM` **Moss King** — Omni Gardens (10 plays, 10 tracks / 7d)
 - `ALBUM` **Nobody Knows What You Do** — John Hartford (9 plays, 9 tracks / 7d)
-- `PHASE` **Cumbia** (18.8x baseline, 58 plays) · **Cinematic Soul** (7.1x baseline, 22 plays) · **Instrumental Funk** (6.5x baseline, 20 plays) · **World & Latin** (5.9x baseline, 53 plays)
+- `PHASE` **Cumbia** (18.8x baseline, 58 plays) · **Dub** (9.7x baseline, 30 plays) · **Reggae & Dub** (9.1x baseline, 28 plays) · **Cinematic Soul** (7.1x baseline, 22 plays)
 
 ---
 
 ## Discovery & Radar Scoreboard
 
-`Tracking Since: 2026-11-29` | `Radar Hits: 23` | `Radar Likes: 0` | `Shelf Hits: 148` | `Hit Rate: 24.5%`
+`Tracking Since: 2026-11-29` | `Radar Hits: 23` | `Radar Likes: 0` | `Shelf Hits: 149` | `Hit Rate: 23.2%`
 
 ### Discovery Badges
 | Badge | Count | Latest | Trigger |
@@ -51,10 +51,10 @@
 | 2026-12-15 | `your_daily_discover` | [Savanne](https://music.youtube.com/watch?v=p3zODVA8tcs) — Khruangbin, Vieux Farka Touré | - |
 | 2026-12-15 | `new_releases` | [Relieved Beyond Words](https://music.youtube.com/browse/MPREb_fjNz0WTGST4) — Adam Gang | - |
 | 2026-12-15 | `discover_mix` | [Queens Highway](https://music.youtube.com/watch?v=tvMUg1IgHQs) — Menahan Street Band | - |
+| 2026-12-15 | `discover_mix` | [Payette](https://music.youtube.com/watch?v=zGTZ1tjCCCQ) — The Sons of Rainier | - |
 | 2026-12-15 | `discover_mix` | [Orange Street Breakdown](https://music.youtube.com/watch?v=fJ4dUXRxyds) — Junior Dell & The D-Lites | - |
 | 2026-12-15 | `quick_picks` | [Oolong](https://music.youtube.com/watch?v=Tio0g1pGz6U) — Omni Gardens | - |
 | 2026-12-15 | `discover_mix` | [Only A Fool Would Say That](https://music.youtube.com/watch?v=Hvz0TOm0zgI) — Steely Dan | - |
-| 2026-12-15 | `discover_mix` | [One Love](https://music.youtube.com/watch?v=1hpx3xXEcRg) — Cleo Sol | - |
 
 ---
 
@@ -115,9 +115,9 @@
 
 | Metric | Value | Date / Period |
 |---|---:|---|
-| Total Plays | 70,010 | Since 2024-01 |
-| Total Hours | 7,038.1h | Since 2024-01 |
-| Unique Artists | 4,904 | Since 2024-01 |
+| Total Plays | 70,011 | Since 2024-01 |
+| Total Hours | 7,038.2h | Since 2024-01 |
+| Unique Artists | 4,905 | Since 2024-01 |
 | Liked Songs | 364.3h | Since 2024-01 |
 | Longest Streak | 153 days | Ended 2026-09-22 |
 | Peak Day | 502 plays | 2024-08-20 |

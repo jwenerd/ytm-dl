@@ -1,31 +1,31 @@
-# Daily Listening Log: 2026-12-14
+# Daily Listening Log: 2026-12-15
 *Recorded via ytm-dl | Crate-Digger Daily*
 
 **[▶ Play Rolling Daily Radar Playlist](https://music.youtube.com/playlist?list=PLd8VL-RVFUnw)**
 
-- **Stats**: 58 plays · 3h 15m · 68 artists · 30 new artists
+- **Stats**: 144 plays · 8h 21m · 112 artists · 51 new artists
 
-**The Spin:** A front-porch bluegrass and folk masterclass, briefly hijacked by Ninja Tune breakbeats and a Russian balalaika encore.
+**The Spin:** French dub sound-systems collide with botanical synth-ambient and outlaw country across an eight-hour crate-digging marathon.
 
-Fifty-eight tracks spread across 68 artists means you barely touched the brakes all day. Red Rector and The Herbaliser led a restless, 3-hour crate-digging session that swung from Appalachian banjo and flatpicking guitar to 1970s troubadour folk and dusty UK hip-hop.
+Lyon's High Tone anchored the turntable alongside Omni Gardens' leafy loops, while Quantic's Flowering Inferno kept the basslines warm. By the time Willie Nelson and Townes Van Zandt wandered in, smoky dub seamlessly met dusty porch-picking.
 
 ## On the Turntable
-- **Heavy Rotation:** Red Rector (2) · The Herbaliser (2) · Doc & Merle Watson (1) · John Reischman (1) · Iron & Wine (1) · Nora Brown (1)
-- **First-Time Spins:** Red Rector · Nora Brown · Clarence White · Sandy Denny · Peter Rowan
-- **Fresh Likes:** **[Kalinka](https://music.youtube.com/watch?v=a3aXHqrvG04)** — Stars of St. Petersburg · **[Bill Bailey](https://music.youtube.com/watch?v=ARbcdRGEeMs)** — Kenneth "Jethro" Burns
+- **Heavy Rotation:** High Tone (18) · Omni Gardens (16) · Flowering Inferno (8) · Quantic (8) · Willie Nelson (4)
+- **First-Time Spins:** High Tone · Zentone · Zenzile · The Books · The Sons of Rainier
+- **Fresh Likes:** **[Tennessee Stud](https://music.youtube.com/watch?v=NBSvdXiv0lQ)** — Chet Atkins, Jerry Reed · **[Mother Dubber](https://music.youtube.com/watch?v=qnZN6k_w_YA)** — High Tone · **[Emperor Dub](https://music.youtube.com/watch?v=tmbPorZyStc)** — High Tone · **[Before Today (Chicane Remix)](https://music.youtube.com/watch?v=A4SZpUm7SfY)** — Everything But The Girl
 
-> **🔗 Lineage & Personnel:** Today’s acoustic thread reads like a bluegrass hall of fame: mandolinist Red Rector, Flatt & Scruggs Dobro pioneer Josh Graves, Kentucky Colonels/Byrds B-Bender legend Clarence White, and Bill Monroe alum Peter Rowan. Better yet, The Dillards and Earl Scruggs both crossed 25 lifetime plays today.
+> **🔗 Lineage & Personnel:** Today's dub heavyweights share deep DNA: Lyon's High Tone and Angers outfit Zenzile actually joined forces as Zentone in 2006. Meanwhile, Will Holland pulled double duty under Quantic and his reggae-cumbia alias Flowering Inferno.
 
-> **🌱 First-Timer Spotlight:** Brooklyn-born banjoist Nora Brown brings serious old-time weight to *Wedding Dress*. Mentored by folklorist John Cohen and Alice Gerrard, she plays clawhammer style with zero nostalgia—just raw, resonant Appalachian timber that sits effortlessly beside Doc & Merle Watson.
+> **🎯 Radar Hit / Discovery:** You notched **Clean Sweep ×2**, spinning all four Radar picks—including **Same-Day Spin ×16** (`Stardust`, `Suzuki`, `Hang in Two Parts`) and **Time Capsule ×5** (`Mountain Dew`)—pushing shelf discoveries to 149.
 
-> **🎯 Radar Hit / Discovery:** Ninja Tune vets The Herbaliser answered the 12-12 Daily Radar call with *Shattered Soul*, pushing your overall radar hit rate to 21.3%. Meanwhile, seven Discover Shelf pulls—including Sandy Denny and Jim Croce—vaulted you past the 110 Discover Shelves milestone.
+> **🏅 Milestones & Obsessions:** Huge day in the stacks: your library crossed **70,000 plays** and **4,900 artists**, while Willie Nelson and Omni Gardens hit 25 tracks apiece. Shigeo Sekito's Electone gem "Carly & Carole" also earned a double-spin.
 
 ## Today's Radar
-- **[Sligo River Blues (Original Recording)](https://music.youtube.com/watch?v=2iO3Md4hrWU)** — John Fahey — *Solo steel-string acoustic recorded for Takoma in 1959, equal parts country blues and hypnotic drone. A natural bridge between Doc Watson’s flatpicking and Nora Brown’s porch-born minimalism.*
-- **[Suzuki](https://music.youtube.com/watch?v=9J_7QwB5Syk)** — Tosca — *Richard Dorfmeister and Rupert Huber’s 2000 Vienna downtempo classic, built on dub basslines and Rhodes warmth. Picks up the smoky, sample-heavy late-night thread left by The Herbaliser.*
-- **[Stardust](https://music.youtube.com/watch?v=eoz4l8Y5qck)** — Willie Nelson — *Booker T. Jones produced this 1978 Great American Songbook landmark with featherlight organ and Trigger’s nylon strings. Connects today’s classic country roots to timeless late-evening crooning.*
+- **[Symphony for a Spider Plant](https://music.youtube.com/watch?v=8W_KsniYt10)** — Mort Garson — *Moog pioneer Garson's 1976 Plantasia classic bubbles with warm analog arpeggios. It's the spiritual ancestor to Omni Gardens' leafy ambient loops.*
+- **[One Day I Wish To Have This Kind Of Time](https://music.youtube.com/watch?v=0JbGyw9dlhc)** — Ott — *Twisted Records' psydub producer layers cavernous basslines with shimmering, Eastern-tinged synths. A natural next step after High Tone and Zentone.*
+- **[Farewell Transmission](https://music.youtube.com/watch?v=5LhcqMTlzHw)** — Songs: Ohia — *Jason Molina's 2003 Magnolia Electric Co. anthem builds from solitary country-rock into an electric howl. Essential company for Townes Van Zandt.*
 
 ## Deep Cuts & Long Spins
-- **Liked & Forgotten:** **[Hang in Two Parts (feat. Jack Dunlevie, Tom Amend, Jean-Luc Davis & Kevin Matthews)](https://music.youtube.com/watch?v=1MFY-rwsK9w)** — Adam Gang — *Liked 2026-09-15 and untouched since, this crisp, horn-kissed jazz-funk workout deserves another turn. Its nimble acoustic-electric pocket fits right between Jethro Burns’ swing and your jam-band staples.*
-- **Full Album:** **[Tread](https://music.youtube.com/browse/MPREb_QeXFozXrxDC)** — Ross from Friends — *Felix Weatherall’s 2021 Brainfeeder LP trades lo-fi club grit for shimmering, granular breakbeats and analog synths. It rewards a front-to-back listen when you want The Herbaliser’s rhythm drive updated for headphones.*
-- **Long Spin:** **[ProleteR - Curses From Past Times (FULL ALBUM)](https://music.youtube.com/watch?v=5FcTkR-38yQ)** — ProleteR — *French beatmaker ProleteR flips vintage 1920s jazz, ragtime brass, and crackly vocal snippets into head-nodding instrumental hip-hop. Ideal background fuel that bridges Jethro Burns’ *Bill Bailey* swing with modern crate-digging.*
+- **Liked & Forgotten:** **[Midnight Moonlight](https://music.youtube.com/watch?v=HblB7UV3G8A)** — Old & In The Way — *Liked 2026-09-12 and unplayed since, Jerry Garcia and David Grisman's 1973 bluegrass supergroup tears through Peter Rowan's standard. Slots right beside Chet Atkins.*
+- **Full Album:** **[Trail Of Flowers](https://music.youtube.com/browse/MPREb_JsixXyUVKK1)** — Sierra Ferrell — *Ferrell's 2024 Rounder Records breakthrough blends old-time fiddle, gypsy jazz, and honky-tonk heartbreak. Rewards a full listen after Willie Nelson.*
+- **Long Spin:** **[Dub Chill Weed Music | Perfect Soundtrack For Your Smoking Moments](https://music.youtube.com/watch?v=iPP1NDDQMFg)** — Eden Garden — *Settle into this extended, low-end dub session built for late-night headphone drift. Stretches out the exact smoky headspace High Tone carved out.*
