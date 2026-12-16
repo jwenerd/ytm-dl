@@ -2,8 +2,8 @@ meta:
   first_history_date: '2024-01-13'
   last_history_date: '2026-12-15'
   schema_version: 1
-  total_unlocked: 6691
-  updated_at: '2026-12-16T04:19:26.037185+00:00'
+  total_unlocked: 6696
+  updated_at: '2026-12-16T06:19:34.924869+00:00'
 records:
   longest_streak_days: 153
   longest_streak_end: '2026-09-22'
@@ -16281,6 +16281,12 @@ unlocked:
     date: '2026-05-19'
     entity: kokoras liratos
     threshold: 2
+  artist:kokoroko:hours:1:
+    backfilled: false
+    category: artist_hours
+    date: '2026-12-15'
+    entity: Kokoroko
+    threshold: 1
   artist:kolter:hours:1:
     backfilled: true
     category: artist_hours
@@ -28719,6 +28725,12 @@ unlocked:
     date: '2026-12-11'
     entity: Library
     threshold: 4800
+  catalog:artists:4900:
+    backfilled: false
+    category: catalog_artists
+    date: '2026-12-15'
+    entity: Library
+    threshold: 4900
   catalog:artists:500:
     backfilled: true
     category: catalog_artists
@@ -29571,6 +29583,12 @@ unlocked:
     date: '2024-04-29'
     entity: Library
     threshold: 7000
+  catalog:plays:70000:
+    backfilled: false
+    category: catalog_plays
+    date: '2026-12-15'
+    entity: Library
+    threshold: 70000
   catalog:plays:8000:
     backfilled: true
     category: catalog_plays
@@ -29661,6 +29679,18 @@ unlocked:
     date: '2026-12-15'
     entity: Discover Shelves
     threshold: 135
+  discovery:shelf_discoveries:140:
+    backfilled: false
+    category: shelf_discoveries
+    date: '2026-12-15'
+    entity: Discover Shelves
+    threshold: 140
+  discovery:shelf_discoveries:145:
+    backfilled: false
+    category: shelf_discoveries
+    date: '2026-12-15'
+    entity: Discover Shelves
+    threshold: 145
   discovery:shelf_discoveries:15:
     backfilled: false
     category: shelf_discoveries
