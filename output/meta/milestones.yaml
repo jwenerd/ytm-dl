@@ -1,9 +1,9 @@
 meta:
   first_history_date: '2024-01-13'
-  last_history_date: '2026-12-15'
+  last_history_date: '2026-12-16'
   schema_version: 1
-  total_unlocked: 6696
-  updated_at: '2026-12-16T06:19:34.924869+00:00'
+  total_unlocked: 6698
+  updated_at: '2026-12-16T19:19:43.682868+00:00'
 records:
   longest_streak_days: 153
   longest_streak_end: '2026-09-22'
@@ -21285,6 +21285,12 @@ unlocked:
     date: '2024-11-21'
     entity: Quantic
     threshold: 2
+  artist:quantic:hours:5:
+    backfilled: false
+    category: artist_hours
+    date: '2026-12-16'
+    entity: Quantic
+    threshold: 5
   artist:quantic:plays:25:
     backfilled: true
     category: artist_plays
@@ -29697,6 +29703,12 @@ unlocked:
     date: '2026-11-29'
     entity: Discover Shelves
     threshold: 15
+  discovery:shelf_discoveries:150:
+    backfilled: false
+    category: shelf_discoveries
+    date: '2026-12-16'
+    entity: Discover Shelves
+    threshold: 150
   discovery:shelf_discoveries:20:
     backfilled: false
     category: shelf_discoveries

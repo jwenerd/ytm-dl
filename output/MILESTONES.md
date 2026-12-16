@@ -2,7 +2,7 @@
 
 [<- README](README.md)
 
-`Updated: 2026-12-16` | `Plays: 70,011` | `Hours: 7,038.2h` | `Artists: 4,905` | `Liked: 364.3h` | `Unlocked: 6,696`
+`Updated: 2026-12-16` | `Plays: 70,028` | `Hours: 7,039.2h` | `Artists: 4,913` | `Liked: 364.3h` | `Unlocked: 6,698`
 
 ---
 
@@ -21,14 +21,14 @@
 ### Album Binges & Taste Phases
 - `ALBUM` **Bass Température** — High Tone (12 plays, 12 tracks / 7d)
 - `ALBUM` **Moss King** — Omni Gardens (10 plays, 10 tracks / 7d)
-- `ALBUM` **Nobody Knows What You Do** — John Hartford (9 plays, 9 tracks / 7d)
-- `PHASE` **Cumbia** (18.8x baseline, 58 plays) · **Dub** (9.7x baseline, 30 plays) · **Reggae & Dub** (9.1x baseline, 28 plays) · **Cinematic Soul** (7.1x baseline, 22 plays)
+- `ALBUM` **Dog with a Rope (Quantic Presenta Flowering Inferno)** — Flowering Inferno (7 plays, 7 tracks / 7d)
+- `PHASE` **Cumbia** (19.0x baseline, 59 plays) · **Dub** (9.7x baseline, 30 plays) · **Reggae & Dub** (9.0x baseline, 28 plays) · **Cinematic Soul** (7.1x baseline, 22 plays)
 
 ---
 
 ## Discovery & Radar Scoreboard
 
-`Tracking Since: 2026-11-29` | `Radar Hits: 23` | `Radar Likes: 0` | `Shelf Hits: 149` | `Hit Rate: 23.2%`
+`Tracking Since: 2026-11-29` | `Radar Hits: 23` | `Radar Likes: 0` | `Shelf Hits: 151` | `Hit Rate: 23.2%`
 
 ### Discovery Badges
 | Badge | Count | Latest | Trigger |
@@ -40,6 +40,8 @@
 ### Recent Recommendation Hits
 | Date | Source | Track | Notes |
 |---|---|---|---|
+| 2026-12-16 | `discover_mix` | [Pep the Conqueror](https://music.youtube.com/watch?v=fw_ZEN3bqwQ) — Christoph El Truento | - |
+| 2026-12-16 | `quick_picks` | [Mi Swing Es Tropical (feat. Tempo & Candela Allstars)](https://music.youtube.com/watch?v=GtO2413ICOk) — Nickodemus, Quantic | - |
 | 2026-12-15 | `discover_mix` | [回想（recollection）](https://music.youtube.com/watch?v=1Ga-aA_NrqQ) — yanaco | - |
 | 2026-12-15 | `discover_mix` | [Westbound Train](https://music.youtube.com/watch?v=X47gE-6jhBA) — Flowering Inferno, Quantic | - |
 | 2026-12-15 | `albums_for_you` | [The Smashing Machine (Original Motion Picture Soundtrack)](https://music.youtube.com/browse/MPREb_bc6JF0tomLg) — Nala Sinephro | - |
@@ -53,8 +55,6 @@
 | 2026-12-15 | `discover_mix` | [Queens Highway](https://music.youtube.com/watch?v=tvMUg1IgHQs) — Menahan Street Band | - |
 | 2026-12-15 | `discover_mix` | [Payette](https://music.youtube.com/watch?v=zGTZ1tjCCCQ) — The Sons of Rainier | - |
 | 2026-12-15 | `discover_mix` | [Orange Street Breakdown](https://music.youtube.com/watch?v=fJ4dUXRxyds) — Junior Dell & The D-Lites | - |
-| 2026-12-15 | `quick_picks` | [Oolong](https://music.youtube.com/watch?v=Tio0g1pGz6U) — Omni Gardens | - |
-| 2026-12-15 | `discover_mix` | [Only A Fool Would Say That](https://music.youtube.com/watch?v=Hvz0TOm0zgI) — Steely Dan | - |
 
 ---
 
@@ -62,14 +62,14 @@
 
 | Target | Tag | Progress | Remaining |
 |---|---|---|---:|
-| **Quantic** — 5h | `HOT` | `[#########-] 5.0/5h` | 1m |
 | **Surprise Chef** — 10h | `HOT` | `[#########-] 9.9/10h` | 4m |
+| **Winston Theme — The Winston Brothers** — 10 plays | `HOT` | `[#########-] 9/10` | 1 play |
 | **Flowering Inferno** — 25 plays | `HOT` | `[#########-] 24/25` | 1 play |
 | **El Búho** — 25 tracks | `HOT` | `[#########-] 23/25` | 2 tracks |
+| **Adam Gang** — 1h | `HOT` | `[#########-] 54m/1h` | 6m |
 | **Jerry Douglas** — 25 tracks | `HOT` | `[#########-] 24/25` | 1 track |
-| **Omni Gardens** — 50 plays | `HOT` | `[#########-] 47/50` | 3 plays |
 | **The Mills Brothers** — 2h | `RARE` | `[#########-] 1.9/2h` | 4m (1930s) |
-| **The Best Sleep Healing Frequency (Deeply Relaxing) — Powerthoughts Meditation Club** — 10 plays | `DUSTY` | `[########--] 8/10` | 2 plays (116d idle) |
+| **The Best Sleep Healing Frequency (Deeply Relaxing) — Powerthoughts Meditation Club** — 10 plays | `DUSTY` | `[########--] 8/10` | 2 plays (117d idle) |
 | **Miss You — The Rolling Stones** — 10 plays | `TRACK` | `[########--] 8/10` | 2 plays |
 
 ---
@@ -78,6 +78,8 @@
 
 | Date | Type | Milestone |
 |---|---|---|
+| 2026-12-16 | `DISCOVERY` | **Discover Shelves** — 150 hits |
+| 2026-12-16 | `ARTIST` | **Quantic** — 5 hours |
 | 2026-12-15 | `CATALOG` | **70,000** total plays |
 | 2026-12-15 | `CATALOG` | **4,900** unique artists |
 | 2026-12-15 | `DISCOVERY` | **Discover Shelves** — 145 hits |
@@ -106,8 +108,6 @@
 | 2026-12-09 | `ALBUM` | **Long Time Coming — Sierra Ferrell** — 75 plays |
 | 2026-12-09 | `ALBUM` | **Cool as Tuesday — Hot Day at the Zoo** — 50 plays |
 | 2026-12-09 | `DEPTH` | **Old & In The Way** — 25 unique tracks |
-| 2026-12-09 | `ARTIST` | **Up** — 1 hour |
-| 2026-12-09 | `ARTIST` | **Bustle & Out** — 1 hour |
 
 ---
 
@@ -115,9 +115,9 @@
 
 | Metric | Value | Date / Period |
 |---|---:|---|
-| Total Plays | 70,011 | Since 2024-01 |
-| Total Hours | 7,038.2h | Since 2024-01 |
-| Unique Artists | 4,905 | Since 2024-01 |
+| Total Plays | 70,028 | Since 2024-01 |
+| Total Hours | 7,039.2h | Since 2024-01 |
+| Unique Artists | 4,913 | Since 2024-01 |
 | Liked Songs | 364.3h | Since 2024-01 |
 | Longest Streak | 153 days | Ended 2026-09-22 |
 | Peak Day | 502 plays | 2024-08-20 |
