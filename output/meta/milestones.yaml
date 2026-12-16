@@ -2,8 +2,8 @@ meta:
   first_history_date: '2024-01-13'
   last_history_date: '2026-12-15'
   schema_version: 1
-  total_unlocked: 6687
-  updated_at: '2026-12-16T01:19:29.151046+00:00'
+  total_unlocked: 6691
+  updated_at: '2026-12-16T04:19:26.037185+00:00'
 records:
   longest_streak_days: 153
   longest_streak_end: '2026-09-22'
@@ -10119,6 +10119,12 @@ unlocked:
     date: '2026-08-22'
     entity: David Allan Coe
     threshold: 1
+  artist:david allan coe:plays:25:
+    backfilled: false
+    category: artist_plays
+    date: '2026-12-15'
+    entity: David Allan Coe
+    threshold: 25
   artist:david bowie:hours:1:
     backfilled: true
     category: artist_hours
@@ -29649,6 +29655,12 @@ unlocked:
     date: '2026-12-15'
     entity: Discover Shelves
     threshold: 130
+  discovery:shelf_discoveries:135:
+    backfilled: false
+    category: shelf_discoveries
+    date: '2026-12-15'
+    entity: Discover Shelves
+    threshold: 135
   discovery:shelf_discoveries:15:
     backfilled: false
     category: shelf_discoveries
@@ -36539,6 +36551,12 @@ unlocked:
     date: '2026-05-08'
     entity: John McLaughlin — John Hartford
     threshold: 10
+  track:cmnGwgxN0mY:10:
+    backfilled: false
+    category: track_plays
+    date: '2026-12-15'
+    entity: Freight Train Boogie — Doc & Merle Watson
+    threshold: 10
   track:cnjfEGezbxk:10:
     backfilled: true
     category: track_plays
@@ -39829,6 +39847,12 @@ unlocked:
     date: '2026-05-04'
     entity: Mountain Dew — The Stanley Brothers
     threshold: 10
+  track:x81du4NMHZ0:20:
+    backfilled: false
+    category: track_plays
+    date: '2026-12-15'
+    entity: Mountain Dew — The Stanley Brothers
+    threshold: 20
   track:xEUg_TDpwg0:10:
     backfilled: true
     category: track_plays
