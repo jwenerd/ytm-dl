@@ -2,8 +2,8 @@ meta:
   first_history_date: '2024-01-13'
   last_history_date: '2026-12-16'
   schema_version: 1
-  total_unlocked: 6698
-  updated_at: '2026-12-16T19:19:43.682868+00:00'
+  total_unlocked: 6702
+  updated_at: '2026-12-17T01:19:25.564182+00:00'
 records:
   longest_streak_days: 153
   longest_streak_end: '2026-09-22'
@@ -2798,6 +2798,12 @@ unlocked:
     date: '2026-06-01'
     entity: Just Like Leaving — Bella White
     threshold: 50
+  album:kermesse:kermesse:25:
+    backfilled: false
+    category: album_plays
+    date: '2026-12-16'
+    entity: Kermesse — Kermesse
+    threshold: 25
   album:killers of the flower moon:charley crockett:25:
     backfilled: true
     category: album_plays
@@ -10981,6 +10987,18 @@ unlocked:
     backfilled: true
     category: artist_plays
     date: '2026-10-20'
+    entity: Dorothy Ashby
+    threshold: 25
+  artist:dorothy ashby:plays:50:
+    backfilled: false
+    category: artist_plays
+    date: '2026-12-16'
+    entity: Dorothy Ashby
+    threshold: 50
+  artist:dorothy ashby:tracks:25:
+    backfilled: false
+    category: artist_tracks
+    date: '2026-12-16'
     entity: Dorothy Ashby
     threshold: 25
   artist:doyle lawson:hours:1:
@@ -29709,6 +29727,12 @@ unlocked:
     date: '2026-12-16'
     entity: Discover Shelves
     threshold: 150
+  discovery:shelf_discoveries:155:
+    backfilled: false
+    category: shelf_discoveries
+    date: '2026-12-16'
+    entity: Discover Shelves
+    threshold: 155
   discovery:shelf_discoveries:20:
     backfilled: false
     category: shelf_discoveries
