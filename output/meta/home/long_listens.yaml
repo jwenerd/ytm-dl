@@ -4,9 +4,9 @@ slug: long_listens
 browse_id: null
 thumbnail: null
 item_size: COLLECTION_STYLE_ITEM_SIZE_MEDIUM
-total_items: 308
-new_items_latest_run: 0
-latest_batch_size: 15
+total_items: 311
+new_items_latest_run: 3
+latest_batch_size: 16
 first_captured: '2026-09-12T19:29:50Z'
-last_captured: '2026-12-16T07:19:40Z'
-run_id: gh-7303
+last_captured: '2026-12-17T07:19:55Z'
+run_id: gh-7312

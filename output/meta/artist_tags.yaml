@@ -686,6 +686,22 @@ artists:
     - Bluegrass
     - Progressive Bluegrass
     tagged_at: '2026-11-26'
+  alan hawkshaw:
+    country: GB
+    era: 1970s
+    is_uploader: false
+    moods:
+    - groovy
+    - retro
+    - upbeat
+    name: Alan Hawkshaw
+    primary_genre: Soundtrack
+    source: gemini
+    subgenres:
+    - Library Music
+    - Funk
+    - Easy Listening
+    tagged_at: '2026-12-17'
   alan jackson:
     country: US
     era: 1990s
@@ -4105,6 +4121,22 @@ artists:
     - Blues Rock
     - Pop Rock
     tagged_at: '2026-11-26'
+  christoph el truento:
+    country: NZ
+    era: 2010s
+    is_uploader: false
+    moods:
+    - chill
+    - lo-fi
+    - hypnotic
+    name: Christoph El Truento
+    primary_genre: Electronic & Downtempo
+    source: gemini
+    subgenres:
+    - Instrumental Hip-Hop
+    - Downtempo
+    - Dub
+    tagged_at: '2026-12-17'
   christopher willits:
     country: US
     era: 2000s
@@ -16113,6 +16145,22 @@ artists:
     - Contemporary Jazz
     - Post-Bop
     tagged_at: '2026-11-26'
+  nidia góngora:
+    country: CO
+    era: 2010s
+    is_uploader: false
+    moods:
+    - soulful
+    - rhythmic
+    - uplifting
+    name: Nidia Góngora
+    primary_genre: World & Latin
+    source: gemini
+    subgenres:
+    - Currulao
+    - Afro-Colombian
+    - Folk
+    tagged_at: '2026-12-17'
   night tapes:
     country: GB
     era: 2020s
@@ -16583,6 +16631,22 @@ artists:
     - Organic House
     - Downtempo
     tagged_at: '2026-11-26'
+  omfo:
+    country: NL
+    era: 2000s
+    is_uploader: false
+    moods:
+    - quirky
+    - exotic
+    - hypnotic
+    name: OMFO
+    primary_genre: Electronic & Downtempo
+    source: gemini
+    subgenres:
+    - Folktronica
+    - Balkan Beats
+    - Downtempo
+    tagged_at: '2026-12-17'
   omni gardens:
     country: US
     era: 2020s
@@ -21864,6 +21928,22 @@ artists:
     - Roots Rock
     - Americana
     tagged_at: '2026-11-26'
+  the bongo hop:
+    country: FR
+    era: 2010s
+    is_uploader: false
+    moods:
+    - vibrant
+    - rhythmic
+    - festive
+    name: The Bongo Hop
+    primary_genre: World & Latin
+    source: gemini
+    subgenres:
+    - Afrobeat
+    - Cumbia
+    - Latin Funk
+    tagged_at: '2026-12-17'
   the boswell sisters:
     country: US
     era: 1930s
@@ -26581,5 +26661,5 @@ artists:
     tagged_at: '2026-12-11'
 meta:
   schema_version: 1
-  total_tagged: 1690
-  updated_at: '2026-12-16T07:19:44.891793+00:00'
+  total_tagged: 1695
+  updated_at: '2026-12-17T07:20:06.853585+00:00'

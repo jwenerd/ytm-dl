@@ -1,31 +1,28 @@
-# Daily Listening Log: 2026-12-15
+# Daily Listening Log: 2026-12-16
 *Recorded via ytm-dl | Crate-Digger Daily*
 
 **[▶ Play Rolling Daily Radar Playlist](https://music.youtube.com/playlist?list=PLd8VL-RVFUnw)**
 
-- **Stats**: 144 plays · 8h 21m · 112 artists · 51 new artists
+- **Stats**: 55 plays · 3h 19m · 35 artists · 17 new artists
 
-**The Spin:** French dub sound-systems collide with botanical synth-ambient and outlaw country across an eight-hour crate-digging marathon.
+**The Spin:** Dorothy Ashby’s jazz harp anchors a three-hour crate-dig through Polish klezmer, tiki exotica, and Chicago beat-jazz.
 
-Lyon's High Tone anchored the turntable alongside Omni Gardens' leafy loops, while Quantic's Flowering Inferno kept the basslines warm. By the time Willie Nelson and Townes Van Zandt wandered in, smoky dub seamlessly met dusty porch-picking.
+Nineteen spins of Dorothy Ashby set a lush, hypnotic foundation today, pulling everything else into her orbit. From there, the needle wandered across borders—Colombian-French grooves from The Bongo Hop, Kraków chamber-folk from Kroke, and dusty UK library moods—without ever losing the pocket.
 
 ## On the Turntable
-- **Heavy Rotation:** High Tone (18) · Omni Gardens (16) · Flowering Inferno (8) · Quantic (8) · Willie Nelson (4)
-- **First-Time Spins:** High Tone · Zentone · Zenzile · The Books · The Sons of Rainier
-- **Fresh Likes:** **[Tennessee Stud](https://music.youtube.com/watch?v=NBSvdXiv0lQ)** — Chet Atkins, Jerry Reed · **[Mother Dubber](https://music.youtube.com/watch?v=qnZN6k_w_YA)** — High Tone · **[Emperor Dub](https://music.youtube.com/watch?v=tmbPorZyStc)** — High Tone · **[Before Today (Chicane Remix)](https://music.youtube.com/watch?v=A4SZpUm7SfY)** — Everything But The Girl
+- **Heavy Rotation:** Dorothy Ashby (19) · The Bongo Hop (5) · Kroke (2) · Makaya McCraven (2) · OMFO (1) · Ted Jasper (1)
+- **First-Time Spins:** Kroke · Makaya McCraven · Ted Jasper · berlioz · Kava Kon · O'Donel Levy
 
-> **🔗 Lineage & Personnel:** Today's dub heavyweights share deep DNA: Lyon's High Tone and Angers outfit Zenzile actually joined forces as Zentone in 2006. Meanwhile, Will Holland pulled double duty under Quantic and his reggae-cumbia alias Flowering Inferno.
+> **🔗 Lineage & Personnel:** Ashby’s Prestige and Cadet sides—especially with Count Basie alum Frank Wess on flute—map straight onto Makaya McCraven’s modern Chicago beat-science. Meanwhile, Kava Kon and Johnny Pearson link your exotica itch directly to Alan Hawkshaw’s classic KPM library-music grit.
 
-> **🎯 Radar Hit / Discovery:** You notched **Clean Sweep ×2**, spinning all four Radar picks—including **Same-Day Spin ×16** (`Stardust`, `Suzuki`, `Hang in Two Parts`) and **Time Capsule ×5** (`Mountain Dew`)—pushing shelf discoveries to 149.
-
-> **🏅 Milestones & Obsessions:** Huge day in the stacks: your library crossed **70,000 plays** and **4,900 artists**, while Willie Nelson and Omni Gardens hit 25 tracks apiece. Shigeo Sekito's Electone gem "Carly & Carole" also earned a double-spin.
+> **🎯 Radar Hit & Milestones:** Kava Kon’s **[Palace of the Tiger Women](https://music.youtube.com/watch?v=yV5JiG1DV7E)** cashed in from the Dec 10 Daily Radar alongside nine shelf hits, pushing Discover Shelves past 155. Today also pushed Ashby over 50 plays and 25 tracks, while Quantic crossed five total hours.
 
 ## Today's Radar
-- **[Symphony for a Spider Plant](https://music.youtube.com/watch?v=8W_KsniYt10)** — Mort Garson — *Moog pioneer Garson's 1976 Plantasia classic bubbles with warm analog arpeggios. It's the spiritual ancestor to Omni Gardens' leafy ambient loops.*
-- **[One Day I Wish To Have This Kind Of Time](https://music.youtube.com/watch?v=0JbGyw9dlhc)** — Ott — *Twisted Records' psydub producer layers cavernous basslines with shimmering, Eastern-tinged synths. A natural next step after High Tone and Zentone.*
-- **[Farewell Transmission](https://music.youtube.com/watch?v=5LhcqMTlzHw)** — Songs: Ohia — *Jason Molina's 2003 Magnolia Electric Co. anthem builds from solitary country-rock into an electric howl. Essential company for Townes Van Zandt.*
+- **[Volvere Mañana (feat. Alexandra Charry)](https://music.youtube.com/watch?v=Vks8s9is7Lg)** — Taggy Matcher — *French producer Taggy Matcher pairs crisp reggae-cumbia percussion with Alexandra Charry’s sunlit vocals. It’s a natural next-bin cousin to The Bongo Hop’s tropical brass.*
+- **[Zion Gate Dub](https://music.youtube.com/watch?v=DTWuba_01LE)** — King Tubby — *Recorded at Waterhouse’s legendary 18 Drumlie Avenue studio, Tubby’s spring reverb turns basslines into cavernous architecture. It’ll scratch that same smoky, low-end itch after Ashby’s grooves.*
+- **[Solstice](https://music.youtube.com/watch?v=vtj419ogV2k)** — Brian Bennett — *The Shadows drummer trades rock-and-roll for sleek 1970s British library funk on Bruton Music. Drops right alongside today’s Johnny Pearson and Alan Hawkshaw cuts.*
 
 ## Deep Cuts & Long Spins
-- **Liked & Forgotten:** **[Midnight Moonlight](https://music.youtube.com/watch?v=HblB7UV3G8A)** — Old & In The Way — *Liked 2026-09-12 and unplayed since, Jerry Garcia and David Grisman's 1973 bluegrass supergroup tears through Peter Rowan's standard. Slots right beside Chet Atkins.*
-- **Full Album:** **[Trail Of Flowers](https://music.youtube.com/browse/MPREb_JsixXyUVKK1)** — Sierra Ferrell — *Ferrell's 2024 Rounder Records breakthrough blends old-time fiddle, gypsy jazz, and honky-tonk heartbreak. Rewards a full listen after Willie Nelson.*
-- **Long Spin:** **[Dub Chill Weed Music | Perfect Soundtrack For Your Smoking Moments](https://music.youtube.com/watch?v=iPP1NDDQMFg)** — Eden Garden — *Settle into this extended, low-end dub session built for late-night headphone drift. Stretches out the exact smoky headspace High Tone carved out.*
+- **Liked & Forgotten:** **[Untitled 4](https://music.youtube.com/watch?v=7oQF_5z88tk)** — Tanner Bingaman's Pretty Big Garden — *Liked back on 2026-09-12 and unplayed since, this warm, unhurried indie-folk vignette deserves a fresh needle drop. Its organic texture fits right between Kroke’s strings and Ashby’s harp.*
+- **Full Album:** **[To-Day's Sound](https://music.youtube.com/browse/MPREb_P8L3fkUouu8)** — Piero Umiliani — *Italian soundtrack maestro Umiliani blends bossa, harpsichord, and library-lounge funk into a seamless 1970s studio trip. Built for front-to-back listening when today’s exotica and jazz cravings collide.*
+- **Long Spin:** **[Persian Jazz for people who worry about everything.](https://music.youtube.com/watch?v=FygXf2Y7GEs)** — We Are Jazz — *An extended, modal late-night mix weaving Middle Eastern scales into smoked-out acoustic jazz. Put this on when the room goes quiet and let the tension melt.*
