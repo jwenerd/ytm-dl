@@ -2,7 +2,7 @@
 
 [<- README](README.md)
 
-`Updated: 2026-12-17` | `Plays: 70,083` | `Hours: 7,042.3h` | `Artists: 4,928` | `Liked: 364.3h` | `Unlocked: 6,703`
+`Updated: 2026-12-17` | `Plays: 70,100` | `Hours: 7,043.1h` | `Artists: 4,942` | `Liked: 364.3h` | `Unlocked: 6,703`
 
 ---
 
@@ -22,13 +22,13 @@
 - `ALBUM` **Bass Température** — High Tone (12 plays, 12 tracks / 7d)
 - `ALBUM` **Afro-Harping** — Dorothy Ashby (10 plays, 10 tracks / 7d)
 - `ALBUM` **Moss King** — Omni Gardens (10 plays, 10 tracks / 7d)
-- `PHASE` **Cumbia** (11.5x baseline, 44 plays) · **Dub** (10.1x baseline, 31 plays) · **Reggae & Dub** (8.8x baseline, 27 plays) · **Hard Bop** (6.5x baseline, 22 plays)
+- `PHASE` **Cumbia** (11.1x baseline, 44 plays) · **Dub** (9.9x baseline, 31 plays) · **Reggae & Dub** (8.6x baseline, 27 plays) · **Hard Bop** (6.4x baseline, 22 plays)
 
 ---
 
 ## Discovery & Radar Scoreboard
 
-`Tracking Since: 2026-11-29` | `Radar Hits: 24` | `Radar Likes: 0` | `Shelf Hits: 160` | `Hit Rate: 23.1%`
+`Tracking Since: 2026-11-29` | `Radar Hits: 24` | `Radar Likes: 0` | `Shelf Hits: 162` | `Hit Rate: 23.1%`
 
 ### Discovery Badges
 | Badge | Count | Latest | Trigger |
@@ -40,6 +40,8 @@
 ### Recent Recommendation Hits
 | Date | Source | Track | Notes |
 |---|---|---|---|
+| 2026-12-17 | `discover_mix` | [DONYĀ](https://music.youtube.com/watch?v=UgSU21SnFxY) — SHĀHERI | - |
+| 2026-12-17 | `discover_mix` | [Come Right Back (pt. 2)](https://music.youtube.com/watch?v=fi-DGhHGu1Y) — Leroi Conroy, Wesley Bright | - |
 | 2026-12-17 | `discover_mix` | [Cita](https://music.youtube.com/watch?v=O4Uuaih7twQ) — Diabi | - |
 | 2026-12-17 | `live_performances` | [Alacrán (Live At Thalia Hall)](https://music.youtube.com/watch?v=zZl-zCG_Jy4) — LA LOM | - |
 | 2026-12-16 | `discover_mix` | [二人だけの海 - Futaridake No Umi](https://music.youtube.com/watch?v=nmFZsNTEtJ0) — Katsuhisa Hattori | - |
@@ -53,8 +55,6 @@
 | 2026-12-16 | `discover_mix` | [deep in it](https://music.youtube.com/watch?v=kBbnPzFcty8) — Ted Jasper, berlioz | - |
 | 2026-12-16 | `quick_picks` | [Canto De Ossanha](https://music.youtube.com/watch?v=n1_qtDrpqDg) — Dorothy Ashby | - |
 | 2026-12-15 | `discover_mix` | [回想（recollection）](https://music.youtube.com/watch?v=1Ga-aA_NrqQ) — yanaco | - |
-| 2026-12-15 | `discover_mix` | [Westbound Train](https://music.youtube.com/watch?v=X47gE-6jhBA) — Flowering Inferno, Quantic | - |
-| 2026-12-15 | `albums_for_you` | [The Smashing Machine (Original Motion Picture Soundtrack)](https://music.youtube.com/browse/MPREb_bc6JF0tomLg) — Nala Sinephro | - |
 
 ---
 
@@ -66,8 +66,8 @@
 | **Surprise Chef** — 10h | `HOT` | `[#########-] 9.9/10h` | 4m |
 | **Winston Theme — The Winston Brothers** — 10 plays | `HOT` | `[#########-] 9/10` | 1 play |
 | **Flowering Inferno** — 25 plays | `HOT` | `[#########-] 24/25` | 1 play |
+| **Sven Wunder** — 1h | `HOT` | `[########--] 50m/1h` | 10m |
 | **El Búho** — 25 tracks | `HOT` | `[#########-] 23/25` | 2 tracks |
-| **Daily Radar** — 25 plays | `HOT` | `[########--] 24/25` | 1 play |
 | **The Mills Brothers** — 2h | `RARE` | `[#########-] 1.9/2h` | 4m (1930s) |
 | **The Best Sleep Healing Frequency (Deeply Relaxing) — Powerthoughts Meditation Club** — 10 plays | `DUSTY` | `[########--] 8/10` | 2 plays (118d idle) |
 | **Miss You — The Rolling Stones** — 10 plays | `TRACK` | `[########--] 8/10` | 2 plays |
@@ -115,9 +115,9 @@
 
 | Metric | Value | Date / Period |
 |---|---:|---|
-| Total Plays | 70,083 | Since 2024-01 |
-| Total Hours | 7,042.3h | Since 2024-01 |
-| Unique Artists | 4,928 | Since 2024-01 |
+| Total Plays | 70,100 | Since 2024-01 |
+| Total Hours | 7,043.1h | Since 2024-01 |
+| Unique Artists | 4,942 | Since 2024-01 |
 | Liked Songs | 364.3h | Since 2024-01 |
 | Longest Streak | 153 days | Ended 2026-09-22 |
 | Peak Day | 502 plays | 2024-08-20 |
