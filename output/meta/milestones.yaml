@@ -1,9 +1,9 @@
 meta:
   first_history_date: '2024-01-13'
-  last_history_date: '2026-12-17'
+  last_history_date: '2026-12-18'
   schema_version: 1
-  total_unlocked: 6703
-  updated_at: '2026-12-17T22:19:32.194647+00:00'
+  total_unlocked: 6705
+  updated_at: '2026-12-18T19:19:34.540751+00:00'
 records:
   longest_streak_days: 153
   longest_streak_end: '2026-09-22'
@@ -29643,6 +29643,12 @@ unlocked:
     date: '2026-12-15'
     entity: Daily Radar
     threshold: 20
+  discovery:radar_plays:25:
+    backfilled: false
+    category: radar_plays
+    date: '2026-12-18'
+    entity: Daily Radar
+    threshold: 25
   discovery:radar_plays:5:
     backfilled: false
     category: radar_plays
@@ -29739,6 +29745,12 @@ unlocked:
     date: '2026-12-17'
     entity: Discover Shelves
     threshold: 160
+  discovery:shelf_discoveries:165:
+    backfilled: false
+    category: shelf_discoveries
+    date: '2026-12-18'
+    entity: Discover Shelves
+    threshold: 165
   discovery:shelf_discoveries:20:
     backfilled: false
     category: shelf_discoveries
