@@ -2,7 +2,7 @@
 
 [<- README](README.md)
 
-`Updated: 2026-12-18` | `Plays: 70,123` | `Hours: 7,044.3h` | `Artists: 4,945` | `Liked: 364.4h` | `Unlocked: 6,705`
+`Updated: 2026-12-18` | `Plays: 70,152` | `Hours: 7,047.0h` | `Artists: 4,952` | `Liked: 364.5h` | `Unlocked: 6,710`
 
 ---
 
@@ -22,13 +22,13 @@
 - `ALBUM` **Bass Température** — High Tone (12 plays, 12 tracks / 7d)
 - `ALBUM` **Afro-Harping** — Dorothy Ashby (10 plays, 10 tracks / 7d)
 - `ALBUM` **Moss King** — Omni Gardens (10 plays, 10 tracks / 7d)
-- `PHASE` **Cumbia** (10.8x baseline, 44 plays) · **Dub** (10.1x baseline, 31 plays) · **Reggae & Dub** (8.8x baseline, 27 plays) · **Hard Bop** (7.2x baseline, 23 plays)
+- `PHASE` **Cumbia** (10.3x baseline, 44 plays) · **Dub** (9.6x baseline, 31 plays) · **Reggae & Dub** (8.4x baseline, 27 plays) · **Hard Bop** (7.2x baseline, 24 plays)
 
 ---
 
 ## Discovery & Radar Scoreboard
 
-`Tracking Since: 2026-11-29` | `Radar Hits: 28` | `Radar Likes: 0` | `Shelf Hits: 166` | `Hit Rate: 26.2%`
+`Tracking Since: 2026-11-29` | `Radar Hits: 29` | `Radar Likes: 0` | `Shelf Hits: 174` | `Hit Rate: 27.1%`
 
 ### Discovery Badges
 | Badge | Count | Latest | Trigger |
@@ -41,20 +41,20 @@
 | Date | Source | Track | Notes |
 |---|---|---|---|
 | 2026-12-18 | `discover_mix` | [ティアーズ・オブ・ザ・スター - Tears Of The Star](https://music.youtube.com/watch?v=AT6YDPWaty4) — CASIOPEA | - |
+| 2026-12-18 | `discover_mix` | [Zé e Paraná](https://music.youtube.com/watch?v=r77ldAYQOv8) — Azymuth | - |
+| 2026-12-18 | `DAILY RADAR` | [To-Day's Sound](https://music.youtube.com/browse/MPREb_P8L3fkUouu8) — Piero Umiliani | - |
+| 2026-12-18 | `discover_mix` | [Three King Fishers](https://music.youtube.com/watch?v=YcYWExosW_c) — Gabor Szabo | - |
 | 2026-12-18 | `discover_mix` | [The Windmills Of Your Mind](https://music.youtube.com/watch?v=E1DR44bib5Q) — Dorothy Ashby | - |
 | 2026-12-18 | `discover_mix` | [Tattile](https://music.youtube.com/watch?v=5O41VmmNMlk) — Franco Godi, Oscar Rocchi | - |
+| 2026-12-18 | `discover_mix` | [Portofino 1](https://music.youtube.com/watch?v=fKEe4NNy6lE) — Raymond Scott | - |
+| 2026-12-18 | `discover_mix` | [Paper machine](https://music.youtube.com/watch?v=YLZlPRoxp6A) — Fujimaru Band, Fujimaru Yoshino | - |
+| 2026-12-18 | `discover_mix` | [Open Space](https://music.youtube.com/watch?v=bilHRvO20o0) — Piero Umiliani | - |
 | 2026-12-18 | `discover_mix` | [Oh! Tengo Suerte](https://music.youtube.com/watch?v=UGDQVZ4caR0) — Masayoshi Takanaka | - |
+| 2026-12-18 | `discover_mix` | [Night's Young](https://music.youtube.com/watch?v=Mgy1fIJY5c0) — Arkose | - |
 | 2026-12-18 | `DAILY RADAR` | [New York Herald Tribune (Bande originale du film "À bout de souffle")](https://music.youtube.com/watch?v=35ZI2pR5spw) — Martial Solal | - |
+| 2026-12-18 | `quick_picks` | [Moon, Please](https://music.youtube.com/watch?v=xgsV6leH6Ko) — Go Kurosawa | - |
 | 2026-12-18 | `discover_mix` | [I Am Ocean](https://music.youtube.com/watch?v=mMfzkvrX-lo) — Laraaji | - |
 | 2026-12-18 | `DAILY RADAR` | [Forevertime Journeys](https://music.youtube.com/watch?v=47S3ih06g9c) — naran ratan | - |
-| 2026-12-18 | `DAILY RADAR` | [Evolve](https://music.youtube.com/watch?v=_I4r4jfjAQ4) — Phish | Same-Day |
-| 2026-12-18 | `DAILY RADAR` | [Eastern Sounds (Remastered 2023)](https://music.youtube.com/browse/MPREb_Fi1yP55fsWo) — Yusef Lateef | Same-Day |
-| 2026-12-17 | `discover_mix` | [DONYĀ](https://music.youtube.com/watch?v=UgSU21SnFxY) — SHĀHERI | - |
-| 2026-12-17 | `discover_mix` | [Come Right Back (pt. 2)](https://music.youtube.com/watch?v=fi-DGhHGu1Y) — Leroi Conroy, Wesley Bright | - |
-| 2026-12-17 | `discover_mix` | [Cita](https://music.youtube.com/watch?v=O4Uuaih7twQ) — Diabi | - |
-| 2026-12-17 | `live_performances` | [Alacrán (Live At Thalia Hall)](https://music.youtube.com/watch?v=zZl-zCG_Jy4) — LA LOM | - |
-| 2026-12-16 | `discover_mix` | [二人だけの海 - Futaridake No Umi](https://music.youtube.com/watch?v=nmFZsNTEtJ0) — Katsuhisa Hattori | - |
-| 2026-12-16 | `discover_mix` | [This Girl's In Love With You](https://music.youtube.com/watch?v=D5sTOPFDE-M) — Dorothy Ashby | - |
 
 ---
 
@@ -62,12 +62,12 @@
 
 | Target | Tag | Progress | Remaining |
 |---|---|---|---:|
-| **Ween** — 100 tracks | `HOT` | `[#########-] 99/100` | 1 track |
-| **The Sweet Enoughs** — 2h | `HOT` | `[########--] 1.8/2h` | 11m |
+| **Paul Simon** — 20h | `HOT` | `[#########-] 19.6/20h` | 25m |
+| **Hang Up Your Hang Ups — Herbie Hancock** — 30 plays | `HOT` | `[#########-] 29/30` | 1 play |
+| **Ween** — 40h | `HOT` | `[#########-] 39.4/40h` | 39m |
 | **BALTHVS** — 25 plays | `HOT` | `[#########-] 22/25` | 3 plays |
-| **Surprise Chef** — 10h | `HOT` | `[#########-] 9.9/10h` | 4m |
-| **Phish** — 475 tracks | `HOT` | `[########--] 470/475` | 5 tracks |
-| **Flowering Inferno** — 25 plays | `HOT` | `[#########-] 24/25` | 1 play |
+| **Daily Radar** — 30 plays | `HOT` | `[########--] 29/30` | 1 play |
+| **Discover Shelves** — 175 hits | `HOT` | `[########--] 174/175` | 1 hit |
 | **The Mills Brothers** — 2h | `RARE` | `[#########-] 1.9/2h` | 4m (1930s) |
 | **The Best Sleep Healing Frequency (Deeply Relaxing) — Powerthoughts Meditation Club** — 10 plays | `DUSTY` | `[########--] 8/10` | 2 plays (119d idle) |
 | **Miss You — The Rolling Stones** — 10 plays | `TRACK` | `[########--] 8/10` | 2 plays |
@@ -78,8 +78,12 @@
 
 | Date | Type | Milestone |
 |---|---|---|
-| 2026-12-18 | `DISCOVERY` | **Discover Shelves** — 165 hits |
+| 2026-12-18 | `DEPTH` | **Phish** — 475 unique tracks |
+| 2026-12-18 | `DISCOVERY` | **Discover Shelves** — 170 hits |
+| 2026-12-18 | `DEPTH` | **Ween** — 100 unique tracks |
+| 2026-12-18 | `ALBUM` | **Es War Einmal Indianerland (Original Motion Picture Soundtrack) — Acid Pauli** — 25 plays |
 | 2026-12-18 | `RADAR` | **Daily Radar** — 25 picks spun |
+| 2026-12-18 | `ARTIST` | **Lonnie Liston Smith** — 1 hour |
 | 2026-12-17 | `DISCOVERY` | **Discover Shelves** — 160 hits |
 | 2026-12-16 | `DISCOVERY` | **Discover Shelves** — 155 hits |
 | 2026-12-16 | `ARTIST` | **Dorothy Ashby** — 50 plays |
@@ -104,10 +108,6 @@
 | 2026-12-14 | `ARTIST` | **Earl Scruggs** — 25 plays |
 | 2026-12-13 | `DISCOVERY` | **Discover Shelves** — 105 hits |
 | 2026-12-11 | `CATALOG` | **4,800** unique artists |
-| 2026-12-11 | `ARTIST` | **Ween** — 650 plays |
-| 2026-12-11 | `DISCOVERY` | **Discover Shelves** — 100 hits |
-| 2026-12-11 | `TRACK` | **Flutes of Chi — Ween** — 10 plays |
-| 2026-12-10 | `ARTIST` | **LA LOM** — 50 plays |
 
 ---
 
@@ -115,10 +115,10 @@
 
 | Metric | Value | Date / Period |
 |---|---:|---|
-| Total Plays | 70,123 | Since 2024-01 |
-| Total Hours | 7,044.3h | Since 2024-01 |
-| Unique Artists | 4,945 | Since 2024-01 |
-| Liked Songs | 364.4h | Since 2024-01 |
+| Total Plays | 70,152 | Since 2024-01 |
+| Total Hours | 7,047.0h | Since 2024-01 |
+| Unique Artists | 4,952 | Since 2024-01 |
+| Liked Songs | 364.5h | Since 2024-01 |
 | Longest Streak | 153 days | Ended 2026-09-22 |
 | Peak Day | 502 plays | 2024-08-20 |
 | Peak Week | 2,219 plays | 2026-W27 |

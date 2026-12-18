@@ -2,8 +2,8 @@ meta:
   first_history_date: '2024-01-13'
   last_history_date: '2026-12-18'
   schema_version: 1
-  total_unlocked: 6705
-  updated_at: '2026-12-18T19:19:34.540751+00:00'
+  total_unlocked: 6710
+  updated_at: '2026-12-18T22:19:32.388795+00:00'
 records:
   longest_streak_days: 153
   longest_streak_end: '2026-09-22'
@@ -1705,6 +1705,13 @@ unlocked:
     category: album_plays
     date: '2026-12-15'
     entity: Enter The 37th Chamber — El Michels Affair
+    threshold: 25
+  album:es war einmal indianerland (original motion picture soundtrack):acid pauli:25:
+    backfilled: false
+    category: album_plays
+    date: '2026-12-18'
+    entity: Es War Einmal Indianerland (Original Motion Picture Soundtrack) — Acid
+      Pauli
     threshold: 25
   album:esperanza:hermanos gutiérrez:25:
     backfilled: true
@@ -17157,6 +17164,12 @@ unlocked:
     date: '2026-07-20'
     entity: Lonnie Donegan
     threshold: 25
+  artist:lonnie liston smith:hours:1:
+    backfilled: false
+    category: artist_hours
+    date: '2026-12-18'
+    entity: Lonnie Liston Smith
+    threshold: 1
   artist:loretta lynn:hours:1:
     backfilled: true
     category: artist_hours
@@ -20631,6 +20644,12 @@ unlocked:
     date: '2026-10-29'
     entity: Phish
     threshold: 450
+  artist:phish:tracks:475:
+    backfilled: false
+    category: artist_tracks
+    date: '2026-12-18'
+    entity: Phish
+    threshold: 475
   artist:phish:tracks:50:
     backfilled: true
     category: artist_tracks
@@ -28011,6 +28030,12 @@ unlocked:
     date: '2026-12-11'
     entity: Ween
     threshold: 650
+  artist:ween:tracks:100:
+    backfilled: false
+    category: artist_tracks
+    date: '2026-12-18'
+    entity: Ween
+    threshold: 100
   artist:ween:tracks:25:
     backfilled: true
     category: artist_tracks
@@ -29751,6 +29776,12 @@ unlocked:
     date: '2026-12-18'
     entity: Discover Shelves
     threshold: 165
+  discovery:shelf_discoveries:170:
+    backfilled: false
+    category: shelf_discoveries
+    date: '2026-12-18'
+    entity: Discover Shelves
+    threshold: 170
   discovery:shelf_discoveries:20:
     backfilled: false
     category: shelf_discoveries
