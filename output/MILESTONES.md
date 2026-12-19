@@ -2,7 +2,7 @@
 
 [<- README](README.md)
 
-`Updated: 2026-12-19` | `Plays: 70,152` | `Hours: 7,047.0h` | `Artists: 4,952` | `Liked: 364.5h` | `Unlocked: 6,710`
+`Updated: 2026-12-19` | `Plays: 70,162` | `Hours: 7,047.6h` | `Artists: 4,954` | `Liked: 364.5h` | `Unlocked: 6,711`
 
 ---
 
@@ -11,24 +11,24 @@
 ### Artist Signals (14d)
 | Artist | Type | 14d Plays | Tracks | Context |
 |---|---|---:|---:|---|
-| LA LOM | `SURGE` | 25 | 22 | 3.8x vs 90d |
 | Omni Gardens | `SURGE` | 24 | 16 | 4.6x vs 90d |
-| Dorothy Ashby | `SURGE` | 22 | 22 | 4.5x vs 90d |
+| LA LOM | `SURGE` | 23 | 22 | 3.4x vs 90d |
+| Dorothy Ashby | `SURGE` | 21 | 21 | 4.2x vs 90d |
 | High Tone | `BREAKOUT` | 18 | 18 | First 30d |
 | Surprise Chef | `SURGE` | 16 | 16 | 5.0x vs 90d |
-| Air | `SURGE` | 13 | 13 | 7.0x vs 90d |
+| Quantic | `COMEBACK` | 10 | 10 | 95d gap |
 
 ### Album Binges & Taste Phases
 - `ALBUM` **Bass Température** — High Tone (12 plays, 12 tracks / 7d)
 - `ALBUM` **Afro-Harping** — Dorothy Ashby (10 plays, 10 tracks / 7d)
 - `ALBUM` **Moss King** — Omni Gardens (10 plays, 10 tracks / 7d)
-- `PHASE` **Cumbia** (10.3x baseline, 44 plays) · **Dub** (9.6x baseline, 31 plays) · **Reggae & Dub** (8.4x baseline, 27 plays) · **Chillout** (7.8x baseline, 25 plays)
+- `PHASE` **Dub** (10.5x baseline, 31 plays) · **Cumbia** (9.8x baseline, 42 plays) · **Reggae & Dub** (9.2x baseline, 27 plays) · **Hard Bop** (7.3x baseline, 23 plays)
 
 ---
 
 ## Discovery & Radar Scoreboard
 
-`Tracking Since: 2026-11-29` | `Radar Hits: 29` | `Radar Likes: 0` | `Shelf Hits: 174` | `Hit Rate: 25.7%`
+`Tracking Since: 2026-11-29` | `Radar Hits: 29` | `Radar Likes: 0` | `Shelf Hits: 175` | `Hit Rate: 25.7%`
 
 ### Discovery Badges
 | Badge | Count | Latest | Trigger |
@@ -40,6 +40,7 @@
 ### Recent Recommendation Hits
 | Date | Source | Track | Notes |
 |---|---|---|---|
+| 2026-12-19 | `discover_mix` | [Boogie Man](https://music.youtube.com/watch?v=saKg6FjIIwc) — Speedy West & Jimmy Bryant | - |
 | 2026-12-18 | `discover_mix` | [ティアーズ・オブ・ザ・スター - Tears Of The Star](https://music.youtube.com/watch?v=AT6YDPWaty4) — CASIOPEA | - |
 | 2026-12-18 | `discover_mix` | [Zé e Paraná](https://music.youtube.com/watch?v=r77ldAYQOv8) — Azymuth | - |
 | 2026-12-18 | `DAILY RADAR` | [To-Day's Sound](https://music.youtube.com/browse/MPREb_P8L3fkUouu8) — Piero Umiliani | - |
@@ -54,7 +55,6 @@
 | 2026-12-18 | `DAILY RADAR` | [New York Herald Tribune (Bande originale du film "À bout de souffle")](https://music.youtube.com/watch?v=35ZI2pR5spw) — Martial Solal | - |
 | 2026-12-18 | `quick_picks` | [Moon, Please](https://music.youtube.com/watch?v=xgsV6leH6Ko) — Go Kurosawa | - |
 | 2026-12-18 | `discover_mix` | [I Am Ocean](https://music.youtube.com/watch?v=mMfzkvrX-lo) — Laraaji | - |
-| 2026-12-18 | `DAILY RADAR` | [Forevertime Journeys](https://music.youtube.com/watch?v=47S3ih06g9c) — naran ratan | - |
 
 ---
 
@@ -62,14 +62,14 @@
 
 | Target | Tag | Progress | Remaining |
 |---|---|---|---:|
-| **Paul Simon** — 20h | `HOT` | `[#########-] 19.6/20h` | 25m |
+| **Hot Day at the Zoo** — 15h | `HOT` | `[#########-] 15.0/15h` | 1m |
+| **Cabinet** — 10h | `HOT` | `[#########-] 9.4/10h` | 38m |
 | **Hang Up Your Hang Ups — Herbie Hancock** — 30 plays | `HOT` | `[#########-] 29/30` | 1 play |
-| **Ween** — 40h | `HOT` | `[#########-] 39.4/40h` | 39m |
-| **BALTHVS** — 25 plays | `HOT` | `[#########-] 22/25` | 3 plays |
 | **Daily Radar** — 30 plays | `HOT` | `[########--] 29/30` | 1 play |
-| **Discover Shelves** — 175 hits | `HOT` | `[########--] 174/175` | 1 hit |
+| **David Grisman** — 550 plays | `HOT` | `[########--] 539/550` | 11 plays |
+| **BALTHVS** — 25 plays | `HOT` | `[#########-] 22/25` | 3 plays |
 | **The Mills Brothers** — 2h | `RARE` | `[#########-] 1.9/2h` | 4m (1930s) |
-| **The Best Sleep Healing Frequency (Deeply Relaxing) — Powerthoughts Meditation Club** — 10 plays | `DUSTY` | `[########--] 8/10` | 2 plays (119d idle) |
+| **The Best Sleep Healing Frequency (Deeply Relaxing) — Powerthoughts Meditation Club** — 10 plays | `DUSTY` | `[########--] 8/10` | 2 plays (120d idle) |
 | **Miss You — The Rolling Stones** — 10 plays | `TRACK` | `[########--] 8/10` | 2 plays |
 
 ---
@@ -78,6 +78,7 @@
 
 | Date | Type | Milestone |
 |---|---|---|
+| 2026-12-19 | `DISCOVERY` | **Discover Shelves** — 175 hits |
 | 2026-12-18 | `DEPTH` | **Phish** — 475 unique tracks |
 | 2026-12-18 | `DISCOVERY` | **Discover Shelves** — 170 hits |
 | 2026-12-18 | `DEPTH` | **Ween** — 100 unique tracks |
@@ -107,7 +108,6 @@
 | 2026-12-14 | `ARTIST` | **The Dillards** — 25 plays |
 | 2026-12-14 | `ARTIST` | **Earl Scruggs** — 25 plays |
 | 2026-12-13 | `DISCOVERY` | **Discover Shelves** — 105 hits |
-| 2026-12-11 | `CATALOG` | **4,800** unique artists |
 
 ---
 
@@ -115,9 +115,9 @@
 
 | Metric | Value | Date / Period |
 |---|---:|---|
-| Total Plays | 70,152 | Since 2024-01 |
-| Total Hours | 7,047.0h | Since 2024-01 |
-| Unique Artists | 4,952 | Since 2024-01 |
+| Total Plays | 70,162 | Since 2024-01 |
+| Total Hours | 7,047.6h | Since 2024-01 |
+| Unique Artists | 4,954 | Since 2024-01 |
 | Liked Songs | 364.5h | Since 2024-01 |
 | Longest Streak | 153 days | Ended 2026-09-22 |
 | Peak Day | 502 plays | 2024-08-20 |
