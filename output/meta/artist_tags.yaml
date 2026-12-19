@@ -891,6 +891,22 @@ artists:
     - Bluegrass
     - Traditional Bluegrass
     tagged_at: '2026-11-26'
+  almunia:
+    country: IT
+    era: 2010s
+    is_uploader: false
+    moods:
+    - breezy
+    - sun-drenched
+    - hypnotic
+    name: Almunia
+    primary_genre: Electronic & Downtempo
+    source: gemini
+    subgenres:
+    - Balearic Beat
+    - Nu-Disco
+    - Space Rock
+    tagged_at: '2026-12-19'
   alonefold:
     country: US
     era: 2010s
@@ -12311,6 +12327,22 @@ artists:
     - Downtempo
     - Ambient Electronic
     tagged_at: '2026-11-26'
+  kosta g:
+    country: RU
+    era: 2010s
+    is_uploader: false
+    moods:
+    - relaxing
+    - atmospheric
+    - smooth
+    name: Kosta G
+    primary_genre: Electronic & Downtempo
+    source: gemini
+    subgenres:
+    - Downtempo
+    - Chillout
+    - Deep House
+    tagged_at: '2026-12-19'
   kraftwerk:
     country: DE
     era: 1970s
@@ -14416,6 +14448,22 @@ artists:
     - Ambient Jazz
     - Vibraphone
     tagged_at: '2026-11-26'
+  masayoshi takanaka:
+    country: JP
+    era: 1970s
+    is_uploader: false
+    moods:
+    - upbeat
+    - breezy
+    - groovy
+    name: Masayoshi Takanaka
+    primary_genre: Jazz
+    source: gemini
+    subgenres:
+    - Jazz Fusion
+    - City Pop
+    - Funk
+    tagged_at: '2026-12-19'
   massimo faraò:
     country: IT
     era: 1990s
@@ -26500,6 +26548,21 @@ artists:
     - Thai Funk
     - Post-Punk
     tagged_at: '2026-11-26'
+  zach tenorio:
+    country: US
+    era: 2010s
+    is_uploader: false
+    moods:
+    - dynamic
+    - eclectic
+    - expressive
+    name: Zach Tenorio
+    primary_genre: Rock
+    source: gemini
+    subgenres:
+    - Progressive Rock
+    - Indie Rock
+    tagged_at: '2026-12-19'
   zakè:
     country: US
     era: 2020s
@@ -26661,5 +26724,5 @@ artists:
     tagged_at: '2026-12-11'
 meta:
   schema_version: 1
-  total_tagged: 1695
-  updated_at: '2026-12-17T07:20:06.853585+00:00'
+  total_tagged: 1699
+  updated_at: '2026-12-19T07:19:55.748026+00:00'

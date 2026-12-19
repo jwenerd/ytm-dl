@@ -2,7 +2,7 @@
 
 [<- README](README.md)
 
-`Updated: 2026-12-18` | `Plays: 70,152` | `Hours: 7,047.0h` | `Artists: 4,952` | `Liked: 364.5h` | `Unlocked: 6,710`
+`Updated: 2026-12-19` | `Plays: 70,152` | `Hours: 7,047.0h` | `Artists: 4,952` | `Liked: 364.5h` | `Unlocked: 6,710`
 
 ---
 
@@ -22,13 +22,13 @@
 - `ALBUM` **Bass Température** — High Tone (12 plays, 12 tracks / 7d)
 - `ALBUM` **Afro-Harping** — Dorothy Ashby (10 plays, 10 tracks / 7d)
 - `ALBUM` **Moss King** — Omni Gardens (10 plays, 10 tracks / 7d)
-- `PHASE` **Cumbia** (10.3x baseline, 44 plays) · **Dub** (9.6x baseline, 31 plays) · **Reggae & Dub** (8.4x baseline, 27 plays) · **Hard Bop** (7.2x baseline, 24 plays)
+- `PHASE` **Cumbia** (10.3x baseline, 44 plays) · **Dub** (9.6x baseline, 31 plays) · **Reggae & Dub** (8.4x baseline, 27 plays) · **Chillout** (7.8x baseline, 25 plays)
 
 ---
 
 ## Discovery & Radar Scoreboard
 
-`Tracking Since: 2026-11-29` | `Radar Hits: 29` | `Radar Likes: 0` | `Shelf Hits: 174` | `Hit Rate: 27.1%`
+`Tracking Since: 2026-11-29` | `Radar Hits: 29` | `Radar Likes: 0` | `Shelf Hits: 174` | `Hit Rate: 25.7%`
 
 ### Discovery Badges
 | Badge | Count | Latest | Trigger |

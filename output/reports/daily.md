@@ -1,30 +1,31 @@
-# Daily Listening Log: 2026-12-17
+# Daily Listening Log: 2026-12-18
 *Recorded via ytm-dl | Crate-Digger Daily*
 
 **[▶ Play Rolling Daily Radar Playlist](https://music.youtube.com/playlist?list=PLd8VL-RVFUnw)**
 
-- **Stats**: 34 plays · 1h 37m · 33 artists · 20 new artists
+- **Stats**: 52 plays · 3h 54m · 40 artists · 10 new artists
 
-**The Spin:** LA LOM anchors a sun-baked cumbia, desert-guitar, and global psych-jazz crate-digging run with twenty brand-new discoveries.
+**The Spin:** Synth-washed Vince Guaraldi, classic Phish tension-and-release, and a global jazz-fusion crate-dig collide in a near-four-hour winter session.
 
-Today's 97-minute session felt like flipping through the international bins at a neighborhood shop. LA LOM anchored the turntable with six spins, setting a reverberant cumbia-surf pulse that bridged Cuban *son* from Sierra Maestra, New Orleans brass from Al Hirt, and twenty fresh names.
+Kosta G and Zach Tenorio’s *Synth Guaraldi* project anchored the afternoon with eight spins, trading acoustic piano warmth for analog shimmer. From there, the turntable swung wide—stitching together Herbie Hancock’s *Man-Child* funk, Brazilian boogie, and Italian library grooves without losing the pocket.
 
 ## On the Turntable
-- **Heavy Rotation:** LA LOM (6) · SHĀHERI (1) · Al Hirt (1) · Sven Wunder (1) · Hermanos Gutiérrez (1) · Gitkin (1)
-- **First-Time Spins:** SHĀHERI · Gitkin · Sierra Maestra · Leroi Conroy & Wesley Bright · Prince Fatty
+- **Heavy Rotation:** Kosta G (8) · Zach Tenorio (8) · Phish (6) · Almunia (3) · Paul Simon (2) · Ween (2).
+- **First-Time Spins:** Azymuth, CASIOPEA, Go Kurosawa, Pierre Cavalli, and Pássaro.
+- **Fresh Likes:** **[Hang Up Your Hang Ups](https://music.youtube.com/watch?v=d7kRlufrZJo)** — Herbie Hancock · **[Linus and Lucy](https://music.youtube.com/watch?v=L6eMiqt9Yy8)** — Kosta G, Zach Tenorio.
 
-> **🔗 Lineage & Personnel:** Guitarists ruled the middle stretch. [Tres Hermanos (feat. Dan Auerbach)](https://music.youtube.com/watch?v=2bLn6K3v7SU) pairs Hermanos Gutiérrez with The Black Keys frontman at Easy Eye Sound, while [El Millonario](https://music.youtube.com/watch?v=oBT5hlTaBkY) finds Pimps of Joytime's Gitkin channeling desert surf alongside LA LOM.
+> **🌱 First-Timer Spotlight:** Kikagaku Moyo co-founder Go Kurosawa made a solo debut on your deck with "Moon, Please," trading Tokyo psych-folk sprawl for hazy, intimate melodies. Nearby, first-time spins of Rio’s Azymuth and Japanese fusion titans CASIOPEA brought vintage 1970s Rhodes-and-slap-bass finesse.
 
-> **📼 Tape & Soundtrack Check:** LA LOM's [Alacrán (Live At Thalia Hall)](https://music.youtube.com/watch?v=zZl-zCG_Jy4) brought Chicago's historic venue into the room with tight trio interplay. Swedish crate-digger Sven Wunder's [Bamboo and Rocks](https://music.youtube.com/watch?v=CSLztmp1pMk) added crisp library-record cinematics.
+> **🎯 Radar Hit / Discovery:** You cleared a **Clean Sweep ×3** on yesterday’s picks and racked up five Radar hits today—highlighted by same-day spins of Yusef Lateef’s *Eastern Sounds* (**Same-Day Spin ×17**) and Phish’s "Evolve" (**Time Capsule ×6**). Thirteen Discover-shelf gems also landed, keeping your 27.1% hit rate humming.
 
-> **🏅 Milestones & Obsessions:** Today's shelf digs crossed **160 Discover Shelf hits** (now 162), fueled by SHĀHERI's [DONYĀ](https://music.youtube.com/watch?v=UgSU21SnFxY) and Leroi Conroy & Wesley Bright's [Come Right Back (pt. 2)](https://music.youtube.com/watch?v=fi-DGhHGu1Y).
+> **🏅 Milestones & Obsessions:** A banner day for catalog landmarks: Phish crossed 475 plays, Ween hit an even 100, and Lonnie Liston Smith passed his first full hour. Acid Pauli’s *Es War Einmal Indianerland* soundtrack also hit 25 spins, alongside your 25th Daily Radar play.
 
 ## Today's Radar
-- **[New York Herald Tribune (Bande originale du film "À bout de souffle")](https://music.youtube.com/watch?v=35ZI2pR5spw)** — Martial Solal — *Crisp 1960 Parisian jazz piano for Godard's Breathless. It matches Sven Wunder's cinematic mood while pivoting from Latin strings to smoky bebop.*
-- **[Affirmation](https://music.youtube.com/watch?v=tnPIZMyC_VY)** — OMA — *Manchester's quartet flips George Benson's 1976 jazz-funk staple with crisp boom-bap pocket and warm Rhodes. A natural bridge from Leroi Conroy's soul-funk.*
-- **[Forevertime Journeys](https://music.youtube.com/watch?v=47S3ih06g9c)** — naran ratan — *Gently pulsing analog synths and acoustic textures that unspool unhurriedly. An ideal cooldown after percussive cumbia and brass.*
+- **[Odible](https://music.youtube.com/watch?v=MsGg9y1wR8Q)** — Khoe Wa — *Warm, percussion-forward downtempo built on organic textures and patient basslines. A natural bridge between Acid Pauli’s cumbia-tinted electronics and your late-session fusion dig.*
+- **[Rewrite](https://music.youtube.com/watch?v=P4bd4fRIjkw)** — Paul Simon — *West African-inflected guitar chatter and wry storytelling from 2011’s So Beautiful or So What. Picks up the crisp acoustic thread from your early-session spins of "Armistice Day."*
+- **[Brookside Hybrid 23](https://music.youtube.com/watch?v=UG6O8ZINjfc)** — Ott — *Lacquered psydub brimming with liquid synths, echo-drenched guitars, and deep sub-bass. Matches the heady, elastic groove of Phish’s "Tweezer" while leaning into studio-craft bliss.*
 
 ## Deep Cuts & Long Spins
-- **Liked & Forgotten:** **[Evolve](https://music.youtube.com/watch?v=_I4r4jfjAQ4)** — Phish — *Liked on 2026-09-12 and unspun since. Its breezy, horn-kissed studio groove offers a bright melodic counterpoint to today's instrumental crate.*
-- **Full Album:** **[Eastern Sounds (Remastered 2023)](https://music.youtube.com/browse/MPREb_Fi1yP55fsWo)** — Yusef Lateef — *This 1961 Moodsville classic weaves oboe, flute, and rabat into modal jazz. Essential front-to-back listening after SHĀHERI and Sven Wunder.*
-- **Long Spin:** **[Van Morrison - Astral Weeks (Full Album)](https://music.youtube.com/watch?v=rUyqCXlfWaE)** — Warner Records Vault — *Settle in for 1968's hypnotic, upright-bass-driven folk-jazz suite. Uncut and unhurried, it turns the room into a late-night lounge.*
+- **Liked & Forgotten:** **[MacArthur Park Suite: MacArthur Park/One Of A Kind/Heavens Knows/MacArthur Park Reprise](https://music.youtube.com/watch?v=jnPxZh0lxAQ)** — Donna Summer — *Liked back on 2026-09-19 and untouched since, this 17-minute Giorgio Moroder-produced disco odyssey deserves a front-room blast. Its orchestral sweep and relentless four-on-the-floor pulse will supercharge tonight's groove.*
+- **Full Album:** **[Boleros Psicodélicos](https://music.youtube.com/browse/MPREb_NjDZWvIrRKM)** — Adrian Quesada — *The Black Pumas co-founder curates a hazy, reverb-soaked tribute to 1960s and ’70s Latin American baladas. Every track drips with analog tape warmth and heartbreak.*
+- **Long Spin:** **[As Long as I Can Hold My Breath](https://music.youtube.com/watch?v=3Pjm0PmqnhE)** — Harold Budd — *An expansive ambient-piano meditation from the late master of soft-pedal minimalism. Ideal for winding down after nearly four hours of kinetic fusion and jam-band peaks.*

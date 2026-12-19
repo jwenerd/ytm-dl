@@ -4,9 +4,9 @@ slug: trending_songs_for_you
 browse_id: null
 thumbnail: null
 item_size: COLLECTION_STYLE_ITEM_SIZE_MEDIUM
-total_items: 785
-new_items_latest_run: 9
+total_items: 796
+new_items_latest_run: 11
 latest_batch_size: 20
 first_captured: '2026-09-12T19:29:50Z'
-last_captured: '2026-12-18T07:19:45Z'
-run_id: gh-7321
+last_captured: '2026-12-19T07:19:51Z'
+run_id: gh-7330

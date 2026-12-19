@@ -1,7 +1,7 @@
 daily:
-  archive_file: reports/archive/daily/2026/2026-12-17.md
-  last_generated_at: '2026-12-18T07:19:47.695266+00:00'
-  last_period: '2026-12-17'
+  archive_file: reports/archive/daily/2026/2026-12-18.md
+  last_generated_at: '2026-12-19T07:19:56.814070+00:00'
+  last_period: '2026-12-18'
   live_file: reports/daily.md
 monthly:
   archive_file: reports/archive/monthly/2026/2026-11.md
@@ -10,108 +10,105 @@ monthly:
   live_file: reports/monthly.md
 playlist:
   daily_radar_id: PLd8VL-RVFUnw
-  description: "Why not spin \"New York Herald Tribune (Bande originale du film \"\xC0
-    bout de souffle\")\" by Martial Solal? Crisp 1960 Parisian jazz piano for Godard's
-    Breathless. It matches Sven Wunder's cinematic mood while\u2026 (24 Radar hits
-    \xB7 2026-12-17)"
+  description: "Why not spin \"Odible\" by Khoe Wa? Warm, percussion-forward downtempo
+    built on organic textures and patient basslines. A natural bridge between Acid
+    Pauli\u2019s cumbia-tinted electronics and your late-session\u2026 (29 Radar hits
+    \xB7 2026-12-18)"
   last_period_ids:
-  - 35ZI2pR5spw
-  - tnPIZMyC_VY
-  - 47S3ih06g9c
-  - _I4r4jfjAQ4
-  track_count: 81
-  updated_period: '2026-12-17'
+  - MsGg9y1wR8Q
+  - P4bd4fRIjkw
+  - UG6O8ZINjfc
+  - jnPxZh0lxAQ
+  track_count: 85
+  updated_period: '2026-12-18'
   url: https://music.youtube.com/playlist?list=PLd8VL-RVFUnw
   video_ids:
-  - 35ZI2pR5spw
-  - tnPIZMyC_VY
-  - 47S3ih06g9c
-  - _I4r4jfjAQ4
+  - MsGg9y1wR8Q
+  - P4bd4fRIjkw
+  - UG6O8ZINjfc
+  - jnPxZh0lxAQ
   - LuzL8AL9t_g
   - J30bzqM4kCg
   - 3RROa0Qmcfc
-  - 8W_KsniYt10
-  - 0JbGyw9dlhc
-  - 5LhcqMTlzHw
-  - HblB7UV3G8A
-  - GPF4k1Ffkm8
-  - WSVvMdfcp7I
-  - qVL3lvk7PzU
-  - 1AvS05IkDkI
-  - 4-W2r7aNtUc
-  - _6HxCR-_rYc
-  - byD8EfroyoE
-  - wGY3O9rEzp0
-  - yCS-unUfpCM
-  - llEt8CA7dBQ
-  - KqmVx0RwgRQ
-  - o-KDr3a3-FU
-  - 5OfrPrZZDzg
-  - 3gCqYb_KKX0
-  - XRAAHNctZ3E
-  - MRKvA3PY9RE
-  - SFab0BHgkSo
-  - x81du4NMHZ0
-  - eu6rBUu5-SA
-  - _aXxqdO3XfQ
-  - 8Mxfk7YAPvk
-  - RNih0gEKoMw
-  - 4wjtS0ObJcI
-  - OeucVztLMh0
-  - 6NeRnJMgAPI
-  - XuuL0rvMxOM
-  - cHm_zL4azWU
-  - shOfu810phM
-  - dpPLIx2PhHI
-  - OiKuW3xXwmA
-  - -UGbOqadHb0
-  - 4NclXNcCTqM
-  - P3TjJby083g
-  - E6EtluMrdU4
-  - 9Zyr0IDaRXQ
-  - Mnf1yfYOwUE
-  - mpW3C_k0WMY
-  - iE8QKeonQcM
-  - DewBbbmghag
-  - Sz0FxOZk_L4
-  - 3NFqqUoh3BI
-  - OYLzeNue1D8
-  - GkW-WpU_35Q
-  - Y8-EZqbS8-4
-  - u62YpP2Tdjw
-  - fBW0RBSZu24
-  - U98-0Nb4piU
-  - NUXJJX1LzP0
-  - 33QtMIx_0K0
-  - ADSYbRZM38k
-  - wbYiR-kCOOg
-  - yV5JiG1DV7E
-  - pz0OjHUd8RM
-  - kOwgoRoDBMM
-  - AGFeW3HOjZE
-  - x2FKY7ZQIbA
-  - dzHAZWvcMDU
-  - 1MFY-rwsK9w
-  - eoz4l8Y5qck
-  - 9J_7QwB5Syk
-  - 2iO3Md4hrWU
   - ki_BErfqnAY
-  - vtj419ogV2k
-  - DTWuba_01LE
   - Vks8s9is7Lg
+  - DTWuba_01LE
+  - vtj419ogV2k
+  - 2iO3Md4hrWU
+  - 9J_7QwB5Syk
+  - eoz4l8Y5qck
+  - 1MFY-rwsK9w
+  - dzHAZWvcMDU
+  - x2FKY7ZQIbA
+  - AGFeW3HOjZE
+  - kOwgoRoDBMM
+  - pz0OjHUd8RM
+  - yV5JiG1DV7E
+  - wbYiR-kCOOg
+  - ADSYbRZM38k
+  - 33QtMIx_0K0
+  - NUXJJX1LzP0
+  - U98-0Nb4piU
+  - fBW0RBSZu24
+  - u62YpP2Tdjw
+  - Y8-EZqbS8-4
+  - GkW-WpU_35Q
+  - OYLzeNue1D8
+  - 3NFqqUoh3BI
+  - Sz0FxOZk_L4
+  - DewBbbmghag
+  - iE8QKeonQcM
+  - mpW3C_k0WMY
+  - Mnf1yfYOwUE
+  - 9Zyr0IDaRXQ
+  - E6EtluMrdU4
+  - P3TjJby083g
+  - 4NclXNcCTqM
+  - -UGbOqadHb0
+  - OiKuW3xXwmA
+  - dpPLIx2PhHI
+  - shOfu810phM
+  - cHm_zL4azWU
+  - XuuL0rvMxOM
+  - 6NeRnJMgAPI
+  - OeucVztLMh0
+  - 4wjtS0ObJcI
+  - RNih0gEKoMw
+  - 8Mxfk7YAPvk
+  - _aXxqdO3XfQ
+  - eu6rBUu5-SA
+  - x81du4NMHZ0
+  - SFab0BHgkSo
+  - MRKvA3PY9RE
+  - XRAAHNctZ3E
+  - 3gCqYb_KKX0
+  - 5OfrPrZZDzg
+  - o-KDr3a3-FU
+  - KqmVx0RwgRQ
+  - llEt8CA7dBQ
+  - yCS-unUfpCM
+  - wGY3O9rEzp0
+  - byD8EfroyoE
+  - _6HxCR-_rYc
+  - 4-W2r7aNtUc
+  - 1AvS05IkDkI
+  - qVL3lvk7PzU
+  - WSVvMdfcp7I
+  - GPF4k1Ffkm8
+  - HblB7UV3G8A
+  - 5LhcqMTlzHw
+  - 0JbGyw9dlhc
+  - 8W_KsniYt10
+  - _I4r4jfjAQ4
+  - 47S3ih06g9c
+  - tnPIZMyC_VY
+  - 35ZI2pR5spw
   - 7oQF_5z88tk
   - T-cmm5yZ2fg
   - IpE6OcvAsVk
   - 3mtQG05jwWY
   - 3mtVnACg53Y
 recent_radar_by_period:
-  '2026-12-11':
-  - 4-W2r7aNtUc
-  - _6HxCR-_rYc
-  - byD8EfroyoE
-  - wGY3O9rEzp0
-  - MPREb_wPRUdYdHau1
-  - 7AAB5o3tIcU
   '2026-12-12':
   - dzHAZWvcMDU
   - x2FKY7ZQIbA
@@ -154,7 +151,20 @@ recent_radar_by_period:
   - _I4r4jfjAQ4
   - MPREb_Fi1yP55fsWo
   - rUyqCXlfWaE
+  '2026-12-18':
+  - MsGg9y1wR8Q
+  - P4bd4fRIjkw
+  - UG6O8ZINjfc
+  - jnPxZh0lxAQ
+  - MPREb_NjDZWvIrRKM
+  - 3Pjm0PmqnhE
 recent_radar_ids:
+- MsGg9y1wR8Q
+- P4bd4fRIjkw
+- UG6O8ZINjfc
+- jnPxZh0lxAQ
+- MPREb_NjDZWvIrRKM
+- 3Pjm0PmqnhE
 - 35ZI2pR5spw
 - tnPIZMyC_VY
 - 47S3ih06g9c
@@ -191,12 +201,6 @@ recent_radar_ids:
 - kOwgoRoDBMM
 - MPREb_7jUTHvdB7Ex
 - 3kv8xnzS7ms
-- 4-W2r7aNtUc
-- _6HxCR-_rYc
-- byD8EfroyoE
-- wGY3O9rEzp0
-- MPREb_wPRUdYdHau1
-- 7AAB5o3tIcU
 weekly:
   archive_file: reports/archive/weekly/2026/2026-W50.md
   last_generated_at: '2026-12-14T13:19:39.387398+00:00'
