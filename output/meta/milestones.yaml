@@ -1,9 +1,9 @@
 meta:
   first_history_date: '2024-01-13'
-  last_history_date: '2026-12-19'
+  last_history_date: '2026-12-20'
   schema_version: 1
-  total_unlocked: 6711
-  updated_at: '2026-12-19T19:19:32.817201+00:00'
+  total_unlocked: 6712
+  updated_at: '2026-12-20T19:19:34.732425+00:00'
 records:
   longest_streak_days: 153
   longest_streak_end: '2026-09-22'
@@ -29788,6 +29788,12 @@ unlocked:
     date: '2026-12-19'
     entity: Discover Shelves
     threshold: 175
+  discovery:shelf_discoveries:180:
+    backfilled: false
+    category: shelf_discoveries
+    date: '2026-12-20'
+    entity: Discover Shelves
+    threshold: 180
   discovery:shelf_discoveries:20:
     backfilled: false
     category: shelf_discoveries
