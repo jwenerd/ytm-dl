@@ -19,3 +19,4 @@ cron.log
 output/*
 !output/.keep
 .coverage
+_site/

@@ -55,12 +55,19 @@ def do_updates(option: str, extra_args: list[str] | None = None) -> None:
         "enrich",
         "milestones",
         "taste",
+        "site",
     ]:
         print(
-            "Option must be all, frequent, mixes, home, auth, report, mail, enrich, milestones, or taste"
+            "Option must be all, frequent, mixes, home, auth, report, mail, enrich, milestones, taste, or site"
         )
         print("  given: " + str(option))
         sys.exit(1)
+
+    if option == "site":
+        from src.site.builder import run_site_cli
+
+        run_site_cli(extra_args)
+        return
 
     if option == "taste":
         from src.reports.taste import run_taste_cli

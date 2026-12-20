@@ -49,9 +49,11 @@ class TestBranchBoundaries:
         assert is_boundary_violation(".env.example") is False
         assert is_boundary_violation(".env.sample") is False
 
-        # Forbidden artifacts/ and tmp/
+        # Forbidden artifacts/, tmp/, and _site/
         assert is_boundary_violation("artifacts/api_results_123.yaml") is True
         assert is_boundary_violation("tmp/email_preview_daily.html") is True
+        assert is_boundary_violation("_site/index.html") is True
+        assert is_boundary_violation("_site/data/meta.json") is True
 
         # Raw CSV data committed outside tests/
         assert is_boundary_violation("history.csv") is True

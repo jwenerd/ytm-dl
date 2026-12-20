@@ -36,10 +36,10 @@ def is_boundary_violation(filepath: str) -> bool:
     if basename.startswith(".env.") and basename not in ALLOWED_ENV_FILES:
         return True
 
-    # Check 2: Any file inside output/ (except output/.keep), artifacts/, or tmp/
+    # Check 2: Any file inside output/ (except output/.keep), artifacts/, tmp/, or _site/
     if norm_path.startswith("output/") and norm_path not in ALLOWED_OUTPUT_FILES:
         return True
-    if norm_path.startswith(("artifacts/", "tmp/")):
+    if norm_path.startswith(("artifacts/", "tmp/", "_site/")):
         return True
 
     # Check 3: Any CSV data files outside tests/
