@@ -2,7 +2,7 @@
 
 [<- README](README.md)
 
-`Updated: 2026-12-20` | `Plays: 70,173` | `Hours: 7,048.3h` | `Artists: 4,958` | `Liked: 364.5h` | `Unlocked: 6,712`
+`Updated: 2026-12-20` | `Plays: 70,182` | `Hours: 7,049.2h` | `Artists: 4,958` | `Liked: 364.5h` | `Unlocked: 6,712`
 
 ---
 
@@ -16,13 +16,13 @@
 | High Tone | `BREAKOUT` | 18 | 18 | First 30d |
 | Omni Gardens | `SURGE` | 16 | 16 | 2.5x vs 90d |
 | Surprise Chef | `SURGE` | 16 | 16 | 5.0x vs 90d |
-| Quantic | `COMEBACK` | 10 | 10 | 95d gap |
+| Daft Punk | `SURGE` | 11 | 10 | 2.9x vs 90d |
 
 ### Album Binges & Taste Phases
 - `ALBUM` **Bass Température** — High Tone (12 plays, 12 tracks / 7d)
 - `ALBUM` **Afro-Harping** — Dorothy Ashby (10 plays, 10 tracks / 7d)
 - `ALBUM` **Moss King** — Omni Gardens (10 plays, 10 tracks / 7d)
-- `PHASE` **Dub** (10.7x baseline, 31 plays) · **Cumbia** (9.4x baseline, 42 plays) · **Reggae & Dub** (9.3x baseline, 27 plays) · **Hard Bop** (7.3x baseline, 23 plays)
+- `PHASE` **Dub** (10.5x baseline, 31 plays) · **Cumbia** (9.3x baseline, 42 plays) · **Reggae & Dub** (9.2x baseline, 27 plays) · **Hard Bop** (7.2x baseline, 23 plays)
 
 ---
 
@@ -62,12 +62,12 @@
 
 | Target | Tag | Progress | Remaining |
 |---|---|---|---:|
+| **Daft Punk** — 15h | `HOT` | `[#########-] 14.9/15h` | 8m |
 | **Hot Day at the Zoo** — 15h | `HOT` | `[#########-] 15.0/15h` | 1m |
-| **Cabinet** — 10h | `HOT` | `[#########-] 9.4/10h` | 38m |
 | **Daily Radar** — 30 plays | `HOT` | `[########--] 29/30` | 1 play |
 | **Hang Up Your Hang Ups — Herbie Hancock** — 30 plays | `HOT` | `[#########-] 29/30` | 1 play |
+| **El Michels Affair** — 25 tracks | `HOT` | `[########--] 19/25` | 6 tracks |
 | **David Grisman** — 550 plays | `HOT` | `[########--] 539/550` | 11 plays |
-| **BALTHVS** — 25 plays | `HOT` | `[#########-] 22/25` | 3 plays |
 | **The Mills Brothers** — 2h | `RARE` | `[#########-] 1.9/2h` | 4m (1930s) |
 | **The Best Sleep Healing Frequency (Deeply Relaxing) — Powerthoughts Meditation Club** — 10 plays | `DUSTY` | `[########--] 8/10` | 2 plays (121d idle) |
 | **Miss You — The Rolling Stones** — 10 plays | `TRACK` | `[########--] 8/10` | 2 plays |
@@ -115,8 +115,8 @@
 
 | Metric | Value | Date / Period |
 |---|---:|---|
-| Total Plays | 70,173 | Since 2024-01 |
-| Total Hours | 7,048.3h | Since 2024-01 |
+| Total Plays | 70,182 | Since 2024-01 |
+| Total Hours | 7,049.2h | Since 2024-01 |
 | Unique Artists | 4,958 | Since 2024-01 |
 | Liked Songs | 364.5h | Since 2024-01 |
 | Longest Streak | 153 days | Ended 2026-09-22 |
