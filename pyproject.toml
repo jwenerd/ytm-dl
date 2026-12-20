@@ -22,6 +22,7 @@ exclude = [
     "artifacts",
     "output",
     "tmp",
+    "_site",
     "venv",
 ]
 

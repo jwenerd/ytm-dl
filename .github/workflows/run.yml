@@ -22,11 +22,16 @@ concurrency:
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
 
 jobs:
   run:
     name: ${{ github.event_name }}
     runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v7
         with:
@@ -226,3 +231,20 @@ jobs:
             python ytm-dl.py mail --generated
             echo "::endgroup::"
           fi
+      - name: Build Static Site 🌐
+        id: build-site
+        if: ${{ always() && steps.run.outputs.DOCOMMIT == '1' && steps.commit.outcome == 'success' }}
+        continue-on-error: true
+        run: python ytm-dl.py site --output-dir output --site-dir _site
+      - name: Upload Pages Artifact
+        id: upload-pages
+        if: ${{ always() && steps.build-site.outcome == 'success' }}
+        continue-on-error: true
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - name: Deploy to GitHub Pages
+        id: deployment
+        if: ${{ always() && steps.upload-pages.outcome == 'success' }}
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
