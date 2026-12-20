@@ -122,6 +122,9 @@ def write_files_index():
     write_output_file("FILES.md", md_lines(markdown))
 
 
+SITE_URL = "https://jwenerd.github.io/ytm-dl/"
+
+
 def write_readme():
     write_files_index()
 
@@ -133,7 +136,8 @@ def write_readme():
         markdown += [f"## ⚙️ [{GITHUB_META['job']} #{GITHUB_META['run_number']}]({href})"]
 
     markdown += [
-        "**Quick Links:** [📰 Listening Reports](reports/README.md) · [🎨 Taste](TASTE.md) · [Milestones](MILESTONES.md) · [📁 Output Files](FILES.md)"
+        f"> **🌐 Browse the live Listening Log:** **[jwenerd.github.io/ytm-dl]({SITE_URL})**",
+        f"**Quick Links:** [🌐 Live Site]({SITE_URL}) · [📰 Listening Reports](reports/README.md) · [🎨 Taste](TASTE.md) · [Milestones](MILESTONES.md) · [📁 Output Files](FILES.md)",
     ]
 
     charts_md = build_readme_charts_markdown(output_path())
