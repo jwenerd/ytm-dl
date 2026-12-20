@@ -77,6 +77,8 @@ def test_write_readme_includes_taste_quick_link(monkeypatch):
     from src.meta import write_readme
 
     write_readme()
+    assert "https://jwenerd.github.io/ytm-dl/" in written["README.md"]
+    assert "[🌐 Live Site](https://jwenerd.github.io/ytm-dl/)" in written["README.md"]
     assert "[🎨 Taste](TASTE.md)" in written["README.md"]
 
 

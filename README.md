@@ -2,10 +2,13 @@
 
 Automated YouTube Music data synchronization engine and continuous private library archive.
 
+> **🌐 Live Listening Log:** **[jwenerd.github.io/ytm-dl](https://jwenerd.github.io/ytm-dl/)** — browse daily changes, listening reports, searchable play history & activity heatmap, recommendation radar, taste profile, and artist directory.
+
 ---
 
 ### 📂 Repository Portals & Archive
 
+- **[🌐 Live Listening Log (GitHub Pages)](https://jwenerd.github.io/ytm-dl/)**
 - [Output Archive](https://github.com/jwenerd/ytm-dl/tree/main-output/output)
 - [Latest Ingestion Commit](https://github.com/jwenerd/ytm-dl/commit/main-output)
 - [AI Listening Reports & Discovery Radar](https://github.com/jwenerd/ytm-dl/blob/main-output/output/reports/README.md)
@@ -20,6 +23,7 @@ Automated YouTube Music data synchronization engine and continuous private libra
 ### ⚙️ Pipeline Status
 
 [![run](https://github.com/jwenerd/ytm-dl/actions/workflows/run.yml/badge.svg?branch=main&event=workflow_dispatch)](https://github.com/jwenerd/ytm-dl/actions/workflows/run.yml)
+[![pages](https://github.com/jwenerd/ytm-dl/actions/workflows/pages.yml/badge.svg?branch=main)](https://github.com/jwenerd/ytm-dl/actions/workflows/pages.yml)
 [![pr-ci](https://github.com/jwenerd/ytm-dl/actions/workflows/pr.yml/badge.svg?branch=main)](https://github.com/jwenerd/ytm-dl/actions/workflows/pr.yml)
 
 `🎶 🎸 🎵 🎷 🎶 🪕 🎵 🎻 🎶 🎹 🎵 🔉 🎶`
@@ -57,6 +61,9 @@ python ytm-dl.py all
 
 # Run or force AI listening report generation
 python ytm-dl.py report [daily|weekly|monthly|all]
+
+# Build and preview the GitHub Pages static site locally
+python ytm-dl.py site --serve
 ```
 
 ---
