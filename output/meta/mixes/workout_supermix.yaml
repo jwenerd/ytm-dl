@@ -3,12 +3,12 @@ mood_chip: Workout
 playlist_id: RDTMAK5uy_lYASLyO2RK1XMAg1Och0EWW1biH_JFTNk
 description: Push yourself with this mix of upbeat songs that span all your tastes.
   Always updating.
-featured_artists: MGMT, Digitalism, Justice, Cassius
+featured_artists: "geods sor\xE8d, KREAM, Daft Punk, Justice"
 author: YouTube Music
 year: '2026'
-total_unique_tracks: 4869
-new_tracks_latest_run: 37
+total_unique_tracks: 4897
+new_tracks_latest_run: 28
 latest_batch_size: 500
 first_captured: '2026-11-29T08:35:13Z'
-last_updated: '2026-12-19T07:19:36Z'
-run_id: gh-7330
+last_updated: '2026-12-20T00:39:55Z'
+run_id: gh-7336

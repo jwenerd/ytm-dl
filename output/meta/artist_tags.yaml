@@ -1851,6 +1851,22 @@ artists:
     - Balkan Folk
     - Chamber Pop
     tagged_at: '2026-11-26'
+  bela fleck & the flecktones:
+    country: US
+    era: 1990s
+    is_uploader: false
+    moods:
+    - virtuosic
+    - eclectic
+    - playful
+    name: Bela Fleck & The Flecktones
+    primary_genre: Jazz
+    source: gemini
+    subgenres:
+    - Jazz Fusion
+    - Progressive Bluegrass
+    - Jam Band
+    tagged_at: '2026-12-19'
   bela fleck and the flecktones:
     country: US
     era: 1990s
@@ -2495,6 +2511,22 @@ artists:
     - Country Blues
     - Delta Blues
     tagged_at: '2026-11-26'
+  blind snooks eaglin:
+    country: US
+    era: 1960s
+    is_uploader: false
+    moods:
+    - soulful
+    - laid-back
+    - expressive
+    name: Blind Snooks Eaglin
+    primary_genre: Blues
+    source: gemini
+    subgenres:
+    - New Orleans Blues
+    - Acoustic Blues
+    - Rhythm & Blues
+    tagged_at: '2026-12-19'
   blind willie johnson:
     country: US
     era: 1920s
@@ -26724,5 +26756,5 @@ artists:
     tagged_at: '2026-12-11'
 meta:
   schema_version: 1
-  total_tagged: 1699
-  updated_at: '2026-12-19T07:19:55.748026+00:00'
+  total_tagged: 1701
+  updated_at: '2026-12-20T00:40:17.505914+00:00'

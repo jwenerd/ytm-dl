@@ -4,9 +4,9 @@ slug: your_daily_discover
 browse_id: null
 thumbnail: null
 item_size: COLLECTION_STYLE_ITEM_SIZE_MEDIUM
-total_items: 534
-new_items_latest_run: 2
-latest_batch_size: 4
+total_items: 537
+new_items_latest_run: 3
+latest_batch_size: 9
 first_captured: '2026-09-12T19:29:50Z'
-last_captured: '2026-12-19T07:19:51Z'
-run_id: gh-7330
+last_captured: '2026-12-20T00:40:10Z'
+run_id: gh-7336

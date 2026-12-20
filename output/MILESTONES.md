@@ -2,7 +2,7 @@
 
 [<- README](README.md)
 
-`Updated: 2026-12-19` | `Plays: 70,162` | `Hours: 7,047.6h` | `Artists: 4,954` | `Liked: 364.5h` | `Unlocked: 6,711`
+`Updated: 2026-12-19` | `Plays: 70,167` | `Hours: 7,047.9h` | `Artists: 4,954` | `Liked: 364.5h` | `Unlocked: 6,711`
 
 ---
 
@@ -22,13 +22,13 @@
 - `ALBUM` **Bass Température** — High Tone (12 plays, 12 tracks / 7d)
 - `ALBUM` **Afro-Harping** — Dorothy Ashby (10 plays, 10 tracks / 7d)
 - `ALBUM` **Moss King** — Omni Gardens (10 plays, 10 tracks / 7d)
-- `PHASE` **Dub** (10.5x baseline, 31 plays) · **Cumbia** (9.8x baseline, 42 plays) · **Reggae & Dub** (9.2x baseline, 27 plays) · **Hard Bop** (7.3x baseline, 23 plays)
+- `PHASE` **Dub** (10.4x baseline, 31 plays) · **Cumbia** (9.7x baseline, 42 plays) · **Reggae & Dub** (9.1x baseline, 27 plays) · **Hard Bop** (7.2x baseline, 23 plays)
 
 ---
 
 ## Discovery & Radar Scoreboard
 
-`Tracking Since: 2026-11-29` | `Radar Hits: 29` | `Radar Likes: 0` | `Shelf Hits: 175` | `Hit Rate: 25.7%`
+`Tracking Since: 2026-11-29` | `Radar Hits: 29` | `Radar Likes: 0` | `Shelf Hits: 177` | `Hit Rate: 25.7%`
 
 ### Discovery Badges
 | Badge | Count | Latest | Trigger |
@@ -40,6 +40,8 @@
 ### Recent Recommendation Hits
 | Date | Source | Track | Notes |
 |---|---|---|---|
+| 2026-12-19 | `discover_mix` | [I'm A Country Boy](https://music.youtube.com/watch?v=m6_BqcAhQX0) — Blind Snooks Eaglin | - |
+| 2026-12-19 | `discover_mix` | [Call Me The Breeze](https://music.youtube.com/watch?v=m8-NEYx-evg) — J.J. Cale | - |
 | 2026-12-19 | `discover_mix` | [Boogie Man](https://music.youtube.com/watch?v=saKg6FjIIwc) — Speedy West & Jimmy Bryant | - |
 | 2026-12-18 | `discover_mix` | [ティアーズ・オブ・ザ・スター - Tears Of The Star](https://music.youtube.com/watch?v=AT6YDPWaty4) — CASIOPEA | - |
 | 2026-12-18 | `discover_mix` | [Zé e Paraná](https://music.youtube.com/watch?v=r77ldAYQOv8) — Azymuth | - |
@@ -53,8 +55,6 @@
 | 2026-12-18 | `discover_mix` | [Oh! Tengo Suerte](https://music.youtube.com/watch?v=UGDQVZ4caR0) — Masayoshi Takanaka | - |
 | 2026-12-18 | `discover_mix` | [Night's Young](https://music.youtube.com/watch?v=Mgy1fIJY5c0) — Arkose | - |
 | 2026-12-18 | `DAILY RADAR` | [New York Herald Tribune (Bande originale du film "À bout de souffle")](https://music.youtube.com/watch?v=35ZI2pR5spw) — Martial Solal | - |
-| 2026-12-18 | `quick_picks` | [Moon, Please](https://music.youtube.com/watch?v=xgsV6leH6Ko) — Go Kurosawa | - |
-| 2026-12-18 | `discover_mix` | [I Am Ocean](https://music.youtube.com/watch?v=mMfzkvrX-lo) — Laraaji | - |
 
 ---
 
@@ -115,8 +115,8 @@
 
 | Metric | Value | Date / Period |
 |---|---:|---|
-| Total Plays | 70,162 | Since 2024-01 |
-| Total Hours | 7,047.6h | Since 2024-01 |
+| Total Plays | 70,167 | Since 2024-01 |
+| Total Hours | 7,047.9h | Since 2024-01 |
 | Unique Artists | 4,954 | Since 2024-01 |
 | Liked Songs | 364.5h | Since 2024-01 |
 | Longest Streak | 153 days | Ended 2026-09-22 |
