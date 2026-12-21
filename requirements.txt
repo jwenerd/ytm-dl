@@ -2,9 +2,9 @@ certifi==2026.11.20
 charset-normalizer==3.5.3
 idna==3.22
 marshmallow==4.4.0
-platformdirs==4.14.10
+platformdirs==4.16.0
 py-markdown-table==2.0.0
-PyYAML==6.0.4
+PyYAML==6.0.5
 requests==2.34.2
-urllib3==2.8.0
+urllib3==2.8.1
 ytmusicapi==1.12.4
