@@ -208,7 +208,7 @@ recent_radar_ids:
 - MPREb_QeXFozXrxDC
 - 5FcTkR-38yQ
 weekly:
-  archive_file: reports/archive/weekly/2026/2026-W50.md
-  last_generated_at: '2026-12-14T13:19:39.387398+00:00'
-  last_period: 2026-W50
+  archive_file: reports/archive/weekly/2026/2026-W51.md
+  last_generated_at: '2026-12-21T13:19:36.807545+00:00'
+  last_period: 2026-W51
   live_file: reports/weekly.md
