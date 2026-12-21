@@ -2,7 +2,7 @@
 
 [<- README](README.md)
 
-`Updated: 2026-12-21` | `Plays: 70,200` | `Hours: 7,050.5h` | `Artists: 4,968` | `Liked: 364.5h` | `Unlocked: 6,713`
+`Updated: 2026-12-21` | `Plays: 70,203` | `Hours: 7,050.8h` | `Artists: 4,968` | `Liked: 364.5h` | `Unlocked: 6,713`
 
 ---
 
@@ -22,7 +22,7 @@
 - `ALBUM` **Bass Température** — High Tone (12 plays, 12 tracks / 7d)
 - `ALBUM` **Afro-Harping** — Dorothy Ashby (10 plays, 10 tracks / 7d)
 - `ALBUM` **Moss King** — Omni Gardens (10 plays, 10 tracks / 7d)
-- `PHASE` **Dub** (10.2x baseline, 31 plays) · **Cumbia** (9.0x baseline, 42 plays) · **Reggae & Dub** (8.9x baseline, 27 plays) · **Hard Bop** (7.0x baseline, 23 plays)
+- `PHASE` **Dub** (9.5x baseline, 31 plays) · **Reggae & Dub** (8.9x baseline, 27 plays) · **Cumbia** (8.4x baseline, 42 plays) · **Hard Bop** (6.5x baseline, 23 plays)
 
 ---
 
@@ -68,9 +68,9 @@
 | **Daily Radar** — 30 plays | `HOT` | `[########--] 29/30` | 1 play |
 | **Hang Up Your Hang Ups — Herbie Hancock** — 30 plays | `HOT` | `[#########-] 29/30` | 1 play |
 | **El Michels Affair** — 25 tracks | `HOT` | `[########--] 19/25` | 6 tracks |
-| **The Mills Brothers** — 2h | `RARE` | `[#########-] 1.9/2h` | 4m (1930s) |
-| **The Best Sleep Healing Frequency (Deeply Relaxing) — Powerthoughts Meditation Club** — 10 plays | `DUSTY` | `[########--] 8/10` | 2 plays (121d idle) |
-| **Miss You — The Rolling Stones** — 10 plays | `TRACK` | `[########--] 8/10` | 2 plays |
+| **Shadow Maple — loscil** — 10 plays | `DUSTY` | `[########--] 8/10` | 2 plays (149d idle) |
+| **Billie Holiday** — 1h | `RARE` | `[########--] 47m/1h` | 13m (1940s) |
+| **I'm Gonna Go Fishin — Dr John** — 10 plays | `TRACK` | `[########--] 8/10` | 2 plays |
 
 ---
 
@@ -115,8 +115,8 @@
 
 | Metric | Value | Date / Period |
 |---|---:|---|
-| Total Plays | 70,200 | Since 2024-01 |
-| Total Hours | 7,050.5h | Since 2024-01 |
+| Total Plays | 70,203 | Since 2024-01 |
+| Total Hours | 7,050.8h | Since 2024-01 |
 | Unique Artists | 4,968 | Since 2024-01 |
 | Liked Songs | 364.5h | Since 2024-01 |
 | Longest Streak | 153 days | Ended 2026-09-22 |
