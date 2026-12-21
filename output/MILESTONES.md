@@ -2,7 +2,7 @@
 
 [<- README](README.md)
 
-`Updated: 2026-12-20` | `Plays: 70,182` | `Hours: 7,049.2h` | `Artists: 4,958` | `Liked: 364.5h` | `Unlocked: 6,712`
+`Updated: 2026-12-20` | `Plays: 70,200` | `Hours: 7,050.5h` | `Artists: 4,968` | `Liked: 364.5h` | `Unlocked: 6,713`
 
 ---
 
@@ -16,13 +16,13 @@
 | High Tone | `BREAKOUT` | 18 | 18 | First 30d |
 | Omni Gardens | `SURGE` | 16 | 16 | 2.5x vs 90d |
 | Surprise Chef | `SURGE` | 16 | 16 | 5.0x vs 90d |
-| Daft Punk | `SURGE` | 11 | 10 | 2.9x vs 90d |
+| Daft Punk | `SURGE` | 14 | 13 | 3.6x vs 90d |
 
 ### Album Binges & Taste Phases
 - `ALBUM` **Bass Température** — High Tone (12 plays, 12 tracks / 7d)
 - `ALBUM` **Afro-Harping** — Dorothy Ashby (10 plays, 10 tracks / 7d)
 - `ALBUM` **Moss King** — Omni Gardens (10 plays, 10 tracks / 7d)
-- `PHASE` **Dub** (10.5x baseline, 31 plays) · **Cumbia** (9.3x baseline, 42 plays) · **Reggae & Dub** (9.2x baseline, 27 plays) · **Hard Bop** (7.2x baseline, 23 plays)
+- `PHASE` **Dub** (10.2x baseline, 31 plays) · **Cumbia** (9.0x baseline, 42 plays) · **Reggae & Dub** (8.9x baseline, 27 plays) · **Hard Bop** (7.0x baseline, 23 plays)
 
 ---
 
@@ -62,12 +62,12 @@
 
 | Target | Tag | Progress | Remaining |
 |---|---|---|---:|
-| **Daft Punk** — 15h | `HOT` | `[#########-] 14.9/15h` | 8m |
 | **Hot Day at the Zoo** — 15h | `HOT` | `[#########-] 15.0/15h` | 1m |
+| **Daft Punk** — 25 tracks | `HOT` | `[#########-] 23/25` | 2 tracks |
+| **The Herbaliser** — 1h | `HOT` | `[#########-] 52m/1h` | 8m |
 | **Daily Radar** — 30 plays | `HOT` | `[########--] 29/30` | 1 play |
 | **Hang Up Your Hang Ups — Herbie Hancock** — 30 plays | `HOT` | `[#########-] 29/30` | 1 play |
 | **El Michels Affair** — 25 tracks | `HOT` | `[########--] 19/25` | 6 tracks |
-| **David Grisman** — 550 plays | `HOT` | `[########--] 539/550` | 11 plays |
 | **The Mills Brothers** — 2h | `RARE` | `[#########-] 1.9/2h` | 4m (1930s) |
 | **The Best Sleep Healing Frequency (Deeply Relaxing) — Powerthoughts Meditation Club** — 10 plays | `DUSTY` | `[########--] 8/10` | 2 plays (121d idle) |
 | **Miss You — The Rolling Stones** — 10 plays | `TRACK` | `[########--] 8/10` | 2 plays |
@@ -79,6 +79,7 @@
 | Date | Type | Milestone |
 |---|---|---|
 | 2026-12-20 | `DISCOVERY` | **Discover Shelves** — 180 hits |
+| 2026-12-20 | `ARTIST` | **Daft Punk** — 15 hours |
 | 2026-12-19 | `DISCOVERY` | **Discover Shelves** — 175 hits |
 | 2026-12-18 | `DEPTH` | **Phish** — 475 unique tracks |
 | 2026-12-18 | `DISCOVERY` | **Discover Shelves** — 170 hits |
@@ -107,7 +108,6 @@
 | 2026-12-15 | `ARTIST` | **High Tone** — 1 hour |
 | 2026-12-14 | `DISCOVERY` | **Discover Shelves** — 110 hits |
 | 2026-12-14 | `ARTIST` | **The Dillards** — 25 plays |
-| 2026-12-14 | `ARTIST` | **Earl Scruggs** — 25 plays |
 
 ---
 
@@ -115,9 +115,9 @@
 
 | Metric | Value | Date / Period |
 |---|---:|---|
-| Total Plays | 70,182 | Since 2024-01 |
-| Total Hours | 7,049.2h | Since 2024-01 |
-| Unique Artists | 4,958 | Since 2024-01 |
+| Total Plays | 70,200 | Since 2024-01 |
+| Total Hours | 7,050.5h | Since 2024-01 |
+| Unique Artists | 4,968 | Since 2024-01 |
 | Liked Songs | 364.5h | Since 2024-01 |
 | Longest Streak | 153 days | Ended 2026-09-22 |
 | Peak Day | 502 plays | 2024-08-20 |

@@ -1,6 +1,6 @@
 # 📝  output 
 
-## ⚙️ [run #7345](https://github.com/jwenerd/ytm-dl/actions/runs/50687653328)
+## ⚙️ [run #7346](https://github.com/jwenerd/ytm-dl/actions/runs/50706665497)
 
 > **🌐 Browse the live Listening Log:** **[jwenerd.github.io/ytm-dl](https://jwenerd.github.io/ytm-dl/)**
 
@@ -8,7 +8,7 @@
 
 ### 🔥 Listening Activity (Last 24 Weeks)
 
-**19,398 plays** · **154/168 active days** · Current streak: **35d** · Best streak: **79d**
+**19,416 plays** · **154/168 active days** · Current streak: **35d** · Best streak: **79d**
 
 | Day | 2026-07-06 → 2026-12-20 |
 | :--- | :--- |
@@ -18,7 +18,7 @@
 | Thu | 🟥🟥🟥🟥🟥🟨🟥🟥🟥🟥🟨🟥🟨🟥🟧🟨🟨🟨⬛🟨🟧🟥🟧🟧 |
 | Fri | 🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟧🟧🟨⬛🟨🟧🟧⬛⬛🟨🟨🟧🟨🟧 |
 | Sat | 🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟧🟨🟧🟩🟨🟥🟨⬛🟨🟨🟩🟥🟨🟨 |
-| Sun | 🟥🟥🟥🟥🟥🟥🟥🟥🟥🟨🟨🟨🟨⬛🟨🟧🟨⬛⬛🟧🟥🟨🟨🟨 |
+| Sun | 🟥🟥🟥🟥🟥🟥🟥🟥🟥🟨🟨🟨🟨⬛🟨🟧🟨⬛⬛🟧🟥🟨🟨🟧 |
 
 *Legend: ⬛ 0 · 🟩 1–9 · 🟨 10–29 · 🟧 30–59 · 🟥 60+ · ▫️ upcoming*
 
@@ -29,8 +29,8 @@ xychart-beta
     title "Monthly Listening Hours (2026+)"
     x-axis ["Apr 26", "May 26", "Jun 26", "Jul 26", "Aug 26", "Sep 26", "Oct 26", "Nov 26", "Dec 26"]
     y-axis "Hours" 0 --> 856
-    bar [170.2, 743.1, 717.9, 743.7, 742.0, 379.1, 73.2, 52.9, 54.5]
-    line [170.2, 743.1, 717.9, 743.7, 742.0, 379.1, 73.2, 52.9, 54.5]
+    bar [170.2, 743.1, 717.9, 743.7, 742.0, 379.1, 73.2, 52.9, 55.9]
+    line [170.2, 743.1, 717.9, 743.7, 742.0, 379.1, 73.2, 52.9, 55.9]
 ```
 
 ```mermaid
@@ -38,7 +38,7 @@ xychart-beta
     title "Monthly Plays (2026+)"
     x-axis ["Apr 26", "May 26", "Jun 26", "Jul 26", "Aug 26", "Sep 26", "Oct 26", "Nov 26", "Dec 26"]
     y-axis "Plays" 0 --> 9729
-    bar [2203, 8039, 5665, 8460, 5920, 4282, 960, 643, 838]
+    bar [2203, 8039, 5665, 8460, 5920, 4282, 960, 643, 856]
 ```
 
 <details>
@@ -54,6 +54,6 @@ xychart-beta
 | 2026-09 | 4,282 | 379.1h | 29 |
 | 2026-10 | 960 | 73.2h | 27 |
 | 2026-11 | 643 | 52.9h | 21 |
-| 2026-12 | 838 | 54.5h | 20 |
+| 2026-12 | 856 | 55.9h | 20 |
 
 </details>
