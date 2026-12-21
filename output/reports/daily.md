@@ -1,29 +1,28 @@
-# Daily Listening Log: 2026-12-19
+# Daily Listening Log: 2026-12-20
 *Recorded via ytm-dl | Crate-Digger Daily*
 
 **[▶ Play Rolling Daily Radar Playlist](https://music.youtube.com/playlist?list=PLd8VL-RVFUnw)**
 
-- **Stats**: 15 plays · 55m · 15 artists · 2 new artists
+- **Stats**: 33 plays · 2h 34m · 21 artists · 14 new artists
 
-**The Spin:** Outlaw country, New Orleans blues, and Atlantic soul collide with jamgrass picking in a 55-minute crate-digging sprint.
+**The Spin:** French touch robots share the booth with golden-era Mexican boleros, Cuban son, and dusty Ninja Tune trip-hop.
 
-Today’s session played like a coast-to-coast road trip anchored by Pennsylvania jamgrass outfit Cabinet. You swerved from J.J. Cale’s Tulsa shuffle and Waylon Jennings’s outlaw grit to Rogér Fakhr’s Lebanese folk-psych and The Sorcerers’ moody Ethio-jazz.
+Daft Punk anchored the turntable with eight plays, yet classic Latin romance stole the afternoon—gliding from Los Panchos and Eydie Gormé into AfroCubism and smoky Ninja Tune trip-hop.
 
 ## On the Turntable
-- **Heavy Rotation:** Cabinet (2) · J.J. Cale (1) · Blind Snooks Eaglin (1) · Rogér Fakhr (1) · Grateful Dead (1)
-- **First-Time Spins:** King Curtis · Tony Furtado
-- **Fresh Likes:** **[Linus And Lucy](https://music.youtube.com/watch?v=aSr9mBCDsfk)** — Bela Fleck & The Flecktones
+- **Heavy Rotation:** Daft Punk (8) · Los Panchos (3) · Eydie Gorme (3) · Tito Rodriguez (2) · Buena Vista Social Club (2) · 9 Lazy 9 (2)
+- **First-Time Spins:** Los Panchos, Eydie Gorme, Tito Rodriguez, AfroCubism, Armando Manzanero
 
-> **🔗 Lineage & Personnel:** That Atlantic Records soul-country crossover runs deep today. Willie Nelson cut "Shotgun Willie" in 1973 with Jerry Wexler and the Muscle Shoals crew, while first-timer [King Curtis](https://music.youtube.com/watch?v=KA5SC97vk2s) cooked up "Memphis Soul Stew" for Atco in 1967 with his razor-sharp Kingpins backing band.
+> **🔗 Lineage & Personnel:** Trio Los Panchos cut 1964's *Amor* with New York singer Eydie Gormé, marrying Mexican *trío romántico* harmonies to American pop. Meanwhile, AfroCubism pairs Mali's Toumani Diabaté with Buena Vista guitarist Eliades Ochoa.
 
-> **🏅 Milestones & Obsessions:** You just crossed the 175-play milestone for Discover Shelves, hitting 177 total shelf discoveries! Today’s three Discover Mix pulls—Blind Snooks Eaglin’s "[I'm A Country Boy](https://music.youtube.com/watch?v=m6_BqcAhQX0)," J.J. Cale’s "[Call Me The Breeze](https://music.youtube.com/watch?v=m8-NEYx-evg)," and Speedy West & Jimmy Bryant’s "[Boogie Man](https://music.youtube.com/watch?v=saKg6FjIIwc)"—did the heavy lifting.
+> **🏅 Milestones & Obsessions:** Daft Punk crossed 15 hours in your catalog today, while Discover Shelf hits reached 180—boosted by [Verano!](https://music.youtube.com/watch?v=rzrg9UfbuT4) by Ivana June and [Righteously](https://music.youtube.com/watch?v=6Jd-iQW8cQ8) by Anna Ash.
 
 ## Today's Radar
-- **[Chant To Mother Earth](https://music.youtube.com/watch?v=5Y13D3zCHOQ)** — Blo — *1970s Nigerian Afro-rock fuzz meets cosmic, percussion-heavy groove. It’s the exact psychedelic cousin to Rogér Fakhr’s dusty folk-rock and The Sorcerers’ hypnotic rhythms.*
-- **[Drume negrita](https://music.youtube.com/watch?v=nidoCkcTw1k)** — Manuel Galbán, Ry Cooder — *Cuban electric guitar legend Galbán and roots slide-master Cooder trade reverb-drenched bolero licks. It’ll scratch the same six-string itch as Speedy West & Jimmy Bryant.*
-- **[Hammond Song](https://music.youtube.com/watch?v=UuH43-ceKJ4)** — The Roches — *Produced by Robert Fripp in 1979, this Greenwich Village folk-harmony gem swells with eerie vocal counterpoint. A gorgeous late-night counterbalance to your Grateful Dead spin.*
+- **[Manhã de Carnaval](https://music.youtube.com/watch?v=FNK-OaWhwGU)** — Luiz Bonfa — *Nylon-stringed bossa nova from 1959's Black Orpheus, steeped in coastal longing. A natural Brazilian cousin to today's Los Panchos and Luis Miguel boleros.*
+- **[Leaving Rome](https://music.youtube.com/watch?v=cIao2ju4W48)** — Jo Jo Bennett & Mudies All Stars — *Late-60s Jamaican rocksteady drenched in Harry Mudie's Kingston horn echo. Bridges Buena Vista's brass warmth and 9 Lazy 9's dusty bounce.*
+- **[Shrimp Dance](https://music.youtube.com/watch?v=AGFeW3HOjZE)** — Hiroshi Suzuki — *Sleek 1975 Tokyo jazz-funk from Cat, driven by rubbery bass and electric piano. Offers an analog counterweight to Daft Punk's French-house pulse.*
 
 ## Deep Cuts & Long Spins
-- **Liked & Forgotten:** **[The Oddest Chicken (feat. Frank Evans, Eli Broxham & Stash Wyslouch)](https://music.youtube.com/watch?v=o6ZA6Mgo-BU)** — George Jackson — *Liked on 2026-09-20 and untouched since, this fiddle-and-banjo burner needs air. Its crooked old-timey bounce pairs right up with Cabinet and first-timer Tony Furtado.*
-- **Full Album:** **[Uninvisible](https://music.youtube.com/browse/MPREb_6fxbk2NaXeC)** — Medeski Martin & Wood — *Their 2002 Blue Note LP blends greasy Hammond B3 funk, turntablism, and avant-jazz pockets. It’s the ideal front-to-back bridge between King Curtis and The Sorcerers.*
-- **Long Spin:** **[Saint of Circumstance (Live in Nassau Coliseum, May 6, 1981)](https://music.youtube.com/watch?v=GKXAqAdHzXA)** — Grateful Dead — *From Dick's Picks Vol. 13, this spring '81 Long Island set catches the Dead firing on all cylinders. Queue it up after today’s "Pride of Cucamonga" spin.*
+- **Liked & Forgotten:** **[1901: A Canyon Oddyssey](https://music.youtube.com/watch?v=BcB6mJ07DtY)** — The Infamous Stringdusters — *Liked and last spun September 21, this progressive bluegrass instrumental rips with fleet dobro and banjo interplay. Time for a fresh spin.*
+- **Full Album:** **[Jaguar Sound](https://music.youtube.com/browse/MPREb_6Er8Cow0EUW)** — Adrian Quesada — *The Black Pumas co-founder's 2022 LP fuses Spaghetti Western guitar with Latin psychedelic soul. An ideal nightcap after today's bolero detour.*
+- **Long Spin:** **[Kokoroko - Could We Be More (Full Album)](https://music.youtube.com/watch?v=__ebFZ4HxEk)** — Brownswood Recordings — *London's eight-piece weaves West African highlife horns into unhurried Afrobeat grooves. Spin it when you want AfroCubism's warmth stretched across an hour.*

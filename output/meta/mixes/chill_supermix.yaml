@@ -3,12 +3,12 @@ mood_chip: Relax
 playlist_id: RDTMAK5uy_nzfwl2UYv7htL7wDoxbX8Pp6UAFBd92cQ
 description: Relax and let go with this mix of songs that span all your tastes. Always
   updating.
-featured_artists: The Sweet Enoughs, Skinshape, Offthewally, Surprise Chef
+featured_artists: Gorillaz, The Grateful Dead, Connan Mockasin, Skinshape
 author: YouTube Music
 year: '2026'
-total_unique_tracks: 7592
-new_tracks_latest_run: 32
+total_unique_tracks: 7606
+new_tracks_latest_run: 14
 latest_batch_size: 500
 first_captured: '2026-11-29T08:35:13Z'
-last_updated: '2026-12-20T07:19:32Z'
-run_id: gh-7340
+last_updated: '2026-12-21T07:19:55Z'
+run_id: gh-7349
