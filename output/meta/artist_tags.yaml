@@ -23662,6 +23662,22 @@ artists:
     - Chillout
     - Downtempo
     tagged_at: '2026-11-26'
+  the outlaw blues band:
+    country: US
+    era: 1960s
+    is_uploader: false
+    moods:
+    - funky
+    - gritty
+    - psychedelic
+    name: The Outlaw Blues Band
+    primary_genre: Blues
+    source: gemini
+    subgenres:
+    - Blues Rock
+    - Psychedelic Blues
+    - Funk Rock
+    tagged_at: '2026-12-22'
   the persuasions and friends:
     country: US
     era: 1970s
@@ -26756,5 +26772,5 @@ artists:
     tagged_at: '2026-12-11'
 meta:
   schema_version: 1
-  total_tagged: 1701
-  updated_at: '2026-12-20T00:40:17.505914+00:00'
+  total_tagged: 1702
+  updated_at: '2026-12-22T07:20:04.804762+00:00'

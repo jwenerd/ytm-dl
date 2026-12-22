@@ -2407,7 +2407,7 @@ hits:
 meta:
   schema_version: 1
   tracking_started_at: '2026-11-29'
-  updated_at: '2026-12-21T07:20:09.903245+00:00'
+  updated_at: '2026-12-22T07:20:05.498005+00:00'
 radar_picks:
   -6kWvdgbkoM:
     artist: The Allman Brothers Band
@@ -2715,6 +2715,15 @@ radar_picks:
     pitched_date: '2026-12-20'
     shelf: liked_songs
     title: '1901: A Canyon Oddyssey'
+  DOs5lmxDo74:
+    artist: Manu Chao
+    in_playlist: false
+    kind: long_spin
+    period_keys:
+    - '2026-12-21'
+    pitched_date: '2026-12-21'
+    shelf: long_listens
+    title: Manu Chao - Clandestino (Full Album)
   DTWuba_01LE:
     artist: King Tubby
     in_playlist: true
@@ -2823,6 +2832,15 @@ radar_picks:
     pitched_date: '2026-12-08'
     shelf: your_daily_discover
     title: Rotoscope
+  M3nsXzpuAAw:
+    artist: YĪN YĪN
+    in_playlist: true
+    kind: radar_song
+    period_keys:
+    - '2026-12-21'
+    pitched_date: '2026-12-21'
+    shelf: your_daily_discover
+    title: Tam Tam
   MPREb_3ChfSGMsDfw:
     artist: Hiroshi Yoshimura
     in_playlist: false
@@ -2966,6 +2984,15 @@ radar_picks:
     pitched_date: '2026-11-30'
     shelf: albums_for_you
     title: Automatic
+  MPREb_bBLIn9jMq16:
+    artist: Nightmares On Wax
+    in_playlist: false
+    kind: full_album
+    period_keys:
+    - '2026-12-21'
+    pitched_date: '2026-12-21'
+    shelf: albums_for_you
+    title: N.O.W. Is The Time (Deep Down Edition)
   MPREb_fCDN8g4nrMU:
     artist: The Sure Fire Soul Ensemble
     in_playlist: false
@@ -3273,6 +3300,15 @@ radar_picks:
     pitched_date: '2026-12-12'
     shelf: your_daily_discover
     title: A Tune For Jack
+  ehD5zOWhtis:
+    artist: George Jackson
+    in_playlist: true
+    kind: forgotten_song
+    period_keys:
+    - '2026-12-21'
+    pitched_date: '2026-12-21'
+    shelf: liked_songs
+    title: Cheeky F (feat. Frank Evans, Eli Broxham & Stash Wyslouch)
   eoz4l8Y5qck:
     artist: Willie Nelson
     in_playlist: true
@@ -3355,6 +3391,15 @@ radar_picks:
     pitched_date: '2026-12-12'
     shelf: liked_songs
     title: Añoranza en las Yungas
+  kgdQxA9QaOs:
+    artist: Kaitlyn Aurelia Smith
+    in_playlist: true
+    kind: radar_song
+    period_keys:
+    - '2026-12-21'
+    pitched_date: '2026-12-21'
+    shelf: your_daily_discover
+    title: Wetlands
   llEt8CA7dBQ:
     artist: Air
     in_playlist: true
@@ -3427,6 +3472,15 @@ radar_picks:
     pitched_date: '2026-12-13'
     shelf: your_daily_discover
     title: Ghostwriter
+  qvINvjCoapw:
+    artist: Bela Fleck And The Flecktones
+    in_playlist: true
+    kind: radar_song
+    period_keys:
+    - '2026-12-21'
+    pitched_date: '2026-12-21'
+    shelf: your_daily_discover
+    title: The Sinister Minister
   rUyqCXlfWaE:
     artist: Warner Records Vault
     in_playlist: false
