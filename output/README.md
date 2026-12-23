@@ -1,6 +1,6 @@
 # 📝  output 
 
-## ⚙️ [run #7358](https://github.com/jwenerd/ytm-dl/actions/runs/50998897458)
+## ⚙️ [run #7367](https://github.com/jwenerd/ytm-dl/actions/runs/51274651285)
 
 > **🌐 Browse the live Listening Log:** **[jwenerd.github.io/ytm-dl](https://jwenerd.github.io/ytm-dl/)**
 
@@ -8,13 +8,13 @@
 
 ### 🔥 Listening Activity (Last 24 Weeks)
 
-**17,793 plays** · **148/163 active days** · Current streak: **36d** · Best streak: **72d**
+**17,793 plays** · **148/164 active days** · Current streak: **0d** · Best streak: **72d**
 
-| Day | 2026-07-13 → 2026-12-22 |
+| Day | 2026-07-13 → 2026-12-23 |
 | :--- | :--- |
 | Mon | 🟥🟥🟥🟥🟥🟥🟥🟥🟥🟨🟥🟥🟨🟧🟨🟧🟨⬛🟨🟨🟨🟩🟧🟩 |
 | Tue | 🟥🟥🟥🟥🟧🟥🟥🟥🟥🟧🟥🟥🟨🟨🟧🟧🟨⬛🟧🟧🟧🟥🟥⬛ |
-| Wed | 🟥🟥🟥🟥🟩🟥🟥🟥🟥🟥⬛🟩⬛🟨🟧⬛🟩⬛🟩🟧🟨🟧🟧▫️ |
+| Wed | 🟥🟥🟥🟥🟩🟥🟥🟥🟥🟥⬛🟩⬛🟨🟧⬛🟩⬛🟩🟧🟨🟧🟧⬛ |
 | Thu | 🟥🟥🟥🟥🟨🟥🟥🟥🟥🟨🟥🟨🟥🟧🟨🟨🟨⬛🟨🟧🟥🟧🟧▫️ |
 | Fri | 🟥🟥🟥🟥🟥🟥🟥🟥🟥🟧🟧🟨⬛🟨🟧🟧⬛⬛🟨🟨🟧🟨🟧▫️ |
 | Sat | 🟥🟥🟥🟥🟥🟥🟥🟥🟥🟧🟨🟧🟩🟨🟥🟨⬛🟨🟨🟩🟥🟨🟨▫️ |

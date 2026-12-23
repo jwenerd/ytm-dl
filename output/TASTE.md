@@ -80,7 +80,7 @@ xychart-beta horizontal
 | Genre | Plays | Share | Δ vs. 6m | Hours | Artists | Top Artists |
 | :--- | ---: | ---: | ---: | ---: | ---: | :--- |
 | Electronic & Downtempo | 75 | 20.6% | +8.2pp | 6.4h | 27 | Daft Punk, Quantic, Kosta G |
-| Folk & Bluegrass | 48 | 13.2% | -7.2pp | 2.6h | 41 | John Hartford, Hot Day at the Zoo, David Grisman |
+| Folk & Bluegrass | 48 | 13.2% | -7.2pp | 2.6h | 41 | John Hartford, Hot Day at the Zoo, Sam Bush |
 | World & Latin | 40 | 11.0% | +8.3pp | 2.5h | 10 | LA LOM, The Bongo Hop, Hermanos Gutiérrez |
 | Jazz | 35 | 9.6% | +3.5pp | 2.2h | 12 | Dorothy Ashby, Sven Wunder, The Sorcerers |
 | Rock | 33 | 9.1% | -8.6pp | 1.8h | 12 | Ween, Zach Tenorio, Khruangbin |
@@ -175,7 +175,7 @@ xychart-beta horizontal
 | atmospheric | 18 | 4.9% | -1.0pp | 1.3h | 7 | Kosta G, Bonobo, Hermanos Gutiérrez |
 | improvisational | 16 | 4.4% | -1.2pp | 2.7h | 2 | Phish, Grateful Dead |
 | raw | 16 | 4.4% | -0.8pp | 1.0h | 13 | Waylon Jennings, WITCH, Hank Williams |
-| virtuosic | 16 | 4.4% | -2.7pp | 0.8h | 17 | David Grisman, Sam Bush, Doc & Merle Watson |
+| virtuosic | 16 | 4.4% | -2.7pp | 0.8h | 17 | Sam Bush, David Grisman, Doc & Merle Watson |
 | danceable | 14 | 3.8% | +2.6pp | 1.5h | 1 | Daft Punk |
 
 </details>
@@ -415,7 +415,7 @@ xychart-beta horizontal
 | Jam Band | 220 | 10.3% | 33.1h | 11 | Grateful Dead, Phish, Railroad Earth |
 | Rock | 199 | 9.3% | 15.1h | 46 | Ween, Ivan the Tolerable, Foxy Shazam |
 | Country & Americana | 184 | 8.6% | 10.2h | 54 | John R. Miller, Dolly Parton, Sturgill Simpson |
-| Ambient | 124 | 5.8% | 12.2h | 18 | Omni Gardens, Green-House, Bvdub |
+| Ambient | 124 | 5.8% | 12.2h | 18 | Omni Gardens, Green-House, zakè |
 | World & Latin | 112 | 5.2% | 6.6h | 16 | LA LOM, Hermanos Gutiérrez, Mulatu Astatke |
 | Soul & R&B | 106 | 5.0% | 6.4h | 23 | Surprise Chef, Skinshape, RAYE |
 | Classical | 67 | 3.1% | 5.0h | 10 | Flore Laurentienne, Gabriel Fauré, Franz Schubert |
@@ -455,7 +455,7 @@ xychart-beta horizontal
 | Jazz-Funk | 76 | 3.5% | 5.9h | 16 | Surprise Chef, Octave Cat, The New Mastersounds |
 | Cumbia | 74 | 3.5% | 4.4h | 5 | LA LOM, Quantic, Flowering Inferno |
 | Traditional Country | 68 | 3.2% | 3.3h | 16 | The Stanley Brothers, The Country Gentlemen, Hank Williams |
-| Drone | 66 | 3.1% | 8.0h | 7 | Omni Gardens, Bvdub, zakè |
+| Drone | 66 | 3.1% | 8.0h | 7 | Omni Gardens, zakè, Bvdub |
 | Funk Rock | 65 | 3.0% | 14.3h | 5 | Phish, The Motet, Redbone |
 | French House | 65 | 3.0% | 5.4h | 2 | Justice, Daft Punk |
 | Modern Classical | 61 | 2.8% | 8.9h | 5 | Flore Laurentienne, zakè, Nils Frahm |

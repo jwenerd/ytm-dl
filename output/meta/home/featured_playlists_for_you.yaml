@@ -4,9 +4,9 @@ slug: featured_playlists_for_you
 browse_id: FEmusic_moods_and_genres
 thumbnail: null
 item_size: COLLECTION_STYLE_ITEM_SIZE_MEDIUM
-total_items: 74
-new_items_latest_run: 2
+total_items: 77
+new_items_latest_run: 3
 latest_batch_size: 10
 first_captured: '2026-09-13T08:20:33Z'
-last_captured: '2026-12-22T07:19:59Z'
-run_id: gh-7358
+last_captured: '2026-12-23T07:19:53Z'
+run_id: gh-7367
