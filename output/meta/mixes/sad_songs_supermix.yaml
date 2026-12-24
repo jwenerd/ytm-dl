@@ -2,12 +2,12 @@ title: Sad Songs Supermix
 mood_chip: Sad
 playlist_id: RDTMAK5uy_mZvWCHQ-KwmUM_ZMeZNRF93nKrLafqFp0
 description: ''
-featured_artists: "Los 3 Ases, Agust\xEDn Lara, Ween, Waylon Jennings"
+featured_artists: Ween, Ethel Cain, John Fahey, Ludovico Einaudi
 author: YouTube Music
 year: '2026'
-total_unique_tracks: 5967
-new_tracks_latest_run: 19
+total_unique_tracks: 6104
+new_tracks_latest_run: 137
 latest_batch_size: 500
 first_captured: '2026-11-29T08:35:13Z'
-last_updated: '2026-12-23T07:19:38Z'
-run_id: gh-7367
+last_updated: '2026-12-24T07:19:34Z'
+run_id: gh-7376

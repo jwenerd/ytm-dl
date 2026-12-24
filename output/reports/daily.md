@@ -1,27 +1,28 @@
-# Daily Listening Log: 2026-12-21
+# Daily Listening Log: 2026-12-23
 *Recorded via ytm-dl | Crate-Digger Daily*
 
 **[▶ Play Rolling Daily Radar Playlist](https://music.youtube.com/playlist?list=PLd8VL-RVFUnw)**
 
-- **Stats**: 3 plays · 15m · 2 artists · 0 new artists
+- **Stats**: 20 plays · 1h 09m · 4 artists · 1 new artists
 
-**The Spin:** Fifteen minutes of pure crate-digger gold, bridging gritty late-sixties Chicago soul-jazz and Lusaka's finest Zamrock fuzz.
+**The Spin:** Justice’s thunderous live electro collides with Sabrina Carpenter’s razor-sharp pop hooks and a cosmic synth detour.
 
-Short session today, but zero filler. You dropped the needle on The Outlaw Blues Band's heavyweight breakbeat staple before letting Zambian legends WITCH take over the turntable for the back half.
+An hour-plus built on contrast: eleven live Justice cuts anchored the turntable before seven Sabrina Carpenter tracks flipped the mood to glossy, witty pop. Toss in a Night Sweats stomp and Hawksmoor’s kosmische detour for a gloriously restless afternoon.
 
 ## On the Turntable
-- **Heavy Rotation:** WITCH (2) · The Outlaw Blues Band (1).
+- **Heavy Rotation:** Justice (11) · Sabrina Carpenter (7) · Hawksmoor (1) · Nathaniel Rateliff & The Night Sweats (1)
+- **First-Time Spins:** Hawksmoor
 
-> **🔗 Lineage & Personnel:** The Outlaw Blues Band's 1969 Bluesway cut "Deep Gully" (featuring Joe Diorio's razor-sharp guitar) became a hip-hop sample goldmine for a reason. Pairing it with WITCH—led by Emmanuel "Jagari" Chanda since Lusaka's seventies Zamrock boom—links two continents of raw, fuzzed-out groove.
+> **🏅 Milestones & Obsessions:** *A Cross The Universe* just crossed 125 album plays. Captured in San Francisco on Justice’s 2008 tour, [Stress (Live Version)](https://music.youtube.com/watch?v=K-R3jt6wmtw) and [We Are Your Friends (Reprise) (Live Version)](https://music.youtube.com/watch?v=RwawV855lQA) still hit with distorted, stadium-shaking French-touch adrenaline.
 
-> **📼 Tape & Soundtrack Check:** Three tracks, fifteen minutes, all killer. Moving from "Deep Gully" into WITCH's "Chifundo" and "Home Town (Instrumental)" plays like a hand-picked 7-inch stack pulled straight from behind the counter.
+> **🌱 First-Timer Spotlight:** Welcome to the crate, Hawksmoor. "[The Transcendentalist](https://music.youtube.com/watch?v=gAN8u4U_poE)" trades dancefloor crunch for hazy analog synths and motorik library-music mystique—a meditative palate cleanser tucked neatly between pop hooks and electro overload.
 
 ## Today's Radar
-- **[Tam Tam](https://music.youtube.com/watch?v=M3nsXzpuAAw)** — YĪN YĪN — *Maastricht psych-disco and Southeast Asian pentatonic surf-funk colliding on Bongo Joe. That hypnotic, fuzz-edged groove picks up right where WITCH left off.*
-- **[The Sinister Minister](https://music.youtube.com/watch?v=qvINvjCoapw)** — Bela Fleck And The Flecktones — *1990 Warner Bros. jazz-grass showcase powered by Victor Wooten's slap bass and Futureman's SynthAxe. A playful acoustic-electric pivot after The Outlaw Blues Band.*
-- **[Wetlands](https://music.youtube.com/watch?v=kgdQxA9QaOs)** — Kaitlyn Aurelia Smith — *Lush Buchla modular synthesis rippling like sunlit Pacific Northwest marshwater. Swap dusty fuzz for warm, organic electronics if you want a softer landing.*
+- **[Positif](https://music.youtube.com/watch?v=zD8vk70Uj8c)** — Mr Oizo — *Quentin Dupieux’s rubbery, bass-heavy 2008 electro banger from the Ed Banger vaults. It’s literally labelmate DNA to Justice’s distorted, head-nodding grit.*
+- **[The Magnificent Moon](https://music.youtube.com/watch?v=-FYkGEdtcA8)** — Mildlife — *Melbourne’s cosmic jazz-funk outfit stretches out with shimmering analog synths and a locked-in groove. Bridges Hawksmoor’s kosmische drift and Justice’s synth punch.*
+- **[Pendulum Man](https://music.youtube.com/watch?v=6_J9MLDrC3M)** — Bark Psychosis — *A haunting, nocturnal 1994 post-rock landmark built on brushed drums, echoing guitar, and deep space. Ideal late-night comedown after today’s high-voltage live set.*
 
 ## Deep Cuts & Long Spins
-- **Liked & Forgotten:** **[Cheeky F (feat. Frank Evans, Eli Broxham & Stash Wyslouch)](https://music.youtube.com/watch?v=ehD5zOWhtis)** — George Jackson — *Liked on September 19 and unplayed since, this old-time stringband burner packs killer fiddle and flatpicking interplay. Give it a spin to wake up your acoustic shelf.*
-- **Full Album:** **[N.O.W. Is The Time (Deep Down Edition)](https://music.youtube.com/browse/MPREb_bBLIn9jMq16)** — Nightmares On Wax — *George Evelyn's Warp Records dub-soul retrospective stretches deep-pocket basslines and dusty breaks across a cohesive journey. Ideal late-night follow-up to "Deep Gully."*
-- **Long Spin:** **[Manu Chao - Clandestino (Full Album)](https://music.youtube.com/watch?v=DOs5lmxDo74)** — Manu Chao — *Border-hopping cumbia, reggae, and punk-infused chanson stitched together with radio static and street-corner energy. A seamless global-groove companion for a Zamrock day.*
+- **Liked & Forgotten:** **[MacArthur Park (Single Version)](https://music.youtube.com/watch?v=24jAy_T1U2k)** — Donna Summer — *Liked 2026-09-24 and unplayed since, Giorgio Moroder’s 1978 synth-disco epic turns melodrama into pure propulsion. Its soaring hooks bridge Sabrina’s pop drama and Justice’s electronic lineage.*
+- **Full Album:** **[Surfing On Sine Waves](https://music.youtube.com/browse/MPREb_ogZKITXnj6l)** — Polygon Window — *Richard D. James’s 1993 Warp classic trades harshness for hypnotic acid melodies and crystalline ambience. Front-to-back, it’s essential electronic world-building.*
+- **Long Spin:** **[Sublime - Ocean Mist 4/7/95 [FULL SHOW GOOD AUDIO]](https://music.youtube.com/watch?v=5UrxjegdksI)** — robbinJAHood — *A scrappy 1995 Rhode Island club tape capturing Sublime loose, loud, and locked into dub-punk grooves. Queue it up for raw live energy.*

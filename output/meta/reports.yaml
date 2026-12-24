@@ -1,7 +1,7 @@
 daily:
-  archive_file: reports/archive/daily/2026/2026-12-21.md
-  last_generated_at: '2026-12-22T07:20:05.498005+00:00'
-  last_period: '2026-12-21'
+  archive_file: reports/archive/daily/2026/2026-12-23.md
+  last_generated_at: '2026-12-24T07:19:51.834798+00:00'
+  last_period: '2026-12-23'
   live_file: reports/daily.md
 monthly:
   archive_file: reports/archive/monthly/2026/2026-11.md
@@ -10,122 +10,120 @@ monthly:
   live_file: reports/monthly.md
 playlist:
   daily_radar_id: PLd8VL-RVFUnw
-  description: "Why not spin \"Tam Tam\" by Y\u012AN Y\u012AN? Maastricht psych-disco
-    and Southeast Asian pentatonic surf-funk colliding on Bongo Joe. That hypnotic,
-    fuzz-edged groove picks up right where WITCH left off. (29 Radar hits \xB7 2026-12-21)"
+  description: "Why not spin \"Positif\" by Mr Oizo? Quentin Dupieux\u2019s rubbery,
+    bass-heavy 2008 electro banger from the Ed Banger vaults. It\u2019s literally
+    labelmate DNA to Justice\u2019s distorted, head-nodding grit. (29 Radar hits \xB7
+    2026-12-23)"
   last_period_ids:
-  - M3nsXzpuAAw
-  - qvINvjCoapw
-  - kgdQxA9QaOs
-  - ehD5zOWhtis
-  track_count: 96
-  updated_period: '2026-12-21'
+  - zD8vk70Uj8c
+  - -FYkGEdtcA8
+  - 6_J9MLDrC3M
+  - 24jAy_T1U2k
+  track_count: 100
+  updated_period: '2026-12-23'
   url: https://music.youtube.com/playlist?list=PLd8VL-RVFUnw
   video_ids:
-  - M3nsXzpuAAw
-  - qvINvjCoapw
-  - kgdQxA9QaOs
-  - ehD5zOWhtis
+  - zD8vk70Uj8c
+  - -FYkGEdtcA8
+  - 6_J9MLDrC3M
+  - 24jAy_T1U2k
   - LuzL8AL9t_g
   - J30bzqM4kCg
   - 3RROa0Qmcfc
   - ki_BErfqnAY
-  - 5Y13D3zCHOQ
-  - nidoCkcTw1k
-  - UuH43-ceKJ4
-  - o6ZA6Mgo-BU
-  - 35ZI2pR5spw
-  - tnPIZMyC_VY
-  - 47S3ih06g9c
-  - _I4r4jfjAQ4
-  - 8W_KsniYt10
-  - 0JbGyw9dlhc
-  - 5LhcqMTlzHw
-  - HblB7UV3G8A
-  - GPF4k1Ffkm8
-  - WSVvMdfcp7I
-  - qVL3lvk7PzU
-  - 1AvS05IkDkI
-  - 4-W2r7aNtUc
-  - _6HxCR-_rYc
-  - byD8EfroyoE
-  - wGY3O9rEzp0
-  - yCS-unUfpCM
-  - llEt8CA7dBQ
-  - KqmVx0RwgRQ
-  - o-KDr3a3-FU
-  - 5OfrPrZZDzg
-  - 3gCqYb_KKX0
-  - XRAAHNctZ3E
-  - MRKvA3PY9RE
-  - SFab0BHgkSo
-  - x81du4NMHZ0
-  - eu6rBUu5-SA
-  - _aXxqdO3XfQ
-  - 8Mxfk7YAPvk
-  - RNih0gEKoMw
-  - 4wjtS0ObJcI
-  - OeucVztLMh0
-  - 6NeRnJMgAPI
-  - XuuL0rvMxOM
-  - cHm_zL4azWU
-  - shOfu810phM
-  - dpPLIx2PhHI
-  - OiKuW3xXwmA
-  - -UGbOqadHb0
-  - 4NclXNcCTqM
-  - P3TjJby083g
-  - E6EtluMrdU4
-  - 9Zyr0IDaRXQ
-  - Mnf1yfYOwUE
-  - mpW3C_k0WMY
-  - iE8QKeonQcM
-  - DewBbbmghag
-  - Sz0FxOZk_L4
-  - 3NFqqUoh3BI
-  - OYLzeNue1D8
-  - GkW-WpU_35Q
-  - Y8-EZqbS8-4
-  - u62YpP2Tdjw
-  - fBW0RBSZu24
-  - U98-0Nb4piU
-  - NUXJJX1LzP0
-  - 33QtMIx_0K0
-  - ADSYbRZM38k
-  - wbYiR-kCOOg
-  - yV5JiG1DV7E
-  - pz0OjHUd8RM
-  - kOwgoRoDBMM
-  - x2FKY7ZQIbA
-  - dzHAZWvcMDU
-  - 1MFY-rwsK9w
-  - eoz4l8Y5qck
-  - 9J_7QwB5Syk
-  - 2iO3Md4hrWU
-  - vtj419ogV2k
-  - DTWuba_01LE
-  - Vks8s9is7Lg
-  - jnPxZh0lxAQ
-  - UG6O8ZINjfc
-  - P4bd4fRIjkw
-  - MsGg9y1wR8Q
-  - BcB6mJ07DtY
-  - AGFeW3HOjZE
-  - cIao2ju4W48
   - FNK-OaWhwGU
+  - cIao2ju4W48
+  - AGFeW3HOjZE
+  - BcB6mJ07DtY
+  - MsGg9y1wR8Q
+  - P4bd4fRIjkw
+  - UG6O8ZINjfc
+  - jnPxZh0lxAQ
+  - Vks8s9is7Lg
+  - DTWuba_01LE
+  - vtj419ogV2k
+  - 2iO3Md4hrWU
+  - 9J_7QwB5Syk
+  - eoz4l8Y5qck
+  - 1MFY-rwsK9w
+  - dzHAZWvcMDU
+  - x2FKY7ZQIbA
+  - kOwgoRoDBMM
+  - pz0OjHUd8RM
+  - yV5JiG1DV7E
+  - wbYiR-kCOOg
+  - ADSYbRZM38k
+  - 33QtMIx_0K0
+  - NUXJJX1LzP0
+  - U98-0Nb4piU
+  - fBW0RBSZu24
+  - u62YpP2Tdjw
+  - Y8-EZqbS8-4
+  - GkW-WpU_35Q
+  - OYLzeNue1D8
+  - 3NFqqUoh3BI
+  - Sz0FxOZk_L4
+  - DewBbbmghag
+  - iE8QKeonQcM
+  - mpW3C_k0WMY
+  - Mnf1yfYOwUE
+  - 9Zyr0IDaRXQ
+  - E6EtluMrdU4
+  - P3TjJby083g
+  - 4NclXNcCTqM
+  - -UGbOqadHb0
+  - OiKuW3xXwmA
+  - dpPLIx2PhHI
+  - shOfu810phM
+  - cHm_zL4azWU
+  - XuuL0rvMxOM
+  - 6NeRnJMgAPI
+  - OeucVztLMh0
+  - 4wjtS0ObJcI
+  - RNih0gEKoMw
+  - 8Mxfk7YAPvk
+  - _aXxqdO3XfQ
+  - eu6rBUu5-SA
+  - x81du4NMHZ0
+  - SFab0BHgkSo
+  - MRKvA3PY9RE
+  - XRAAHNctZ3E
+  - 3gCqYb_KKX0
+  - 5OfrPrZZDzg
+  - o-KDr3a3-FU
+  - KqmVx0RwgRQ
+  - llEt8CA7dBQ
+  - yCS-unUfpCM
+  - wGY3O9rEzp0
+  - byD8EfroyoE
+  - _6HxCR-_rYc
+  - 4-W2r7aNtUc
+  - 1AvS05IkDkI
+  - qVL3lvk7PzU
+  - WSVvMdfcp7I
+  - GPF4k1Ffkm8
+  - HblB7UV3G8A
+  - 5LhcqMTlzHw
+  - 0JbGyw9dlhc
+  - 8W_KsniYt10
+  - _I4r4jfjAQ4
+  - 47S3ih06g9c
+  - tnPIZMyC_VY
+  - 35ZI2pR5spw
+  - o6ZA6Mgo-BU
+  - UuH43-ceKJ4
+  - nidoCkcTw1k
+  - 5Y13D3zCHOQ
+  - ehD5zOWhtis
+  - kgdQxA9QaOs
+  - qvINvjCoapw
+  - M3nsXzpuAAw
   - 7oQF_5z88tk
   - T-cmm5yZ2fg
   - IpE6OcvAsVk
   - 3mtQG05jwWY
   - 3mtVnACg53Y
 recent_radar_by_period:
-  '2026-12-15':
-  - 8W_KsniYt10
-  - 0JbGyw9dlhc
-  - 5LhcqMTlzHw
-  - HblB7UV3G8A
-  - MPREb_JsixXyUVKK1
-  - iPP1NDDQMFg
   '2026-12-16':
   - Vks8s9is7Lg
   - DTWuba_01LE
@@ -168,7 +166,20 @@ recent_radar_by_period:
   - ehD5zOWhtis
   - MPREb_bBLIn9jMq16
   - DOs5lmxDo74
+  '2026-12-23':
+  - zD8vk70Uj8c
+  - -FYkGEdtcA8
+  - 6_J9MLDrC3M
+  - 24jAy_T1U2k
+  - MPREb_ogZKITXnj6l
+  - 5UrxjegdksI
 recent_radar_ids:
+- zD8vk70Uj8c
+- -FYkGEdtcA8
+- 6_J9MLDrC3M
+- 24jAy_T1U2k
+- MPREb_ogZKITXnj6l
+- 5UrxjegdksI
 - M3nsXzpuAAw
 - qvINvjCoapw
 - kgdQxA9QaOs
@@ -205,12 +216,6 @@ recent_radar_ids:
 - 7oQF_5z88tk
 - MPREb_P8L3fkUouu8
 - FygXf2Y7GEs
-- 8W_KsniYt10
-- 0JbGyw9dlhc
-- 5LhcqMTlzHw
-- HblB7UV3G8A
-- MPREb_JsixXyUVKK1
-- iPP1NDDQMFg
 weekly:
   archive_file: reports/archive/weekly/2026/2026-W51.md
   last_generated_at: '2026-12-21T13:19:36.807545+00:00'

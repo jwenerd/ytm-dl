@@ -2,7 +2,7 @@
 
 [<- README](README.md)
 
-`Updated: 2026-12-23` | `Plays: 70,223` | `Hours: 7,051.9h` | `Artists: 4,969` | `Liked: 364.5h` | `Unlocked: 6,714`
+`Updated: 2026-12-24` | `Plays: 70,223` | `Hours: 7,051.9h` | `Artists: 4,969` | `Liked: 364.5h` | `Unlocked: 6,714`
 
 ---
 
@@ -28,7 +28,7 @@
 
 ## Discovery & Radar Scoreboard
 
-`Tracking Since: 2026-11-29` | `Radar Hits: 29` | `Radar Likes: 0` | `Shelf Hits: 180` | `Hit Rate: 22.3%`
+`Tracking Since: 2026-11-29` | `Radar Hits: 29` | `Radar Likes: 0` | `Shelf Hits: 180` | `Hit Rate: 21.3%`
 
 ### Discovery Badges
 | Badge | Count | Latest | Trigger |
