@@ -2,7 +2,7 @@
 
 [<- README](README.md)
 
-`Updated: 2026-12-23` | `Plays: 70,222` | `Hours: 7,051.9h` | `Artists: 4,969` | `Liked: 364.5h` | `Unlocked: 6,714`
+`Updated: 2026-12-23` | `Plays: 70,223` | `Hours: 7,051.9h` | `Artists: 4,969` | `Liked: 364.5h` | `Unlocked: 6,714`
 
 ---
 
@@ -22,7 +22,7 @@
 - `ALBUM` **A Cross The Universe** — Justice (11 plays, 11 tracks / 7d)
 - `ALBUM` **Synth Guaraldi** — Kosta G (8 plays, 8 tracks / 7d)
 - `ALBUM` **Alive 2007** — Daft Punk (7 plays, 7 tracks / 7d)
-- `PHASE` **Reggae & Dub** (10.2x baseline, 26 plays) · **Dub** (8.4x baseline, 29 plays) · **Electronic** (7.5x baseline, 19 plays) · **Hard Bop** (6.4x baseline, 22 plays)
+- `PHASE` **Reggae & Dub** (10.2x baseline, 26 plays) · **Dub** (8.4x baseline, 29 plays) · **Electronic** (7.4x baseline, 19 plays) · **Hard Bop** (6.4x baseline, 22 plays)
 
 ---
 
@@ -64,8 +64,8 @@
 |---|---|---|---:|
 | **Justice** — 450 plays | `HOT` | `[#########-] 445/450` | 5 plays |
 | **Daily Radar** — 30 plays | `HOT` | `[########--] 29/30` | 1 play |
+| **Sabrina Carpenter** — 25 tracks | `HOT` | `[########--] 20/25` | 5 tracks |
 | **Hot Day at the Zoo** — 15h | `HOT` | `[#########-] 15.0/15h` | 1m |
-| **Sabrina Carpenter** — 25 tracks | `HOT` | `[########--] 19/25` | 6 tracks |
 | **Daft Punk** — 25 tracks | `HOT` | `[#########-] 23/25` | 2 tracks |
 | **The Herbaliser** — 1h | `HOT` | `[#########-] 52m/1h` | 8m |
 | **Shadow Maple — loscil** — 10 plays | `DUSTY` | `[########--] 8/10` | 2 plays (151d idle) |
@@ -115,7 +115,7 @@
 
 | Metric | Value | Date / Period |
 |---|---:|---|
-| Total Plays | 70,222 | Since 2024-01 |
+| Total Plays | 70,223 | Since 2024-01 |
 | Total Hours | 7,051.9h | Since 2024-01 |
 | Unique Artists | 4,969 | Since 2024-01 |
 | Liked Songs | 364.5h | Since 2024-01 |
