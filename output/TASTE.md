@@ -417,7 +417,7 @@ xychart-beta horizontal
 | Rock | 199 | 9.5% | 15.1h | 46 | Ween, Ivan the Tolerable, Foxy Shazam |
 | Jam Band | 197 | 9.4% | 30.7h | 11 | Grateful Dead, Phish, Railroad Earth |
 | Country & Americana | 182 | 8.7% | 10.2h | 53 | John R. Miller, Dolly Parton, Sturgill Simpson |
-| Ambient | 124 | 5.9% | 12.2h | 18 | Omni Gardens, Green-House, Bvdub |
+| Ambient | 124 | 5.9% | 12.2h | 18 | Omni Gardens, Green-House, zakè |
 | World & Latin | 112 | 5.3% | 6.6h | 16 | LA LOM, Hermanos Gutiérrez, Mulatu Astatke |
 | Soul & R&B | 107 | 5.1% | 6.4h | 23 | Surprise Chef, Skinshape, RAYE |
 | Classical | 67 | 3.2% | 5.0h | 10 | Flore Laurentienne, Gabriel Fauré, Franz Schubert |
@@ -457,7 +457,7 @@ xychart-beta horizontal
 | French House | 76 | 3.6% | 6.0h | 2 | Justice, Daft Punk |
 | Jazz-Funk | 76 | 3.6% | 5.9h | 16 | Surprise Chef, Octave Cat, The New Mastersounds |
 | Cumbia | 74 | 3.5% | 4.4h | 5 | LA LOM, Quantic, Flowering Inferno |
-| Drone | 66 | 3.2% | 8.0h | 7 | Omni Gardens, Bvdub, zakè |
+| Drone | 66 | 3.2% | 8.0h | 7 | Omni Gardens, zakè, Bvdub |
 | Funk Rock | 62 | 3.0% | 13.7h | 5 | Phish, The Motet, Redbone |
 | Modern Classical | 61 | 2.9% | 8.9h | 5 | Flore Laurentienne, zakè, Nils Frahm |
 | Nu-Disco | 59 | 2.8% | 4.1h | 4 | Daft Punk, The Avalanches, Almunia |
