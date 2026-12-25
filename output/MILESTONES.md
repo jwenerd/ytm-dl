@@ -2,7 +2,7 @@
 
 [<- README](README.md)
 
-`Updated: 2026-12-25` | `Plays: 70,234` | `Hours: 7,052.8h` | `Artists: 4,970` | `Liked: 364.5h` | `Unlocked: 6,716`
+`Updated: 2026-12-25` | `Plays: 70,235` | `Hours: 7,052.9h` | `Artists: 4,970` | `Liked: 364.5h` | `Unlocked: 6,716`
 
 ---
 
@@ -22,7 +22,7 @@
 - `ALBUM` **A Cross The Universe** — Justice (11 plays, 11 tracks / 7d)
 - `ALBUM` **Alive 2007** — Daft Punk (7 plays, 7 tracks / 7d)
 - `ALBUM` **Man’s Best Friend** — Sabrina Carpenter (7 plays, 7 tracks / 7d)
-- `PHASE` **Reggae & Dub** (11.3x baseline, 26 plays) · **Dub** (8.1x baseline, 29 plays) · **Hard Bop** (7.1x baseline, 22 plays) · **Chillout** (3.4x baseline, 12 plays)
+- `PHASE` **Reggae & Dub** (11.2x baseline, 26 plays) · **Dub** (8.1x baseline, 29 plays) · **Hard Bop** (7.1x baseline, 22 plays) · **Chillout** (3.4x baseline, 12 plays)
 
 ---
 
@@ -115,8 +115,8 @@
 
 | Metric | Value | Date / Period |
 |---|---:|---|
-| Total Plays | 70,234 | Since 2024-01 |
-| Total Hours | 7,052.8h | Since 2024-01 |
+| Total Plays | 70,235 | Since 2024-01 |
+| Total Hours | 7,052.9h | Since 2024-01 |
 | Unique Artists | 4,970 | Since 2024-01 |
 | Liked Songs | 364.5h | Since 2024-01 |
 | Longest Streak | 153 days | Ended 2026-09-22 |
