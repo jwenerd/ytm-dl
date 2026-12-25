@@ -2,7 +2,7 @@
 
 [<- README](README.md)
 
-`Updated: 2026-12-24` | `Plays: 70,223` | `Hours: 7,051.9h` | `Artists: 4,969` | `Liked: 364.5h` | `Unlocked: 6,714`
+`Updated: 2026-12-25` | `Plays: 70,234` | `Hours: 7,052.8h` | `Artists: 4,970` | `Liked: 364.5h` | `Unlocked: 6,716`
 
 ---
 
@@ -11,24 +11,24 @@
 ### Artist Signals (14d)
 | Artist | Type | 14d Plays | Tracks | Context |
 |---|---|---:|---:|---|
-| Dorothy Ashby | `SURGE` | 20 | 20 | 3.9x vs 90d |
+| Dorothy Ashby | `SURGE` | 20 | 20 | 4.4x vs 90d |
 | High Tone | `BREAKOUT` | 18 | 18 | First 30d |
-| Omni Gardens | `SURGE` | 16 | 16 | 2.5x vs 90d |
+| Omni Gardens | `SURGE` | 16 | 16 | 2.7x vs 90d |
 | Daft Punk | `SURGE` | 14 | 13 | 3.6x vs 90d |
 | Quantic | `COMEBACK` | 10 | 10 | 95d gap |
 | Flowering Inferno | `SURGE` | 8 | 8 | 4.5x vs 90d |
 
 ### Album Binges & Taste Phases
 - `ALBUM` **A Cross The Universe** — Justice (11 plays, 11 tracks / 7d)
-- `ALBUM` **Synth Guaraldi** — Kosta G (8 plays, 8 tracks / 7d)
 - `ALBUM` **Alive 2007** — Daft Punk (7 plays, 7 tracks / 7d)
-- `PHASE` **Reggae & Dub** (10.2x baseline, 26 plays) · **Dub** (8.4x baseline, 29 plays) · **Electronic** (7.4x baseline, 19 plays) · **Hard Bop** (6.4x baseline, 22 plays)
+- `ALBUM` **Man’s Best Friend** — Sabrina Carpenter (7 plays, 7 tracks / 7d)
+- `PHASE` **Reggae & Dub** (11.3x baseline, 26 plays) · **Dub** (8.1x baseline, 29 plays) · **Hard Bop** (7.1x baseline, 22 plays) · **Chillout** (3.4x baseline, 12 plays)
 
 ---
 
 ## Discovery & Radar Scoreboard
 
-`Tracking Since: 2026-11-29` | `Radar Hits: 29` | `Radar Likes: 0` | `Shelf Hits: 180` | `Hit Rate: 21.3%`
+`Tracking Since: 2026-11-29` | `Radar Hits: 29` | `Radar Likes: 0` | `Shelf Hits: 181` | `Hit Rate: 21.3%`
 
 ### Discovery Badges
 | Badge | Count | Latest | Trigger |
@@ -40,6 +40,7 @@
 ### Recent Recommendation Hits
 | Date | Source | Track | Notes |
 |---|---|---|---|
+| 2026-12-25 | `discover_mix` | [The World Is Waiting for the Sunrise](https://music.youtube.com/watch?v=1_1z6_rlP2U) — Chet Atkins, Les Paul | - |
 | 2026-12-20 | `discover_mix` | [Verano!](https://music.youtube.com/watch?v=rzrg9UfbuT4) — Ivana June | - |
 | 2026-12-20 | `your_daily_discover` | [Righteously](https://music.youtube.com/watch?v=6Jd-iQW8cQ8) — Anna Ash | - |
 | 2026-12-20 | `discover_mix` | [Let It Win](https://music.youtube.com/watch?v=yv7r_Xxqpto) — Neu Blume | - |
@@ -54,7 +55,6 @@
 | 2026-12-18 | `discover_mix` | [Tattile](https://music.youtube.com/watch?v=5O41VmmNMlk) — Franco Godi, Oscar Rocchi | - |
 | 2026-12-18 | `discover_mix` | [Portofino 1](https://music.youtube.com/watch?v=fKEe4NNy6lE) — Raymond Scott | - |
 | 2026-12-18 | `discover_mix` | [Paper machine](https://music.youtube.com/watch?v=YLZlPRoxp6A) — Fujimaru Band, Fujimaru Yoshino | - |
-| 2026-12-18 | `discover_mix` | [Open Space](https://music.youtube.com/watch?v=bilHRvO20o0) — Piero Umiliani | - |
 
 ---
 
@@ -62,13 +62,13 @@
 
 | Target | Tag | Progress | Remaining |
 |---|---|---|---:|
-| **Justice** — 450 plays | `HOT` | `[#########-] 445/450` | 5 plays |
+| **loscil** — 155h | `HOT` | `[########--] 154.1/155h` | 52m |
 | **Daily Radar** — 30 plays | `HOT` | `[########--] 29/30` | 1 play |
+| **Aurelia Anne Cohen** — 25 plays | `HOT` | `[########--] 20/25` | 5 plays |
+| **Justice** — 450 plays | `HOT` | `[#########-] 445/450` | 5 plays |
 | **Sabrina Carpenter** — 25 tracks | `HOT` | `[########--] 20/25` | 5 tracks |
 | **Hot Day at the Zoo** — 15h | `HOT` | `[#########-] 15.0/15h` | 1m |
-| **Daft Punk** — 25 tracks | `HOT` | `[#########-] 23/25` | 2 tracks |
-| **The Herbaliser** — 1h | `HOT` | `[#########-] 52m/1h` | 8m |
-| **Shadow Maple — loscil** — 10 plays | `DUSTY` | `[########--] 8/10` | 2 plays (151d idle) |
+| **& Jackie Robinson** — 1h | `DUSTY` | `[#########-] 57m/1h` | 3m (152d idle) |
 | **Billie Holiday** — 1h | `RARE` | `[########--] 47m/1h` | 13m (1940s) |
 | **I'm Gonna Go Fishin — Dr John** — 10 plays | `TRACK` | `[########--] 8/10` | 2 plays |
 
@@ -78,6 +78,8 @@
 
 | Date | Type | Milestone |
 |---|---|---|
+| 2026-12-25 | `ARTIST` | **George FitzGerald** — 1 hour |
+| 2026-12-25 | `ARTIST` | **Aurelia Anne Cohen** — 1 hour |
 | 2026-12-23 | `ALBUM` | **A Cross The Universe — Justice** — 125 plays |
 | 2026-12-20 | `DISCOVERY` | **Discover Shelves** — 180 hits |
 | 2026-12-20 | `ARTIST` | **Daft Punk** — 15 hours |
@@ -106,8 +108,6 @@
 | 2026-12-15 | `TRACK` | **Freight Train Boogie — Doc & Merle Watson** — 10 plays |
 | 2026-12-15 | `ARTIST` | **Omni Gardens** — 2 hours |
 | 2026-12-15 | `ARTIST` | **Kokoroko** — 1 hour |
-| 2026-12-15 | `ARTIST` | **High Tone** — 1 hour |
-| 2026-12-14 | `DISCOVERY` | **Discover Shelves** — 110 hits |
 
 ---
 
@@ -115,9 +115,9 @@
 
 | Metric | Value | Date / Period |
 |---|---:|---|
-| Total Plays | 70,223 | Since 2024-01 |
-| Total Hours | 7,051.9h | Since 2024-01 |
-| Unique Artists | 4,969 | Since 2024-01 |
+| Total Plays | 70,234 | Since 2024-01 |
+| Total Hours | 7,052.8h | Since 2024-01 |
+| Unique Artists | 4,970 | Since 2024-01 |
 | Liked Songs | 364.5h | Since 2024-01 |
 | Longest Streak | 153 days | Ended 2026-09-22 |
 | Peak Day | 502 plays | 2024-08-20 |

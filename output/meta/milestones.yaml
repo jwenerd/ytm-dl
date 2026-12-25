@@ -1,9 +1,9 @@
 meta:
   first_history_date: '2024-01-13'
-  last_history_date: '2026-12-23'
+  last_history_date: '2026-12-25'
   schema_version: 1
-  total_unlocked: 6714
-  updated_at: '2026-12-23T22:19:39.044531+00:00'
+  total_unlocked: 6716
+  updated_at: '2026-12-25T19:19:33.502640+00:00'
 records:
   longest_streak_days: 153
   longest_streak_end: '2026-09-22'
@@ -7762,6 +7762,12 @@ unlocked:
     date: '2024-12-09'
     entity: Aug 3
     threshold: 2
+  artist:aurelia anne cohen:hours:1:
+    backfilled: false
+    category: artist_hours
+    date: '2026-12-25'
+    entity: Aurelia Anne Cohen
+    threshold: 1
   artist:austin lounge lizards:hours:1:
     backfilled: true
     category: artist_hours
@@ -12304,6 +12310,12 @@ unlocked:
     date: '2024-12-13'
     entity: genesisguru
     threshold: 5
+  artist:george fitzgerald:hours:1:
+    backfilled: false
+    category: artist_hours
+    date: '2026-12-25'
+    entity: George FitzGerald
+    threshold: 1
   artist:george harrison:hours:1:
     backfilled: true
     category: artist_hours
