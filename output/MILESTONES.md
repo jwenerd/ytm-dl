@@ -2,7 +2,7 @@
 
 [<- README](README.md)
 
-`Updated: 2026-12-26` | `Plays: 70,235` | `Hours: 7,052.9h` | `Artists: 4,970` | `Liked: 364.5h` | `Unlocked: 6,716`
+`Updated: 2026-12-26` | `Plays: 70,261` | `Hours: 7,054.7h` | `Artists: 4,976` | `Liked: 364.5h` | `Unlocked: 6,716`
 
 ---
 
@@ -13,16 +13,16 @@
 |---|---|---:|---:|---|
 | Dorothy Ashby | `SURGE` | 20 | 20 | 4.4x vs 90d |
 | High Tone | `BREAKOUT` | 18 | 18 | First 30d |
+| Sabrina Carpenter | `SURGE` | 17 | 10 | 6.5x vs 90d |
 | Omni Gardens | `SURGE` | 16 | 16 | 2.7x vs 90d |
-| Daft Punk | `SURGE` | 14 | 13 | 3.6x vs 90d |
 | Quantic | `COMEBACK` | 10 | 10 | 95d gap |
 | Flowering Inferno | `SURGE` | 8 | 8 | 4.5x vs 90d |
 
 ### Album Binges & Taste Phases
+- `ALBUM` **Man’s Best Friend** — Sabrina Carpenter (16 plays, 9 tracks / 7d)
 - `ALBUM` **A Cross The Universe** — Justice (11 plays, 11 tracks / 7d)
 - `ALBUM` **Alive 2007** — Daft Punk (7 plays, 7 tracks / 7d)
-- `ALBUM` **Man’s Best Friend** — Sabrina Carpenter (7 plays, 7 tracks / 7d)
-- `PHASE` **Reggae & Dub** (11.2x baseline, 26 plays) · **Dub** (8.1x baseline, 29 plays) · **Hard Bop** (7.1x baseline, 22 plays) · **Chillout** (3.4x baseline, 12 plays)
+- `PHASE` **Reggae & Dub** (11.2x baseline, 26 plays) · **Dub** (8.0x baseline, 29 plays) · **Hard Bop** (7.0x baseline, 22 plays) · **Dance-Pop** (6.4x baseline, 19 plays)
 
 ---
 
@@ -62,13 +62,13 @@
 
 | Target | Tag | Progress | Remaining |
 |---|---|---|---:|
-| **loscil** — 155h | `HOT` | `[########--] 154.1/155h` | 52m |
+| **Sabrina Carpenter** — 25 tracks | `HOT` | `[#########-] 22/25` | 3 tracks |
+| **Dr. Dre** — 25 plays | `HOT` | `[########--] 21/25` | 4 plays |
+| **Sophie Ellis-Bextor** — 1h | `HOT` | `[########--] 50m/1h` | 10m |
 | **Daily Radar** — 30 plays | `HOT` | `[########--] 29/30` | 1 play |
+| **loscil** — 155h | `HOT` | `[########--] 154.1/155h` | 52m |
 | **Aurelia Anne Cohen** — 25 plays | `HOT` | `[########--] 20/25` | 5 plays |
-| **Justice** — 450 plays | `HOT` | `[#########-] 445/450` | 5 plays |
-| **Sabrina Carpenter** — 25 tracks | `HOT` | `[########--] 20/25` | 5 tracks |
-| **Hot Day at the Zoo** — 15h | `HOT` | `[#########-] 15.0/15h` | 1m |
-| **& Jackie Robinson** — 1h | `DUSTY` | `[#########-] 57m/1h` | 3m (152d idle) |
+| **& Jackie Robinson** — 1h | `DUSTY` | `[#########-] 57m/1h` | 3m (153d idle) |
 | **Billie Holiday** — 1h | `RARE` | `[########--] 47m/1h` | 13m (1940s) |
 | **I'm Gonna Go Fishin — Dr John** — 10 plays | `TRACK` | `[########--] 8/10` | 2 plays |
 
@@ -115,9 +115,9 @@
 
 | Metric | Value | Date / Period |
 |---|---:|---|
-| Total Plays | 70,235 | Since 2024-01 |
-| Total Hours | 7,052.9h | Since 2024-01 |
-| Unique Artists | 4,970 | Since 2024-01 |
+| Total Plays | 70,261 | Since 2024-01 |
+| Total Hours | 7,054.7h | Since 2024-01 |
+| Unique Artists | 4,976 | Since 2024-01 |
 | Liked Songs | 364.5h | Since 2024-01 |
 | Longest Streak | 153 days | Ended 2026-09-22 |
 | Peak Day | 502 plays | 2024-08-20 |
