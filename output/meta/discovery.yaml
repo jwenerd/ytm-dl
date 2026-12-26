@@ -2418,7 +2418,7 @@ hits:
 meta:
   schema_version: 1
   tracking_started_at: '2026-11-29'
-  updated_at: '2026-12-25T19:19:31.078950+00:00'
+  updated_at: '2026-12-26T07:19:52.102947+00:00'
 radar_picks:
   -6kWvdgbkoM:
     artist: The Allman Brothers Band
@@ -2501,6 +2501,7 @@ radar_picks:
     period_keys:
     - '2026-12-04'
     - '2026-12-14'
+    - '2026-12-25'
     pitched_date: '2026-12-04'
     shelf: your_daily_discover
     title: Sligo River Blues (Original Recording)
@@ -2825,6 +2826,15 @@ radar_picks:
     pitched_date: '2026-12-13'
     shelf: your_daily_discover
     title: I Belong To Nowhere
+  GWVa7gIMS68:
+    artist: Ramblin' Jack Elliott
+    in_playlist: true
+    kind: forgotten_song
+    period_keys:
+    - '2026-12-25'
+    pitched_date: '2026-12-25'
+    shelf: liked_songs
+    title: Railroad Bill
   GkW-WpU_35Q:
     artist: Opez
     in_playlist: true
@@ -2896,6 +2906,15 @@ radar_picks:
     pitched_date: '2026-12-01'
     shelf: albums_for_you
     title: Green (SFX Version)
+  MPREb_5B37dUdin89:
+    artist: Loscil
+    in_playlist: false
+    kind: full_album
+    period_keys:
+    - '2026-12-25'
+    pitched_date: '2026-12-25'
+    shelf: albums_for_you
+    title: Coast / Range / Arc
   MPREb_6Er8Cow0EUW:
     artist: Adrian Quesada
     in_playlist: false
@@ -3193,6 +3212,15 @@ radar_picks:
     pitched_date: '2026-11-29'
     shelf: long_listens
     title: Chinese Man - We've Been Here Before (Full Album) (feat. Stylo G)
+  SqayDnQ2wmw:
+    artist: Aphex Twin
+    in_playlist: true
+    kind: radar_song
+    period_keys:
+    - '2026-12-25'
+    pitched_date: '2026-12-25'
+    shelf: your_daily_discover
+    title: T69 collapse
   Sz0FxOZk_L4:
     artist: Aphex Twin
     in_playlist: true
@@ -3456,6 +3484,15 @@ radar_picks:
     pitched_date: '2026-12-21'
     shelf: your_daily_discover
     title: Wetlands
+  lXc8EHmFXOM:
+    artist: Bicep
+    in_playlist: true
+    kind: radar_song
+    period_keys:
+    - '2026-12-25'
+    pitched_date: '2026-12-25'
+    shelf: your_daily_discover
+    title: Glue
   llEt8CA7dBQ:
     artist: Air
     in_playlist: true
@@ -3565,6 +3602,15 @@ radar_picks:
     pitched_date: '2026-12-07'
     shelf: your_daily_discover
     title: The Night Has A Thousand Eyes
+  uMbmdP-HI8I:
+    artist: ICHIKO AOBA
+    in_playlist: false
+    kind: long_spin
+    period_keys:
+    - '2026-12-25'
+    pitched_date: '2026-12-25'
+    shelf: long_listens
+    title: Ichiko Aoba - Sogetsu Hall BGM
   vT7xL5MAK4k:
     artist: Seven Beats Music
     in_playlist: false
