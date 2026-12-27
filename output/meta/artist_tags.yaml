@@ -166,6 +166,22 @@ artists:
     - Hauntology
     - Drone
     tagged_at: '2026-11-26'
+  50 cent:
+    country: US
+    era: 2000s
+    is_uploader: false
+    moods:
+    - gritty
+    - confident
+    - aggressive
+    name: 50 Cent
+    primary_genre: Hip-Hop
+    source: gemini
+    subgenres:
+    - Gangsta Rap
+    - Hardcore Hip-Hop
+    - East Coast Hip-Hop
+    tagged_at: '2026-12-27'
   666mrdoom:
     country: BE
     era: 2010s
@@ -11573,6 +11589,21 @@ artists:
     - Synthpop
     - R&B
     tagged_at: '2026-11-26'
+  justin timberlake:
+    country: US
+    era: 2000s
+    is_uploader: false
+    moods:
+    - groovy
+    - catchy
+    - energetic
+    name: Justin Timberlake
+    primary_genre: Pop
+    source: gemini
+    subgenres:
+    - Contemporary R&B
+    - Dance-Pop
+    tagged_at: '2026-12-27'
   justin townes earle:
     country: US
     era: 2010s
@@ -26772,5 +26803,5 @@ artists:
     tagged_at: '2026-12-11'
 meta:
   schema_version: 1
-  total_tagged: 1702
-  updated_at: '2026-12-22T07:20:04.804762+00:00'
+  total_tagged: 1704
+  updated_at: '2026-12-27T07:19:57.864847+00:00'

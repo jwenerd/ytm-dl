@@ -2,7 +2,7 @@
 
 [<- README](README.md)
 
-`Updated: 2026-12-26` | `Plays: 70,275` | `Hours: 7,055.4h` | `Artists: 4,976` | `Liked: 364.5h` | `Unlocked: 6,716`
+`Updated: 2026-12-27` | `Plays: 70,275` | `Hours: 7,055.4h` | `Artists: 4,976` | `Liked: 364.5h` | `Unlocked: 6,716`
 
 ---
 
@@ -22,13 +22,13 @@
 - `ALBUM` **Man’s Best Friend** — Sabrina Carpenter (16 plays, 9 tracks / 7d)
 - `ALBUM` **A Cross The Universe** — Justice (11 plays, 11 tracks / 7d)
 - `ALBUM` **Alive 2007** — Daft Punk (7 plays, 7 tracks / 7d)
-- `PHASE` **Reggae & Dub** (10.8x baseline, 26 plays) · **Dub** (7.8x baseline, 29 plays) · **Dance-Pop** (6.9x baseline, 21 plays) · **Hard Bop** (6.8x baseline, 22 plays)
+- `PHASE` **Reggae & Dub** (10.8x baseline, 26 plays) · **Dance-Pop** (9.1x baseline, 28 plays) · **Dub** (7.8x baseline, 29 plays) · **Hard Bop** (6.8x baseline, 22 plays)
 
 ---
 
 ## Discovery & Radar Scoreboard
 
-`Tracking Since: 2026-11-29` | `Radar Hits: 29` | `Radar Likes: 0` | `Shelf Hits: 181` | `Hit Rate: 20.6%`
+`Tracking Since: 2026-11-29` | `Radar Hits: 29` | `Radar Likes: 0` | `Shelf Hits: 181` | `Hit Rate: 19.7%`
 
 ### Discovery Badges
 | Badge | Count | Latest | Trigger |
