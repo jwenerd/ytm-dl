@@ -2,7 +2,7 @@
 
 [<- README](README.md)
 
-`Updated: 2026-12-26` | `Plays: 70,261` | `Hours: 7,054.7h` | `Artists: 4,976` | `Liked: 364.5h` | `Unlocked: 6,716`
+`Updated: 2026-12-26` | `Plays: 70,275` | `Hours: 7,055.4h` | `Artists: 4,976` | `Liked: 364.5h` | `Unlocked: 6,716`
 
 ---
 
@@ -13,7 +13,7 @@
 |---|---|---:|---:|---|
 | Dorothy Ashby | `SURGE` | 20 | 20 | 4.4x vs 90d |
 | High Tone | `BREAKOUT` | 18 | 18 | First 30d |
-| Sabrina Carpenter | `SURGE` | 17 | 10 | 6.5x vs 90d |
+| Sabrina Carpenter | `SURGE` | 18 | 11 | 6.8x vs 90d |
 | Omni Gardens | `SURGE` | 16 | 16 | 2.7x vs 90d |
 | Quantic | `COMEBACK` | 10 | 10 | 95d gap |
 | Flowering Inferno | `SURGE` | 8 | 8 | 4.5x vs 90d |
@@ -22,7 +22,7 @@
 - `ALBUM` **Man’s Best Friend** — Sabrina Carpenter (16 plays, 9 tracks / 7d)
 - `ALBUM` **A Cross The Universe** — Justice (11 plays, 11 tracks / 7d)
 - `ALBUM` **Alive 2007** — Daft Punk (7 plays, 7 tracks / 7d)
-- `PHASE` **Reggae & Dub** (11.2x baseline, 26 plays) · **Dub** (8.0x baseline, 29 plays) · **Hard Bop** (7.0x baseline, 22 plays) · **Dance-Pop** (6.4x baseline, 19 plays)
+- `PHASE` **Reggae & Dub** (10.8x baseline, 26 plays) · **Dub** (7.8x baseline, 29 plays) · **Dance-Pop** (6.9x baseline, 21 plays) · **Hard Bop** (6.8x baseline, 22 plays)
 
 ---
 
@@ -62,13 +62,13 @@
 
 | Target | Tag | Progress | Remaining |
 |---|---|---|---:|
-| **Sabrina Carpenter** — 25 tracks | `HOT` | `[#########-] 22/25` | 3 tracks |
+| **Dillard/Hartford/Dillard** — 10h | `HOT` | `[#########-] 9.7/10h` | 21m |
+| **9 to 5 — Dolly Parton** — 20 plays | `HOT` | `[#########-] 19/20` | 1 play |
+| **Espresso — Sabrina Carpenter** — 10 plays | `HOT` | `[#########-] 9/10` | 1 play |
+| **Ween** — 40h | `HOT` | `[#########-] 39.4/40h` | 36m |
 | **Dr. Dre** — 25 plays | `HOT` | `[########--] 21/25` | 4 plays |
-| **Sophie Ellis-Bextor** — 1h | `HOT` | `[########--] 50m/1h` | 10m |
 | **Daily Radar** — 30 plays | `HOT` | `[########--] 29/30` | 1 play |
-| **loscil** — 155h | `HOT` | `[########--] 154.1/155h` | 52m |
-| **Aurelia Anne Cohen** — 25 plays | `HOT` | `[########--] 20/25` | 5 plays |
-| **& Jackie Robinson** — 1h | `DUSTY` | `[#########-] 57m/1h` | 3m (153d idle) |
+| **Shadow Maple — loscil** — 10 plays | `DUSTY` | `[########--] 8/10` | 2 plays (154d idle) |
 | **Billie Holiday** — 1h | `RARE` | `[########--] 47m/1h` | 13m (1940s) |
 | **I'm Gonna Go Fishin — Dr John** — 10 plays | `TRACK` | `[########--] 8/10` | 2 plays |
 
@@ -115,8 +115,8 @@
 
 | Metric | Value | Date / Period |
 |---|---:|---|
-| Total Plays | 70,261 | Since 2024-01 |
-| Total Hours | 7,054.7h | Since 2024-01 |
+| Total Plays | 70,275 | Since 2024-01 |
+| Total Hours | 7,055.4h | Since 2024-01 |
 | Unique Artists | 4,976 | Since 2024-01 |
 | Liked Songs | 364.5h | Since 2024-01 |
 | Longest Streak | 153 days | Ended 2026-09-22 |
