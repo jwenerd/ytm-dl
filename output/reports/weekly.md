@@ -1,30 +1,30 @@
-# Weekly Crate Digest: 2026-W51 (Dec 14 - Dec 21)
+# Weekly Crate Digest: 2026-W52 (Dec 21 - Dec 28)
 *Recorded via ytm-dl | Crate-Digger Weekly*
 
-- **Stats**: 391 plays · 23h 58m · 298 artists · 144 new artists
+- **Stats**: 75 plays · 4h 53m · 38 artists · 8 new artists
 
-**The Spin:** Harp jazz, Lyon electro-dub, and Cumbia grooves carried the shop past 70,000 lifetime spins.
+**The Spin:** Glossy pop hooks, 2000s TRL nostalgia, and roaring French electro collided with dusty Zamrock and outlaw country.
 
-Dorothy Ashby anchored the counter all week, her 1968 *Afro-Harping* warmth giving way to a massive wave of dub basslines and sun-baked cumbia. Between 144 first-time artists, vintage boleros from Los Panchos and Tito Rodriguez, and a pair of Vince Guaraldi flips, this 24-hour run never sat still.
+Sabrina Carpenter anchored the turntable all week, but the real story was how wildly the needle swung between eras. You bounced from Y2K radio staples and *Man’s Best Friend* earworms straight into Justice’s live distortion, late-night techno likes, and classic Nashville picking.
 
 ## On the Turntable
-- **Heavy Rotation:** Dorothy Ashby (20) · High Tone (18) · Omni Gardens (16) · Quantic (10) · Daft Punk (8) · Flowering Inferno (8)
-- **First-Time Spins:** High Tone · Kosta G · Zach Tenorio · Los Panchos · Gabor Szabo · Makaya McCraven
-- **Fresh Likes:** **[Linus And Lucy](https://music.youtube.com/watch?v=aSr9mBCDsfk)** — Bela Fleck & The Flecktones · **[Hang Up Your Hang Ups](https://music.youtube.com/watch?v=d7kRlufrZJo)** — Herbie Hancock · **[Linus and Lucy](https://music.youtube.com/watch?v=L6eMiqt9Yy8)** — Kosta G, Zach Tenorio · **[Mother Dubber](https://music.youtube.com/watch?v=qnZN6k_w_YA)** — High Tone
+- **Heavy Rotation:** Sabrina Carpenter (17) · Justice (11) · Justin Timberlake (7) · Aurelia Anne Cohen (6) · Aaron Carter (2) · WITCH (2).
+- **First-Time Spins:** Mall Grab, Hawksmoor, Justin Timberlake, JAŸ-Z, Good Charlotte.
+- **Fresh Likes:** **[Plastic Bed](https://music.youtube.com/watch?v=BkiPw5GbCYI)** — Eric Borgo, Oxia.
 
-> **🔗 Lineage & Personnel:** Will Holland’s twin entries in heavy rotation tell the story: his Quantic catalog and his reggae-cumbia side project Flowering Inferno both bridge classic Jamaican dub with Latin percussion. Meanwhile, Ashby’s Cadet-era harp jazz sits right alongside fellow late-’60s boundary-pushers Gabor Szabo and Yusef Lateef, whose *Eastern Sounds* landed as a same-day Radar spin.
+> **⚡ Double-Take / Hard Left Turn:** Only a true crate-digger pivots from seven repeat Sabrina Carpenter tracks and a Y2K Justin Timberlake/Aaron Carter throwback straight into Zambian Zamrock pioneers WITCH and Dillard/Hartford/Dillard bluegrass. That whiplash—paired with Nelly Furtado and Dolly Parton—kept the whole 4h 53m session unpredictable.
 
-> **⚡ Double-Take:** Holiday jazz-piano nostalgia got a sharp left turn when Vince Guaraldi’s “Linus and Lucy” collided twice on the turntable—first via Bela Fleck & The Flecktones’ banjo-charged *Jingle All The Way* arrangement, then through Kosta G and Zach Tenorio’s analog-synth reimagining on *Synth Guaraldi*. Both earned fresh likes alongside Herbie Hancock’s 1975 *Man-Child* funk workout.
+> **🏅 Milestones & Obsessions:** Justice’s 2008 live juggernaut *A Cross The Universe* crossed 125 plays on Dec 23 alongside a Daft Punk *Alive 2007* binge, while Aurelia Anne Cohen and George FitzGerald both hit the 1-hour mark. Behind the scenes, Dorothy Ashby’s jazz harp surged 4.4x amid heavy Dub and Hard Bop phases.
 
-> **🏅 Milestones & Obsessions:** On December 15, the library crossed 70,000 total plays and 4,900 artists, while Daft Punk passed 15 hours and Phish cleared 475 tracks. That surge was powered by a 10.3x lift in Cumbia (led by LA LOM) and a 9.6x Dub spike around High Tone’s *Bass Température*, plus three Clean Sweeps on Daily Radar.
+> **🌱 First-Timer Spotlight:** Beyond the 2000s pop-rap detours, Australian house-techno producer Mall Grab and UK kosmische synth act Hawksmoor snuck into the stack. Hawksmoor’s analogue motorik pulse—think *Harmonia* meets library-record hauntology—bridges the gap between Justice’s crunch and your new *Plastic Bed* techno like.
 
 ## Radar Picks
-- **[Chant To Mother Earth](https://music.youtube.com/watch?v=5Y13D3zCHOQ)** — Blo — *1970s Nigerian Afro-rock fuzz meets heavy, churning funk percussion on this Lagos cult classic. It bridges the gap between your Quantic global-groove pulls and High Tone’s low-end rumble.*
-- **[FEET](https://music.youtube.com/watch?v=1O58bqXvAsE)** — Hiroshi Yoshimura — *Weightless Japanese *kankyo ongaku* built from soft electric-piano ripples and airy synth pads. Think of it as the Tokyo ancestor to your Omni Gardens *Moss King* binge.*
-- **[Zion Gate Dub](https://music.youtube.com/watch?v=DTWuba_01LE)** — King Tubby — *Spring-reverb splashes and razor-sharp drum dropouts straight from 1970s Waterhouse, Kingston. Without Tubby’s mixing-board alchemy, neither Flowering Inferno nor High Tone exists.*
-- **[Manhã de Carnaval](https://music.youtube.com/watch?v=FNK-OaWhwGU)** — Luiz Bonfa — *The 1959 bossa nova standard from *Black Orpheus*, carried by unhurried nylon-string guitar. It pairs effortlessly with your Los Panchos boleros and Dorothy Ashby’s jazz-bossa harp.*
+- **[Positif](https://music.youtube.com/watch?v=zD8vk70Uj8c)** — Mr Oizo — *Quentin Dupieux’s 2008 Ed Banger staple chops dirty, rubbery basslines into a stuttering electro-house stomp. It sits right next to Justice’s distorted French-touch crunch on your turntable.*
+- **[Give It To Me (feat. Justin Timberlake & Nelly Furtado)](https://music.youtube.com/watch?v=KCXEuV7qbhA)** — Timbaland — *This 2007 *Shock Value* chart-topper rides Timbaland’s crisp, syncopated synth-bounces and icy percussion. Given your Justin Timberlake and Nelly Furtado spins, it’s the missing studio link.*
+- **[Ancestral Machines](https://music.youtube.com/watch?v=KTvF-JVatX4)** — The Sorcerers — *Leeds’ ATA Records outfit brews hypnotic Ethio-jazz with dusty tape echo, deep basslines, and haunting marimba. It locks right into your recent Dorothy Ashby and Dub crate-digging.*
+- **[T69 collapse](https://music.youtube.com/watch?v=SqayDnQ2wmw)** — Aphex Twin — *Richard D. James’s 2018 *Collapse EP* centerpiece fractures breakbeats and acid squelches into dazzling, hyper-detailed electronica. It’s a sharp, cerebral chaser for your Eric Borgo & Oxia like.*
 
 ## Deep Cuts & Long Spins
-- **Liked & Forgotten:** **[MacArthur Park Suite: MacArthur Park/One Of A Kind/Heavens Knows/MacArthur Park Reprise](https://music.youtube.com/watch?v=jnPxZh0lxAQ)** — Donna Summer — *Liked back on September 19 and unplayed since, this 1978 Giorgio Moroder-produced disco epic turns orchestral drama into pure pulse. Cue it up right after Daft Punk to hear where their retro-futurist DNA comes from.*
-- **Full Album:** **[Jaguar Sound](https://music.youtube.com/browse/MPREb_6Er8Cow0EUW)** — Adrian Quesada — *Black Pumas’ co-founder trades vocals for dusty, cinematic instrumental funk, analog synths, and border-town psych. A front-to-back natural for a week dominated by LA LOM and Quantic.*
-- **Long Spin:** **[Saint of Circumstance (Live in Nassau Coliseum, May 6, 1981)](https://music.youtube.com/watch?v=GKXAqAdHzXA)** — Grateful Dead — *A crisp spring ’81 East Coast arena tape where Jerry Garcia and Brent Mydland lock into elastic, high-gear interplay. Ideal late-night counterweight to your Phish milestone and live-track run.*
+- **Liked & Forgotten:** **[Mississippi Half-Step Uptown Toodeloo > (Live at Merriweather Post Pavilion, Columbia, MD, 6/30/1985)](https://music.youtube.com/watch?v=yCtpXRHwwXo)** — Grateful Dead — *Liked back on Sept 24 and untouched since Oct 15, this 1985 summer-tour opener builds from Garcia’s tender storytelling into a soaring, sun-drenched jam. Queue it up to balance out all that 4/4 French electro.*
+- **Full Album:** **[Funky Stuff](https://music.youtube.com/browse/MPREb_Sxz8rgERtJ8)** — Jiro Inagaki and His Soul Media — *Recorded in Tokyo in 1975 for Nippon Columbia, this jazz-funk powerhouse packs razor-sharp horn charts and muscular Hammond grooves. It’s an essential front-to-back spin for your Hard Bop and Dorothy Ashby mood.*
+- **Long Spin:** **[Ichiko Aoba - Sogetsu Hall BGM](https://music.youtube.com/watch?v=uMbmdP-HI8I)** — ICHIKO AOBA — *Captured in Tokyo’s iconic Sogetsu Hall, Aoba’s delicate classical guitar and whispered folk melodies float like warm morning mist. Put this on when you’re ready to trade heavy club beats for quiet, restorative space.*
