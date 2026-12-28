@@ -417,7 +417,7 @@ xychart-beta horizontal
 | Jam Band | 187 | 9.0% | 28.5h | 10 | Grateful Dead, Phish, Railroad Earth |
 | Folk & Bluegrass | 187 | 9.0% | 10.7h | 65 | David Grisman, The Country Gentlemen, The Fox Hunt |
 | Country & Americana | 181 | 8.7% | 10.1h | 53 | John R. Miller, Dolly Parton, Sturgill Simpson |
-| Ambient | 124 | 6.0% | 12.3h | 18 | Omni Gardens, Green-House, Bvdub |
+| Ambient | 124 | 6.0% | 12.3h | 18 | Omni Gardens, Green-House, zakè |
 | World & Latin | 113 | 5.4% | 6.6h | 16 | LA LOM, Hermanos Gutiérrez, Mulatu Astatke |
 | Soul & R&B | 106 | 5.1% | 6.4h | 23 | Surprise Chef, Skinshape, RAYE |
 | Pop | 84 | 4.0% | 5.3h | 21 | Elton John, Sabrina Carpenter, Justin Timberlake |
@@ -458,7 +458,7 @@ xychart-beta horizontal
 | Jazz-Funk | 76 | 3.7% | 5.9h | 16 | Surprise Chef, Octave Cat, The New Mastersounds |
 | Cumbia | 75 | 3.6% | 4.5h | 5 | LA LOM, Quantic, Flowering Inferno |
 | Modern Classical | 67 | 3.2% | 9.3h | 6 | Flore Laurentienne, zakè, Aurelia Anne Cohen |
-| Drone | 66 | 3.2% | 8.0h | 7 | Omni Gardens, Bvdub, zakè |
+| Drone | 66 | 3.2% | 8.0h | 7 | Omni Gardens, zakè, Bvdub |
 | Funk Rock | 61 | 2.9% | 12.5h | 5 | Phish, The Motet, Redbone |
 | Nu-Disco | 60 | 2.9% | 4.2h | 5 | Daft Punk, The Avalanches, Almunia |
 | Krautrock | 58 | 2.8% | 4.2h | 3 | Ivan the Tolerable, L'Eclair, Mecánica Clásica |
