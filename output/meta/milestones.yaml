@@ -2,8 +2,8 @@ meta:
   first_history_date: '2024-01-13'
   last_history_date: '2026-12-28'
   schema_version: 1
-  total_unlocked: 6716
-  updated_at: '2026-12-28T19:19:46.628009+00:00'
+  total_unlocked: 6718
+  updated_at: '2026-12-28T22:19:35.396039+00:00'
 records:
   longest_streak_days: 153
   longest_streak_end: '2026-09-22'
@@ -21274,6 +21274,12 @@ unlocked:
     date: '2026-11-29'
     entity: ProleteR
     threshold: 25
+  artist:proleter:tracks:25:
+    backfilled: false
+    category: artist_tracks
+    date: '2026-12-28'
+    entity: ProleteR
+    threshold: 25
   artist:punch brothers:hours:1:
     backfilled: true
     category: artist_hours
@@ -29818,6 +29824,12 @@ unlocked:
     date: '2026-12-20'
     entity: Discover Shelves
     threshold: 180
+  discovery:shelf_discoveries:185:
+    backfilled: false
+    category: shelf_discoveries
+    date: '2026-12-28'
+    entity: Discover Shelves
+    threshold: 185
   discovery:shelf_discoveries:20:
     backfilled: false
     category: shelf_discoveries
