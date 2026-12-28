@@ -2,7 +2,7 @@
 
 [<- README](README.md)
 
-`Updated: 2026-12-27` | `Plays: 70,275` | `Hours: 7,055.4h` | `Artists: 4,976` | `Liked: 364.5h` | `Unlocked: 6,716`
+`Updated: 2026-12-28` | `Plays: 70,275` | `Hours: 7,055.4h` | `Artists: 4,976` | `Liked: 364.7h` | `Unlocked: 6,716`
 
 ---
 
@@ -118,7 +118,7 @@
 | Total Plays | 70,275 | Since 2024-01 |
 | Total Hours | 7,055.4h | Since 2024-01 |
 | Unique Artists | 4,976 | Since 2024-01 |
-| Liked Songs | 364.5h | Since 2024-01 |
+| Liked Songs | 364.7h | Since 2024-01 |
 | Longest Streak | 153 days | Ended 2026-09-22 |
 | Peak Day | 502 plays | 2024-08-20 |
 | Peak Week | 2,219 plays | 2026-W27 |
