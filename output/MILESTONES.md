@@ -2,7 +2,7 @@
 
 [<- README](README.md)
 
-`Updated: 2026-12-29` | `Plays: 70,289` | `Hours: 7,056.1h` | `Artists: 4,976` | `Liked: 364.7h` | `Unlocked: 6,718`
+`Updated: 2026-12-29` | `Plays: 70,293` | `Hours: 7,057.2h` | `Artists: 4,976` | `Liked: 364.7h` | `Unlocked: 6,719`
 
 ---
 
@@ -12,17 +12,17 @@
 | Artist | Type | 14d Plays | Tracks | Context |
 |---|---|---:|---:|---|
 | Dorothy Ashby | `SURGE` | 20 | 20 | 4.4x vs 90d |
-| High Tone | `BREAKOUT` | 18 | 18 | First 30d |
 | Sabrina Carpenter | `SURGE` | 18 | 11 | 6.8x vs 90d |
-| Omni Gardens | `SURGE` | 16 | 16 | 2.7x vs 90d |
-| Quantic | `COMEBACK` | 10 | 10 | 95d gap |
-| Flowering Inferno | `SURGE` | 8 | 8 | 4.5x vs 90d |
+| Kosta G | `BREAKOUT` | 8 | 8 | First 30d |
+| Zach Tenorio | `BREAKOUT` | 8 | 8 | First 30d |
+| Justin Timberlake | `BREAKOUT` | 7 | 7 | First 30d |
+| The Bongo Hop | `BREAKOUT` | 5 | 5 | First 30d |
 
 ### Album Binges & Taste Phases
 - `ALBUM` **Man’s Best Friend** — Sabrina Carpenter (16 plays, 9 tracks / 7d)
 - `ALBUM` **A Cross The Universe** — Justice (11 plays, 11 tracks / 7d)
 - `ALBUM` **FutureSex / LoveSounds** — Justin Timberlake (7 plays, 7 tracks / 7d)
-- `PHASE` **Reggae & Dub** (12.3x baseline, 26 plays) · **Dance-Pop** (10.4x baseline, 28 plays) · **Dub** (8.3x baseline, 28 plays) · **Hard Bop** (7.8x baseline, 22 plays)
+- `PHASE` **Dance-Pop** (16.0x baseline, 28 plays) · **Hard Bop** (10.9x baseline, 21 plays) · **Pop** (5.4x baseline, 30 plays) · **Soul Jazz** (3.7x baseline, 22 plays)
 
 ---
 
@@ -62,13 +62,13 @@
 
 | Target | Tag | Progress | Remaining |
 |---|---|---|---:|
+| **Brewer & Shipley** — 5h | `HOT` | `[#########-] 5.0/5h` | 3m |
 | **Surprise Chef** — 10h | `HOT` | `[#########-] 10.0/10h` | 1m |
-| **Ween** — 40h | `HOT` | `[#########-] 39.5/40h` | 32m |
 | **Jerry Reed** — 25 tracks | `HOT` | `[#########-] 22/25` | 3 tracks |
-| **Bonobo** — 75 tracks | `HOT` | `[########--] 71/75` | 4 tracks |
 | **Daily Radar** — 30 plays | `HOT` | `[########--] 29/30` | 1 play |
+| **Bonobo** — 75 tracks | `HOT` | `[########--] 71/75` | 4 tracks |
 | **9 to 5 — Dolly Parton** — 20 plays | `HOT` | `[#########-] 19/20` | 1 play |
-| **Word 4 Word — Kingzeek** — 10 plays | `DUSTY` | `[########--] 8/10` | 2 plays (168d idle) |
+| **Word 4 Word — Kingzeek** — 10 plays | `DUSTY` | `[########--] 8/10` | 2 plays (169d idle) |
 | **Boogie T** — 1h | `SMALL` | `[#########-] 59m/1h` | 1m |
 | **Take 5 — Gypsy Jazz Caravan** — 10 plays | `TRACK` | `[########--] 8/10` | 2 plays |
 
@@ -78,6 +78,7 @@
 
 | Date | Type | Milestone |
 |---|---|---|
+| 2026-12-29 | `TRACK` | **Urmel — okuma** — 20 plays |
 | 2026-12-28 | `DISCOVERY` | **Discover Shelves** — 185 hits |
 | 2026-12-28 | `DEPTH` | **ProleteR** — 25 unique tracks |
 | 2026-12-25 | `ARTIST` | **George FitzGerald** — 1 hour |
@@ -107,7 +108,6 @@
 | 2026-12-15 | `ARTIST` | **David Allan Coe** — 25 plays |
 | 2026-12-15 | `TRACK` | **Mountain Dew — The Stanley Brothers** — 20 plays |
 | 2026-12-15 | `RADAR` | **Daily Radar** — 20 picks spun |
-| 2026-12-15 | `TRACK` | **Freight Train Boogie — Doc & Merle Watson** — 10 plays |
 
 ---
 
@@ -115,8 +115,8 @@
 
 | Metric | Value | Date / Period |
 |---|---:|---|
-| Total Plays | 70,289 | Since 2024-01 |
-| Total Hours | 7,056.1h | Since 2024-01 |
+| Total Plays | 70,293 | Since 2024-01 |
+| Total Hours | 7,057.2h | Since 2024-01 |
 | Unique Artists | 4,976 | Since 2024-01 |
 | Liked Songs | 364.7h | Since 2024-01 |
 | Longest Streak | 153 days | Ended 2026-09-22 |
