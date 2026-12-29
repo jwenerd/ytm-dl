@@ -1,28 +1,29 @@
-# Daily Listening Log: 2026-12-26
+# Daily Listening Log: 2026-12-28
 *Recorded via ytm-dl | Crate-Digger Daily*
 
 **[▶ Play Rolling Daily Radar Playlist](https://music.youtube.com/playlist?list=PLd8VL-RVFUnw)**
 
-- **Stats**: 40 plays · 2h 29m · 25 artists · 6 new artists
+- **Stats**: 14 plays · 44m · 19 artists · 0 new artists
 
-**The Spin:** Sabrina Carpenter and a Y2K pop binge collide with outlaw country, bluegrass, and Grateful Dead grooves.
+**The Spin:** A 44-minute crate-digging sprint connecting New Orleans street-corner funk, country-folk harmonies, Melbourne cinematic soul, and UK downtempo.
 
-Sabrina Carpenter anchored a quarter of today's turntable time, but the session quickly detoured into a full-blown mid-2000s TRL flashback. Between those glossy pop hooks, you threaded in dusty Americana, '70s AM-radio gold, and left-field alt-rock—keeping the needle moving across decades without losing the groove.
+Fourteen tracks, zero repeats, nineteen artists—today's session refused to sit in one bin. You jumped from Billy Strings' flatpicking and *Trio* harmonies straight into Crescent City funk, Melbourne soul, and Ween.
 
 ## On the Turntable
-- **Heavy Rotation:** Sabrina Carpenter (10) · Justin Timberlake (7) · Aaron Carter (2) · Willie Nelson (1) · Dolly Parton (1) · Grateful Dead (1)
-- **First-Time Spins:** Justin Timberlake · Aaron Carter · Good Charlotte · The Black Eyed Peas · JAY-Z
+- **Heavy Rotation:** Billy Strings (1) · Dr. John (1) · ProleteR (1) · Grateful Dead (1) · Surprise Chef (1) · Ween (1)
 
-> **🔗 Lineage & Personnel:** Justin Timberlake and Nelly Furtado's "Promiscuous (feat. Timbaland)" share that unmistakable mid-2000s Virginia studio bounce courtesy of producer Timbaland. Meanwhile, John Hartford pulls double duty—appearing solo and with Dillard/Hartford/Dillard—bridging '70s progressive bluegrass straight to modern flatpicker Billy Strings.
+> **🔗 Lineage & Personnel:** New Orleans runs deep here, linking Blind Snooks Eaglin's street-corner blues "Alberta" to Dr. John's 1973 Allen Toussaint-produced "Right Place Wrong Time" (backed by The Meters). Across the pond, Surprise Chef and The Sorcerers (with flautist Chip Wickham) keep that dusty analog-soul torch lit.
 
-> **⚡ Double-Take / Hard Left Turn:** Few playlists pivot seamlessly from Aaron Carter and Good Charlotte to Willie Nelson's "Me and Paul" and Ween's "It's Gonna Be (Alright)." Pairing glossy Y2K pop with Dolly Parton's "9 to 5" and ABBA's "Dancing Queen" makes for glorious crate-digger whiplash.
+> **🎯 Radar Hit / Discovery:** Four `discover_mix` picks hit the platter today: Dolly, Emmylou & Linda's 1986 "Wildflowers" alternate take, Surprise Chef's "Suburban Breeze," Chet Atkins & Jerry Reed's "All I Ever Need Is You," and Eaglin's "Alberta"—pushing Discover Shelves to 185 hits (19.7% rate).
+
+> **🏅 Milestones & Obsessions:** French beatmaker ProleteR crossed 25 logged tracks with the swing-hop bounce of "Kermesse," alongside your 185th Discover Shelves hit. No repeat loops today—just a pure one-and-done sampler across fourteen distinct albums.
 
 ## Today's Radar
-- **[Soul Bossa Nova](https://music.youtube.com/watch?v=y-ndMMYhmi0)** — Quincy Jones — *1962 Mercury brass-and-flute big-band bossa nova swinging with cheeky, cinematic flair. Matches the bright, hook-first punch of ABBA and Hall & Oates in today's stack.*
-- **[Windowlicker](https://music.youtube.com/watch?v=go6-MliYCAs)** — Aphex Twin — *1999 Warp Records IDM warped with rubbery bass, choral swells, and razor-sharp breakbeats. A left-field electronic foil to Timbaland's slick 2000s studio bounce.*
-- **[Dirty Work](https://music.youtube.com/watch?v=NYGfrJ0G8pQ)** — Steely Dan — *1972 Can't Buy a Thrill soft-rock perfection riding David Palmer's yearning vocal and slick Fender Rhodes. Slides right beside Hall & Oates' "Rich Girl."*
+- **[Texas Sun](https://music.youtube.com/watch?v=VFXR6pUMjUU)** — Khruangbin, Leon Bridges — *Reverb-drenched Houston psych-soul where Mark Speer's guitar tangos with Bridges' honeyed croon. Bridges Dr. John's swampy pocket and Surprise Chef's haze.*
+- **[PIMP](https://music.youtube.com/watch?v=zmauoumuQ4U)** — Bacao Rhythm & Steel Band — *Hamburg funkateers flip 50 Cent into a horn-stung steelpan instrumental. Shares the exact crate-dug funk DNA of Surprise Chef and The Sorcerers.*
+- **[What a Fool Believes](https://music.youtube.com/watch?v=o1BqHjNafRk)** — The Doobie Brothers — *Michael McDonald's 1978 yacht-rock classic rides a buoyant clavinet bounce and effortless harmonies. A sleek studio-pop foil to Grateful Dead and Ween.*
 
 ## Deep Cuts & Long Spins
-- **Liked & Forgotten:** **[Mississippi Half-Step Uptown Toodeloo > (Live at Merriweather Post Pavilion, Columbia, MD, 6/30/1985)](https://music.youtube.com/watch?v=yCtpXRHwwXo)** — Grateful Dead — *Liked on 2026-09-24 and untouched since 2026-10-15, this '85 Maryland scorcher rides Jerry's soaring Rio Grande jam. Since "Loose Lucy" already spun today, let this live gem stretch out next.*
-- **Full Album:** **[Green](https://music.youtube.com/browse/MPREb_knvGMa1lQbP)** — Robohands — *London multi-instrumentalist Andy Baxter's warm blend of modal jazz, dub basslines, and dusty Rhodes grooves. Its unhurried flow rewards a front-to-back listen after today's genre-hopping.*
-- **Long Spin:** **[天国のような感じ](https://music.youtube.com/watch?v=aTIAZrYwfRs)** — desert sand feels warm at night — *Lush, slowed-down slushwave ambience built from stretched synth pads and distant echoes. Ideal for zoning out once the Y2K nostalgia settles down.*
+- **Liked & Forgotten:** **[I.E - Future 4000](https://music.youtube.com/watch?v=_fVuX9Zi4-w)** — JAYMO — *Liked on 2026-09-20 and unplayed since. Its forward-leaning electronic pulse picks up right where Bonobo's "Eyesdown" left off.*
+- **Full Album:** **[Funky Stuff](https://music.youtube.com/browse/MPREb_Sxz8rgERtJ8)** — Jiro Inagaki and His Soul Media — *1975 Japanese jazz-funk packed with razor-sharp horns and deep grooves. Essential front-to-back listening after Surprise Chef and The Sorcerers.*
+- **Long Spin:** **[Soft Synth Music | A Playlist For Calm Vibes and Relaxation](https://music.youtube.com/watch?v=oRviscvQvIU)** — Tom Fox Music — *An extended drift of warm, weightless synth pads for late-night decompression after today's brisk 14-artist sprint.*

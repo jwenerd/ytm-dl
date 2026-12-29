@@ -2,12 +2,12 @@ title: Feel Good Supermix
 mood_chip: Feel good
 playlist_id: RDTMAK5uy_nuKPeaybq-IRcrMnaR-5TIfvKxB7fVJu0
 description: ''
-featured_artists: "Jerry Reed, Les Paul, Luiz Bonf\xE1, Andy Platt"
+featured_artists: Jerry Reed, Les Paul, Elton John, Bob Marley
 author: YouTube Music
 year: '2026'
-total_unique_tracks: 5321
-new_tracks_latest_run: 17
+total_unique_tracks: 5326
+new_tracks_latest_run: 5
 latest_batch_size: 500
 first_captured: '2026-11-29T08:35:13Z'
-last_updated: '2026-12-28T07:19:39Z'
-run_id: gh-7412
+last_updated: '2026-12-29T07:19:36Z'
+run_id: gh-7421

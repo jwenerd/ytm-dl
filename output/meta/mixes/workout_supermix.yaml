@@ -3,12 +3,12 @@ mood_chip: Workout
 playlist_id: RDTMAK5uy_lYASLyO2RK1XMAg1Och0EWW1biH_JFTNk
 description: Push yourself with this mix of upbeat songs that span all your tastes.
   Always updating.
-featured_artists: Marlo Rex, HAYLA, Mathame, Justice
+featured_artists: Boys Noize, Daft Punk, Justice, Dirty Vegas
 author: YouTube Music
 year: '2026'
-total_unique_tracks: 5226
-new_tracks_latest_run: 53
-latest_batch_size: 492
+total_unique_tracks: 5259
+new_tracks_latest_run: 33
+latest_batch_size: 489
 first_captured: '2026-11-29T08:35:13Z'
-last_updated: '2026-12-28T07:19:39Z'
-run_id: gh-7412
+last_updated: '2026-12-29T07:19:36Z'
+run_id: gh-7421
