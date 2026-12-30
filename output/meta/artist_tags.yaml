@@ -24321,6 +24321,22 @@ artists:
     - Bluegrass
     - Progressive Bluegrass
     tagged_at: '2026-11-26'
+  the traveling wilburys:
+    country: US
+    era: 1980s
+    is_uploader: false
+    moods:
+    - laid-back
+    - melodic
+    - playful
+    name: The Traveling Wilburys
+    primary_genre: Rock
+    source: gemini
+    subgenres:
+    - Roots Rock
+    - Folk Rock
+    - Classic Rock
+    tagged_at: '2026-12-30'
   the trumpeteers:
     country: US
     era: 1940s
@@ -26803,5 +26819,5 @@ artists:
     tagged_at: '2026-12-11'
 meta:
   schema_version: 1
-  total_tagged: 1704
-  updated_at: '2026-12-27T07:19:57.864847+00:00'
+  total_tagged: 1705
+  updated_at: '2026-12-30T07:19:56.596625+00:00'
