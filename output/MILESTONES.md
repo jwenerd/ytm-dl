@@ -2,7 +2,7 @@
 
 [<- README](README.md)
 
-`Updated: 2026-12-29` | `Plays: 70,307` | `Hours: 7,058.1h` | `Artists: 4,983` | `Liked: 364.7h` | `Unlocked: 6,719`
+`Updated: 2026-12-29` | `Plays: 70,308` | `Hours: 7,058.1h` | `Artists: 4,983` | `Liked: 364.7h` | `Unlocked: 6,719`
 
 ---
 
@@ -22,7 +22,7 @@
 - `ALBUM` **Man’s Best Friend** — Sabrina Carpenter (16 plays, 9 tracks / 7d)
 - `ALBUM` **A Cross The Universe** — Justice (11 plays, 11 tracks / 7d)
 - `ALBUM` **FutureSex / LoveSounds** — Justin Timberlake (7 plays, 7 tracks / 7d)
-- `PHASE` **Dance-Pop** (15.3x baseline, 28 plays) · **Hard Bop** (10.4x baseline, 21 plays) · **Pop** (5.2x baseline, 30 plays) · **Soul Jazz** (3.5x baseline, 22 plays)
+- `PHASE` **Dance-Pop** (15.2x baseline, 28 plays) · **Hard Bop** (10.3x baseline, 21 plays) · **Pop** (5.2x baseline, 30 plays) · **Soul Jazz** (3.5x baseline, 22 plays)
 
 ---
 
@@ -115,7 +115,7 @@
 
 | Metric | Value | Date / Period |
 |---|---:|---|
-| Total Plays | 70,307 | Since 2024-01 |
+| Total Plays | 70,308 | Since 2024-01 |
 | Total Hours | 7,058.1h | Since 2024-01 |
 | Unique Artists | 4,983 | Since 2024-01 |
 | Liked Songs | 364.7h | Since 2024-01 |
