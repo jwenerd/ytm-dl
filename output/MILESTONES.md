@@ -2,7 +2,7 @@
 
 [<- README](README.md)
 
-`Updated: 2026-12-29` | `Plays: 70,294` | `Hours: 7,057.3h` | `Artists: 4,977` | `Liked: 364.7h` | `Unlocked: 6,719`
+`Updated: 2026-12-29` | `Plays: 70,307` | `Hours: 7,058.1h` | `Artists: 4,983` | `Liked: 364.7h` | `Unlocked: 6,719`
 
 ---
 
@@ -22,13 +22,13 @@
 - `ALBUM` **Man’s Best Friend** — Sabrina Carpenter (16 plays, 9 tracks / 7d)
 - `ALBUM` **A Cross The Universe** — Justice (11 plays, 11 tracks / 7d)
 - `ALBUM` **FutureSex / LoveSounds** — Justin Timberlake (7 plays, 7 tracks / 7d)
-- `PHASE` **Dance-Pop** (16.0x baseline, 28 plays) · **Hard Bop** (10.9x baseline, 21 plays) · **Pop** (5.4x baseline, 30 plays) · **Soul Jazz** (3.7x baseline, 22 plays)
+- `PHASE` **Dance-Pop** (15.3x baseline, 28 plays) · **Hard Bop** (10.4x baseline, 21 plays) · **Pop** (5.2x baseline, 30 plays) · **Soul Jazz** (3.5x baseline, 22 plays)
 
 ---
 
 ## Discovery & Radar Scoreboard
 
-`Tracking Since: 2026-11-29` | `Radar Hits: 29` | `Radar Likes: 0` | `Shelf Hits: 185` | `Hit Rate: 19.0%`
+`Tracking Since: 2026-11-29` | `Radar Hits: 29` | `Radar Likes: 0` | `Shelf Hits: 187` | `Hit Rate: 19.0%`
 
 ### Discovery Badges
 | Badge | Count | Latest | Trigger |
@@ -40,6 +40,8 @@
 ### Recent Recommendation Hits
 | Date | Source | Track | Notes |
 |---|---|---|---|
+| 2026-12-29 | `discover_mix` | [Lonesome L.A. Cowboy](https://music.youtube.com/watch?v=fuQIuUVZr-8) — New Riders Of The Purple Sage | - |
+| 2026-12-29 | `discover_mix` | [It's Alright](https://music.youtube.com/watch?v=3aHMndcxhtA) — The Mystery Lights | - |
 | 2026-12-28 | `discover_mix` | [Wildflowers (Alternate Take) (1986)](https://music.youtube.com/watch?v=N-57pfs7m-Q) — Dolly Parton, Emmylou Harris, Linda Ronstadt | - |
 | 2026-12-28 | `discover_mix` | [Suburban Breeze](https://music.youtube.com/watch?v=5_qXsoAWJn4) — Surprise Chef | - |
 | 2026-12-28 | `discover_mix` | [All I Ever Need Is You](https://music.youtube.com/watch?v=6us9R7nebmI) — Chet Atkins, Jerry Reed | - |
@@ -53,8 +55,6 @@
 | 2026-12-19 | `discover_mix` | [Boogie Man](https://music.youtube.com/watch?v=saKg6FjIIwc) — Speedy West & Jimmy Bryant | - |
 | 2026-12-18 | `discover_mix` | [ティアーズ・オブ・ザ・スター - Tears Of The Star](https://music.youtube.com/watch?v=AT6YDPWaty4) — CASIOPEA | - |
 | 2026-12-18 | `discover_mix` | [Zé e Paraná](https://music.youtube.com/watch?v=r77ldAYQOv8) — Azymuth | - |
-| 2026-12-18 | `DAILY RADAR` | [To-Day's Sound](https://music.youtube.com/browse/MPREb_P8L3fkUouu8) — Piero Umiliani | - |
-| 2026-12-18 | `discover_mix` | [Three King Fishers](https://music.youtube.com/watch?v=YcYWExosW_c) — Gabor Szabo | - |
 
 ---
 
@@ -63,11 +63,11 @@
 | Target | Tag | Progress | Remaining |
 |---|---|---|---:|
 | **Brewer & Shipley** — 5h | `HOT` | `[#########-] 5.0/5h` | 3m |
-| **Surprise Chef** — 10h | `HOT` | `[#########-] 10.0/10h` | 1m |
+| **The Kinks** — 10h | `HOT` | `[#########-] 9.7/10h` | 20m |
+| **Funkadelic** — 25 plays | `HOT` | `[#########-] 23/25` | 2 plays |
+| **Piss up a Rope — Ween** — 20 plays | `HOT` | `[#########-] 19/20` | 1 play |
 | **Jerry Reed** — 25 tracks | `HOT` | `[#########-] 22/25` | 3 tracks |
 | **Daily Radar** — 30 plays | `HOT` | `[########--] 29/30` | 1 play |
-| **Bonobo** — 75 tracks | `HOT` | `[########--] 71/75` | 4 tracks |
-| **9 to 5 — Dolly Parton** — 20 plays | `HOT` | `[#########-] 19/20` | 1 play |
 | **Word 4 Word — Kingzeek** — 10 plays | `DUSTY` | `[########--] 8/10` | 2 plays (169d idle) |
 | **Boogie T** — 1h | `SMALL` | `[#########-] 59m/1h` | 1m |
 | **Take 5 — Gypsy Jazz Caravan** — 10 plays | `TRACK` | `[########--] 8/10` | 2 plays |
@@ -115,9 +115,9 @@
 
 | Metric | Value | Date / Period |
 |---|---:|---|
-| Total Plays | 70,294 | Since 2024-01 |
-| Total Hours | 7,057.3h | Since 2024-01 |
-| Unique Artists | 4,977 | Since 2024-01 |
+| Total Plays | 70,307 | Since 2024-01 |
+| Total Hours | 7,058.1h | Since 2024-01 |
+| Unique Artists | 4,983 | Since 2024-01 |
 | Liked Songs | 364.7h | Since 2024-01 |
 | Longest Streak | 153 days | Ended 2026-09-22 |
 | Peak Day | 502 plays | 2024-08-20 |
