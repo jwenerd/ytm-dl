@@ -2,7 +2,7 @@
 
 [<- README](README.md)
 
-`Updated: 2026-12-30` | `Plays: 70,320` | `Hours: 7,059.1h` | `Artists: 4,989` | `Liked: 364.7h` | `Unlocked: 6,721`
+`Updated: 2026-12-30` | `Plays: 70,331` | `Hours: 7,059.6h` | `Artists: 5,000` | `Liked: 364.7h` | `Unlocked: 6,722`
 
 ---
 
@@ -19,7 +19,7 @@
 ### Album Binges & Taste Phases
 - `ALBUM` **Man’s Best Friend** — Sabrina Carpenter (9 plays, 9 tracks / 7d)
 - `ALBUM` **FutureSex / LoveSounds** — Justin Timberlake (7 plays, 7 tracks / 7d)
-- `PHASE` **Dance-Pop** (18.1x baseline, 28 plays) · **Pop** (6.1x baseline, 30 plays) · **French House** (4.1x baseline, 19 plays) · **Nu-Disco** (3.1x baseline, 12 plays)
+- `PHASE` **Dance-Pop** (17.3x baseline, 28 plays) · **Pop** (5.9x baseline, 30 plays) · **French House** (3.9x baseline, 19 plays) · **Nu-Disco** (2.9x baseline, 12 plays)
 
 ---
 
@@ -60,11 +60,11 @@
 | Target | Tag | Progress | Remaining |
 |---|---|---|---:|
 | **Brewer & Shipley** — 5h | `HOT` | `[#########-] 5.0/5h` | 3m |
-| **Library** — 5,000 artists | `HOT` | `[#########-] 4,989/5,000` | 11 artists |
 | **The Kinks** — 10h | `HOT` | `[#########-] 9.7/10h` | 20m |
 | **Funkadelic** — 25 plays | `HOT` | `[#########-] 23/25` | 2 plays |
 | **Piss up a Rope — Ween** — 20 plays | `HOT` | `[#########-] 19/20` | 1 play |
 | **Discover Shelves** — 190 hits | `HOT` | `[########--] 189/190` | 1 hit |
+| **Aphex Twin** — 25 tracks | `HOT` | `[########--] 20/25` | 5 tracks |
 | **Word 4 Word — Kingzeek** — 10 plays | `DUSTY` | `[########--] 8/10` | 2 plays (170d idle) |
 | **Boogie T** — 1h | `SMALL` | `[#########-] 59m/1h` | 1m |
 | **Take 5 — Gypsy Jazz Caravan** — 10 plays | `TRACK` | `[########--] 8/10` | 2 plays |
@@ -75,6 +75,7 @@
 
 | Date | Type | Milestone |
 |---|---|---|
+| 2026-12-30 | `CATALOG` | **5,000** unique artists |
 | 2026-12-30 | `RADAR` | **Daily Radar** — 30 picks spun |
 | 2026-12-30 | `ARTIST` | **Lagartijeando** — 25 plays |
 | 2026-12-29 | `TRACK` | **Urmel — okuma** — 20 plays |
@@ -104,7 +105,6 @@
 | 2026-12-15 | `DEPTH` | **Willie Nelson** — 25 unique tracks |
 | 2026-12-15 | `DEPTH` | **Omni Gardens** — 25 unique tracks |
 | 2026-12-15 | `ALBUM` | **Enter The 37th Chamber — El Michels Affair** — 25 plays |
-| 2026-12-15 | `ARTIST` | **David Allan Coe** — 25 plays |
 
 ---
 
@@ -112,9 +112,9 @@
 
 | Metric | Value | Date / Period |
 |---|---:|---|
-| Total Plays | 70,320 | Since 2024-01 |
-| Total Hours | 7,059.1h | Since 2024-01 |
-| Unique Artists | 4,989 | Since 2024-01 |
+| Total Plays | 70,331 | Since 2024-01 |
+| Total Hours | 7,059.6h | Since 2024-01 |
+| Unique Artists | 5,000 | Since 2024-01 |
 | Liked Songs | 364.7h | Since 2024-01 |
 | Longest Streak | 153 days | Ended 2026-09-22 |
 | Peak Day | 502 plays | 2024-08-20 |
