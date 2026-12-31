@@ -2,7 +2,7 @@
 
 [<- README](README.md)
 
-`Updated: 2026-12-31` | `Plays: 70,331` | `Hours: 7,059.6h` | `Artists: 5,000` | `Liked: 364.7h` | `Unlocked: 6,722`
+`Updated: 2026-12-31` | `Plays: 70,338` | `Hours: 7,060.2h` | `Artists: 5,003` | `Liked: 364.7h` | `Unlocked: 6,724`
 
 ---
 
@@ -19,13 +19,13 @@
 ### Album Binges & Taste Phases
 - `ALBUM` **Man’s Best Friend** — Sabrina Carpenter (9 plays, 9 tracks / 7d)
 - `ALBUM` **FutureSex / LoveSounds** — Justin Timberlake (7 plays, 7 tracks / 7d)
-- `PHASE` **Dance-Pop** (17.3x baseline, 28 plays) · **Pop** (5.9x baseline, 30 plays) · **French House** (3.9x baseline, 19 plays) · **Nu-Disco** (2.9x baseline, 12 plays)
+- `PHASE` **Dance-Pop** (19.2x baseline, 28 plays) · **Pop** (6.8x baseline, 30 plays) · **French House** (4.4x baseline, 19 plays) · **Nu-Disco** (3.3x baseline, 12 plays)
 
 ---
 
 ## Discovery & Radar Scoreboard
 
-`Tracking Since: 2026-11-29` | `Radar Hits: 32` | `Radar Likes: 0` | `Shelf Hits: 189` | `Hit Rate: 19.6%`
+`Tracking Since: 2026-11-29` | `Radar Hits: 32` | `Radar Likes: 0` | `Shelf Hits: 190` | `Hit Rate: 19.6%`
 
 ### Discovery Badges
 | Badge | Count | Latest | Trigger |
@@ -37,6 +37,7 @@
 ### Recent Recommendation Hits
 | Date | Source | Track | Notes |
 |---|---|---|---|
+| 2026-12-31 | `discover_mix` | [Batismo](https://music.youtube.com/watch?v=Xmwz_bSxw6w) — Populous, RIVA | - |
 | 2026-12-30 | `DAILY RADAR` | [Soul Bossa Nova](https://music.youtube.com/watch?v=y-ndMMYhmi0) — Quincy Jones | - |
 | 2026-12-30 | `quick_picks` | [Milonga](https://music.youtube.com/watch?v=xDFENgaFBFI) — Ibu Selva | - |
 | 2026-12-30 | `discover_mix` | [La Luna](https://music.youtube.com/watch?v=SCPWguH9rRE) — Sito Reno, Yapo | - |
@@ -51,7 +52,6 @@
 | 2026-12-25 | `discover_mix` | [The World Is Waiting for the Sunrise](https://music.youtube.com/watch?v=1_1z6_rlP2U) — Chet Atkins, Les Paul | - |
 | 2026-12-20 | `discover_mix` | [Verano!](https://music.youtube.com/watch?v=rzrg9UfbuT4) — Ivana June | - |
 | 2026-12-20 | `your_daily_discover` | [Righteously](https://music.youtube.com/watch?v=6Jd-iQW8cQ8) — Anna Ash | - |
-| 2026-12-20 | `discover_mix` | [Let It Win](https://music.youtube.com/watch?v=yv7r_Xxqpto) — Neu Blume | - |
 
 ---
 
@@ -59,13 +59,13 @@
 
 | Target | Tag | Progress | Remaining |
 |---|---|---|---:|
+| **El Búho** — 25 tracks | `HOT` | `[#########-] 24/25` | 1 track |
 | **Brewer & Shipley** — 5h | `HOT` | `[#########-] 5.0/5h` | 3m |
-| **The Kinks** — 10h | `HOT` | `[#########-] 9.7/10h` | 20m |
+| **Surprise Chef** — 10h | `HOT` | `[#########-] 10.0/10h` | 1m |
 | **Funkadelic** — 25 plays | `HOT` | `[#########-] 23/25` | 2 plays |
+| **Lola (2020 Stereo Remaster) — The Kinks** — 20 plays | `HOT` | `[#########-] 19/20` | 1 play |
 | **Piss up a Rope — Ween** — 20 plays | `HOT` | `[#########-] 19/20` | 1 play |
-| **Discover Shelves** — 190 hits | `HOT` | `[########--] 189/190` | 1 hit |
-| **Aphex Twin** — 25 tracks | `HOT` | `[########--] 20/25` | 5 tracks |
-| **Word 4 Word — Kingzeek** — 10 plays | `DUSTY` | `[########--] 8/10` | 2 plays (170d idle) |
+| **Word 4 Word — Kingzeek** — 10 plays | `DUSTY` | `[########--] 8/10` | 2 plays (171d idle) |
 | **Boogie T** — 1h | `SMALL` | `[#########-] 59m/1h` | 1m |
 | **Take 5 — Gypsy Jazz Caravan** — 10 plays | `TRACK` | `[########--] 8/10` | 2 plays |
 
@@ -75,6 +75,8 @@
 
 | Date | Type | Milestone |
 |---|---|---|
+| 2026-12-31 | `DISCOVERY` | **Discover Shelves** — 190 hits |
+| 2026-12-31 | `ARTIST` | **Lagartijeando** — 2 hours |
 | 2026-12-30 | `CATALOG` | **5,000** unique artists |
 | 2026-12-30 | `RADAR` | **Daily Radar** — 30 picks spun |
 | 2026-12-30 | `ARTIST` | **Lagartijeando** — 25 plays |
@@ -103,8 +105,6 @@
 | 2026-12-15 | `CATALOG` | **4,900** unique artists |
 | 2026-12-15 | `DISCOVERY` | **Discover Shelves** — 145 hits |
 | 2026-12-15 | `DEPTH` | **Willie Nelson** — 25 unique tracks |
-| 2026-12-15 | `DEPTH` | **Omni Gardens** — 25 unique tracks |
-| 2026-12-15 | `ALBUM` | **Enter The 37th Chamber — El Michels Affair** — 25 plays |
 
 ---
 
@@ -112,9 +112,9 @@
 
 | Metric | Value | Date / Period |
 |---|---:|---|
-| Total Plays | 70,331 | Since 2024-01 |
-| Total Hours | 7,059.6h | Since 2024-01 |
-| Unique Artists | 5,000 | Since 2024-01 |
+| Total Plays | 70,338 | Since 2024-01 |
+| Total Hours | 7,060.2h | Since 2024-01 |
+| Unique Artists | 5,003 | Since 2024-01 |
 | Liked Songs | 364.7h | Since 2024-01 |
 | Longest Streak | 153 days | Ended 2026-09-22 |
 | Peak Day | 502 plays | 2024-08-20 |
