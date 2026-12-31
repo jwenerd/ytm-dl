@@ -1,30 +1,30 @@
-# Daily Listening Log: 2026-12-29
+# Daily Listening Log: 2026-12-30
 *Recorded via ytm-dl | Crate-Digger Daily*
 
 **[▶ Play Rolling Daily Radar Playlist](https://music.youtube.com/playlist?list=PLd8VL-RVFUnw)**
 
-- **Stats**: 19 plays · 1h 58m · 18 artists · 7 new artists
+- **Stats**: 23 plays · 1h 30m · 23 artists · 17 new artists
 
-**The Spin:** British Invasion hooks, cosmic pedal steel, and scrappy garage-pop collide in a restless, wide-open crate-digging session.
+**The Spin:** French electro-noir and Argentine folktronica collide in a wide-open ninety-minute crate-dig packed with seventeen fresh faces.
 
-Two hours, eighteen artists, and barely a single repeat—today felt like flipping through the used-bin dividers without a shopping list. [The Kinks](https://music.youtube.com/watch?v=rM6EPShfhV0) anchored the turntable with a pair of plays, while Link Wray, John Hartford, and Ween kept the whole stack swinging between sly country-rock and fuzz-toned mischief.
+No artist hogged the needle today—only Lagartijeando doubled up—letting the session dart from Parisian club grit to downtempo dub and bossa nova. With seventeen first-time spins, it felt like flipping through the "Just Arrived" bin at closing time.
 
 ## On the Turntable
-- **Heavy Rotation:** The Kinks (2) · The Traveling Wilburys (1) · Link Wray (1) · Paul McCartney & Wings (1) · John Hartford (1) · Ween (1)
-- **First-Time Spins:** of Montreal · King Tuff · The Mystery Lights · New Riders Of The Purple Sage · Aunt Cynthia's Cabin
+- **Heavy Rotation:** Lagartijeando (2) · QB9 (1) · Zeitstill (1) · Digitalism (1) · Carpenter Brut (1) · Gesaffelstein (1)
+- **First-Time Spins:** Carpenter Brut, Gesaffelstein, Digitalism, The Toxic Avenger, Marc Rebillet
 
-> **🔗 Lineage & Personnel:** From Paul McCartney & Wings's 1975 *Venus and Mars* comic-book pop to George Harrison's all-star crew in The Traveling Wilburys, Beatles DNA weaves right through today's rock cuts. Meanwhile, Link Wray's "Fallin' Rain"—cut in a Maryland chicken-shack studio in 1971—bridges his rumble-guitar past with the cosmic country of New Riders Of The Purple Sage.
+> **🔗 Lineage & Personnel:** Today's back-half leaned into France's dark electronic lineage. Gesaffelstein's [The Urge](https://music.youtube.com/watch?v=ktmjV4apNGc) and Carpenter Brut's [Turbo Killer](https://music.youtube.com/watch?v=YWIviF4rYcc) channel industrial EBM through sleek Parisian club architecture, sitting right alongside Digitalism's bloghouse crunch on [Chrome.exe](https://music.youtube.com/watch?v=Od9vIc_Qzgo).
 
-> **🌱 First-Timer Spotlight:** Queens garage-psych outfit The Mystery Lights—signed to Daptone's rock imprint Wick Records—snapped right into focus on Discover Mix hit **[It's Alright](https://music.youtube.com/watch?v=3aHMndcxhtA)**. Pair that Farfisa-drenched stomp with King Tuff's glitter-scuffed 2008 anthem "Sun Medallion" and of Montreal's whimsical "You Are An Airplane" for a killer new-arrivals shelf.
+> **🎯 Radar Hit / Discovery:** Three Daily Radar pitches landed: Quincy Jones's [Soul Bossa Nova](https://music.youtube.com/watch?v=y-ndMMYhmi0), Kruder & Dorfmeister's [King Size](https://music.youtube.com/watch?v=pz0OjHUd8RM), and Lagartijeando's [Añoranza en las Yungas](https://music.youtube.com/watch?v=kOwgoRoDBMM), unlocking **🕰️ Time Capsule ×7** and nudging your Radar hit rate to 20.3%.
 
-> **🏅 Milestones & Obsessions:** **Urmel — okuma** officially crossed the 20-play milestone today, cementing itself as a quiet staple in your rotation. You also cashed in two longtime Discover Mix shelf picks: The Mystery Lights and New Riders Of The Purple Sage's **[Lonesome L.A. Cowboy](https://music.youtube.com/watch?v=fuQIuUVZr-8)**.
+> **🏅 Milestones & Obsessions:** Big day behind the counter: your library crossed **5,000 artists**, Daily Radar notched its **30th play**, and folktronica anchor Lagartijeando hit **25 total spins**.
 
 ## Today's Radar
-- **[Sweet Emotion](https://music.youtube.com/watch?v=OF6dijkGUps)** — Leo Kottke, Mike Gordon — *Kottke's 12-string acoustic fireworks meet Phish bassist Mike Gordon's rubbery groove on a sly Aerosmith deconstruction. It bridges John Hartford's nimble picking and Ween's sideways humor.*
-- **[Unwed Fathers (feat. Margo Price)](https://music.youtube.com/watch?v=xhXcA5uJfh0)** — John Prine — *A tender, razor-sharp country duet from Prine's 2016* For Better, or Worse *LP with Nashville powerhouse Margo Price. It lands squarely in the sweet spot between Hartford and Ween's* 12 Golden Country Greats *twang.*
-- **[Henry](https://music.youtube.com/watch?v=PCqSIchEgg0)** — New Riders Of The Purple Sage — *Jerry Garcia's weeping pedal steel propels this 1971 debut-album outlaw tale out of San Francisco's Dead orbit. Keep your cosmic-cowboy streak rolling right after "Lonesome L.A. Cowboy."*
+- **[Nightcall](https://music.youtube.com/watch?v=kIO2OHa9HDQ)** — Kavinsky — *Guy-Manuel de Homem-Christo's neon-lit synthwave production built the highway Carpenter Brut and Gesaffelstein still speed down. A natural bridge from today's French electro run.*
+- **[La Sitiera](https://music.youtube.com/watch?v=Q0LyzeWof5k)** — Omara Portuondo — *The Buena Vista Social Club matriarch delivers timeless Havana bolero warmth with acoustic guitar and aching brass. A lush counterpoint to Lagartijeando's Andean grooves.*
+- **[Mental Acupuncture](https://music.youtube.com/watch?v=Fk6P2zVQeKo)** — Jazzinuf — *Dusty Rhodes chords and swung boom-bap drums give this lo-fi instrumental real weight. Connects Kruder & Dorfmeister's downtempo haze to 1aevne's beat-tape aesthetic.*
 
 ## Deep Cuts & Long Spins
-- **Liked & Forgotten:** **[MacArthur Park Suite: MacArthur Park/One Of A Kind/Heavens Knows/MacArthur Park Reprise](https://music.youtube.com/watch?v=jnPxZh0lxAQ)** — Donna Summer — *You liked Giorgio Moroder's 17-minute disco-opera tour de force back on 2026-09-19 and haven't spun it since. Its sweeping strings and synth-bass drama make the ultimate palette cleanser after today's guitar-heavy stack.*
-- **Full Album:** **[Ambient 2: The Plateaux Of Mirror (Remastered 2004)](https://music.youtube.com/browse/MPREb_cWfRSZc1iS5)** — Brian Eno, Harold Budd — *Budd's mist-wrapped felt piano and Eno's shimmering tape treatments turn 1980 studio air into pure stillness. Put this on front-to-back when you're ready to dim the room.*
-- **Long Spin:** **[Funky Chill House Music Mix - Relaxing Afternoon Sunset Windmill Picnic | Funky Afterwork DJ Set](https://music.youtube.com/watch?v=57P4o0xkQq0)** — Flavour Trip — *A breezy, crate-dug house set built for late-afternoon decompression and warm basslines. Ideal for coasting out of today's eclectic two-hour run.*
+- **Liked & Forgotten:** **[The Oddest Chicken (feat. Frank Evans, Eli Broxham & Stash Wyslouch)](https://music.youtube.com/watch?v=o6ZA6Mgo-BU)** — George Jackson — *Liked 2026-09-20 and unplayed since, this nimble old-time fiddle-and-banjo tune pops with acoustic spark. Pull it out for wooden warmth after all those analog synths.*
+- **Full Album:** **[Frogs In A Pond](https://music.youtube.com/browse/MPREb_lmIl9UeFFxx)** — Surprise Chef — *Melbourne's Big Crown crew stretches across tape-saturated funk, library-music suspense, and crisp clavinet grooves. Built to spin front-to-back without touching skip.*
+- **Long Spin:** **[Deep Work Music ~ Ambient Productivity Workspace](https://music.youtube.com/watch?v=78zhj7OITlQ)** — Focus Room Official — *An unbroken stretch of weightless pads and gentle harmonic drift designed to quiet the room. Ideal for resetting your ears after high-octane electro.*
