@@ -2,7 +2,7 @@
 
 [<- README](README.md)
 
-`Updated: 2026-12-30` | `Plays: 70,308` | `Hours: 7,058.1h` | `Artists: 4,983` | `Liked: 364.7h` | `Unlocked: 6,719`
+`Updated: 2026-12-30` | `Plays: 70,320` | `Hours: 7,059.1h` | `Artists: 4,989` | `Liked: 364.7h` | `Unlocked: 6,721`
 
 ---
 
@@ -11,35 +11,37 @@
 ### Artist Signals (14d)
 | Artist | Type | 14d Plays | Tracks | Context |
 |---|---|---:|---:|---|
-| Dorothy Ashby | `SURGE` | 20 | 20 | 4.4x vs 90d |
 | Sabrina Carpenter | `SURGE` | 18 | 11 | 6.8x vs 90d |
 | Kosta G | `BREAKOUT` | 8 | 8 | First 30d |
 | Zach Tenorio | `BREAKOUT` | 8 | 8 | First 30d |
 | Justin Timberlake | `BREAKOUT` | 7 | 7 | First 30d |
-| The Bongo Hop | `BREAKOUT` | 5 | 5 | First 30d |
 
 ### Album Binges & Taste Phases
-- `ALBUM` **Man’s Best Friend** — Sabrina Carpenter (16 plays, 9 tracks / 7d)
-- `ALBUM` **A Cross The Universe** — Justice (11 plays, 11 tracks / 7d)
+- `ALBUM` **Man’s Best Friend** — Sabrina Carpenter (9 plays, 9 tracks / 7d)
 - `ALBUM` **FutureSex / LoveSounds** — Justin Timberlake (7 plays, 7 tracks / 7d)
-- `PHASE` **Dance-Pop** (15.2x baseline, 28 plays) · **Hard Bop** (10.3x baseline, 21 plays) · **Pop** (5.2x baseline, 30 plays) · **Soul Jazz** (3.5x baseline, 22 plays)
+- `PHASE` **Dance-Pop** (18.1x baseline, 28 plays) · **Pop** (6.1x baseline, 30 plays) · **French House** (4.1x baseline, 19 plays) · **Nu-Disco** (3.1x baseline, 12 plays)
 
 ---
 
 ## Discovery & Radar Scoreboard
 
-`Tracking Since: 2026-11-29` | `Radar Hits: 29` | `Radar Likes: 0` | `Shelf Hits: 187` | `Hit Rate: 18.4%`
+`Tracking Since: 2026-11-29` | `Radar Hits: 32` | `Radar Likes: 0` | `Shelf Hits: 189` | `Hit Rate: 20.3%`
 
 ### Discovery Badges
 | Badge | Count | Latest | Trigger |
 |---|---:|---|---|
 | `🎯 Same-Day Spin` | ×18 | 2026-12-18 | Evolve — Phish |
-| `🕰️ Time Capsule` | ×6 | 2026-12-18 | Evolve — Phish |
+| `🕰️ Time Capsule` | ×7 | 2026-12-30 | Añoranza en las Yungas — Lagartijeando |
 | `🧹 Clean Sweep` | ×3 | 2026-12-18 | 2026-12-17 (4/4 picks) |
 
 ### Recent Recommendation Hits
 | Date | Source | Track | Notes |
 |---|---|---|---|
+| 2026-12-30 | `DAILY RADAR` | [Soul Bossa Nova](https://music.youtube.com/watch?v=y-ndMMYhmi0) — Quincy Jones | - |
+| 2026-12-30 | `quick_picks` | [Milonga](https://music.youtube.com/watch?v=xDFENgaFBFI) — Ibu Selva | - |
+| 2026-12-30 | `discover_mix` | [La Luna](https://music.youtube.com/watch?v=SCPWguH9rRE) — Sito Reno, Yapo | - |
+| 2026-12-30 | `DAILY RADAR` | [King Size](https://music.youtube.com/watch?v=pz0OjHUd8RM) — Kruder & Dorfmeister | - |
+| 2026-12-30 | `DAILY RADAR` | [Añoranza en las Yungas](https://music.youtube.com/watch?v=kOwgoRoDBMM) — Lagartijeando | - |
 | 2026-12-29 | `discover_mix` | [Lonesome L.A. Cowboy](https://music.youtube.com/watch?v=fuQIuUVZr-8) — New Riders Of The Purple Sage | - |
 | 2026-12-29 | `discover_mix` | [It's Alright](https://music.youtube.com/watch?v=3aHMndcxhtA) — The Mystery Lights | - |
 | 2026-12-28 | `discover_mix` | [Wildflowers (Alternate Take) (1986)](https://music.youtube.com/watch?v=N-57pfs7m-Q) — Dolly Parton, Emmylou Harris, Linda Ronstadt | - |
@@ -50,11 +52,6 @@
 | 2026-12-20 | `discover_mix` | [Verano!](https://music.youtube.com/watch?v=rzrg9UfbuT4) — Ivana June | - |
 | 2026-12-20 | `your_daily_discover` | [Righteously](https://music.youtube.com/watch?v=6Jd-iQW8cQ8) — Anna Ash | - |
 | 2026-12-20 | `discover_mix` | [Let It Win](https://music.youtube.com/watch?v=yv7r_Xxqpto) — Neu Blume | - |
-| 2026-12-19 | `discover_mix` | [I'm A Country Boy](https://music.youtube.com/watch?v=m6_BqcAhQX0) — Blind Snooks Eaglin | - |
-| 2026-12-19 | `discover_mix` | [Call Me The Breeze](https://music.youtube.com/watch?v=m8-NEYx-evg) — J.J. Cale | - |
-| 2026-12-19 | `discover_mix` | [Boogie Man](https://music.youtube.com/watch?v=saKg6FjIIwc) — Speedy West & Jimmy Bryant | - |
-| 2026-12-18 | `discover_mix` | [ティアーズ・オブ・ザ・スター - Tears Of The Star](https://music.youtube.com/watch?v=AT6YDPWaty4) — CASIOPEA | - |
-| 2026-12-18 | `discover_mix` | [Zé e Paraná](https://music.youtube.com/watch?v=r77ldAYQOv8) — Azymuth | - |
 
 ---
 
@@ -63,12 +60,12 @@
 | Target | Tag | Progress | Remaining |
 |---|---|---|---:|
 | **Brewer & Shipley** — 5h | `HOT` | `[#########-] 5.0/5h` | 3m |
+| **Library** — 5,000 artists | `HOT` | `[#########-] 4,989/5,000` | 11 artists |
 | **The Kinks** — 10h | `HOT` | `[#########-] 9.7/10h` | 20m |
 | **Funkadelic** — 25 plays | `HOT` | `[#########-] 23/25` | 2 plays |
 | **Piss up a Rope — Ween** — 20 plays | `HOT` | `[#########-] 19/20` | 1 play |
-| **Jerry Reed** — 25 tracks | `HOT` | `[#########-] 22/25` | 3 tracks |
-| **Daily Radar** — 30 plays | `HOT` | `[########--] 29/30` | 1 play |
-| **Word 4 Word — Kingzeek** — 10 plays | `DUSTY` | `[########--] 8/10` | 2 plays (169d idle) |
+| **Discover Shelves** — 190 hits | `HOT` | `[########--] 189/190` | 1 hit |
+| **Word 4 Word — Kingzeek** — 10 plays | `DUSTY` | `[########--] 8/10` | 2 plays (170d idle) |
 | **Boogie T** — 1h | `SMALL` | `[#########-] 59m/1h` | 1m |
 | **Take 5 — Gypsy Jazz Caravan** — 10 plays | `TRACK` | `[########--] 8/10` | 2 plays |
 
@@ -78,6 +75,8 @@
 
 | Date | Type | Milestone |
 |---|---|---|
+| 2026-12-30 | `RADAR` | **Daily Radar** — 30 picks spun |
+| 2026-12-30 | `ARTIST` | **Lagartijeando** — 25 plays |
 | 2026-12-29 | `TRACK` | **Urmel — okuma** — 20 plays |
 | 2026-12-28 | `DISCOVERY` | **Discover Shelves** — 185 hits |
 | 2026-12-28 | `DEPTH` | **ProleteR** — 25 unique tracks |
@@ -106,8 +105,6 @@
 | 2026-12-15 | `DEPTH` | **Omni Gardens** — 25 unique tracks |
 | 2026-12-15 | `ALBUM` | **Enter The 37th Chamber — El Michels Affair** — 25 plays |
 | 2026-12-15 | `ARTIST` | **David Allan Coe** — 25 plays |
-| 2026-12-15 | `TRACK` | **Mountain Dew — The Stanley Brothers** — 20 plays |
-| 2026-12-15 | `RADAR` | **Daily Radar** — 20 picks spun |
 
 ---
 
@@ -115,9 +112,9 @@
 
 | Metric | Value | Date / Period |
 |---|---:|---|
-| Total Plays | 70,308 | Since 2024-01 |
-| Total Hours | 7,058.1h | Since 2024-01 |
-| Unique Artists | 4,983 | Since 2024-01 |
+| Total Plays | 70,320 | Since 2024-01 |
+| Total Hours | 7,059.1h | Since 2024-01 |
+| Unique Artists | 4,989 | Since 2024-01 |
 | Liked Songs | 364.7h | Since 2024-01 |
 | Longest Streak | 153 days | Ended 2026-09-22 |
 | Peak Day | 502 plays | 2024-08-20 |

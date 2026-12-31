@@ -1,9 +1,9 @@
 meta:
   first_history_date: '2024-01-13'
-  last_history_date: '2026-12-29'
+  last_history_date: '2026-12-30'
   schema_version: 1
-  total_unlocked: 6719
-  updated_at: '2026-12-29T19:19:40.844891+00:00'
+  total_unlocked: 6721
+  updated_at: '2026-12-31T01:19:38.537221+00:00'
 records:
   longest_streak_days: 153
   longest_streak_end: '2026-09-22'
@@ -16492,6 +16492,12 @@ unlocked:
     date: '2026-08-28'
     entity: Lagartijeando
     threshold: 1
+  artist:lagartijeando:plays:25:
+    backfilled: false
+    category: artist_plays
+    date: '2026-12-30'
+    entity: Lagartijeando
+    threshold: 25
   artist:lamb:hours:1:
     backfilled: true
     category: artist_hours
@@ -29704,6 +29710,12 @@ unlocked:
     date: '2026-12-18'
     entity: Daily Radar
     threshold: 25
+  discovery:radar_plays:30:
+    backfilled: false
+    category: radar_plays
+    date: '2026-12-30'
+    entity: Daily Radar
+    threshold: 30
   discovery:radar_plays:5:
     backfilled: false
     category: radar_plays
