@@ -1,30 +1,28 @@
-# Daily Listening Log: 2026-12-30
+# Daily Listening Log: 2026-12-31
 *Recorded via ytm-dl | Crate-Digger Daily*
 
 **[▶ Play Rolling Daily Radar Playlist](https://music.youtube.com/playlist?list=PLd8VL-RVFUnw)**
 
-- **Stats**: 23 plays · 1h 30m · 23 artists · 17 new artists
+- **Stats**: 38 plays · 2h 47m · 16 artists · 6 new artists
 
-**The Spin:** French electro-noir and Argentine folktronica collide in a wide-open ninety-minute crate-dig packed with seventeen fresh faces.
+**The Spin:** Justice's French-touch juggernaut closed out 2026 at full volume, flanked by Gaspard Augé's solo synth drama and Argentine folktronica.
 
-No artist hogged the needle today—only Lagartijeando doubled up—letting the session dart from Parisian club grit to downtempo dub and bossa nova. With seventeen first-time spins, it felt like flipping through the "Just Arrived" bin at closing time.
+Closing out the year with an Ed Banger marathon, you let Justice command nearly eighty percent of the turntable. Sneaky detours into Tame Impala, Michael McDonald, and Lagartijeando kept the New Year's Eve crate loose.
 
 ## On the Turntable
-- **Heavy Rotation:** Lagartijeando (2) · QB9 (1) · Zeitstill (1) · Digitalism (1) · Carpenter Brut (1) · Gesaffelstein (1)
-- **First-Time Spins:** Carpenter Brut, Gesaffelstein, Digitalism, The Toxic Avenger, Marc Rebillet
+- **Heavy Rotation:** Justice (30) · Gaspard Augé (2) · Grand Theft Auto VI (2) · Tame Impala (2) · Lagartijeando (2)
+- **First-Time Spins:** Angèle, MGMT, SZA, Populous, RIVA
 
-> **🔗 Lineage & Personnel:** Today's back-half leaned into France's dark electronic lineage. Gesaffelstein's [The Urge](https://music.youtube.com/watch?v=ktmjV4apNGc) and Carpenter Brut's [Turbo Killer](https://music.youtube.com/watch?v=YWIviF4rYcc) channel industrial EBM through sleek Parisian club architecture, sitting right alongside Digitalism's bloghouse crunch on [Chrome.exe](https://music.youtube.com/watch?v=Od9vIc_Qzgo).
+> **🔗 Lineage & Personnel:** That Justice rabbit hole stretched beyond the duo—you spun Gaspard Augé's solo cuts alongside Simian, whose vocals fueled Justice's breakout "We Are Your Friends." Even your first-time MGMT spin arrived via their crunching [Electric Feel (Justice Remix)](https://music.youtube.com/watch?v=6QL_bUCuhvo).
 
-> **🎯 Radar Hit / Discovery:** Three Daily Radar pitches landed: Quincy Jones's [Soul Bossa Nova](https://music.youtube.com/watch?v=y-ndMMYhmi0), Kruder & Dorfmeister's [King Size](https://music.youtube.com/watch?v=pz0OjHUd8RM), and Lagartijeando's [Añoranza en las Yungas](https://music.youtube.com/watch?v=kOwgoRoDBMM), unlocking **🕰️ Time Capsule ×7** and nudging your Radar hit rate to 20.3%.
-
-> **🏅 Milestones & Obsessions:** Big day behind the counter: your library crossed **5,000 artists**, Daily Radar notched its **30th play**, and folktronica anchor Lagartijeando hit **25 total spins**.
+> **🏅 Milestones & Obsessions:** New Year's Eve brought a stacked trophy shelf: Justice crossed 450 all-time plays while 2007's *Cross* hit 100 spins. You also pushed Lagartijeando past two hours and logged your 190th Discover Shelf find with Populous and RIVA's [Batismo](https://music.youtube.com/watch?v=Xmwz_bSxw6w).
 
 ## Today's Radar
-- **[Nightcall](https://music.youtube.com/watch?v=kIO2OHa9HDQ)** — Kavinsky — *Guy-Manuel de Homem-Christo's neon-lit synthwave production built the highway Carpenter Brut and Gesaffelstein still speed down. A natural bridge from today's French electro run.*
-- **[La Sitiera](https://music.youtube.com/watch?v=Q0LyzeWof5k)** — Omara Portuondo — *The Buena Vista Social Club matriarch delivers timeless Havana bolero warmth with acoustic guitar and aching brass. A lush counterpoint to Lagartijeando's Andean grooves.*
-- **[Mental Acupuncture](https://music.youtube.com/watch?v=Fk6P2zVQeKo)** — Jazzinuf — *Dusty Rhodes chords and swung boom-bap drums give this lo-fi instrumental real weight. Connects Kruder & Dorfmeister's downtempo haze to 1aevne's beat-tape aesthetic.*
+- **[Nanã](https://music.youtube.com/watch?v=9O8vGgDZpEY)** — Polo & Pan — *Sun-drenched French electro built on buoyant marimba loops and crisp Parisian club percussion. It swaps Justice's gritty slap-bass crunch for breezy, poolside euphoria.*
+- **[Crimewave](https://music.youtube.com/watch?v=5d-zmZhJDuM)** — Crystal Castles — *Glitchy 8-bit arpeggios and cavernous synth-punk vocals straight from late-2000s bloghouse basements. It bottles the exact same neon-lit dancefloor urgency as Cross.*
+- **[One Inch Punch](https://music.youtube.com/watch?v=j9sPnp8dFQQ)** — YIN YIN — *Maastricht groove merchants blending Thai-funk guitar twang with tight, disco-ready drum breaks. A killer rhythmic palate cleanser after thirty straight Justice tracks.*
 
 ## Deep Cuts & Long Spins
-- **Liked & Forgotten:** **[The Oddest Chicken (feat. Frank Evans, Eli Broxham & Stash Wyslouch)](https://music.youtube.com/watch?v=o6ZA6Mgo-BU)** — George Jackson — *Liked 2026-09-20 and unplayed since, this nimble old-time fiddle-and-banjo tune pops with acoustic spark. Pull it out for wooden warmth after all those analog synths.*
-- **Full Album:** **[Frogs In A Pond](https://music.youtube.com/browse/MPREb_lmIl9UeFFxx)** — Surprise Chef — *Melbourne's Big Crown crew stretches across tape-saturated funk, library-music suspense, and crisp clavinet grooves. Built to spin front-to-back without touching skip.*
-- **Long Spin:** **[Deep Work Music ~ Ambient Productivity Workspace](https://music.youtube.com/watch?v=78zhj7OITlQ)** — Focus Room Official — *An unbroken stretch of weightless pads and gentle harmonic drift designed to quiet the room. Ideal for resetting your ears after high-octane electro.*
+- **Liked & Forgotten:** **[1901: A Canyon Oddyssey](https://music.youtube.com/watch?v=BcB6mJ07DtY)** — The Infamous Stringdusters — *Liked and last spun back on September 21, this progressive bluegrass instrumental rips with dizzying acoustic flatpicking. Drop it on to trade Parisian synths for high-altitude string fireworks.*
+- **Full Album:** **[Sonido Cósmico](https://music.youtube.com/browse/MPREb_fZRc9flpP6z)** — Hermanos Gutiérrez — *Produced by Dan Auerbach, this 2024 LP drapes reverb-soaked twin guitars over ghostly desert-western grooves. Built for a front-to-back midnight unwind.*
+- **Long Spin:** **[Moonlight](https://music.youtube.com/watch?v=vwEO9nC6P1Q)** — Body Mind Zone — *An extended, weightless ambient drift engineered to slow your pulse after the NYE confetti settles. Hit play and let the room cool down.*

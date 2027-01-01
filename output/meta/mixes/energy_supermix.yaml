@@ -3,12 +3,12 @@ mood_chip: Energize
 playlist_id: RDTMAK5uy_kskEGBYLWbdi3Z9IdjDoDEI8hEBvHEreM
 description: Get a boost with this mix of high-energy songs that span all your tastes.
   Always updating.
-featured_artists: Justice, MEZERG, Daft Punk, Phish
+featured_artists: Macross 82-99, Digitalism, Justice, Daft Punk
 author: YouTube Music
-year: '2026'
-total_unique_tracks: 4987
-new_tracks_latest_run: 80
+year: '2027'
+total_unique_tracks: 5050
+new_tracks_latest_run: 63
 latest_batch_size: 500
 first_captured: '2026-11-29T08:35:13Z'
-last_updated: '2026-12-31T07:19:39Z'
-run_id: gh-7439
+last_updated: '2027-01-01T07:19:29Z'
+run_id: gh-7448

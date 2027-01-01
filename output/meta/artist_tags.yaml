@@ -3821,6 +3821,22 @@ artists:
     - Old-Time
     - Appalachian Folk
     tagged_at: '2026-11-26'
+  chancha vía circuito:
+    country: AR
+    era: 2010s
+    is_uploader: false
+    moods:
+    - hypnotic
+    - earthy
+    - mystical
+    name: Chancha Vía Circuito
+    primary_genre: Electronic & Downtempo
+    source: gemini
+    subgenres:
+    - Digital Cumbia
+    - Folktronica
+    - Downtempo
+    tagged_at: '2027-01-01'
   chaos in the cbd & isaac aesili:
     country: NZ
     era: 2010s
@@ -26819,5 +26835,5 @@ artists:
     tagged_at: '2026-12-11'
 meta:
   schema_version: 1
-  total_tagged: 1705
-  updated_at: '2026-12-30T07:19:56.596625+00:00'
+  total_tagged: 1706
+  updated_at: '2027-01-01T07:19:49.957145+00:00'

@@ -1,4 +1,11 @@
 id,type,title,artists,description,first_seen,last_seen,times_recommended,latest_position
+j9sPnp8dFQQ,Song,One Inch Punch,YIN YIN,,2027-01-01T07:19:42Z,2027-01-01T07:19:42Z,1,1
+PzTgzDAC4EY,Song,Ghosts Of Mississippi,The SteelDrivers,,2027-01-01T07:19:42Z,2027-01-01T07:19:42Z,1,3
+3fA0IMhP0OI,Song,I Am Weary (Let Me Rest),The Cox Family,,2027-01-01T07:19:42Z,2027-01-01T07:19:42Z,1,4
+9O8vGgDZpEY,Song,Nanã,Polo & Pan,,2027-01-01T07:19:42Z,2027-01-01T07:19:42Z,1,5
+5d-zmZhJDuM,Song,Crimewave,Crystal Castles,,2027-01-01T07:19:42Z,2027-01-01T07:19:42Z,1,6
+6zgrJ-gKbIo,Song,Shama Lama Ding Dong,Goose,,2027-01-01T07:19:42Z,2027-01-01T07:19:42Z,1,7
+j16plclDtwU,Song,White Rabbit,"Golden Highway, Molly Tuttle",,2027-01-01T07:19:42Z,2027-01-01T07:19:42Z,1,8
 Q0LyzeWof5k,Song,La Sitiera,Omara Portuondo,,2026-12-31T07:19:51Z,2026-12-31T07:19:51Z,1,1
 kIO2OHa9HDQ,Song,Nightcall,Kavinsky,,2026-12-31T07:19:51Z,2026-12-31T07:19:51Z,1,2
 CUviWq2tkWY,Song,Long Way To Go,Railroad Earth,,2026-12-31T07:19:51Z,2026-12-31T07:19:51Z,1,4
@@ -7,7 +14,7 @@ BDSJYTtaOFk,Song,Live Forever,Billy Joe Shaver,,2026-12-31T07:19:51Z,2026-12-31T
 xZf3Zj1A5I0,Song,Fourteen Carat Mind,Daniel Donato,,2026-12-31T07:19:51Z,2026-12-31T07:19:51Z,1,7
 OF6dijkGUps,Song,Sweet Emotion,"Leo Kottke, Mike Gordon",,2026-12-30T07:19:50Z,2026-12-30T07:19:50Z,1,1
 xhXcA5uJfh0,Song,Unwed Fathers (feat. Margo Price),John Prine,,2026-12-30T07:19:50Z,2026-12-30T07:19:50Z,1,2
-XrXqKoCPvE0,Song,Montanita,Ratatat,,2026-12-30T07:19:50Z,2026-12-30T07:19:50Z,1,3
+XrXqKoCPvE0,Song,Montanita,Ratatat,,2026-12-30T07:19:50Z,2027-01-01T07:19:42Z,2,2
 W8MVaLXhWIA,Song,End Of The Line,The Traveling Wilburys,,2026-12-30T07:19:50Z,2026-12-30T07:19:50Z,1,5
 W-IAC0DYeEw,Song,The Music Scene,Blockhead,,2026-12-30T07:19:50Z,2026-12-30T07:19:50Z,1,6
 PCqSIchEgg0,Song,Henry,New Riders Of The Purple Sage,,2026-12-30T07:19:50Z,2026-12-30T07:19:50Z,1,8
@@ -145,14 +152,14 @@ dpPLIx2PhHI,Song,#7,Aphex Twin,,2026-11-26T09:34:05Z,2026-11-26T12:37:30Z,3,2
 Yevo49R1o4I,Song,Minority,Bill Evans,,2026-11-26T09:34:05Z,2026-11-26T12:37:30Z,3,3
 9KcnxA36s04,Song,expectations,"Chappell Roan, Olivia Rodrigo",,2026-11-26T09:34:05Z,2026-11-26T12:37:30Z,3,5
 C9Ivq2bXUGA,Song,Candle,Buck Meek,,2026-11-26T09:34:05Z,2026-12-08T07:19:44Z,4,3
-9rD3zdscDRQ,Song,"So What (feat. John Coltrane, Cannonball Adderley & Bill Evans)",Miles Davis,,2026-11-26T09:34:05Z,2026-12-15T07:19:44Z,8,4
+9rD3zdscDRQ,Song,"So What (feat. John Coltrane, Cannonball Adderley & Bill Evans)",Miles Davis,,2026-11-26T09:34:05Z,2027-01-01T07:19:42Z,9,9
 shOfu810phM,Song,Wisdom Eye,Alice Coltrane,,2026-11-26T09:34:05Z,2026-11-26T12:37:30Z,3,10
 nxHe9CX79h4,Song,Same Old Blues (feat. Jessi Colter),Waylon Jennings,,2026-11-25T12:58:28Z,2026-11-30T04:12:17Z,13,8
 KT4xmEBWyn8,Song,Mr. Mudd And Mr. Gold,Townes Van Zandt,,2026-11-25T12:58:28Z,2026-11-25T12:58:28Z,1,7
 cHm_zL4azWU,Song,Most High (feat. Libianca),Ezra Collective,,2026-11-25T12:58:28Z,2026-11-25T12:58:28Z,1,8
 kiDjxO3B398,Song,Parallel Jalebi,Four Tet,,2026-11-25T12:58:28Z,2026-11-25T12:58:28Z,1,9
 1UGtH3t-QKg,Song,To Never Forget The Source,Sons Of Kemet,,2026-11-25T12:58:28Z,2026-11-25T12:58:28Z,1,10
-RDTMAK5uy_n_5IN6hzAOwdCnM8D8rzrs3vDl12UcZpA,Playlist,Discover Mix,,"Traffic, New Riders of the Purple Sage, The Dead Milkmen, The String Cheese Incident",2026-11-24T13:45:47Z,2026-12-31T07:19:51Z,56,8
+RDTMAK5uy_n_5IN6hzAOwdCnM8D8rzrs3vDl12UcZpA,Playlist,Discover Mix,,"Traffic, New Riders of the Purple Sage, The Dead Milkmen, The String Cheese Incident",2026-11-24T13:45:47Z,2027-01-01T07:19:42Z,57,10
 Kq1TQzjZtxg,Song,Maboroshi,,,2026-11-24T13:45:47Z,2026-11-24T13:45:47Z,1,4
 TyeCKOMABfk,Song,Aurora Centralis,747,,2026-11-24T13:45:47Z,2026-11-24T13:45:47Z,1,5
 XuuL0rvMxOM,Song,Sweet Echo,Ezra Collective,,2026-11-24T13:45:47Z,2026-11-24T13:45:47Z,1,6
