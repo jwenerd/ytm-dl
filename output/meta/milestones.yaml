@@ -2,8 +2,8 @@ meta:
   first_history_date: '2024-01-13'
   last_history_date: '2026-12-31'
   schema_version: 1
-  total_unlocked: 6725
-  updated_at: '2026-12-31T22:20:01.473136+00:00'
+  total_unlocked: 6726
+  updated_at: '2027-01-01T01:19:36.144694+00:00'
 records:
   longest_streak_days: 153
   longest_streak_end: '2026-09-22'
@@ -1384,6 +1384,12 @@ unlocked:
     date: '2026-08-31'
     entity: Craterellus Tubaeformis — Skinshape
     threshold: 50
+  album:cross:justice:100:
+    backfilled: false
+    category: album_plays
+    date: '2026-12-31'
+    entity: Cross — Justice
+    threshold: 100
   album:cross:justice:25:
     backfilled: true
     category: album_plays

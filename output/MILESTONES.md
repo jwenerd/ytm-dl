@@ -2,7 +2,7 @@
 
 [<- README](README.md)
 
-`Updated: 2026-12-31` | `Plays: 70,355` | `Hours: 7,061.4h` | `Artists: 5,006` | `Liked: 364.7h` | `Unlocked: 6,725`
+`Updated: 2026-12-31` | `Plays: 70,369` | `Hours: 7,062.4h` | `Artists: 5,006` | `Liked: 364.7h` | `Unlocked: 6,726`
 
 ---
 
@@ -11,17 +11,17 @@
 ### Artist Signals (14d)
 | Artist | Type | 14d Plays | Tracks | Context |
 |---|---|---:|---:|---|
-| Justice | `SURGE` | 27 | 27 | 3.6x vs 90d |
+| Justice | `SURGE` | 41 | 41 | 5.4x vs 90d |
 | Sabrina Carpenter | `SURGE` | 18 | 11 | 6.8x vs 90d |
 | Kosta G | `BREAKOUT` | 8 | 8 | First 30d |
 | Zach Tenorio | `BREAKOUT` | 8 | 8 | First 30d |
 | Justin Timberlake | `BREAKOUT` | 7 | 7 | First 30d |
 
 ### Album Binges & Taste Phases
+- `ALBUM` **Cross** — Justice (10 plays, 10 tracks / 7d)
 - `ALBUM` **Man’s Best Friend** — Sabrina Carpenter (9 plays, 9 tracks / 7d)
 - `ALBUM` **FutureSex / LoveSounds** — Justin Timberlake (7 plays, 7 tracks / 7d)
-- `ALBUM` **Cross** — Justice (6 plays, 6 tracks / 7d)
-- `PHASE` **Dance-Pop** (18.0x baseline, 28 plays) · **French House** (7.5x baseline, 35 plays) · **Pop** (6.3x baseline, 30 plays) · **Nu-Disco** (3.0x baseline, 12 plays)
+- `PHASE` **Dance-Pop** (17.0x baseline, 28 plays) · **French House** (9.9x baseline, 49 plays) · **Pop** (6.0x baseline, 30 plays) · **Nu-Disco** (2.9x baseline, 12 plays)
 
 ---
 
@@ -79,6 +79,7 @@
 |---|---|---|
 | 2026-12-31 | `ARTIST` | **Justice** — 450 plays |
 | 2026-12-31 | `DISCOVERY` | **Discover Shelves** — 190 hits |
+| 2026-12-31 | `ALBUM` | **Cross — Justice** — 100 plays |
 | 2026-12-31 | `ARTIST` | **Lagartijeando** — 2 hours |
 | 2026-12-30 | `CATALOG` | **5,000** unique artists |
 | 2026-12-30 | `RADAR` | **Daily Radar** — 30 picks spun |
@@ -106,7 +107,6 @@
 | 2026-12-16 | `ARTIST` | **Quantic** — 5 hours |
 | 2026-12-15 | `CATALOG` | **70,000** total plays |
 | 2026-12-15 | `CATALOG` | **4,900** unique artists |
-| 2026-12-15 | `DISCOVERY` | **Discover Shelves** — 145 hits |
 
 ---
 
@@ -114,8 +114,8 @@
 
 | Metric | Value | Date / Period |
 |---|---:|---|
-| Total Plays | 70,355 | Since 2024-01 |
-| Total Hours | 7,061.4h | Since 2024-01 |
+| Total Plays | 70,369 | Since 2024-01 |
+| Total Hours | 7,062.4h | Since 2024-01 |
 | Unique Artists | 5,006 | Since 2024-01 |
 | Liked Songs | 364.7h | Since 2024-01 |
 | Longest Streak | 153 days | Ended 2026-09-22 |

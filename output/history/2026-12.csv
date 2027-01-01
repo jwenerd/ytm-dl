@@ -1,4 +1,18 @@
 title,artists,album,inLibrary,likeStatus,duration,duration_seconds,videoId,played_at,run_id
+Alakazam !,Justice,Woman,False,INDIFFERENT,5:12,312,_0D7sqO5XC0,2026-12-31T00:00:00Z,gh-7445
+Heavy Metal,Justice,Woman,False,INDIFFERENT,4:31,271,lbTVBRY1vU8,2026-12-31T00:00:00Z,gh-7445
+Love S.O.S. (WWW),Justice,Woman Worldwide,False,INDIFFERENT,4:46,286,R97pP4z-5Ak,2026-12-31T00:00:00Z,gh-7445
+Pleasure,Justice,Woman,False,INDIFFERENT,4:16,256,JPuvY7YFoos,2026-12-31T00:00:00Z,gh-7445
+Valentine,Justice,Cross,False,INDIFFERENT,2:57,177,MWoe2wgYidg,2026-12-31T00:00:00Z,gh-7445
+TTHHEE PPAARRTTYY,Justice,Cross,False,INDIFFERENT,4:04,244,I8vwpbonhMU,2026-12-31T00:00:00Z,gh-7445
+Belladone,"Gaspard Augé, Justice",Belladone,False,INDIFFERENT,4:17,257,jIuwnN9UTME,2026-12-31T00:00:00Z,gh-7445
+Stop,Justice,Woman,False,INDIFFERENT,4:58,298,I2JE4JZAACM,2026-12-31T00:00:00Z,gh-7445
+Fire,Justice,Woman,False,INDIFFERENT,5:35,335,U-MN18xPEyw,2026-12-31T00:00:00Z,gh-7445
+Captain,"Gaspard Augé, Justice",Captain,False,INDIFFERENT,3:23,203,_22yD6smJkg,2026-12-31T00:00:00Z,gh-7445
+One Minute to Midnight,Justice,Cross,False,INDIFFERENT,3:41,221,THxpq8YC6Cs,2026-12-31T00:00:00Z,gh-7445
+Civilization,Justice,"Audio, Video, Disco.",False,INDIFFERENT,3:39,219,nrRtd37BrfA,2026-12-31T00:00:00Z,gh-7445
+Phantom,Justice,Cross,False,INDIFFERENT,4:23,263,CQU-98QkHQU,2026-12-31T00:00:00Z,gh-7445
+Pleasure x Newjack x Civilization (WWW),Justice,Woman Worldwide,False,INDIFFERENT,5:39,339,Qq2Am2NVUbA,2026-12-31T00:00:00Z,gh-7445
 Let There Be Light,Justice,Cross,False,INDIFFERENT,4:56,296,86QWdIDubKc,2026-12-31T00:00:00Z,gh-7444
 Waters of Nazareth,Justice,Cross,False,INDIFFERENT,4:26,266,xHcPUTfPuk0,2026-12-31T00:00:00Z,gh-7444
 Stress,Justice,Cross,False,INDIFFERENT,4:59,299,5NmJPzJNt0o,2026-12-31T00:00:00Z,gh-7444
@@ -1006,7 +1020,3 @@ Rain Jacket,Omni Gardens,Golden Pear,False,INDIFFERENT,2:55,175,niU1NXpncVU,2026
 Blood Moon,Ghost Funk Orchestra,Night Walker / Death Waltz,False,INDIFFERENT,3:18,198,Zom-jtoWiBA,2026-12-01T00:00:00Z,gh-7168
 Your Man's No Good,Ghost Funk Orchestra,A New Kind Of Love,False,INDIFFERENT,3:19,199,c-Jeg2id47A,2026-12-01T00:00:00Z,gh-7168
 Walk Like a Motherfucker,Ghost Funk Orchestra,Walk Like a Motherfucker,False,INDIFFERENT,3:11,191,vAinn3PSo88,2026-12-01T00:00:00Z,gh-7166
-title,artist,album,inLibrary,likeStatus,duration,duration_seconds,video_id,,commit:5c97d16a
-title,artist,album,inLibrary,likeStatus,duration,duration_seconds,link,,commit:5c97d16a
-title,artist,album,inLibrary,likeStatus,duration,duration_seconds,video_id,,gh-85
-title,artist,album,inLibrary,likeStatus,duration,duration_seconds,link,,commit:bbb614e9
