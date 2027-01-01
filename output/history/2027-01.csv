@@ -1,0 +1,11 @@
+title,artists,album,inLibrary,likeStatus,duration,duration_seconds,videoId,played_at,run_id
+He Perdido Contigo,Omara Portuondo,Omara Portuondo (Buena Vista Social Club Presents),False,INDIFFERENT,3:50,230,X12cA5dWRmM,2027-01-01T00:00:00Z,gh-7451
+Nada Te Puedo Brindar (feat. Orquesta de Bebo Valdés),Celeste Mendoza,Boleros Con Aché,False,INDIFFERENT,3:12,192,GGFrlrxDnfI,2027-01-01T00:00:00Z,gh-7451
+Fuego Bajo Tu Piel,Eydie Gormé,Here Comes... Eydie Gormé!,False,INDIFFERENT,2:39,159,3uRDYwYxjjs,2027-01-01T00:00:00Z,gh-7451
+No importa corazón,Los Tecolines,Antología... Los Tecolines,False,INDIFFERENT,3:01,181,y9P3W1bi6wM,2027-01-01T00:00:00Z,gh-7451
+Tiene Sabor (feat. Omara Portuondo),Buena Vista Social Club,Lost and Found,False,INDIFFERENT,3:18,198,k39PH4Adqe0,2027-01-01T00:00:00Z,gh-7451
+La Sitiera,Omara Portuondo,Omara Portuondo (Buena Vista Social Club Presents),False,INDIFFERENT,3:57,237,Q0LyzeWof5k,2027-01-01T00:00:00Z,gh-7451
+title,artist,album,inLibrary,likeStatus,duration,duration_seconds,video_id,,commit:5c97d16a
+title,artist,album,inLibrary,likeStatus,duration,duration_seconds,link,,commit:5c97d16a
+title,artist,album,inLibrary,likeStatus,duration,duration_seconds,video_id,,gh-85
+title,artist,album,inLibrary,likeStatus,duration,duration_seconds,link,,commit:bbb614e9

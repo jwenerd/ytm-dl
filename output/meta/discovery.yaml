@@ -1241,6 +1241,17 @@ hits:
     tier: shelf
     title: Lucky Rosemary
     url: https://music.youtube.com/watch?v=Pu1GqxWRtZY
+  Q0LyzeWof5k:
+    artist: Omara Portuondo
+    first_played_date: '2027-01-01'
+    kind: radar_song
+    liked_date: ''
+    pitched_date: '2026-12-30'
+    same_day: false
+    source: daily_radar
+    tier: radar
+    title: La Sitiera
+    url: https://music.youtube.com/watch?v=Q0LyzeWof5k
   QPASpR4LSHs:
     artist: Yusef Lateef
     first_played_date: '2026-12-16'
@@ -2564,7 +2575,7 @@ hits:
 meta:
   schema_version: 1
   tracking_started_at: '2026-11-29'
-  updated_at: '2027-01-01T07:19:50.972798+00:00'
+  updated_at: '2027-01-01T16:19:51.029577+00:00'
 radar_picks:
   -6kWvdgbkoM:
     artist: The Allman Brothers Band

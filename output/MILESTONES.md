@@ -2,7 +2,7 @@
 
 [<- README](README.md)
 
-`Updated: 2027-01-01` | `Plays: 70,369` | `Hours: 7,062.4h` | `Artists: 5,006` | `Liked: 364.7h` | `Unlocked: 6,726`
+`Updated: 2027-01-01` | `Plays: 70,375` | `Hours: 7,062.8h` | `Artists: 5,010` | `Liked: 364.7h` | `Unlocked: 6,726`
 
 ---
 
@@ -13,21 +13,19 @@
 |---|---|---:|---:|---|
 | Justice | `SURGE` | 41 | 41 | 5.4x vs 90d |
 | Sabrina Carpenter | `SURGE` | 18 | 11 | 6.8x vs 90d |
-| Kosta G | `BREAKOUT` | 8 | 8 | First 30d |
-| Zach Tenorio | `BREAKOUT` | 8 | 8 | First 30d |
 | Justin Timberlake | `BREAKOUT` | 7 | 7 | First 30d |
 
 ### Album Binges & Taste Phases
 - `ALBUM` **Cross** — Justice (10 plays, 10 tracks / 7d)
 - `ALBUM` **Man’s Best Friend** — Sabrina Carpenter (9 plays, 9 tracks / 7d)
 - `ALBUM` **FutureSex / LoveSounds** — Justin Timberlake (7 plays, 7 tracks / 7d)
-- `PHASE` **Dance-Pop** (17.0x baseline, 28 plays) · **French House** (9.9x baseline, 49 plays) · **Pop** (6.0x baseline, 30 plays) · **Nu-Disco** (2.9x baseline, 12 plays)
+- `PHASE` **Dance-Pop** (20.5x baseline, 28 plays) · **French House** (12.0x baseline, 49 plays) · **Pop** (7.2x baseline, 30 plays) · **2000s** (2.4x baseline, 64 plays)
 
 ---
 
 ## Discovery & Radar Scoreboard
 
-`Tracking Since: 2026-11-29` | `Radar Hits: 32` | `Radar Likes: 0` | `Shelf Hits: 191` | `Hit Rate: 19.0%`
+`Tracking Since: 2026-11-29` | `Radar Hits: 33` | `Radar Likes: 0` | `Shelf Hits: 191` | `Hit Rate: 19.6%`
 
 ### Discovery Badges
 | Badge | Count | Latest | Trigger |
@@ -39,6 +37,7 @@
 ### Recent Recommendation Hits
 | Date | Source | Track | Notes |
 |---|---|---|---|
+| 2027-01-01 | `DAILY RADAR` | [La Sitiera](https://music.youtube.com/watch?v=Q0LyzeWof5k) — Omara Portuondo | - |
 | 2026-12-31 | `discover_mix` | [Electric Feel (Justice Remix)](https://music.youtube.com/watch?v=6QL_bUCuhvo) — MGMT | - |
 | 2026-12-31 | `discover_mix` | [Batismo](https://music.youtube.com/watch?v=Xmwz_bSxw6w) — Populous, RIVA | - |
 | 2026-12-30 | `DAILY RADAR` | [Soul Bossa Nova](https://music.youtube.com/watch?v=y-ndMMYhmi0) — Quincy Jones | - |
@@ -53,7 +52,6 @@
 | 2026-12-28 | `discover_mix` | [All I Ever Need Is You](https://music.youtube.com/watch?v=6us9R7nebmI) — Chet Atkins, Jerry Reed | - |
 | 2026-12-28 | `discover_mix` | [Alberta](https://music.youtube.com/watch?v=P17KvBn5xTI) — Blind Snooks Eaglin | - |
 | 2026-12-25 | `discover_mix` | [The World Is Waiting for the Sunrise](https://music.youtube.com/watch?v=1_1z6_rlP2U) — Chet Atkins, Les Paul | - |
-| 2026-12-20 | `discover_mix` | [Verano!](https://music.youtube.com/watch?v=rzrg9UfbuT4) — Ivana June | - |
 
 ---
 
@@ -67,7 +65,7 @@
 | **Surprise Chef** — 10h | `HOT` | `[#########-] 10.0/10h` | 1m |
 | **Funkadelic** — 25 plays | `HOT` | `[#########-] 23/25` | 2 plays |
 | **Lola (2020 Stereo Remaster) — The Kinks** — 20 plays | `HOT` | `[#########-] 19/20` | 1 play |
-| **Word 4 Word — Kingzeek** — 10 plays | `DUSTY` | `[########--] 8/10` | 2 plays (171d idle) |
+| **Word 4 Word — Kingzeek** — 10 plays | `DUSTY` | `[########--] 8/10` | 2 plays (172d idle) |
 | **Boogie T** — 1h | `SMALL` | `[#########-] 59m/1h` | 1m |
 | **Take 5 — Gypsy Jazz Caravan** — 10 plays | `TRACK` | `[########--] 8/10` | 2 plays |
 
@@ -114,9 +112,9 @@
 
 | Metric | Value | Date / Period |
 |---|---:|---|
-| Total Plays | 70,369 | Since 2024-01 |
-| Total Hours | 7,062.4h | Since 2024-01 |
-| Unique Artists | 5,006 | Since 2024-01 |
+| Total Plays | 70,375 | Since 2024-01 |
+| Total Hours | 7,062.8h | Since 2024-01 |
+| Unique Artists | 5,010 | Since 2024-01 |
 | Liked Songs | 364.7h | Since 2024-01 |
 | Longest Streak | 153 days | Ended 2026-09-22 |
 | Peak Day | 502 plays | 2024-08-20 |
