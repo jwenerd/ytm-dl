@@ -2,7 +2,7 @@
 
 [<- README](README.md)
 
-`Updated: 2027-01-01` | `Plays: 70,375` | `Hours: 7,062.8h` | `Artists: 5,010` | `Liked: 364.7h` | `Unlocked: 6,726`
+`Updated: 2027-01-01` | `Plays: 70,377` | `Hours: 7,062.9h` | `Artists: 5,012` | `Liked: 364.7h` | `Unlocked: 6,726`
 
 ---
 
@@ -19,7 +19,7 @@
 - `ALBUM` **Cross** — Justice (10 plays, 10 tracks / 7d)
 - `ALBUM` **Man’s Best Friend** — Sabrina Carpenter (9 plays, 9 tracks / 7d)
 - `ALBUM` **FutureSex / LoveSounds** — Justin Timberlake (7 plays, 7 tracks / 7d)
-- `PHASE` **Dance-Pop** (20.5x baseline, 28 plays) · **French House** (12.0x baseline, 49 plays) · **Pop** (7.2x baseline, 30 plays) · **2000s** (2.4x baseline, 64 plays)
+- `PHASE` **Dance-Pop** (20.3x baseline, 28 plays) · **French House** (11.9x baseline, 49 plays) · **Pop** (7.1x baseline, 30 plays) · **2000s** (2.4x baseline, 64 plays)
 
 ---
 
@@ -112,9 +112,9 @@
 
 | Metric | Value | Date / Period |
 |---|---:|---|
-| Total Plays | 70,375 | Since 2024-01 |
-| Total Hours | 7,062.8h | Since 2024-01 |
-| Unique Artists | 5,010 | Since 2024-01 |
+| Total Plays | 70,377 | Since 2024-01 |
+| Total Hours | 7,062.9h | Since 2024-01 |
+| Unique Artists | 5,012 | Since 2024-01 |
 | Liked Songs | 364.7h | Since 2024-01 |
 | Longest Streak | 153 days | Ended 2026-09-22 |
 | Peak Day | 502 plays | 2024-08-20 |
