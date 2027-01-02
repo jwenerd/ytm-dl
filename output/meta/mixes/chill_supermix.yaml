@@ -3,12 +3,12 @@ mood_chip: Relax
 playlist_id: RDTMAK5uy_nzfwl2UYv7htL7wDoxbX8Pp6UAFBd92cQ
 description: Relax and let go with this mix of songs that span all your tastes. Always
   updating.
-featured_artists: "Surprise Chef, El B\xFAho, Kruder & Dorfmeister, LA LOM"
+featured_artists: Surprise Chef, LA LOM, high tone, Peter Kruder
 author: YouTube Music
 year: '2027'
-total_unique_tracks: 7998
-new_tracks_latest_run: 43
+total_unique_tracks: 8083
+new_tracks_latest_run: 85
 latest_batch_size: 500
 first_captured: '2026-11-29T08:35:13Z'
-last_updated: '2027-01-01T07:19:29Z'
-run_id: gh-7448
+last_updated: '2027-01-02T07:19:34Z'
+run_id: gh-7457

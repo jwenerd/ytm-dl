@@ -4,9 +4,9 @@ slug: soundtracks_musicals
 browse_id: FEmusic_moods_and_genres_category
 thumbnail: null
 item_size: COLLECTION_STYLE_ITEM_SIZE_MEDIUM
-total_items: 16
-new_items_latest_run: 6
+total_items: 20
+new_items_latest_run: 4
 latest_batch_size: 10
 first_captured: '2026-11-18T11:45:06Z'
-last_captured: '2026-12-15T07:19:44Z'
-run_id: gh-7294
+last_captured: '2027-01-02T07:19:47Z'
+run_id: gh-7457

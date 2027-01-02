@@ -9636,6 +9636,20 @@ artists:
     - Chillhop
     - Downtempo
     tagged_at: '2026-11-26'
+  iii:
+    country: Unknown
+    era: Unknown
+    is_uploader: false
+    moods:
+    - mysterious
+    - raw
+    name: III
+    primary_genre: Rock
+    source: gemini
+    subgenres:
+    - Indie Rock
+    - Experimental
+    tagged_at: '2027-01-02'
   ikebe shakedown:
     country: US
     era: 2010s
@@ -13726,6 +13740,22 @@ artists:
     - Glam Rock
     - Proto-Punk
     tagged_at: '2026-11-26'
+  loudon wainwright:
+    country: US
+    era: 1970s
+    is_uploader: false
+    moods:
+    - witty
+    - acoustic
+    - candid
+    name: Loudon Wainwright
+    primary_genre: Folk & Bluegrass
+    source: gemini
+    subgenres:
+    - Singer-Songwriter
+    - Contemporary Folk
+    - Folk Rock
+    tagged_at: '2027-01-02'
   loufish:
     country: Unknown
     era: 2020s
@@ -26835,5 +26865,5 @@ artists:
     tagged_at: '2026-12-11'
 meta:
   schema_version: 1
-  total_tagged: 1706
-  updated_at: '2027-01-01T07:19:49.957145+00:00'
+  total_tagged: 1708
+  updated_at: '2027-01-02T07:20:02.119161+00:00'

@@ -2,7 +2,7 @@
 
 [<- README](README.md)
 
-`Updated: 2027-01-01` | `Plays: 70,429` | `Hours: 7,065.9h` | `Artists: 5,017` | `Liked: 364.7h` | `Unlocked: 6,727`
+`Updated: 2027-01-02` | `Plays: 70,435` | `Hours: 7,066.3h` | `Artists: 5,018` | `Liked: 364.7h` | `Unlocked: 6,727`
 
 ---
 
@@ -19,13 +19,13 @@
 - `ALBUM` **Cross** — Justice (13 plays, 10 tracks / 7d)
 - `ALBUM` **Man’s Best Friend** — Sabrina Carpenter (9 plays, 9 tracks / 7d)
 - `ALBUM` **FutureSex / LoveSounds** — Justin Timberlake (7 plays, 7 tracks / 7d)
-- `PHASE` **Dance-Pop** (16.5x baseline, 28 plays) · **French House** (11.4x baseline, 58 plays) · **Pop** (5.8x baseline, 30 plays) · **Country Folk** (5.2x baseline, 13 plays)
+- `PHASE` **Dance-Pop** (16.2x baseline, 28 plays) · **French House** (11.2x baseline, 58 plays) · **Pop** (5.7x baseline, 30 plays) · **Country Folk** (5.5x baseline, 14 plays)
 
 ---
 
 ## Discovery & Radar Scoreboard
 
-`Tracking Since: 2026-11-29` | `Radar Hits: 34` | `Radar Likes: 0` | `Shelf Hits: 193` | `Hit Rate: 20.2%`
+`Tracking Since: 2026-11-29` | `Radar Hits: 34` | `Radar Likes: 0` | `Shelf Hits: 193` | `Hit Rate: 19.8%`
 
 ### Discovery Badges
 | Badge | Count | Latest | Trigger |
@@ -64,7 +64,7 @@
 | **Jerry Garcia** — 75 tracks | `HOT` | `[#########-] 73/75` | 2 tracks |
 | **Step by Step — Jesse Winchester** — 30 plays | `HOT` | `[#########-] 29/30` | 1 play |
 | **El Búho** — 25 tracks | `HOT` | `[#########-] 24/25` | 1 track |
-| **Daily Radar** — 35 plays | `HOT` | `[########--] 34/35` | 1 play |
+| **Johnny Cash** — 100 plays | `HOT` | `[########--] 92/100` | 8 plays |
 | **Word 4 Word — Kingzeek** — 10 plays | `DUSTY` | `[########--] 8/10` | 2 plays (172d idle) |
 | **Boogie T** — 1h | `SMALL` | `[#########-] 59m/1h` | 1m |
 | **Take 5 — Gypsy Jazz Caravan** — 10 plays | `TRACK` | `[########--] 8/10` | 2 plays |
@@ -112,9 +112,9 @@
 
 | Metric | Value | Date / Period |
 |---|---:|---|
-| Total Plays | 70,429 | Since 2024-01 |
-| Total Hours | 7,065.9h | Since 2024-01 |
-| Unique Artists | 5,017 | Since 2024-01 |
+| Total Plays | 70,435 | Since 2024-01 |
+| Total Hours | 7,066.3h | Since 2024-01 |
+| Unique Artists | 5,018 | Since 2024-01 |
 | Liked Songs | 364.7h | Since 2024-01 |
 | Longest Streak | 153 days | Ended 2026-09-22 |
 | Peak Day | 502 plays | 2024-08-20 |
