@@ -2,7 +2,7 @@
 
 [<- README](README.md)
 
-`Updated: 2027-01-01` | `Plays: 70,412` | `Hours: 7,065.1h` | `Artists: 5,017` | `Liked: 364.7h` | `Unlocked: 6,727`
+`Updated: 2027-01-01` | `Plays: 70,429` | `Hours: 7,065.9h` | `Artists: 5,017` | `Liked: 364.7h` | `Unlocked: 6,727`
 
 ---
 
@@ -19,13 +19,13 @@
 - `ALBUM` **Cross** — Justice (13 plays, 10 tracks / 7d)
 - `ALBUM` **Man’s Best Friend** — Sabrina Carpenter (9 plays, 9 tracks / 7d)
 - `ALBUM` **FutureSex / LoveSounds** — Justin Timberlake (7 plays, 7 tracks / 7d)
-- `PHASE` **Dance-Pop** (17.6x baseline, 28 plays) · **French House** (12.2x baseline, 58 plays) · **Pop** (6.2x baseline, 30 plays) · **2000s** (2.3x baseline, 73 plays)
+- `PHASE` **Dance-Pop** (16.5x baseline, 28 plays) · **French House** (11.4x baseline, 58 plays) · **Pop** (5.8x baseline, 30 plays) · **Country Folk** (5.2x baseline, 13 plays)
 
 ---
 
 ## Discovery & Radar Scoreboard
 
-`Tracking Since: 2026-11-29` | `Radar Hits: 34` | `Radar Likes: 0` | `Shelf Hits: 191` | `Hit Rate: 20.2%`
+`Tracking Since: 2026-11-29` | `Radar Hits: 34` | `Radar Likes: 0` | `Shelf Hits: 193` | `Hit Rate: 20.2%`
 
 ### Discovery Badges
 | Badge | Count | Latest | Trigger |
@@ -37,7 +37,9 @@
 ### Recent Recommendation Hits
 | Date | Source | Track | Notes |
 |---|---|---|---|
+| 2027-01-01 | `discover_mix` | [Willie, Waylon And Me](https://music.youtube.com/watch?v=GF729JIHb_A) — David Allan Coe | - |
 | 2027-01-01 | `DAILY RADAR` | [One Inch Punch](https://music.youtube.com/watch?v=j9sPnp8dFQQ) — YIN YIN | Same-Day |
+| 2027-01-01 | `your_daily_discover` | [Mr. Mudd And Mr. Gold](https://music.youtube.com/watch?v=KT4xmEBWyn8) — Townes Van Zandt | - |
 | 2027-01-01 | `DAILY RADAR` | [La Sitiera](https://music.youtube.com/watch?v=Q0LyzeWof5k) — Omara Portuondo | - |
 | 2026-12-31 | `discover_mix` | [Electric Feel (Justice Remix)](https://music.youtube.com/watch?v=6QL_bUCuhvo) — MGMT | - |
 | 2026-12-31 | `discover_mix` | [Batismo](https://music.youtube.com/watch?v=Xmwz_bSxw6w) — Populous, RIVA | - |
@@ -50,8 +52,6 @@
 | 2026-12-29 | `discover_mix` | [It's Alright](https://music.youtube.com/watch?v=3aHMndcxhtA) — The Mystery Lights | - |
 | 2026-12-28 | `discover_mix` | [Wildflowers (Alternate Take) (1986)](https://music.youtube.com/watch?v=N-57pfs7m-Q) — Dolly Parton, Emmylou Harris, Linda Ronstadt | - |
 | 2026-12-28 | `discover_mix` | [Suburban Breeze](https://music.youtube.com/watch?v=5_qXsoAWJn4) — Surprise Chef | - |
-| 2026-12-28 | `discover_mix` | [All I Ever Need Is You](https://music.youtube.com/watch?v=6us9R7nebmI) — Chet Atkins, Jerry Reed | - |
-| 2026-12-28 | `discover_mix` | [Alberta](https://music.youtube.com/watch?v=P17KvBn5xTI) — Blind Snooks Eaglin | - |
 
 ---
 
@@ -60,11 +60,11 @@
 | Target | Tag | Progress | Remaining |
 |---|---|---|---:|
 | **Justice** — 35h | `HOT` | `[#########-] 34.9/35h` | 4m |
-| **Townes Van Zandt** — 10h | `HOT` | `[#########-] 9.7/10h` | 18m |
+| **Townes Van Zandt** — 10h | `HOT` | `[#########-] 9.8/10h` | 10m |
 | **Jerry Garcia** — 75 tracks | `HOT` | `[#########-] 73/75` | 2 tracks |
+| **Step by Step — Jesse Winchester** — 30 plays | `HOT` | `[#########-] 29/30` | 1 play |
 | **El Búho** — 25 tracks | `HOT` | `[#########-] 24/25` | 1 track |
 | **Daily Radar** — 35 plays | `HOT` | `[########--] 34/35` | 1 play |
-| **Gram Parsons** — 25 plays | `HOT` | `[########--] 20/25` | 5 plays |
 | **Word 4 Word — Kingzeek** — 10 plays | `DUSTY` | `[########--] 8/10` | 2 plays (172d idle) |
 | **Boogie T** — 1h | `SMALL` | `[#########-] 59m/1h` | 1m |
 | **Take 5 — Gypsy Jazz Caravan** — 10 plays | `TRACK` | `[########--] 8/10` | 2 plays |
@@ -112,8 +112,8 @@
 
 | Metric | Value | Date / Period |
 |---|---:|---|
-| Total Plays | 70,412 | Since 2024-01 |
-| Total Hours | 7,065.1h | Since 2024-01 |
+| Total Plays | 70,429 | Since 2024-01 |
+| Total Hours | 7,065.9h | Since 2024-01 |
 | Unique Artists | 5,017 | Since 2024-01 |
 | Liked Songs | 364.7h | Since 2024-01 |
 | Longest Streak | 153 days | Ended 2026-09-22 |

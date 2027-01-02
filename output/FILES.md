@@ -4,7 +4,7 @@
 
 |                                                                                 |lines|size|
 |---------------------------------------------------------------------------------|-----|----|
-|[`history.csv` ](history.csv)                                                    |70417|8.9M|
+|[`history.csv` ](history.csv)                                                    |70434|8.9M|
 |[`history/2024-01.csv` ](history/2024-01.csv)                                    |2255 |285K|
 |[`history/2024-02.csv` ](history/2024-02.csv)                                    |1736 |211K|
 |[`history/2024-03.csv` ](history/2024-03.csv)                                    |1868 |225K|
@@ -31,7 +31,7 @@
 |[`history/2026-10.csv` ](history/2026-10.csv)                                    |961  |123K|
 |[`history/2026-11.csv` ](history/2026-11.csv)                                    |644  |79K |
 |[`history/2026-12.csv` ](history/2026-12.csv)                                    |1022 |121K|
-|[`history/2027-01.csv` ](history/2027-01.csv)                                    |48   |5.7K|
+|[`history/2027-01.csv` ](history/2027-01.csv)                                    |65   |7.8K|
 |[`home/acid_pauli.csv` ](home/acid_pauli.csv)                                    |25   |3.2K|
 |[`home/albums_for_you.csv` ](home/albums_for_you.csv)                            |266  |28K |
 |[`home/all_time_essentials.csv` ](home/all_time_essentials.csv)                  |12   |2.0K|
