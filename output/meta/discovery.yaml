@@ -16,7 +16,7 @@ badges:
     latest_detail: 2026-12-17 (4/4 picks)
     title: "\U0001F9F9 Clean Sweep"
   same_day_spin:
-    count: 18
+    count: 19
     events:
     - date: '2026-12-01'
       detail: Green (SFX Version) — Hiroshi Yoshimura
@@ -73,9 +73,12 @@ badges:
     - date: '2026-12-18'
       detail: Evolve — Phish
       key: same_day:_I4r4jfjAQ4
+    - date: '2027-01-01'
+      detail: One Inch Punch — YIN YIN
+      key: same_day:j9sPnp8dFQQ
     first_date: '2026-12-01'
-    latest_date: '2026-12-18'
-    latest_detail: Evolve — Phish
+    latest_date: '2027-01-01'
+    latest_detail: One Inch Punch — YIN YIN
     title: "\U0001F3AF Same-Day Spin"
   time_capsule:
     count: 7
@@ -1967,6 +1970,17 @@ hits:
     tier: shelf
     title: Autumn Haze
     url: https://music.youtube.com/watch?v=j8LaZkvgR0c
+  j9sPnp8dFQQ:
+    artist: YIN YIN
+    first_played_date: '2027-01-01'
+    kind: radar_song
+    liked_date: ''
+    pitched_date: '2026-12-31'
+    same_day: true
+    source: daily_radar
+    tier: radar
+    title: One Inch Punch
+    url: https://music.youtube.com/watch?v=j9sPnp8dFQQ
   jmBiNrOeMlQ:
     artist: Townes Van Zandt
     first_played_date: '2026-12-15'
@@ -2575,7 +2589,7 @@ hits:
 meta:
   schema_version: 1
   tracking_started_at: '2026-11-29'
-  updated_at: '2027-01-01T16:19:51.029577+00:00'
+  updated_at: '2027-01-02T01:19:29.104207+00:00'
 radar_picks:
   -6kWvdgbkoM:
     artist: The Allman Brothers Band

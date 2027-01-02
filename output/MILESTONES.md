@@ -2,7 +2,7 @@
 
 [<- README](README.md)
 
-`Updated: 2027-01-01` | `Plays: 70,377` | `Hours: 7,062.9h` | `Artists: 5,012` | `Liked: 364.7h` | `Unlocked: 6,726`
+`Updated: 2027-01-01` | `Plays: 70,406` | `Hours: 7,064.8h` | `Artists: 5,016` | `Liked: 364.7h` | `Unlocked: 6,727`
 
 ---
 
@@ -11,32 +11,33 @@
 ### Artist Signals (14d)
 | Artist | Type | 14d Plays | Tracks | Context |
 |---|---|---:|---:|---|
-| Justice | `SURGE` | 41 | 41 | 5.4x vs 90d |
+| Justice | `SURGE` | 50 | 46 | 6.6x vs 90d |
 | Sabrina Carpenter | `SURGE` | 18 | 11 | 6.8x vs 90d |
 | Justin Timberlake | `BREAKOUT` | 7 | 7 | First 30d |
 
 ### Album Binges & Taste Phases
-- `ALBUM` **Cross** — Justice (10 plays, 10 tracks / 7d)
+- `ALBUM` **Cross** — Justice (13 plays, 10 tracks / 7d)
 - `ALBUM` **Man’s Best Friend** — Sabrina Carpenter (9 plays, 9 tracks / 7d)
 - `ALBUM` **FutureSex / LoveSounds** — Justin Timberlake (7 plays, 7 tracks / 7d)
-- `PHASE` **Dance-Pop** (20.3x baseline, 28 plays) · **French House** (11.9x baseline, 49 plays) · **Pop** (7.1x baseline, 30 plays) · **2000s** (2.4x baseline, 64 plays)
+- `PHASE` **Dance-Pop** (18.0x baseline, 28 plays) · **French House** (12.4x baseline, 58 plays) · **Pop** (6.3x baseline, 30 plays) · **2000s** (2.4x baseline, 73 plays)
 
 ---
 
 ## Discovery & Radar Scoreboard
 
-`Tracking Since: 2026-11-29` | `Radar Hits: 33` | `Radar Likes: 0` | `Shelf Hits: 191` | `Hit Rate: 19.6%`
+`Tracking Since: 2026-11-29` | `Radar Hits: 34` | `Radar Likes: 0` | `Shelf Hits: 191` | `Hit Rate: 20.2%`
 
 ### Discovery Badges
 | Badge | Count | Latest | Trigger |
 |---|---:|---|---|
-| `🎯 Same-Day Spin` | ×18 | 2026-12-18 | Evolve — Phish |
+| `🎯 Same-Day Spin` | ×19 | 2027-01-01 | One Inch Punch — YIN YIN |
 | `🕰️ Time Capsule` | ×7 | 2026-12-30 | Añoranza en las Yungas — Lagartijeando |
 | `🧹 Clean Sweep` | ×3 | 2026-12-18 | 2026-12-17 (4/4 picks) |
 
 ### Recent Recommendation Hits
 | Date | Source | Track | Notes |
 |---|---|---|---|
+| 2027-01-01 | `DAILY RADAR` | [One Inch Punch](https://music.youtube.com/watch?v=j9sPnp8dFQQ) — YIN YIN | Same-Day |
 | 2027-01-01 | `DAILY RADAR` | [La Sitiera](https://music.youtube.com/watch?v=Q0LyzeWof5k) — Omara Portuondo | - |
 | 2026-12-31 | `discover_mix` | [Electric Feel (Justice Remix)](https://music.youtube.com/watch?v=6QL_bUCuhvo) — MGMT | - |
 | 2026-12-31 | `discover_mix` | [Batismo](https://music.youtube.com/watch?v=Xmwz_bSxw6w) — Populous, RIVA | - |
@@ -51,7 +52,6 @@
 | 2026-12-28 | `discover_mix` | [Suburban Breeze](https://music.youtube.com/watch?v=5_qXsoAWJn4) — Surprise Chef | - |
 | 2026-12-28 | `discover_mix` | [All I Ever Need Is You](https://music.youtube.com/watch?v=6us9R7nebmI) — Chet Atkins, Jerry Reed | - |
 | 2026-12-28 | `discover_mix` | [Alberta](https://music.youtube.com/watch?v=P17KvBn5xTI) — Blind Snooks Eaglin | - |
-| 2026-12-25 | `discover_mix` | [The World Is Waiting for the Sunrise](https://music.youtube.com/watch?v=1_1z6_rlP2U) — Chet Atkins, Les Paul | - |
 
 ---
 
@@ -59,12 +59,12 @@
 
 | Target | Tag | Progress | Remaining |
 |---|---|---|---:|
+| **Justice** — 35h | `HOT` | `[#########-] 34.9/35h` | 4m |
+| **Townes Van Zandt** — 10h | `HOT` | `[#########-] 9.7/10h` | 21m |
+| **Jerry Garcia** — 75 tracks | `HOT` | `[#########-] 73/75` | 2 tracks |
 | **El Búho** — 25 tracks | `HOT` | `[#########-] 24/25` | 1 track |
-| **D.A.N.C.E. — Justice** — 30 plays | `HOT` | `[#########-] 29/30` | 1 play |
-| **Brewer & Shipley** — 5h | `HOT` | `[#########-] 5.0/5h` | 3m |
-| **Surprise Chef** — 10h | `HOT` | `[#########-] 10.0/10h` | 1m |
-| **Funkadelic** — 25 plays | `HOT` | `[#########-] 23/25` | 2 plays |
-| **Lola (2020 Stereo Remaster) — The Kinks** — 20 plays | `HOT` | `[#########-] 19/20` | 1 play |
+| **Daily Radar** — 35 plays | `HOT` | `[########--] 34/35` | 1 play |
+| **Gram Parsons** — 25 plays | `HOT` | `[########--] 20/25` | 5 plays |
 | **Word 4 Word — Kingzeek** — 10 plays | `DUSTY` | `[########--] 8/10` | 2 plays (172d idle) |
 | **Boogie T** — 1h | `SMALL` | `[#########-] 59m/1h` | 1m |
 | **Take 5 — Gypsy Jazz Caravan** — 10 plays | `TRACK` | `[########--] 8/10` | 2 plays |
@@ -75,6 +75,7 @@
 
 | Date | Type | Milestone |
 |---|---|---|
+| 2027-01-01 | `ARTIST` | **Mississippi John Hurt** — 25 plays |
 | 2026-12-31 | `ARTIST` | **Justice** — 450 plays |
 | 2026-12-31 | `DISCOVERY` | **Discover Shelves** — 190 hits |
 | 2026-12-31 | `ALBUM` | **Cross — Justice** — 100 plays |
@@ -104,7 +105,6 @@
 | 2026-12-16 | `DEPTH` | **Dorothy Ashby** — 25 unique tracks |
 | 2026-12-16 | `ARTIST` | **Quantic** — 5 hours |
 | 2026-12-15 | `CATALOG` | **70,000** total plays |
-| 2026-12-15 | `CATALOG` | **4,900** unique artists |
 
 ---
 
@@ -112,9 +112,9 @@
 
 | Metric | Value | Date / Period |
 |---|---:|---|
-| Total Plays | 70,377 | Since 2024-01 |
-| Total Hours | 7,062.9h | Since 2024-01 |
-| Unique Artists | 5,012 | Since 2024-01 |
+| Total Plays | 70,406 | Since 2024-01 |
+| Total Hours | 7,064.8h | Since 2024-01 |
+| Unique Artists | 5,016 | Since 2024-01 |
 | Liked Songs | 364.7h | Since 2024-01 |
 | Longest Streak | 153 days | Ended 2026-09-22 |
 | Peak Day | 502 plays | 2024-08-20 |
