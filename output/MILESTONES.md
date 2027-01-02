@@ -2,7 +2,7 @@
 
 [<- README](README.md)
 
-`Updated: 2027-01-01` | `Plays: 70,406` | `Hours: 7,064.8h` | `Artists: 5,016` | `Liked: 364.7h` | `Unlocked: 6,727`
+`Updated: 2027-01-01` | `Plays: 70,412` | `Hours: 7,065.1h` | `Artists: 5,017` | `Liked: 364.7h` | `Unlocked: 6,727`
 
 ---
 
@@ -19,7 +19,7 @@
 - `ALBUM` **Cross** — Justice (13 plays, 10 tracks / 7d)
 - `ALBUM` **Man’s Best Friend** — Sabrina Carpenter (9 plays, 9 tracks / 7d)
 - `ALBUM` **FutureSex / LoveSounds** — Justin Timberlake (7 plays, 7 tracks / 7d)
-- `PHASE` **Dance-Pop** (18.0x baseline, 28 plays) · **French House** (12.4x baseline, 58 plays) · **Pop** (6.3x baseline, 30 plays) · **2000s** (2.4x baseline, 73 plays)
+- `PHASE` **Dance-Pop** (17.6x baseline, 28 plays) · **French House** (12.2x baseline, 58 plays) · **Pop** (6.2x baseline, 30 plays) · **2000s** (2.3x baseline, 73 plays)
 
 ---
 
@@ -60,7 +60,7 @@
 | Target | Tag | Progress | Remaining |
 |---|---|---|---:|
 | **Justice** — 35h | `HOT` | `[#########-] 34.9/35h` | 4m |
-| **Townes Van Zandt** — 10h | `HOT` | `[#########-] 9.7/10h` | 21m |
+| **Townes Van Zandt** — 10h | `HOT` | `[#########-] 9.7/10h` | 18m |
 | **Jerry Garcia** — 75 tracks | `HOT` | `[#########-] 73/75` | 2 tracks |
 | **El Búho** — 25 tracks | `HOT` | `[#########-] 24/25` | 1 track |
 | **Daily Radar** — 35 plays | `HOT` | `[########--] 34/35` | 1 play |
@@ -112,9 +112,9 @@
 
 | Metric | Value | Date / Period |
 |---|---:|---|
-| Total Plays | 70,406 | Since 2024-01 |
-| Total Hours | 7,064.8h | Since 2024-01 |
-| Unique Artists | 5,016 | Since 2024-01 |
+| Total Plays | 70,412 | Since 2024-01 |
+| Total Hours | 7,065.1h | Since 2024-01 |
+| Unique Artists | 5,017 | Since 2024-01 |
 | Liked Songs | 364.7h | Since 2024-01 |
 | Longest Streak | 153 days | Ended 2026-09-22 |
 | Peak Day | 502 plays | 2024-08-20 |

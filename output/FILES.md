@@ -4,7 +4,7 @@
 
 |                                                                                 |lines|size|
 |---------------------------------------------------------------------------------|-----|----|
-|[`history.csv` ](history.csv)                                                    |70411|8.9M|
+|[`history.csv` ](history.csv)                                                    |70417|8.9M|
 |[`history/2024-01.csv` ](history/2024-01.csv)                                    |2255 |285K|
 |[`history/2024-02.csv` ](history/2024-02.csv)                                    |1736 |211K|
 |[`history/2024-03.csv` ](history/2024-03.csv)                                    |1868 |225K|
@@ -31,7 +31,7 @@
 |[`history/2026-10.csv` ](history/2026-10.csv)                                    |961  |123K|
 |[`history/2026-11.csv` ](history/2026-11.csv)                                    |644  |79K |
 |[`history/2026-12.csv` ](history/2026-12.csv)                                    |1022 |121K|
-|[`history/2027-01.csv` ](history/2027-01.csv)                                    |42   |4.9K|
+|[`history/2027-01.csv` ](history/2027-01.csv)                                    |48   |5.7K|
 |[`home/acid_pauli.csv` ](home/acid_pauli.csv)                                    |25   |3.2K|
 |[`home/albums_for_you.csv` ](home/albums_for_you.csv)                            |266  |28K |
 |[`home/all_time_essentials.csv` ](home/all_time_essentials.csv)                  |12   |2.0K|
@@ -104,12 +104,12 @@
 |[`home/your_daily_discover.csv` ](home/your_daily_discover.csv)                  |596  |58K |
 |[`library_albums.csv` ](library_albums.csv)                                      |1353 |92K |
 |[`library_artists.csv` ](library_artists.csv)                                    |76   |3.1K|
-|[`library_songs.csv` ](library_songs.csv)                                        |8701 |763K|
+|[`library_songs.csv` ](library_songs.csv)                                        |8702 |763K|
 |[`library_subscriptions.csv` ](library_subscriptions.csv)                        |196  |7.6K|
 |[`library_upload_albums.csv` ](library_upload_albums.csv)                        |1446 |215K|
 |[`library_upload_artists.csv` ](library_upload_artists.csv)                      |1930 |208K|
 |[`library_upload_songs.csv` ](library_upload_songs.csv)                          |19180|1.5M|
-|[`liked_songs.csv` ](liked_songs.csv)                                            |2445 |284K|
+|[`liked_songs.csv` ](liked_songs.csv)                                            |2446 |285K|
 |[`mixes/archive_mix.csv` ](mixes/archive_mix.csv)                                |132  |18K |
 |[`mixes/chill_supermix.csv` ](mixes/chill_supermix.csv)                          |7999 |1.1M|
 |[`mixes/discover_mix.csv` ](mixes/discover_mix.csv)                              |7235 |1.0M|
